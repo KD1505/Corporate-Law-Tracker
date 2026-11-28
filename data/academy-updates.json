@@ -1,7 +1,18 @@
 {
-  "generatedAt": "2026-11-26T01:14:02.531Z",
+  "generatedAt": "2026-11-28T23:03:44.172Z",
   "algorithm": "material-change-only-v1",
   "updates": [
+    {
+      "id": "academy-2026-11-28-0-nse-rss-7bc237e4ada65841f68684",
+      "sourceId": "nse-rss-7bc237e4ada65841f68684",
+      "date": "29 Nov 2026",
+      "category": "Companies Act",
+      "headline": "Capri Global Capital Limited",
+      "why": "Capri Global Capital Limited - Capri Global Capital Limited has informed the Exchange regarding Update-Acquisition/Scheme/Sale/Disposal-XBRL |SUBJECT: Update-Acquisition (including agreement to acquire)-XBRL",
+      "interviewPrompt": "Identify the corporate approval/capital step, the document or filing affected, and the consequence of getting it wrong.",
+      "source": "https://nsearchives.nseindia.com/corporate/xbrl/REG30_Restructuring_3673_WebXMLFile_20261129_015105633.xml",
+      "sourceName": "NSE RSS"
+    },
     {
       "id": "academy-2026-11-26-0-rajani-associates-saraf-and-partners-act-on-redb",
       "sourceId": "rajani-associates-saraf-and-partners-act-on-redbrick-offices-530-crore-fundraise",
@@ -430,17 +441,6 @@
       "interviewPrompt": "Explain why the structure matters commercially, then identify the legal risk and the clause/approval that manages it.",
       "source": "https://nsearchives.nseindia.com/corporate/LSIL_02112026214956_Acquisitionsigned.pdf",
       "sourceName": "NSE filing - LLOYDS ENGINEERING WORKS LIMITED"
-    },
-    {
-      "id": "academy-2026-11-03-1-nse-apollo-02-nov-2026080455",
-      "sourceId": "nse-apollo-02-nov-2026080455",
-      "date": "2 Nov 2026",
-      "category": "Listed M&A / SEBI",
-      "headline": "Apollo Micro Systems Limited: Updates",
-      "why": "Updates - Apollo Micro Systems Limited has informed the Exchange regarding 'AMS Update on Open Offer made to public shareholders of Premier Explosives Ltd'.",
-      "interviewPrompt": "Identify the SAST/LODR/PIT trigger, disclosure or open-offer consequence, and the timetable impact.",
-      "source": "https://nsearchives.nseindia.com/corporate/APOLLO_02112026080444_AMS_Update_on_Open_Offer.pdf",
-      "sourceName": "NSE filing - Apollo Micro Systems Limited"
     }
   ]
 }
