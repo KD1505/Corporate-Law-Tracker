@@ -1,0 +1,113 @@
+{
+  "version": "PL-02-v0.1",
+  "status": "draft; AI editorial reference, not independently professionally reviewed",
+  "summary": "Hold signature pending core amendments and evidence. These are illustrative commercial positions, not universal legal rules. Verify current law, insurance, technical feasibility and data roles; the suggested replacements require a fully negotiated schedule and cross-clause review before real use.",
+  "briefing": "Do not sign the current draft. The £390k baseline fits budget, but unrestricted price rises, pre-acceptance fees and early low liability cap create exposure. Operations needs a signed pilot plan, 24/7 support and transition protection; IT should validate recovery and exports; privacy must confirm roles, locations and Article 28 terms; finance should verify insurance and approve the cap and uplift. Offer a 36-month commitment and bounded CPI adjustment in exchange for service, liability and exit protections. Obtain written approvals and a consolidated final draft before 11 December; if unresolved, escalate and extend the existing service.",
+  "rows": [
+    {
+      "id": "01",
+      "priority": "Essential",
+      "analysis": "E1/E2/E5: vague deliverables and non-binding schedule endanger cutover. Require signed specification and interface inventory; dates must permit testing before 31 January.",
+      "amendment": "Supplier shall deliver the agreed specification, including the 800 vehicle import, CSV exports and six-user training, by 15 January 2027. Any material change requires written agreement under clause 13. Customer shall provide listed dependencies on the agreed dates. Supplier shall notify anticipated delay promptly and submit a recovery plan; customer may terminate for failure to meet the agreed longstop of 22 January unless caused by customer delay.",
+      "fallback": "Accept a revised milestone only with Operations approval and parallel-running contingency."
+    },
+    {
+      "id": "02",
+      "priority": "Essential",
+      "analysis": "E2/E5: five days and deemed acceptance conflict with the required ten business day pilot. Use actual acceptance tests; minor defects need a remediation plan.",
+      "amendment": "Acceptance requires written sign-off after ten business days of pilot testing against the agreed E5 criteria. Critical defects block sign-off; minor defects may be accepted subject to a dated remediation plan. Supplier shall retest remedied defects at its cost. Pilot use is not acceptance. Customer shall not unreasonably withhold sign-off where criteria are met.",
+      "fallback": "Allow deemed acceptance only after a successful documented test, further written notice and reasonable opportunity to object."
+    },
+    {
+      "id": "03",
+      "priority": "Essential",
+      "analysis": "E4: all setup money at risk; subscription before acceptance and suspension over disputed sums undermine negotiation leverage.",
+      "amendment": "Setup fee £30,000: £10,000 on signature and £20,000 on acceptance. Subscription £10,000 per month begins at acceptance. Invoices due 30 days after receipt. Customer shall pay undisputed amounts; suspension only for material overdue undisputed amounts after 15 days’ notice and reasonable opportunity to remedy. Refund prepaid charges for undelivered services on supplier breach.",
+      "fallback": "Accept higher milestone deposit with repayment protection and no subscription during failed testing."
+    },
+    {
+      "id": "04",
+      "priority": "Desirable",
+      "analysis": "E1/E4: £390,000 base; a compounded 3% increase in years two and three adds £10,908, within £15,000 contingency, excluding other changes. 120-day notice is operationally onerous.",
+      "amendment": "Initial term 36 months from acceptance. Annual uplift from year two limited to the lesser of positive annual CPI growth and 3%, on 60 days’ notice. Renewal only by written agreement or 12-month renewal with 60 days’ opt-out and advance reminder.",
+      "fallback": "Accept automatic renewal with 90-day notice and reminder; finance must approve uplift and total cost."
+    },
+    {
+      "id": "05",
+      "priority": "Essential",
+      "analysis": "E2: 99.5% permits roughly 3.6 hours downtime in a 30-day month before exclusions. Unbounded exclusions and business-hours support undermine 7-day operations; a £500 credit may not cover exposure.",
+      "amendment": "Supplier shall achieve 99.9% monthly availability measured continuously; exclude only agreed maintenance windows and verified customer-caused outages. Critical incidents have 24/7 response within 30 minutes and target restoration within four hours. Monthly report and automatic credits of 5% below 99.9%, 10% below 99.5% and 20% below 99%. Repeated material failure in two of three months permits termination; credits offset overlapping damages.",
+      "fallback": "Accept 99.5% with narrow exclusions, meaningful restoration commitments and chronic failure termination."
+    },
+    {
+      "id": "06",
+      "priority": "Essential",
+      "analysis": "E5 and SGSA s13: check application to relevant business services; an implied reasonable care and skill obligation may apply. Preserve contractual service commitments rather than assuming all exclusions are invalid.",
+      "amendment": "Supplier warrants reasonable care and skill, conformity with the agreed specification and material compliance with applicable law. Supplier shall remedy nonconformities promptly at its cost. Customer remains responsible for operational decisions; neither this clause nor published descriptions reduce express obligations.",
+      "fallback": "Limit fitness commitments to agreed purposes and documented tests; no guarantee of every routing outcome."
+    },
+    {
+      "id": "07",
+      "priority": "Essential",
+      "analysis": "E3/E4: unlimited customer indemnity without fault and weak supplier IP remedy. Seek causation, defence rights, replacement and usable exit.",
+      "amendment": "Customer indemnifies third-party IP claims caused by customer-supplied materials or unauthorised use. Supplier indemnifies third-party IP claims caused by authorised use of supplied software, excluding customer modifications. Each indemnity requires prompt notice (delay affects recovery only to extent prejudiced), cooperation and consent to settlements imposing obligations on the indemnified party. Supplier shall procure rights, replace without material degradation or refund unused charges and support exit. Apply agreed clause 8 caps.",
+      "fallback": "Agree separate indemnity cap based on evidenced insurance, with control of defence and meaningful remedy."
+    },
+    {
+      "id": "08",
+      "priority": "Essential",
+      "analysis": "E4: after one month the cap may be £10,000, before subscription payments potentially zero. UCTA ss2,3,11: negligence death/personal injury cannot be capped; other negligence losses and relevant standard-term restrictions require applicable reasonableness assessment. Do not presume all exclusions void. Excluded data loss could prevent recovery of direct restoration costs.",
+      "amendment": "Neither party limits liability for death or personal injury caused by negligence, fraud or fraudulent misrepresentation, or any liability that cannot lawfully be limited. General aggregate cap £120,000 per contract year; separate £500,000 aggregate cap for confidentiality, data protection and IP indemnities. Exclude indirect or consequential losses, but preserve reasonable direct restoration, replacement service and incident response costs. No double recovery; payment obligations for properly due fees remain payable.",
+      "fallback": "Negotiate cap of at least 12 months’ contracted fees with a meaningful early-term floor and higher risk cap supported by verified insurance."
+    },
+    {
+      "id": "09",
+      "priority": "Essential",
+      "analysis": "E2/E4: unilateral convenience exit and acceleration regardless of cause threaten continuity and budget. Differentiate supplier default from negotiated customer convenience.",
+      "amendment": "Either party may terminate material breach not remedied within 30 days, or immediately where incapable of remedy. Customer may terminate for chronic SLA failure under clause 5 or missed longstop under clause 1. Supplier has no convenience termination in the initial term. On supplier default refund unused prepaid fees; no future fee acceleration. Customer convenience termination after month 12 on 90 days’ notice with agreed, evidenced unrecovered setup costs capped at £30,000. Clause 14 applies on exit.",
+      "fallback": "Accept no customer convenience termination during initial term if supplier default, longstop and chronic failure rights survive."
+    },
+    {
+      "id": "10",
+      "priority": "Essential",
+      "analysis": "E3/E5: perpetual broad data licence conflicts with privacy purpose analysis and locks in reports. Distinguish platform IP from customer data and outputs.",
+      "amendment": "Supplier retains pre-existing platform IP. As between parties Customer retains rights in its supplied data and receives a perpetual right to use and export reports and configurations for internal business. Supplier may process customer data only for agreed services under clause 12; any separate analytics requires a documented lawful and agreed arrangement. No transfer of personal data rights is implied.",
+      "fallback": "Accept supplier ownership of generic improvements and use of genuinely anonymised aggregated metrics after verification."
+    },
+    {
+      "id": "11",
+      "priority": "Desirable",
+      "analysis": "E3: markings and 12-month term inadequate for operational and commercial information; subcontractor disclosure too broad.",
+      "amendment": "Confidential information includes material reasonably understood as confidential regardless of marking. Use only to perform agreement; disclose on need-to-know basis to bound personnel, authorised subcontractors and advisers. Exceptions for independently developed, public or lawfully received information; compelled disclosure limited to required extent with notice where permitted. Return/delete on request subject to lawful retention. Protect trade secrets while secret; other information for five years after termination.",
+      "fallback": "Accept three-year ordinary confidentiality term but preserve trade-secret and applicable privacy obligations."
+    },
+    {
+      "id": "12",
+      "priority": "Essential",
+      "analysis": "E3 and UK GDPR Art 28: controller–processor arrangement needs binding specified terms where the role applies. Own-purpose analytics require separate role/purpose assessment. No blanket conclusion of unlawful transfer before locations and safeguards established.",
+      "amendment": "Before personal data processing, parties shall agree a binding schedule specifying subject, duration, nature, purpose, data types, data subjects and controller rights; processor acts on documented lawful instructions, ensures confidentiality and security, uses authorised subprocessors on equivalent terms, assists rights requests and compliance, notifies incidents without undue delay (contractual initial notice within 24 hours), returns/deletes data at choice subject to law, makes compliance information available and supports audits, and flags unlawful instructions. Transfers require verified lawful mechanism and approved locations. No own-purpose use pending separate documented assessment.",
+      "fallback": "Do not waive mandatory terms; negotiate proportionate audit process and staged technical evidence before go-live."
+    },
+    {
+      "id": "13",
+      "priority": "Desirable",
+      "analysis": "E1/E4: unrestricted variation and employee requests create spend and scope risk.",
+      "amendment": "Changes require written request, impact assessment on price, schedule, security and service levels, and approval by named authorised representatives before implementation. Emergency security changes permitted where necessary with prompt notice and mitigation; no material reduction of service without agreement.",
+      "fallback": "Accept standard updates that do not materially degrade functionality; reserve right to object to adverse changes."
+    },
+    {
+      "id": "14",
+      "priority": "Essential",
+      "analysis": "E2/E5: untested backups, seven-day deletion and optional migration threaten continuity.",
+      "amendment": "Supplier shall maintain daily encrypted backups, test restoration at least annually and provide evidence; agreed RPO 24 hours and RTO four hours subject to IT validation. Provide documented CSV exports and reasonable transition assistance for 90 days at agreed rates (included for supplier default). No deletion until customer confirms receipt or agreed period expires, subject to lawful retention and clause 12. Certify deletion.",
+      "fallback": "Agree different recovery targets only after operational risk approval; retain tested export and transition protection."
+    },
+    {
+      "id": "15",
+      "priority": "Desirable",
+      "analysis": "E1: dispute process should not bar urgent relief; online policies must not unilaterally override negotiated protections.",
+      "amendment": "Escalate disputes to senior representatives for 15 business days, without preventing urgent interim relief or steps needed to preserve limitation rights. English law and exclusive courts of England and Wales apply. Signed agreement and schedules prevail over attached versioned policies; changes require clause 13 approval. No online policy may override agreed terms.",
+      "fallback": "Accept longer escalation if urgent relief and limitation protections remain."
+    }
+  ]
+}
