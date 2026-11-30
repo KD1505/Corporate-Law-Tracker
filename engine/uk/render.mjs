@@ -16,7 +16,8 @@ function rootSEO(html,data){
  const begin="<!-- UK:SEO:START -->",end="<!-- UK:SEO:END -->";
  const meta=begin+socialMeta("/",homeTitle,homeDescription)+jsonLd({"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":siteOrigin+"/#website",name:"CorpLawTracker",url:siteOrigin+"/",inLanguage:"en-GB"},{"@type":"Organization","@id":siteOrigin+"/#organization",name:"CorpLawTracker",url:siteOrigin+"/"}]})+end;
  if(html.includes(begin)){const a=html.indexOf(begin),b=html.indexOf(end,a);if(b<a)throw Error("SEO marker mismatch");html=html.slice(0,a)+meta+html.slice(b+end.length);}
- else html=html.replace('<link rel="icon" href="/logo.svg">',meta+'<link rel="icon" href="/logo.svg">');
+ else html=html.replace(/<link rel="icon"[^>]*>/,match=>meta+match);
+ html=html.replace(/<link rel="icon"[^>]*>/,'<link rel="icon" type="image/png" sizes="96x96" href="/favicon.png">');
  html=html.replace(/Editorial snapshot · [^<]+/,"Editorial snapshot · "+displayDate(data.editorialAsOf));
  if(!html.includes('href="/uk/deals/index.html"'))html=html.replace('<h2>Deal intelligence</h2><p>Terms, advisers, chronology and commercial analysis.</p>','<h2>Deal intelligence</h2><p>Terms, advisers, chronology and commercial analysis. <a href="/uk/deals/index.html">Browse the UK transaction archive</a>.</p>');
  return html;
