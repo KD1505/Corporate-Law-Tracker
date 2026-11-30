@@ -1,0 +1,15 @@
+# Practice Lab — implementation register (30 November 2026)
+
+Supplements careers/ROADMAP.md, commercial/COMMERCIAL-ROADMAP.md and RESEARCH-EXCELLENCE.md. Existing Academy, recruitment, UK/India intelligence, research and monitoring stay intact. Track A creates original learning materials and software; Track B is genuine candidate work only. Never publish candidate drafts or attribute editorial reference solutions to candidates.
+
+## Tranche 1 — PL-02 pilot
+Static route /uk/careers/practice-lab/index.html uses existing design tokens and careers CSS; linked from Academy. No new database, dependencies, API, billing, accounts or personal details. Browser storage is local, not encrypted; use no confidential data. Reference JSON is publicly readable in the repository, with a UI attempt gate only, not access control. Candidate exports are CSV, marked and clean TXT, briefing TXT and JSON; native Word, Excel, PDF and JSON re-import are outstanding. Candidate pack is a compact 15-clause draft and five evidence notes, not the requested full 8–12-page agreement. Reference is AI-authored draft; no independent review. Source ledger records partial verification; ICO guidance under DUAA review, consolidated Art 28 and several legislation provisions need successful full retrieval and commencement/applicability checks. Verify all material legal propositions including additional authorities before publication.
+
+## Required gates
+- Run node --test engine/uk/careers/practice-lab/contract.test.mjs and existing repository tests; run browser checks for storage blocked/reload/clear, reference reveal and fetch failure, export formula-injection safeguards, keyboard access, mobile layout and independent candidate/reference separation. Do not confuse structural test with legal validation.
+- Resolve source gaps, strengthen the original agreement into full-length substantive pack, complete editable DOCX/XLSX and reference deliverables, review internal consistency including dates and calculations, confirm professional review status and version.
+- Keep draft PR unmerged until appropriate technical and editorial release gates pass. Preview/production verification must identify exact commit. Do not bypass checks.
+
+## Remaining projects (not completed)
+Priority order for founder: PL-02 contract review (pilot partial); PL-05 AML/KYC; PL-06 Consumer Duty; PL-01 acquisition DD; PL-07 Companies House; PL-04 GDPR; PL-09 CLM; PL-08 obligations; PL-03 construction finance; PL-10 governance. Each requires complete evidence, deliverables, rubric, references, research ledger and testing. No empty catalogue pages.
+Cross-project work: reconcile competency IDs and existing simulations, source registry/review queues and corrections, writing academy, skills gap analysis, private evidence bank integration, optional consent-based portfolio, vacancy and transaction mappings, ongoing research freshness. No accounts or private data server storage before privacy/security review. Public profiles need explicit choice. Companies House API credentials server-only and access/terms checked. No licensed template copying.
