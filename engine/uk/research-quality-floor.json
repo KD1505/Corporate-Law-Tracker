@@ -14,7 +14,7 @@
       "id": "mccormick-unilever",
       "minSources": 2,
       "deep": true,
-      "minClaims": 6,
+      "minClaims": 7,
       "minAdvisers": 3,
       "mappedEvent": true
     },
@@ -352,6 +352,14 @@
       "deep": true,
       "minClaims": 4,
       "minAdvisers": 1,
+      "mappedEvent": true
+    },
+    {
+      "id": "akzonobel-axalta",
+      "minSources": 2,
+      "deep": true,
+      "minClaims": 4,
+      "minAdvisers": 0,
       "mappedEvent": true
     }
   ],
