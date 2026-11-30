@@ -95,3 +95,11 @@
     border-left-color:var(--clt-card-rule);
   }
 }
+
+/* Editorial identity: outlined wordmark; preserve navigation and body typography. */
+.brand img.clt-wordmark{display:block;flex:none;width:178px;height:24px;max-width:100%;object-fit:contain;object-position:left center}
+.brand .clt-wordmark+small{margin-top:2px}
+html[data-theme="dark"] .brand img.clt-wordmark{content:url("/brand/wordmark-dark.svg")}
+header.top .brand{font-family:var(--clt-serif,Georgia,serif);font-weight:600}
+@media(max-width:780px){.brand img.clt-wordmark{width:148px;height:20px}}
+@media(max-width:360px){.brand img.clt-wordmark{width:130px;height:18px}}
