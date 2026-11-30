@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T23:23:35.068Z",
-  "totalExceptions": 1446,
+  "generatedAt": "2026-11-30T19:04:30.499Z",
+  "totalExceptions": 1447,
   "queued": 500,
   "note": "A bounded editor review queue, not a claim that all flagged entries have been manually checked.",
   "items": [
@@ -132,6 +132,16 @@
       "kind": "deal",
       "importance": "hi",
       "score": 62,
+      "reasons": [
+        "High-impact record without a matched specific official filing"
+      ]
+    },
+    {
+      "id": "anagram-partners-khaitan-co-act-on-brookfields-17-billion-acquisition-of-pgp-glass-from-blackstone",
+      "headline": "Anagram Partners, Khaitan & Co act on Brookfield's $1.7 billion acquisition of PGP Glass from Blackstone",
+      "kind": "deal",
+      "importance": "hi",
+      "score": 60,
       "reasons": [
         "High-impact record without a matched specific official filing"
       ]
@@ -4989,16 +4999,6 @@
     {
       "id": "nse-DEN-16-Jun-2026152359",
       "headline": "Jio Financial Services files SEBI Reg 31(4) substantial acquisition disclosure for Den Networks",
-      "kind": "disclosure",
-      "importance": "lo",
-      "score": 17,
-      "reasons": [
-        "Unverified purported legal adviser: —"
-      ]
-    },
-    {
-      "id": "nse-SHRADHA-16-Jun-2026130552",
-      "headline": "Shradha Realty Limited: Substantial Acquisition Disclosure under SEBI Takeover Regulations",
       "kind": "disclosure",
       "importance": "lo",
       "score": 17,
