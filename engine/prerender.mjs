@@ -26,6 +26,7 @@ import { fileURLToPath } from "node:url";
 import { attachEvidenceDossier } from "./deal-evidence.mjs";
 import { groupPossibleRelatedFilings } from "./transaction-threads.mjs";
 import { sanitiseDeal, dossierCounts } from "./quality.mjs";
+import { renderSitemap } from "./sitemap.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 // Location-robust: find the repo root by locating data.js, whether this file
@@ -636,13 +637,10 @@ if(!fs.existsSync(healthPath))fs.writeFileSync(healthPath,JSON.stringify({
  limitations:["Build success is not proof of full market coverage." ]},null,2)+"\n");
 
 // sitemap + robots
-const today = new Date().toISOString().slice(0,10);
 const urls = [ `${SITE}/`, `${SITE}/india.html`, `${SITE}/deals.html`, `${SITE}/filings.html`, `${SITE}/changes.html`, `${SITE}/firms.html`, `${SITE}/academy.html`,
   ...GOV.map(g=>`${SITE}/${g.slug}.html`),
   ...all.map(d=>`${SITE}${dealPath(d)}`), ...firms.filter(f=>f.deals.length>=5).map(f=>`${SITE}${firmPath(f.name)}`) ];
-fs.writeFileSync(path.join(ROOT,"sitemap.xml"),
-  `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n`
-  + urls.map(u=>`  <url><loc>${u}</loc><lastmod>${today}</lastmod></url>`).join("\n") + `\n</urlset>\n`);
+fs.writeFileSync(path.join(ROOT,"sitemap.xml"), renderSitemap(urls));
 fs.writeFileSync(path.join(ROOT,"robots.txt"),
   `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\nSitemap: ${SITE}/uk/sitemap.xml\n`);
 
