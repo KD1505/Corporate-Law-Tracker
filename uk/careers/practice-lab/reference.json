@@ -8,7 +8,7 @@
       "id": "01",
       "priority": "Essential",
       "analysis": "E1/E2/E5: vague deliverables and non-binding schedule endanger cutover. Require signed specification and interface inventory; dates must permit testing before 31 January.",
-      "amendment": "Supplier shall deliver the agreed specification, including the 800 vehicle import, CSV exports and six-user training, by 15 January 2027. Any material change requires written agreement under clause 13. Customer shall provide listed dependencies on the agreed dates. Supplier shall notify anticipated delay promptly and submit a recovery plan; customer may terminate for failure to meet the agreed longstop of 22 January unless caused by customer delay.",
+      "amendment": "Supplier shall deliver the agreed specification, including the 800 vehicle import, CSV exports and six-user training, by 15 January 2027. Any material change requires written agreement under clause 13. Customer shall provide listed dependencies on the agreed dates. Supplier shall notify anticipated delay promptly and submit a recovery plan; customer may terminate for failure to achieve acceptance by the agreed longstop of 29 January unless caused by customer delay.",
       "fallback": "Accept a revised milestone only with Operations approval and parallel-running contingency."
     },
     {
@@ -84,8 +84,8 @@
     {
       "id": "12",
       "priority": "Essential",
-      "analysis": "E3 and UK GDPR Art 28: controller–processor arrangement needs binding specified terms where the role applies. Own-purpose analytics require separate role/purpose assessment. No blanket conclusion of unlawful transfer before locations and safeguards established.",
-      "amendment": "Before personal data processing, parties shall agree a binding schedule specifying subject, duration, nature, purpose, data types, data subjects and controller rights; processor acts on documented lawful instructions, ensures confidentiality and security, uses authorised subprocessors on equivalent terms, assists rights requests and compliance, notifies incidents without undue delay (contractual initial notice within 24 hours), returns/deletes data at choice subject to law, makes compliance information available and supports audits, and flags unlawful instructions. Transfers require verified lawful mechanism and approved locations. No own-purpose use pending separate documented assessment.",
+      "analysis": "E3 and UK GDPR Art 28: controller–processor arrangement needs binding specified terms where the role applies. Own-purpose analytics require separate role/purpose assessment. No blanket conclusion of unlawful transfer before locations and safeguards established. ICO guidance is under review following the Data (Use and Access) Act; verify the current consolidated text and commencement before publication.",
+      "amendment": "Before personal data processing, parties shall agree a binding schedule specifying subject, duration, nature, purpose, data types, data subjects and controller rights; processor acts on documented lawful instructions unless UK law requires otherwise (with prior notice where permitted), ensures confidentiality and security, uses subprocessors only with prior written authorisation, notice and opportunity to object to changes under general authorisation, equivalent terms and continuing processor responsibility, assists rights requests and compliance, notifies incidents without undue delay (contractual initial notice within 24 hours), returns or deletes data at controller’s choice and deletes copies unless UK law requires retention, makes compliance information available and supports audits, and flags unlawful instructions. Transfers require verified lawful mechanism and approved locations. No own-purpose use pending separate documented assessment.",
       "fallback": "Do not waive mandatory terms; negotiate proportionate audit process and staged technical evidence before go-live."
     },
     {
