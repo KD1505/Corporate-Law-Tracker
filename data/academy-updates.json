@@ -1,7 +1,40 @@
 {
-  "generatedAt": "2026-12-01T07:58:07.486Z",
+  "generatedAt": "2026-12-01T16:50:14.671Z",
   "algorithm": "material-change-only-v1",
   "updates": [
+    {
+      "id": "academy-2026-12-01-0-nse-sapphire-01-dec-2026221009",
+      "sourceId": "nse-sapphire-01-dec-2026221009",
+      "date": "1 Dec 2026",
+      "category": "FEMA / FDI",
+      "headline": "Sapphire Foods India Limited: General Updates",
+      "why": "General Updates - Sapphire Foods India Limited has informed the Exchange about filing of Joint First Motion Application in relation to the proposed Scheme of Arrangement amongst Sapphire Foods India Limited and Devyani International Limited",
+      "interviewPrompt": "State the route/cap/pricing/reporting issue, then explain which approval, filing or SPA condition it changes.",
+      "source": "https://nsearchives.nseindia.in/corporate/SAPPHIRE_01122026220935_NSE.pdf",
+      "sourceName": "NSE filing - Sapphire Foods India Limited"
+    },
+    {
+      "id": "academy-2026-12-01-1-nse-devyani-01-dec-2026201623",
+      "sourceId": "nse-devyani-01-dec-2026201623",
+      "date": "1 Dec 2026",
+      "category": "FEMA / FDI",
+      "headline": "Devyani International Limited: General Updates",
+      "why": "General Updates - Devyani International Limited has informed the Exchange about filing of Joint First Motion Application in relation to the proposed Scheme of Arrangement amongst Sapphire Foods India Limited and Devyani International…",
+      "interviewPrompt": "State the route/cap/pricing/reporting issue, then explain which approval, filing or SPA condition it changes.",
+      "source": "https://nsearchives.nseindia.in/corporate/DEVYANI_01122026201524_SEIntimation_FMP_SD.pdf",
+      "sourceName": "NSE filing - Devyani International Limited"
+    },
+    {
+      "id": "academy-2026-12-01-2-nse-dabur-01-dec-2026094853",
+      "sourceId": "nse-dabur-01-dec-2026094853",
+      "date": "1 Dec 2026",
+      "category": "FEMA / FDI",
+      "headline": "Dabur India Limited: Amalgamation/Merger",
+      "why": "Amalgamation/Merger - Update on Effective Date of the Scheme of Amalgamation between Sesa Care Private Limited and Dabur India Limited",
+      "interviewPrompt": "State the route/cap/pricing/reporting issue, then explain which approval, filing or SPA condition it changes.",
+      "source": "https://nsearchives.nseindia.in/corporate/DABURA_01122026094837_Scan.pdf",
+      "sourceName": "NSE filing - Dabur India Limited"
+    },
     {
       "id": "academy-2026-12-01-0-bse-rss-cda7fe8df15122cdc87252",
       "sourceId": "bse-rss-cda7fe8df15122cdc87252",
@@ -408,39 +441,6 @@
       "interviewPrompt": "Identify the corporate approval/capital step, the document or filing affected, and the consequence of getting it wrong.",
       "source": "https://nsearchives.nseindia.com/corporate/Narayana_04112026222839_SE-Order_-NHIC_Demerger.pdf",
       "sourceName": "NSE filing - Narayana Hrudayalaya Ltd."
-    },
-    {
-      "id": "academy-2026-11-04-1-nse-mayuruniq-04-nov-2026194958",
-      "sourceId": "nse-mayuruniq-04-nov-2026194958",
-      "date": "4 Nov 2026",
-      "category": "Deal Structuring",
-      "headline": "Mayur Uniquoters Ltd: Acquisition",
-      "why": "Acquisition - Mayur Uniquoters Ltd has informed the Exchange about Approval of the Investment upto the amount of Rs. 191.40 lakhs (Rupees One Ninety-One Lakhs and Forty Thousand Only) in one or more tranches by way of subscribing to the…",
-      "interviewPrompt": "Explain why the structure matters commercially, then identify the legal risk and the clause/approval that manages it.",
-      "source": "https://nsearchives.nseindia.com/corporate/MAYURUNIQ_04112026194940_OBMSD04112026.pdf",
-      "sourceName": "NSE filing - Mayur Uniquoters Ltd"
-    },
-    {
-      "id": "academy-2026-11-04-2-nse-iiflcaps-04-nov-2026185139",
-      "sourceId": "nse-iiflcaps-04-nov-2026185139",
-      "date": "4 Nov 2026",
-      "category": "Listed M&A / SEBI",
-      "headline": "IIFL Capital Services Limited: Open Offer",
-      "why": "Open Offer - \"ICICI Securities Limited has submitted a copy of the Letter of Offer from IIFL Capital Services Limited to the Exchange",
-      "interviewPrompt": "Identify the SAST/LODR/PIT trigger, disclosure or open-offer consequence, and the timetable impact.",
-      "source": "https://nsearchives.nseindia.com/corporate/team_sandeshc_04112026103543_Dis2.pdf",
-      "sourceName": "NSE filing - IIFL Capital Services Limited"
-    },
-    {
-      "id": "academy-2026-11-03-0-nse-amber-03-nov-2026191957",
-      "sourceId": "nse-amber-03-nov-2026191957",
-      "date": "3 Nov 2026",
-      "category": "FEMA / FDI",
-      "headline": "Amber Enterprises India Limited: Acquisition",
-      "why": "Acquisition - Pursuant to Regulation 30 of SEBI (LODR) Regulations, 2015, we wish to inform the exchange that IL JIN Electronics (India) Limited, a material subsidiary of the Company (\"IL JIN\") has completed the acquisition of the balance…",
-      "interviewPrompt": "State the route/cap/pricing/reporting issue, then explain which approval, filing or SPA condition it changes.",
-      "source": "https://nsearchives.nseindia.com/corporate/AMBER_03112026191915_SEIntimationUpdateonAcquisitionPowerOne.pdf",
-      "sourceName": "NSE filing - Amber Enterprises India Limited"
     }
   ]
 }

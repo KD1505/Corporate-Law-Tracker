@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T07:58:08.129Z",
-  "totalExceptions": 1447,
+  "generatedAt": "2026-12-01T16:50:15.118Z",
+  "totalExceptions": 1477,
   "queued": 500,
   "note": "A bounded editor review queue, not a claim that all flagged entries have been manually checked.",
   "items": [
@@ -3777,6 +3777,16 @@
       ]
     },
     {
+      "id": "cyril-amarchand-mangaldas-argus-partners-act-on-finnable-405-crore-series-c-fundraise",
+      "headline": "Cyril Amarchand Mangaldas, Argus Partners act on Finnable ₹405 crore Series C fundraise",
+      "kind": "needs-research",
+      "importance": "lo",
+      "score": 27,
+      "reasons": [
+        "Scraped player metadata; editorial review required"
+      ]
+    },
+    {
       "id": "jsa-advises-henfruit-on-its-15-million-series-a-fundraise",
       "headline": "JSA advises Henfruit on its $15 million Series A fundraise",
       "kind": "needs-research",
@@ -4994,16 +5004,6 @@
       "score": 17,
       "reasons": [
         "Unverified purported legal adviser: —, —"
-      ]
-    },
-    {
-      "id": "nse-DEN-16-Jun-2026152359",
-      "headline": "Jio Financial Services files SEBI Reg 31(4) substantial acquisition disclosure for Den Networks",
-      "kind": "disclosure",
-      "importance": "lo",
-      "score": 17,
-      "reasons": [
-        "Unverified purported legal adviser: —"
       ]
     }
   ]
