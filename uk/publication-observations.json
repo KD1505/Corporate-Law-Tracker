@@ -2,19 +2,26 @@
   "schemaVersion": 1,
   "notice": "Periodic public-domain observations, not exact publication times, uptime, or independent accuracy. Baseline is not historical publication. Added/changed IDs were observed between successful samples; review-only timestamps are excluded from fingerprints. History retains 90 attempts; repository git history preserves prior snapshots.",
   "lastAttempt": {
-    "at": "2026-11-30T02:58:32.233Z",
+    "at": "2026-12-01T10:12:33.552Z",
     "outcome": "observed",
     "baseline": false,
-    "count": 42,
-    "latestEvent": "2026-11-19",
-    "previousSuccessfulAt": "2026-11-29T02:39:28.967Z",
+    "count": 45,
+    "latestEvent": "2026-11-25",
+    "previousSuccessfulAt": "2026-11-30T02:58:32.233Z",
     "repositoryParity": true,
-    "added": [],
-    "changed": [],
+    "added": [
+      "akzonobel-axalta",
+      "bridgepoint-complii",
+      "orbenovo-stellex-score"
+    ],
+    "changed": [
+      "leita-mobico",
+      "mccormick-unilever"
+    ],
     "removed": []
   },
   "lastSuccessful": {
-    "at": "2026-11-30T02:58:32.233Z",
+    "at": "2026-12-01T10:12:33.552Z",
     "transactions": {
       "aab-kreston-reeves": {
         "revision": "739378dfb8a4df0ce0f65be633fc46a87b87f8e4555990279cc26dd41e0f0c69",
@@ -36,6 +43,11 @@
         "eventDate": "2023-12-18",
         "announcedOn": "2022-09-15"
       },
+      "akzonobel-axalta": {
+        "revision": "a0a7dd529c1adc5b6630b133a81223c1b837f2b273d401fd2909bb439a70b7cd",
+        "eventDate": "2026-11-25",
+        "announcedOn": "2025-11-18"
+      },
       "athora-picg": {
         "revision": "f0e6fbb7b60e81fbc1d7e1c59eb69b60fc6549596b84896933aa976d30c3ed10",
         "eventDate": "2026-03-27",
@@ -50,6 +62,11 @@
         "revision": "0f420772dabe0ce4eb2afc0ee848de34a3cc0674956b2636ffd73c6b892a68df",
         "eventDate": "2026-11-05",
         "announcedOn": "2026-10-27"
+      },
+      "bridgepoint-complii": {
+        "revision": "ae4bb16657a482beac5128061e2b2f8b388bba3ef4f79dca1318947b459a1af6",
+        "eventDate": "2026-11-24",
+        "announcedOn": "2026-11-24"
       },
       "broadcom-vmware": {
         "revision": "54decfcf41dc174ff6125b0db60cc8bd03deb0c1d0197c90f897162bc234bf82",
@@ -132,9 +149,9 @@
         "announcedOn": "2026-04-09"
       },
       "leita-mobico": {
-        "revision": "ce88f03d4980e6c6b44d3b190dae64158c1c9e7a332d3fb917c0102206390ce8",
-        "eventDate": "2026-10-30",
-        "announcedOn": "2026-10-30"
+        "revision": "e98cd4c6a2d843ed66445169e8c50883860fc17f45106e3e589289b3e3048e49",
+        "eventDate": "2026-11-25",
+        "announcedOn": "2026-10-29"
       },
       "lseg-octus": {
         "revision": "162f22b671f5641b069f892134bffa28e3feed1d56e3e4559d1680398d1abfcc",
@@ -147,8 +164,8 @@
         "announcedOn": "2026-08-11"
       },
       "mccormick-unilever": {
-        "revision": "8544171542b0cfc8d949b793454d0fec534d9a2c029c632acce42833a3085f39",
-        "eventDate": "2026-11-11",
+        "revision": "0207894161b1952118144d9436717d0823c60dd9afd096e12367afc63669019e",
+        "eventDate": "2026-11-25",
         "announcedOn": "2026-03-31"
       },
       "microsoft-activision": {
@@ -170,6 +187,11 @@
         "revision": "ccd9bd4af8fed3fec633f4c966d332dcbe4a80f0bb037d189c7aa291a51eca53",
         "eventDate": "2026-11-19",
         "announcedOn": "2026-07-21"
+      },
+      "orbenovo-stellex-score": {
+        "revision": "4d7bd470cb88570dbafb85aa5a71aaa420caed9452b28611ca9cb2cce7066f07",
+        "eventDate": "2026-11-23",
+        "announcedOn": "2026-11-20"
       },
       "pai-elemis": {
         "revision": "650faa3483a3a99b5e6989e686a625ab026773e56c31b060da36391a0627ee0a",
@@ -227,8 +249,8 @@
         "announcedOn": "2023-06-14"
       }
     },
-    "count": 42,
-    "latestEvent": "2026-11-19",
+    "count": 45,
+    "latestEvent": "2026-11-25",
     "repositoryParity": true
   },
   "history": [
@@ -290,6 +312,25 @@
       "repositoryParity": true,
       "added": [],
       "changed": [],
+      "removed": []
+    },
+    {
+      "at": "2026-12-01T10:12:33.552Z",
+      "outcome": "observed",
+      "baseline": false,
+      "count": 45,
+      "latestEvent": "2026-11-25",
+      "previousSuccessfulAt": "2026-11-30T02:58:32.233Z",
+      "repositoryParity": true,
+      "added": [
+        "akzonobel-axalta",
+        "bridgepoint-complii",
+        "orbenovo-stellex-score"
+      ],
+      "changed": [
+        "leita-mobico",
+        "mccormick-unilever"
+      ],
       "removed": []
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "attemptedAt": "2026-11-30T02:57:21.032Z",
+  "attemptedAt": "2026-12-01T10:11:25.019Z",
   "notice": "Unreviewed issuer-level filing and global counsel news leads; not verified deals, client attributions or evidence of UK relevance. Related dossier IDs are issuer watch links only. Failure retains last successful metadata.",
   "sources": [
     {
@@ -11,7 +11,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0001045609.json",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:06.987Z",
+      "checkedAt": "2026-12-01T10:11:10.980Z",
       "items": [
         {
           "title": "8-K · Prologis, Inc.",
@@ -129,7 +129,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0000063754.json",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:08.127Z",
+      "checkedAt": "2026-12-01T10:11:12.189Z",
       "items": [
         {
           "title": "10-Q · MCCORMICK & CO INC",
@@ -247,7 +247,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0000840489.json",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:09.336Z",
+      "checkedAt": "2026-12-01T10:11:13.338Z",
       "items": [
         {
           "title": "8-K · FirstCash Holdings, Inc.",
@@ -365,7 +365,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0000839923.json",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:10.488Z",
+      "checkedAt": "2026-12-01T10:11:14.504Z",
       "items": [
         {
           "title": "6-K · VODAFONE GROUP PUBLIC LTD CO",
@@ -483,8 +483,15 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0000051434.json",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:11.650Z",
+      "checkedAt": "2026-12-01T10:11:15.647Z",
       "items": [
+        {
+          "title": "8-K · INTERNATIONAL PAPER CO /NEW/",
+          "date": "2026-11-30",
+          "url": "https://www.sec.gov/Archives/edgar/data/51434/000162828026076117/ip-20261130.htm",
+          "accession": "0001628280-26-076117",
+          "items": "1.01,2.03,9.01"
+        },
         {
           "title": "8-K · INTERNATIONAL PAPER CO /NEW/",
           "date": "2026-11-25",
@@ -582,13 +589,6 @@
           "url": "https://www.sec.gov/Archives/edgar/data/51434/000162828026011950/ip-20260226.htm",
           "accession": "0001628280-26-011950",
           "items": "7.01"
-        },
-        {
-          "title": "8-K · INTERNATIONAL PAPER CO /NEW/",
-          "date": "2026-01-29",
-          "url": "https://www.sec.gov/Archives/edgar/data/51434/000005143426000016/ip-20260129.htm",
-          "accession": "0000051434-26-000016",
-          "items": "2.02,9.01"
         }
       ]
     },
@@ -601,7 +601,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0000883241.json",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:12.810Z",
+      "checkedAt": "2026-12-01T10:11:16.794Z",
       "items": [
         {
           "title": "8-K · SYNOPSYS INC",
@@ -719,7 +719,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0000789019.json",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:13.950Z",
+      "checkedAt": "2026-12-01T10:11:17.936Z",
       "items": [
         {
           "title": "8-K · MICROSOFT CORP",
@@ -837,7 +837,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0001645590.json",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:15.089Z",
+      "checkedAt": "2026-12-01T10:11:19.083Z",
       "items": [
         {
           "title": "8-K · Hewlett Packard Enterprise Co",
@@ -955,7 +955,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0000796343.json",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:16.230Z",
+      "checkedAt": "2026-12-01T10:11:20.256Z",
       "items": [
         {
           "title": "10-Q · ADOBE INC.",
@@ -1073,7 +1073,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0001730168.json",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:17.372Z",
+      "checkedAt": "2026-12-01T10:11:21.400Z",
       "items": [
         {
           "title": "8-K · Broadcom Inc.",
@@ -1191,7 +1191,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0001579878.json",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:18.507Z",
+      "checkedAt": "2026-12-01T10:11:22.539Z",
       "items": [
         {
           "title": "10-Q · Figma, Inc.",
@@ -1298,7 +1298,7 @@
       "name": "Clifford Chance news",
       "url": "https://www.cliffordchance.com/rss/rss-feed-news.xml",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:19.931Z",
+      "checkedAt": "2026-12-01T10:11:23.919Z",
       "items": [
         {
           "title": "Clifford Chance advises on financing of 2.6GW Taweelah C Power Plant in Abu Dhabi",
@@ -1405,6 +1405,21 @@
       ]
     },
     {
+      "id": "akzonobel-axalta",
+      "title": "AkzoNobel / Axalta",
+      "reviewedOn": "2026-11-25",
+      "sourceLinks": 4,
+      "findings": 4,
+      "adviserAssociations": 0,
+      "priority": 2,
+      "tasks": [
+        "Check bidder, seller, financing and regulatory counsel disclosures",
+        "Latest amended agreement and current shareholder approvals require inspection.",
+        "Independent corroboration of advisers and firm registry associations outstanding.",
+        "Final purchaser, binding remedies, other jurisdictional outcomes and closing remain unconfirmed."
+      ]
+    },
+    {
       "id": "aab-kreston-reeves",
       "title": "AAB / Kreston Reeves",
       "reviewedOn": "2026-11-24",
@@ -1441,6 +1456,21 @@
       "tasks": [
         "Establish value basis or explicit non-disclosure",
         "Price, funding and project-level ownership and consent status remain unverified."
+      ]
+    },
+    {
+      "id": "bridgepoint-complii",
+      "title": "Bridgepoint / Complii",
+      "reviewedOn": "2026-11-25",
+      "sourceLinks": 3,
+      "findings": 4,
+      "adviserAssociations": 1,
+      "priority": 1,
+      "tasks": [
+        "Establish value basis or explicit non-disclosure",
+        "Price, enterprise value, consideration, exact ownership and financing terms not established in reviewed primary extracts.",
+        "Completion conditions, approvals and completion date not established.",
+        "Seller counsel, management equity terms and underlying agreements require further review."
       ]
     },
     {
@@ -1497,6 +1527,21 @@
         "Price, financing and full adviser list",
         "Formal Phase 1 start and final competition decision",
         "Definitive structure and conditions beyond announcement"
+      ]
+    },
+    {
+      "id": "orbenovo-stellex-score",
+      "title": "OrbeNovo Capital / Stellex Capital Management — Score Group",
+      "reviewedOn": "2026-11-25",
+      "sourceLinks": 3,
+      "findings": 4,
+      "adviserAssociations": 1,
+      "priority": 1,
+      "tasks": [
+        "Establish value basis or explicit non-disclosure",
+        "Price, enterprise value, consideration, financing and stake percentages not established.",
+        "Exact seller entity chain, closing conditions and completion date require verification.",
+        "Buyer counsel and specialist adviser roles not established."
       ]
     },
     {
@@ -1724,13 +1769,13 @@
     {
       "id": "leita-mobico",
       "title": "Leita Mobility / Mobico Group",
-      "reviewedOn": "2026-11-24",
-      "sourceLinks": 2,
-      "findings": 3,
+      "reviewedOn": "2026-11-25",
+      "sourceLinks": 4,
+      "findings": 4,
       "adviserAssociations": 2,
       "priority": 0,
       "tasks": [
-        "Obtain the issuer’s Rule 2.7 announcement, scheme, cash confirmation and conditions; neither law firm disclosure substitutes for these.",
+        "The issuer publication notice has been inspected; the full scheme, detailed financing conditions and cash confirmation still require review.",
         "Completion, regulatory approvals and detailed debt amounts remain unestablished in this review."
       ]
     },
@@ -1751,15 +1796,16 @@
     {
       "id": "mccormick-unilever",
       "title": "McCormick / Unilever Foods",
-      "reviewedOn": "2026-11-24",
-      "sourceLinks": 7,
-      "findings": 6,
+      "reviewedOn": "2026-11-25",
+      "sourceLinks": 8,
+      "findings": 7,
       "adviserAssociations": 3,
       "priority": 0,
       "tasks": [
-        "Full Phase 1 reasons and any remedy package require further review.",
+        "Review final undertakings, remedy perimeter, approved purchaser and any subsequent CMA decision; indexed 25 November source extract reviewed, full live page retrieval incomplete.",
         "Actual debt issuance, final closing adjustment and completed separation remain unknown.",
-        "The underlying executed agreement and tax opinions have not been independently inspected in this dossier."
+        "The underlying executed agreement and tax opinions have not been independently inspected in this dossier.",
+        "Final remedy perimeter, purchaser, binding terms and implementation timetable are unconfirmed."
       ]
     },
     {

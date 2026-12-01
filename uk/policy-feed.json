@@ -1,15 +1,35 @@
 {
-  "attemptedAt": "2026-11-30T02:57:02.310Z",
+  "attemptedAt": "2026-12-01T10:11:07.704Z",
   "sources": [
     {
       "name": "Treasury",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:01.311Z",
+      "checkedAt": "2026-12-01T10:11:07.126Z",
       "items": [
+        {
+          "title": "Tech companies urged to step up action to protect Brits from online scams",
+          "url": "https://www.gov.uk/government/news/tech-companies-urged-to-step-up-action-to-protect-brits-from-online-scams",
+          "date": "2026-12-01T09:48:43.000Z"
+        },
+        {
+          "title": "Contingent liability approval framework",
+          "url": "https://www.gov.uk/government/publications/contingent-liability-approval-framework",
+          "date": "2026-11-30T15:22:56.000Z"
+        },
+        {
+          "title": "Office for Budget Responsibility appoints two new non-executive members",
+          "url": "https://www.gov.uk/government/news/office-for-budget-responsibility-appoints-two-new-non-executive-members--2",
+          "date": "2026-11-30T11:00:00.000Z"
+        },
+        {
+          "title": "HM Treasury's Statement on Bank Sepah International Plc",
+          "url": "https://www.gov.uk/government/news/hm-treasurys-statement-on-bank-sepah-international-plc",
+          "date": "2026-11-30T09:30:25.000Z"
+        },
         {
           "title": "Economic Evidence to the Pay Review Bodies: 2027-28 Pay Round",
           "url": "https://www.gov.uk/government/publications/economic-evidence-to-the-pay-review-bodies-2027-28-pay-round",
-          "date": "2026-11-27T16:36:08.000Z"
+          "date": "2026-11-27T16:36:00.000Z"
         },
         {
           "title": "IFRS 18 Exposure Draft",
@@ -60,33 +80,13 @@
           "title": "Government reappoints AI Champions to drive next phase of AI in financial services",
           "url": "https://www.gov.uk/government/news/government-reappoints-ai-champions-to-drive-next-phase-of-ai-in-financial-services",
           "date": "2026-11-25T11:33:31.000Z"
-        },
-        {
-          "title": "20 million households to receive £100 payment",
-          "url": "https://www.gov.uk/government/news/20-million-households-to-receive-100-payment",
-          "date": "2026-11-24T21:44:18.000Z"
-        },
-        {
-          "title": "National Savings and Investments Annual Report and Accounts 2025 to 2026",
-          "url": "https://www.gov.uk/government/publications/national-savings-and-investments-annual-report-and-accounts-2025-to-2026",
-          "date": "2026-11-24T18:20:58.000Z"
-        },
-        {
-          "title": "Daniel E. Pinto appointed to the Bank of England’s Financial Policy Committee",
-          "url": "https://www.gov.uk/government/news/daniel-e-pinto-appointed-to-the-bank-of-englands-financial-policy-committee",
-          "date": "2026-11-24T16:00:00.000Z"
-        },
-        {
-          "title": "Terms of Reference - Chair of the Better Regulation Executive",
-          "url": "https://www.gov.uk/government/publications/terms-of-reference-chair-of-the-better-regulation-executive",
-          "date": "2026-11-24T11:21:24.000Z"
         }
       ]
     },
     {
       "name": "Companies House",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:01.484Z",
+      "checkedAt": "2026-12-01T10:11:06.668Z",
       "items": [
         {
           "title": "List of Authorised Corporate Service Providers (ACSPs)",
@@ -168,7 +168,7 @@
     {
       "name": "CMA policy",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:01.345Z",
+      "checkedAt": "2026-12-01T10:11:07.050Z",
       "items": [
         {
           "title": "CMA: prompt payment data, July to September 2026",
@@ -250,8 +250,48 @@
     {
       "name": "Business department",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:02.227Z",
+      "checkedAt": "2026-12-01T10:11:07.328Z",
       "items": [
+        {
+          "title": "Consolidated list of strategic military and dual-use items that require export authorisation",
+          "url": "https://www.gov.uk/government/publications/uk-strategic-export-control-lists-the-consolidated-list-of-strategic-military-and-dual-use-items-that-require-export-authorisation",
+          "date": "2026-12-01T10:00:03.000Z"
+        },
+        {
+          "title": "Up to 95% discounts offered through partnership to help small businesses save time and money by adopting AI",
+          "url": "https://www.gov.uk/government/news/up-to-95-discounts-offered-through-partnership-to-help-small-businesses-save-time-and-money-by-adopting-ai",
+          "date": "2026-12-01T09:51:06.000Z"
+        },
+        {
+          "title": "Ticket touting to be banned as Prime Minister accelerates law",
+          "url": "https://www.gov.uk/government/news/ticket-touting-to-be-banned-as-prime-minister-accelerates-law",
+          "date": "2026-12-01T00:01:02.000Z"
+        },
+        {
+          "title": "British Industrial Competitiveness Scheme: business guidance",
+          "url": "https://www.gov.uk/government/publications/british-industrial-competitiveness-scheme-business-guidance",
+          "date": "2026-11-30T17:35:57.000Z"
+        },
+        {
+          "title": "BICS methodology",
+          "url": "https://www.gov.uk/government/publications/bics-methodology",
+          "date": "2026-11-30T17:35:00.000Z"
+        },
+        {
+          "title": "Thousands of manufacturers given more time to apply for energy cost support",
+          "url": "https://www.gov.uk/government/news/thousands-of-manufacturers-given-more-time-to-apply-for-energy-cost-support",
+          "date": "2026-11-30T17:02:16.000Z"
+        },
+        {
+          "title": "The impact of export promotion activities on firm outcomes",
+          "url": "https://www.gov.uk/government/publications/the-impact-of-export-promotion-activities-on-firm-outcomes",
+          "date": "2026-11-30T16:58:50.000Z"
+        },
+        {
+          "title": "Impact of export promotion on firm outcomes: updated evaluation",
+          "url": "https://www.gov.uk/government/publications/impact-of-export-promotion-on-firm-outcomes-updated-evaluation",
+          "date": "2026-11-30T16:58:01.000Z"
+        },
         {
           "title": "Make Work Pay evaluation framework",
           "url": "https://www.gov.uk/government/publications/make-work-pay-evaluation-framework",
@@ -286,54 +326,19 @@
           "title": "CPTPP: joint ministerial statement from the 11th commission meeting, 27 November 2026",
           "url": "https://www.gov.uk/government/publications/cptpp-joint-ministerial-statement-from-the-11th-commission-meeting-27-november-2026",
           "date": "2026-11-27T09:50:03.000Z"
-        },
-        {
-          "title": "Right of trade unions to access workplaces: code of practice",
-          "url": "https://www.gov.uk/government/publications/right-of-trade-unions-to-access-workplaces-code-of-practice",
-          "date": "2026-11-27T09:39:54.000Z"
-        },
-        {
-          "title": "COVID-19 loan guarantee schemes repayment data: September 2026",
-          "url": "https://www.gov.uk/government/publications/covid-19-loan-guarantee-schemes-repayment-data-september-2026",
-          "date": "2026-11-27T09:00:03.000Z"
-        },
-        {
-          "title": "Joint Ministerial Statement on the occasion of the second Trade and Investment Dialogue between the Comprehensive and Progressive Agreement for Trans-Pacific Partnership (CPTPP) and the Member States of the Association of Southeast Asian Nations (ASEAN)",
-          "url": "https://www.gov.uk/government/publications/joint-ministerial-statement-on-the-occasion-of-the-second-trade-and-investment-dialogue-between-the-comprehensive-and-progressive-agreement-for-trans---2",
-          "date": "2026-11-26T17:15:20.000Z"
-        },
-        {
-          "title": "Joint Ministerial Statement on the occasion of the second Trade and Investment Dialogue between the Comprehensive and Progressive Agreement for Trans-Pacific Partnership (CPTPP) and the European Union (EU)",
-          "url": "https://www.gov.uk/government/publications/joint-ministerial-statement-on-the-occasion-of-the-second-trade-and-investment-dialogue-between-the-comprehensive-and-progressive-agreement-for-trans-",
-          "date": "2026-11-26T17:15:17.000Z"
-        },
-        {
-          "title": "HSS fixed sum offer permission to appeal process: tariff of reasonable legal costs",
-          "url": "https://www.gov.uk/government/publications/hss-fixed-sum-offer-permission-to-appeal-process-tariff-of-reasonable-legal-costs",
-          "date": "2026-11-26T16:04:10.000Z"
-        },
-        {
-          "title": "UK AI compute benefits realisation report",
-          "url": "https://www.gov.uk/government/publications/uk-ai-compute-benefits-realisation-report",
-          "date": "2026-11-26T15:44:58.000Z"
-        },
-        {
-          "title": "Quantifying artificial intelligence (AI) compute user demand",
-          "url": "https://www.gov.uk/government/publications/quantifying-artificial-intelligence-ai-compute-user-demand",
-          "date": "2026-11-26T15:37:38.000Z"
-        },
-        {
-          "title": "Baseline evaluation of the AI Research Resource (AIRR)",
-          "url": "https://www.gov.uk/government/publications/baseline-evaluation-of-the-ai-research-resource-airr",
-          "date": "2026-11-26T15:00:52.000Z"
         }
       ]
     },
     {
       "name": "Bank of England",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:01.603Z",
+      "checkedAt": "2026-12-01T10:11:07.552Z",
       "items": [
+        {
+          "title": "Bank of England statement: Bank Sepah International Plc",
+          "url": "https://www.bankofengland.co.uk/news/2026/november/boe-statement-bank-sepah-international-plc",
+          "date": "2026-11-30T09:30:00.000Z"
+        },
         {
           "title": "Payments systems Memorandum of Understanding",
           "url": "https://www.bankofengland.co.uk/news/2024/march/payment-systems-memorandum-of-understanding",
@@ -342,7 +347,7 @@
         {
           "title": "Statistical Notice 2026/09 - Update to the classification of accounts guide",
           "url": "https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-09",
-          "date": "2026-11-26T12:33:57.000Z"
+          "date": "2026-11-26T12:49:47.000Z"
         },
         {
           "title": "Financial Policy Committee Record – November 2026",
@@ -403,19 +408,24 @@
           "title": "Minutes of the Meeting of the Court of Directors held on 17 September 2026",
           "url": "https://www.bankofengland.co.uk/minutes/2026/september/court-minutes-17-september-2026",
           "date": "2026-10-29T14:00:00.000Z"
-        },
-        {
-          "title": "Bank of England sets out approach to tokenised collateral in central clearing",
-          "url": "https://www.bankofengland.co.uk/news/2026/october/bank-of-england-sets-out-approach-to-tokenised-collateral-in-central-clearing",
-          "date": "2026-10-29T10:00:00.000Z"
         }
       ]
     },
     {
       "name": "PRA",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:01.783Z",
+      "checkedAt": "2026-12-01T10:11:07.632Z",
       "items": [
+        {
+          "title": "PRA Regulatory Digest – November 2026",
+          "url": "https://www.bankofengland.co.uk/prudential-regulation/regulatory-digest/2026/november",
+          "date": "2026-12-01T10:00:00.000Z"
+        },
+        {
+          "title": "PS22/26 – Solvency UK Own Funds: Updates and fixes to rules and expectations",
+          "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/december/solvency-uk-own-funds-updates-and-fixes-policy-statement",
+          "date": "2026-12-01T10:00:00.000Z"
+        },
         {
           "title": "2026 list of UK headquartered Global Systemically Important Institutions (G-SIIs)",
           "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/2026-list-of-uk-headquartered-gsiis",
@@ -447,13 +457,13 @@
           "date": "2026-11-23T10:00:00.000Z"
         },
         {
-          "title": "Effective practices: Cyber risk and resilience management relating to quantum computing",
-          "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/effective-practices-cyber-risk-and-resilience-management-relating-to-quantum-computing",
+          "title": "Effective practices: Cyber risk and resilience management relating to artificial intelligence (AI)",
+          "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/effective-practices-cyber-risk-and-resilience-management-relating-to-artificial-intelligence",
           "date": "2026-11-19T10:00:00.000Z"
         },
         {
-          "title": "Effective practices: Cyber risk and resilience management relating to artificial intelligence (AI)",
-          "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/effective-practices-cyber-risk-and-resilience-management-relating-to-artificial-intelligence",
+          "title": "Effective practices: Cyber risk and resilience management relating to quantum computing",
+          "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/effective-practices-cyber-risk-and-resilience-management-relating-to-quantum-computing",
           "date": "2026-11-19T10:00:00.000Z"
         },
         {
@@ -480,24 +490,24 @@
           "title": "DP2/26 – Credit Unions: Supporting sustainable growth and resilience",
           "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/credit-unions-supporting-sustainable-growth-and-resilience-discussion-paper",
           "date": "2026-11-03T10:00:00.000Z"
-        },
-        {
-          "title": "PRA Regulatory Digest – October 2026",
-          "url": "https://www.bankofengland.co.uk/prudential-regulation/regulatory-digest/2026/october-2026",
-          "date": "2026-11-02T10:00:00.000Z"
-        },
-        {
-          "title": "CP14/26 – Review of the Senior Managers and Certification Regime (SM&CR) – Phase 2",
-          "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/october/review-of-the-smcr-phase-two-consultation-paper",
-          "date": "2026-10-22T20:00:00.000Z"
         }
       ]
     },
     {
       "name": "FCA",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:02.310Z",
+      "checkedAt": "2026-12-01T10:11:07.704Z",
       "items": [
+        {
+          "title": "Financial capability in a digital age",
+          "url": "https://www.fca.org.uk/news/speeches/financial-capability-digital-age",
+          "date": null
+        },
+        {
+          "title": "Bank Sepah International Plc intention to enter administration",
+          "url": "https://www.fca.org.uk/news/statements/bank-sepah-international-plc-intention-enter-administration",
+          "date": null
+        },
         {
           "title": "Cyber resilience: building confidence as threats evolve",
           "url": "https://www.fca.org.uk/news/speeches/cyber-resilience-building-confidence-threats-evolve",
@@ -561,16 +571,6 @@
         {
           "title": "UK financial watchdogs clarify cyber expectations as attacks rise",
           "url": "https://www.fca.org.uk/news/press-releases/uk-financial-watchdogs-clarify-cyber-expectations-attacks-rise",
-          "date": null
-        },
-        {
-          "title": "Helping more people break the cycle of persistent credit card debt",
-          "url": "https://www.fca.org.uk/news/blogs/helping-more-people-break-cycle-persistent-credit-card-debt",
-          "date": null
-        },
-        {
-          "title": "FCA charges individual with money laundering",
-          "url": "https://www.fca.org.uk/news/press-releases/fca-charges-individual-money-laundering",
           "date": null
         }
       ]
