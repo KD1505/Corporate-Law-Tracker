@@ -1,7 +1,40 @@
 {
-  "generatedAt": "2026-11-28T23:03:44.172Z",
+  "generatedAt": "2026-12-01T07:58:07.486Z",
   "algorithm": "material-change-only-v1",
   "updates": [
+    {
+      "id": "academy-2026-12-01-0-bse-rss-cda7fe8df15122cdc87252",
+      "sourceId": "bse-rss-cda7fe8df15122cdc87252",
+      "date": "1 Dec 2026",
+      "category": "Listed M&A / SEBI",
+      "headline": "Network 18 Media & Investments Ltd (532798)",
+      "why": "Network 18 Media & Investments Ltd (532798) - Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulaitons, 2015-Update on the Scheme of Amalgamation of News18 Marathi Private Limited (wholly -…",
+      "interviewPrompt": "Identify the SAST/LODR/PIT trigger, disclosure or open-offer consequence, and the timetable impact.",
+      "source": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/485e9c58-abd5-40a5-a7b2-c432811ef8d2.pdf",
+      "sourceName": "BSE RSS"
+    },
+    {
+      "id": "academy-2026-12-01-1-nse-rss-f8b1f3a901072e262ce242",
+      "sourceId": "nse-rss-f8b1f3a901072e262ce242",
+      "date": "1 Dec 2026",
+      "category": "Listed M&A / SEBI",
+      "headline": "Network18 Media & Investments Limited",
+      "why": "Network18 Media & Investments Limited - Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements)Regulations, 2015 Update on the Scheme of Amalgamation of News18 Marathi Private Limited (wholly-owned…",
+      "interviewPrompt": "Identify the SAST/LODR/PIT trigger, disclosure or open-offer consequence, and the timetable impact.",
+      "source": "https://nsearchives.nseindia.com/corporate/Shambhu_01122026130810_NW18_Scheme.pdf",
+      "sourceName": "NSE RSS"
+    },
+    {
+      "id": "academy-2026-12-01-2-nse-rss-9f1283f52ed3a6c88d7af8",
+      "sourceId": "nse-rss-9f1283f52ed3a6c88d7af8",
+      "date": "1 Dec 2026",
+      "category": "FEMA / FDI",
+      "headline": "Foseco India Limited",
+      "why": "Foseco India Limited - Citigroup Global Markets India Private Limited (Manager to Open Offer) has submitted to the Exchange a copy of Public Announcement for the attention of the Public Shareholders of Foseco India Limited (Target Company)…",
+      "interviewPrompt": "State the route/cap/pricing/reporting issue, then explain which approval, filing or SPA condition it changes.",
+      "source": "https://nsearchives.nseindia.com/corporate/team_sandeshc_01122026112326_Foseco.zip",
+      "sourceName": "NSE RSS"
+    },
     {
       "id": "academy-2026-11-28-0-nse-rss-7bc237e4ada65841f68684",
       "sourceId": "nse-rss-7bc237e4ada65841f68684",
@@ -408,39 +441,6 @@
       "interviewPrompt": "State the route/cap/pricing/reporting issue, then explain which approval, filing or SPA condition it changes.",
       "source": "https://nsearchives.nseindia.com/corporate/AMBER_03112026191915_SEIntimationUpdateonAcquisitionPowerOne.pdf",
       "sourceName": "NSE filing - Amber Enterprises India Limited"
-    },
-    {
-      "id": "academy-2026-11-03-1-nse-amber-03-nov-2026185733",
-      "sourceId": "nse-amber-03-nov-2026185733",
-      "date": "3 Nov 2026",
-      "category": "FEMA / FDI",
-      "headline": "Amber Enterprises India Limited: Acquisition",
-      "why": "Acquisition - Pursuant to Regulation 30 of SEBI (LODR) Regulations, 2015, we wish to inform the exchange that IL JIN Electronics (India) Limited, a material subsidiary of the Company (\"IL JIN\") has completed acquisition of the balance…",
-      "interviewPrompt": "State the route/cap/pricing/reporting issue, then explain which approval, filing or SPA condition it changes.",
-      "source": "https://nsearchives.nseindia.com/corporate/AMBER_03112026185712_SEIntimationUpdateonAcquisitionAscent.pdf",
-      "sourceName": "NSE filing - Amber Enterprises India Limited"
-    },
-    {
-      "id": "academy-2026-11-03-2-nse-tatasteel-03-nov-2026124940",
-      "sourceId": "nse-tatasteel-03-nov-2026124940",
-      "date": "3 Nov 2026",
-      "category": "Companies Act",
-      "headline": "Tata Steel Limited: Amalgamation/Merger",
-      "why": "Amalgamation/Merger - Tata Steel Limited has informed the Exchange about Effective Date of the Scheme of Amalgamation amongst Tata Steel Limited and Rujuvalika Investments Limited, wholly owned subsidiary, and their respective…",
-      "interviewPrompt": "Identify the corporate approval/capital step, the document or filing affected, and the consequence of getting it wrong.",
-      "source": "https://nsearchives.nseindia.com/corporate/NIDHIFADNAVIS_03112026124745_BSENSE.pdf",
-      "sourceName": "NSE filing - Tata Steel Limited"
-    },
-    {
-      "id": "academy-2026-11-03-0-nse-lloydsengg-02-nov-2026215011",
-      "sourceId": "nse-lloydsengg-02-nov-2026215011",
-      "date": "2 Nov 2026",
-      "category": "Deal Structuring",
-      "headline": "LLOYDS ENGINEERING WORKS LIMITED: Disclosure of material issue",
-      "why": "Disclosure of material issue - LLOYDS ENGINEERING WORKS LIMITED has informed regarding update on acquisition of shares",
-      "interviewPrompt": "Explain why the structure matters commercially, then identify the legal risk and the clause/approval that manages it.",
-      "source": "https://nsearchives.nseindia.com/corporate/LSIL_02112026214956_Acquisitionsigned.pdf",
-      "sourceName": "NSE filing - LLOYDS ENGINEERING WORKS LIMITED"
     }
   ]
 }
