@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-01T16:50:15.136Z",
-  "sourceCheckAt": "2026-12-01",
-  "flaggedURLs": 223,
-  "queuedURLs": 223,
+  "generatedAt": "2026-12-02T14:41:31.682Z",
+  "sourceCheckAt": "2026-12-02",
+  "flaggedURLs": 224,
+  "queuedURLs": 224,
   "note": "Historical automated 404/410 observations require independent reconfirmation, especially on regulator websites.",
   "items": [
     {
@@ -173,6 +173,14 @@
       "httpStatus": 404,
       "affectedRecords": [
         "oriental-hotels-merges-into-the-indian-hotel-company-cyril-amarchand-mangaldas-advises",
+        "oriental-hotels-merges-into-the-indian-hotel-company-cyril-amarchand-mangaldas-advises"
+      ],
+      "maxPriority": 36
+    },
+    {
+      "url": "https://lemonn.co.in/blog/stocks/indian-hotels-oriental-hotels-merger/",
+      "httpStatus": 404,
+      "affectedRecords": [
         "oriental-hotels-merges-into-the-indian-hotel-company-cyril-amarchand-mangaldas-advises"
       ],
       "maxPriority": 36

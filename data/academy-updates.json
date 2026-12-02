@@ -1,7 +1,40 @@
 {
-  "generatedAt": "2026-12-01T16:50:14.671Z",
+  "generatedAt": "2026-12-02T14:41:31.146Z",
   "algorithm": "material-change-only-v1",
   "updates": [
+    {
+      "id": "academy-2026-12-02-0-nse-rss-df4f279c34400b2e1271a1",
+      "sourceId": "nse-rss-df4f279c34400b2e1271a1",
+      "date": "2 Dec 2026",
+      "category": "Companies Act",
+      "headline": "FSN E-Commerce Ventures Limited",
+      "why": "FSN E-Commerce Ventures Limited - FSN E COMMERCE VENTURES LIMITED has informed the Exchange regarding Update-Acquisition/Scheme/Sale/Disposal-XBRL |SUBJECT: Update-Acquisition (including agreement to acquire)-XBRL",
+      "interviewPrompt": "Identify the corporate approval/capital step, the document or filing affected, and the consequence of getting it wrong.",
+      "source": "https://nsearchives.nseindia.com/corporate/xbrl/REG30_Restructuring_19825_WebXMLFile_20261202_185516434.xml",
+      "sourceName": "NSE RSS"
+    },
+    {
+      "id": "academy-2026-12-02-1-nse-rss-0b1f5ebea50afcc861ebe0",
+      "sourceId": "nse-rss-0b1f5ebea50afcc861ebe0",
+      "date": "2 Dec 2026",
+      "category": "Listed M&A / SEBI",
+      "headline": "Tribhovandas Bhimji Zaveri Limited",
+      "why": "Tribhovandas Bhimji Zaveri Limited - Tribhovandas Bhimji Zaveri Limited has informed the Exchange about ISD for Open Offer - Pre tendering Stage |SUBJECT: ISD for Open Offer-Pre Tendering Stage",
+      "interviewPrompt": "Identify the SAST/LODR/PIT trigger, disclosure or open-offer consequence, and the timetable impact.",
+      "source": "https://nsearchives.nseindia.com/corporate/xbrl/TAKEOVER_OPENOFFER_PRE_1762971_02122026063301_WEB.xml",
+      "sourceName": "NSE RSS"
+    },
+    {
+      "id": "academy-2026-12-02-2-nse-rss-ab2a5cc0ae3b4852ad3440",
+      "sourceId": "nse-rss-ab2a5cc0ae3b4852ad3440",
+      "date": "2 Dec 2026",
+      "category": "Listed M&A / SEBI",
+      "headline": "Elevate Campuses Limited",
+      "why": "Elevate Campuses Limited - Intimation under Regulation 30 of SEBI (LODR), 2015 - Incorporation of Wholly Owned Subsidiaries of the Elevate Campuses Limited. |SUBJECT: Acquisition",
+      "interviewPrompt": "Identify the SAST/LODR/PIT trigger, disclosure or open-offer consequence, and the timetable impact.",
+      "source": "https://nsearchives.nseindia.com/corporate/ELEVATE_02122026174706_SE_Intimation_COI_Infraschool_2_and_5_Signed.pdf",
+      "sourceName": "NSE RSS"
+    },
     {
       "id": "academy-2026-12-01-0-nse-sapphire-01-dec-2026221009",
       "sourceId": "nse-sapphire-01-dec-2026221009",
@@ -408,39 +441,6 @@
       "interviewPrompt": "Identify the SAST/LODR/PIT trigger, disclosure or open-offer consequence, and the timetable impact.",
       "source": "https://nsearchives.nseindia.com/corporate/SECMARK_05112026223211_20261105_SCL_Reg_30_MSE.pdf",
       "sourceName": "NSE filing - SecMark Consultancy Limited"
-    },
-    {
-      "id": "academy-2026-11-05-1-nse-gtecjainx-05-nov-2026195703",
-      "sourceId": "nse-gtecjainx-05-nov-2026195703",
-      "date": "5 Nov 2026",
-      "category": "Listed M&A / SEBI",
-      "headline": "G-TEC JAINX EDUCATION LIMITED: Open Offer",
-      "why": "Open Offer - G-TEC JAINX EDUCATION LIMITED has submitted a copy of the Letter of Offer from pursuant to Regulations 3(1) and 3(3) read with applicable provisions of the SEBI (Substantial Acquisition of Shares and Takeovers) Regulations,…",
-      "interviewPrompt": "Identify the SAST/LODR/PIT trigger, disclosure or open-offer consequence, and the timetable impact.",
-      "source": "https://nsearchives.nseindia.com/corporate/team_sandeshc_05112026191805_Dis.zip",
-      "sourceName": "NSE filing - G-TEC JAINX EDUCATION LIMITED"
-    },
-    {
-      "id": "academy-2026-11-05-2-nse-kusumgar-05-nov-2026195123",
-      "sourceId": "nse-kusumgar-05-nov-2026195123",
-      "date": "5 Nov 2026",
-      "category": "FEMA / FDI",
-      "headline": "Kusumgar Limited: Outcome of Board Meeting",
-      "why": "Outcome of Board Meeting - Kusumgar Limited has informed the Exchange regarding approval of execution of non-binding term sheet for proposed Joint Venture",
-      "interviewPrompt": "State the route/cap/pricing/reporting issue, then explain which approval, filing or SPA condition it changes.",
-      "source": "https://nsearchives.nseindia.com/corporate/KUSUMGAR_05112026195102_BM_Outcome_KL.pdf",
-      "sourceName": "NSE filing - Kusumgar Limited"
-    },
-    {
-      "id": "academy-2026-11-04-0-nse-nh-04-nov-2026223023",
-      "sourceId": "nse-nh-04-nov-2026223023",
-      "date": "4 Nov 2026",
-      "category": "Companies Act",
-      "headline": "Narayana Hrudayalaya Ltd.: Demerger",
-      "why": "Demerger - Narayana Hrudayalaya Ltd. has informed the Exchange about Filing of the Orderof the Hon ble National Company Law Tribunal, Bengaluru Bench sanctioning the Scheme ofArrangement between NH Integrated Care Private Limited (WOS) and…",
-      "interviewPrompt": "Identify the corporate approval/capital step, the document or filing affected, and the consequence of getting it wrong.",
-      "source": "https://nsearchives.nseindia.com/corporate/Narayana_04112026222839_SE-Order_-NHIC_Demerger.pdf",
-      "sourceName": "NSE filing - Narayana Hrudayalaya Ltd."
     }
   ]
 }

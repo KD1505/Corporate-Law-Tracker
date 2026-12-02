@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T16:50:15.114Z",
+  "generatedAt": "2026-12-02T14:41:31.660Z",
   "groups": [
     {
       "headlineKey": "sammaan capital limited updates",
@@ -6596,6 +6596,33 @@
       ]
     },
     {
+      "headlineKey": "elevate campuses limited",
+      "count": 3,
+      "entries": [
+        {
+          "id": "NSE-rss-d133150d25847fc9d64145",
+          "headline": "Elevate Campuses Limited",
+          "time": "2 Dec 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.com/corporate/xbrl/REG30_Restructuring_27034_WebXMLFile_20261202_175122736.xml"
+        },
+        {
+          "id": "NSE-rss-d1711ec04fe3341430696b",
+          "headline": "Elevate Campuses Limited",
+          "time": "2 Dec 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.com/corporate/xbrl/REG30_Restructuring_27034_WebXMLFile_20261202_175022594.xml"
+        },
+        {
+          "id": "NSE-rss-ab2a5cc0ae3b4852ad3440",
+          "headline": "Elevate Campuses Limited",
+          "time": "2 Dec 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.com/corporate/ELEVATE_02122026174706_SE_Intimation_COI_Infraschool_2_and_5_Signed.pdf"
+        }
+      ]
+    },
+    {
       "headlineKey": "tribhovandas bhimji zaveri limited general updates",
       "count": 3,
       "entries": [
@@ -11731,26 +11758,6 @@
           "time": "22 Jul 2026",
           "kind": "deal",
           "source": "https://nsearchives.nseindia.com/corporate/ZOMATO_22072026151124_Eternalouctomesigned.pdf"
-        }
-      ]
-    },
-    {
-      "headlineKey": "gabriel india limited general updates",
-      "count": 2,
-      "entries": [
-        {
-          "id": "nse-GABRIEL-19-Oct-2026193823",
-          "headline": "Gabriel India Limited: General Updates",
-          "time": "19 Oct 2026",
-          "kind": "disclosure",
-          "source": "https://nsearchives.nseindia.com/corporate/GABRIEL_19102026193810_SEIntimation_signed.pdf"
-        },
-        {
-          "id": "nse-GABRIEL-01-Sep-2026161005",
-          "headline": "Gabriel India Limited: General Updates",
-          "time": "1 Sept 2026",
-          "kind": "disclosure",
-          "source": "https://nsearchives.nseindia.com/corporate/GABRIEL_01092026160943_SE_Intimation_signed.pdf"
         }
       ]
     }
