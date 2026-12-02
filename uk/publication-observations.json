@@ -2,26 +2,19 @@
   "schemaVersion": 1,
   "notice": "Periodic public-domain observations, not exact publication times, uptime, or independent accuracy. Baseline is not historical publication. Added/changed IDs were observed between successful samples; review-only timestamps are excluded from fingerprints. History retains 90 attempts; repository git history preserves prior snapshots.",
   "lastAttempt": {
-    "at": "2026-12-01T10:12:33.552Z",
+    "at": "2026-12-02T17:03:24.134Z",
     "outcome": "observed",
     "baseline": false,
     "count": 45,
     "latestEvent": "2026-11-25",
-    "previousSuccessfulAt": "2026-11-30T02:58:32.233Z",
+    "previousSuccessfulAt": "2026-12-01T10:12:33.552Z",
     "repositoryParity": true,
-    "added": [
-      "akzonobel-axalta",
-      "bridgepoint-complii",
-      "orbenovo-stellex-score"
-    ],
-    "changed": [
-      "leita-mobico",
-      "mccormick-unilever"
-    ],
+    "added": [],
+    "changed": [],
     "removed": []
   },
   "lastSuccessful": {
-    "at": "2026-12-01T10:12:33.552Z",
+    "at": "2026-12-02T17:03:24.134Z",
     "transactions": {
       "aab-kreston-reeves": {
         "revision": "739378dfb8a4df0ce0f65be633fc46a87b87f8e4555990279cc26dd41e0f0c69",
@@ -331,6 +324,18 @@
         "leita-mobico",
         "mccormick-unilever"
       ],
+      "removed": []
+    },
+    {
+      "at": "2026-12-02T17:03:24.134Z",
+      "outcome": "observed",
+      "baseline": false,
+      "count": 45,
+      "latestEvent": "2026-11-25",
+      "previousSuccessfulAt": "2026-12-01T10:12:33.552Z",
+      "repositoryParity": true,
+      "added": [],
+      "changed": [],
       "removed": []
     }
   ]

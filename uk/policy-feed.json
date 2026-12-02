@@ -1,9 +1,9 @@
 {
-  "attemptedAt": "2026-12-01T10:11:07.704Z",
+  "attemptedAt": "2026-12-02T17:01:47.567Z",
   "sources": [
     {
       "name": "Treasury",
-      "status": "ok",
+      "status": "failed",
       "checkedAt": "2026-12-01T10:11:07.126Z",
       "items": [
         {
@@ -81,11 +81,12 @@
           "url": "https://www.gov.uk/government/news/government-reappoints-ai-champions-to-drive-next-phase-of-ai-in-financial-services",
           "date": "2026-11-25T11:33:31.000Z"
         }
-      ]
+      ],
+      "error": "HTTP 503"
     },
     {
       "name": "Companies House",
-      "status": "ok",
+      "status": "failed",
       "checkedAt": "2026-12-01T10:11:06.668Z",
       "items": [
         {
@@ -163,11 +164,12 @@
           "url": "https://www.gov.uk/government/publications/companies-house-government-procurement-card-gpc-spending-2026",
           "date": "2026-10-21T12:51:23.000Z"
         }
-      ]
+      ],
+      "error": "HTTP 503"
     },
     {
       "name": "CMA policy",
-      "status": "ok",
+      "status": "failed",
       "checkedAt": "2026-12-01T10:11:07.050Z",
       "items": [
         {
@@ -245,11 +247,12 @@
           "url": "https://www.gov.uk/government/news/cma-provisionally-finds-that-viagogo-may-have-broken-the-law-on-hidden-fees",
           "date": "2026-11-19T10:00:22.000Z"
         }
-      ]
+      ],
+      "error": "HTTP 503"
     },
     {
       "name": "Business department",
-      "status": "ok",
+      "status": "failed",
       "checkedAt": "2026-12-01T10:11:07.328Z",
       "items": [
         {
@@ -327,13 +330,19 @@
           "url": "https://www.gov.uk/government/publications/cptpp-joint-ministerial-statement-from-the-11th-commission-meeting-27-november-2026",
           "date": "2026-11-27T09:50:03.000Z"
         }
-      ]
+      ],
+      "error": "HTTP 503"
     },
     {
       "name": "Bank of England",
       "status": "ok",
-      "checkedAt": "2026-12-01T10:11:07.552Z",
+      "checkedAt": "2026-12-02T17:01:44.573Z",
       "items": [
+        {
+          "title": "Statistical Notice 2026/10 - Confidentiality Permission Review 2027",
+          "url": "https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-10",
+          "date": "2026-12-01T13:17:16.000Z"
+        },
         {
           "title": "Bank of England statement: Bank Sepah International Plc",
           "url": "https://www.bankofengland.co.uk/news/2026/november/boe-statement-bank-sepah-international-plc",
@@ -403,18 +412,13 @@
           "title": "Regulators explore credit union reforms to support growth, innovation and better outcomes for members",
           "url": "https://www.bankofengland.co.uk/news/2026/november/regulators-explore-credit-union-reforms-to-support-growth-innovation-and-better-outcomes-for-members",
           "date": "2026-11-03T10:00:00.000Z"
-        },
-        {
-          "title": "Minutes of the Meeting of the Court of Directors held on 17 September 2026",
-          "url": "https://www.bankofengland.co.uk/minutes/2026/september/court-minutes-17-september-2026",
-          "date": "2026-10-29T14:00:00.000Z"
         }
       ]
     },
     {
       "name": "PRA",
       "status": "ok",
-      "checkedAt": "2026-12-01T10:11:07.632Z",
+      "checkedAt": "2026-12-02T17:01:44.670Z",
       "items": [
         {
           "title": "PRA Regulatory Digest – November 2026",
@@ -496,8 +500,28 @@
     {
       "name": "FCA",
       "status": "ok",
-      "checkedAt": "2026-12-01T10:11:07.704Z",
+      "checkedAt": "2026-12-02T17:01:47.567Z",
       "items": [
+        {
+          "title": "Rapid growth exposes weaknesses and significant poor practices in the claims management market",
+          "url": "https://www.fca.org.uk/news/press-releases/rapid-growth-exposes-weaknesses-and-significant-poor-practices-claims-management-market",
+          "date": null
+        },
+        {
+          "title": "Simpler rules set to give firms freedom to help people make decisions about their financial lives",
+          "url": "https://www.fca.org.uk/news/press-releases/simpler-rules-set-give-firms-freedom-help-people-make-decisions-about-their-financial-lives",
+          "date": null
+        },
+        {
+          "title": "The danger of waiting for certainty",
+          "url": "https://www.fca.org.uk/news/speeches/danger-waiting-certainty",
+          "date": null
+        },
+        {
+          "title": "M.R. Ratcliffe Consultants Limited enters administration",
+          "url": "https://www.fca.org.uk/news/news-stories/mr-ratcliffe-consultants-limited-enters-administration",
+          "date": null
+        },
         {
           "title": "Financial capability in a digital age",
           "url": "https://www.fca.org.uk/news/speeches/financial-capability-digital-age",
@@ -551,26 +575,6 @@
         {
           "title": "Geordie Shore star and illegal finfluencer sentenced for promoting high-risk investments on social media",
           "url": "https://www.fca.org.uk/news/press-releases/geordie-shore-star-illegal-finfluencer-sentenced-promoting-high-risk-investments-social-media",
-          "date": null
-        },
-        {
-          "title": "The courage to change",
-          "url": "https://www.fca.org.uk/news/speeches/courage-change",
-          "date": null
-        },
-        {
-          "title": "Insurance firms called on to improve claims handling",
-          "url": "https://www.fca.org.uk/news/news-stories/insurance-firms-called-improve-claims-handling",
-          "date": null
-        },
-        {
-          "title": "FCA launches world-first platform giving firms new insight into AI innovation",
-          "url": "https://www.fca.org.uk/news/press-releases/fca-launches-world-first-platform-giving-firms-new-insight-ai-innovation",
-          "date": null
-        },
-        {
-          "title": "UK financial watchdogs clarify cyber expectations as attacks rise",
-          "url": "https://www.fca.org.uk/news/press-releases/uk-financial-watchdogs-clarify-cyber-expectations-attacks-rise",
           "date": null
         }
       ]
