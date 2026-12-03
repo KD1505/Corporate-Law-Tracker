@@ -1,7 +1,18 @@
 {
-  "generatedAt": "2026-12-02T14:41:31.146Z",
+  "generatedAt": "2026-12-03T19:08:32.224Z",
   "algorithm": "material-change-only-v1",
   "updates": [
+    {
+      "id": "academy-2026-12-03-0-vidhigya-associates-advises-modi-family-on-addit",
+      "sourceId": "vidhigya-associates-advises-modi-family-on-additional-stake-acquisition-and-open-offer-for-the-south-india-paper-mills",
+      "date": "3 Dec 2026",
+      "category": "FEMA / FDI",
+      "headline": "Vidhigya Associates advises Modi family on additional stake acquisition and open offer for The South India Paper Mills",
+      "why": "Vidhigya Associates, Advocates has advised the Modi family, as acquirers together with persons acting in concert, on the acquisition of a further stake in The South India Paper Mills Limited from the selling shareholders, and on the…",
+      "interviewPrompt": "State the route/cap/pricing/reporting issue, then explain which approval, filing or SPA condition it changes.",
+      "source": "https://www.barandbench.com/law-firms/dealstreet/vidhigya-associates-advises-modi-family-on-additional-stake-acquisition-and-open-offer-for-the-south-india-paper-mills",
+      "sourceName": "Bar & Bench - Dealstreet"
+    },
     {
       "id": "academy-2026-12-02-0-nse-rss-df4f279c34400b2e1271a1",
       "sourceId": "nse-rss-df4f279c34400b2e1271a1",
@@ -430,17 +441,6 @@
       "interviewPrompt": "State the route/cap/pricing/reporting issue, then explain which approval, filing or SPA condition it changes.",
       "source": "https://nsearchives.nseindia.com/corporate/AEQUSLIMITED_06112026184033_SE_Intimation_Sanction_of_Order.pdf",
       "sourceName": "NSE filing - Aequs Limited"
-    },
-    {
-      "id": "academy-2026-11-05-0-nse-secmark-05-nov-2026223246",
-      "sourceId": "nse-secmark-05-nov-2026223246",
-      "date": "5 Nov 2026",
-      "category": "Listed M&A / SEBI",
-      "headline": "SecMark Consultancy Limited: Acquisition",
-      "why": "Acquisition - Pursuant to Regulation 30 of SEBI (LODR) Regulations, 2015, we wish to inform you that the Board of Directors of the Company on November 05, 2026, has inter alia, approved the incorporation of the proposed Wholly Owned…",
-      "interviewPrompt": "Identify the SAST/LODR/PIT trigger, disclosure or open-offer consequence, and the timetable impact.",
-      "source": "https://nsearchives.nseindia.com/corporate/SECMARK_05112026223211_20261105_SCL_Reg_30_MSE.pdf",
-      "sourceName": "NSE filing - SecMark Consultancy Limited"
     }
   ]
 }
