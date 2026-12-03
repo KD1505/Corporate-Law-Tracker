@@ -1,11 +1,46 @@
 {
-  "attemptedAt": "2026-12-02T17:01:47.567Z",
+  "attemptedAt": "2026-12-03T21:11:33.630Z",
   "sources": [
     {
       "name": "Treasury",
-      "status": "failed",
-      "checkedAt": "2026-12-01T10:11:07.126Z",
+      "status": "ok",
+      "checkedAt": "2026-12-03T21:11:32.423Z",
       "items": [
+        {
+          "title": "More help for people sleeping rough",
+          "url": "https://www.gov.uk/government/news/more-help-for-people-sleeping-rough",
+          "date": "2026-12-03T11:02:03.000Z"
+        },
+        {
+          "title": "UK official holdings of international reserves: November 2026",
+          "url": "https://www.gov.uk/government/publications/uk-official-holdings-of-international-reserves-november-2026",
+          "date": "2026-12-03T09:30:08.000Z"
+        },
+        {
+          "title": "HM Treasury framework documents",
+          "url": "https://www.gov.uk/government/publications/hm-treasury-framework-documents",
+          "date": "2026-12-02T15:56:03.000Z"
+        },
+        {
+          "title": "Preston guidance: November 2026",
+          "url": "https://www.gov.uk/government/publications/preston-guidance-november-2026",
+          "date": "2026-12-02T15:25:07.000Z"
+        },
+        {
+          "title": "Britain’s biggest high street banks to offer work experience to thousands of teenagers",
+          "url": "https://www.gov.uk/government/news/britains-biggest-high-street-banks-to-offer-work-experience-to-thousands-of-teenagers",
+          "date": "2026-12-02T09:32:00.000Z"
+        },
+        {
+          "title": "Infrastructure Pipeline includes £73 bn more investment supporting skills, jobs and growth",
+          "url": "https://www.gov.uk/government/news/infrastructure-pipeline-includes-73-bn-more-investment-supporting-skills-jobs-and-growth",
+          "date": "2026-12-02T09:15:02.000Z"
+        },
+        {
+          "title": "British AI to strengthen defence and cut government costs",
+          "url": "https://www.gov.uk/government/news/british-ai-to-strengthen-defence-and-cut-government-costs",
+          "date": "2026-12-02T00:01:00.000Z"
+        },
         {
           "title": "Tech companies urged to step up action to protect Brits from online scams",
           "url": "https://www.gov.uk/government/news/tech-companies-urged-to-step-up-action-to-protect-brits-from-online-scams",
@@ -45,59 +80,43 @@
           "title": "Government correspondence on the regulation of actuaries",
           "url": "https://www.gov.uk/government/publications/government-correspondence-on-the-regulation-of-actuaries",
           "date": "2026-11-27T11:35:15.000Z"
-        },
-        {
-          "title": "Treasury Minutes – November 2026",
-          "url": "https://www.gov.uk/government/publications/treasury-minutes-november-2026",
-          "date": "2026-11-26T14:03:07.000Z"
-        },
-        {
-          "title": "Future regulatory regime for benchmarks and benchmark administrators",
-          "url": "https://www.gov.uk/government/consultations/future-regulatory-regime-for-benchmarks-and-benchmark-administrators",
-          "date": "2026-11-26T11:00:00.000Z"
-        },
-        {
-          "title": "Tariffs cut to give breathing space to families with the food shop",
-          "url": "https://www.gov.uk/government/news/tariffs-cut-to-give-breathing-space-to-families-with-the-food-shop",
-          "date": "2026-11-26T10:58:04.000Z"
-        },
-        {
-          "title": "CMA correspondence in relation to private provision in the dentistry market",
-          "url": "https://www.gov.uk/government/publications/cma-correspondence-in-relation-to-private-provision-in-the-dentistry-market",
-          "date": "2026-11-26T07:00:26.000Z"
-        },
-        {
-          "title": "£100 Household Energy Payment factsheet",
-          "url": "https://www.gov.uk/government/news/100-household-energy-payment-factsheet",
-          "date": "2026-11-25T17:26:39.000Z"
-        },
-        {
-          "title": "Meeting minutes - August 2026",
-          "url": "https://www.gov.uk/government/publications/meeting-minutes-august-2026",
-          "date": "2026-11-25T15:00:02.000Z"
-        },
-        {
-          "title": "Government reappoints AI Champions to drive next phase of AI in financial services",
-          "url": "https://www.gov.uk/government/news/government-reappoints-ai-champions-to-drive-next-phase-of-ai-in-financial-services",
-          "date": "2026-11-25T11:33:31.000Z"
         }
-      ],
-      "error": "HTTP 503"
+      ]
     },
     {
       "name": "Companies House",
-      "status": "failed",
-      "checkedAt": "2026-12-01T10:11:06.668Z",
+      "status": "ok",
+      "checkedAt": "2026-12-03T21:11:32.420Z",
       "items": [
         {
           "title": "List of Authorised Corporate Service Providers (ACSPs)",
           "url": "https://www.gov.uk/government/publications/list-of-authorised-corporate-service-providers-acsps",
-          "date": "2026-11-26T11:48:24.000Z"
+          "date": "2026-12-03T15:45:34.000Z"
         },
         {
           "title": "Ceased or suspended Authorised Corporate Service Providers (ACSPs)",
           "url": "https://www.gov.uk/government/publications/ceased-or-suspended-authorised-corporate-service-providers-acsps",
-          "date": "2026-11-25T16:39:01.000Z"
+          "date": "2026-12-03T15:45:21.000Z"
+        },
+        {
+          "title": "Filing limited liability partnership (LLP) accounts at Companies House",
+          "url": "https://www.gov.uk/government/publications/limited-liability-partnership-accounts-guidance",
+          "date": "2026-12-03T12:22:28.000Z"
+        },
+        {
+          "title": "Update on customer requests to remove information",
+          "url": "https://www.gov.uk/government/news/update-on-customer-requests-to-remove-information",
+          "date": "2026-12-02T17:14:06.000Z"
+        },
+        {
+          "title": "Companies House purchase ledger spend 2026",
+          "url": "https://www.gov.uk/government/publications/companies-house-purchase-ledger-spend-2026",
+          "date": "2026-12-02T09:28:59.000Z"
+        },
+        {
+          "title": "Companies House government procurement card (GPC) spending 2026",
+          "url": "https://www.gov.uk/government/publications/companies-house-government-procurement-card-gpc-spending-2026",
+          "date": "2026-12-02T09:28:43.000Z"
         },
         {
           "title": "Give notice of subscribers: company not having share capital",
@@ -143,35 +162,29 @@
           "title": "Economic Crime and Corporate Transparency Act: outline transition plan for Companies House",
           "url": "https://www.gov.uk/government/publications/economic-crime-and-corporate-transparency-act-outline-transition-plan-for-companies-house",
           "date": "2026-10-23T15:09:39.000Z"
-        },
-        {
-          "title": "Filing your Companies House accounts",
-          "url": "https://www.gov.uk/government/publications/filing-your-companies-house-accounts",
-          "date": "2026-10-23T10:19:47.000Z"
-        },
-        {
-          "title": "Companies House update to accounts filing from April 2028",
-          "url": "https://www.gov.uk/government/news/companies-house-update-to-accounts-filing-from-april-2028",
-          "date": "2026-10-23T10:16:40.000Z"
-        },
-        {
-          "title": "Companies House purchase ledger spend 2026",
-          "url": "https://www.gov.uk/government/publications/companies-house-purchase-ledger-spend-2026",
-          "date": "2026-10-21T12:51:41.000Z"
-        },
-        {
-          "title": "Companies House government procurement card (GPC) spending 2026",
-          "url": "https://www.gov.uk/government/publications/companies-house-government-procurement-card-gpc-spending-2026",
-          "date": "2026-10-21T12:51:23.000Z"
         }
-      ],
-      "error": "HTTP 503"
+      ]
     },
     {
       "name": "CMA policy",
-      "status": "failed",
-      "checkedAt": "2026-12-01T10:11:07.050Z",
+      "status": "ok",
+      "checkedAt": "2026-12-03T21:11:32.799Z",
       "items": [
+        {
+          "title": "Proposed NFC access conduct requirement for Apple’s mobile platform",
+          "url": "https://www.gov.uk/government/consultations/proposed-nfc-access-conduct-requirement-for-apples-mobile-platform",
+          "date": "2026-12-03T13:59:13.000Z"
+        },
+        {
+          "title": "CMA Consumer Forum meeting notes: 15 October 2026",
+          "url": "https://www.gov.uk/government/publications/cma-consumer-forum-meeting-notes-15-october-2026",
+          "date": "2026-12-03T12:47:45.000Z"
+        },
+        {
+          "title": "Proposed decision: SMS investigation into Microsoft’s business software ecosystem",
+          "url": "https://www.gov.uk/government/consultations/proposed-decision-sms-investigation-into-microsofts-business-software-ecosystem",
+          "date": "2026-12-02T11:00:37.000Z"
+        },
         {
           "title": "CMA: prompt payment data, July to September 2026",
           "url": "https://www.gov.uk/government/publications/cma-prompt-payment-data-july-to-september-2026",
@@ -231,112 +244,70 @@
           "title": "CMA response to Consumer Services Code Review consultations",
           "url": "https://www.gov.uk/government/publications/cma-response-to-consumer-services-code-review-consultations",
           "date": "2026-11-20T12:00:41.000Z"
-        },
-        {
-          "title": "Private Motor Insurance Market Investigation Order 2015",
-          "url": "https://www.gov.uk/government/publications/private-motor-insurance-market-investigation-order-2015",
-          "date": "2026-11-19T11:00:09.000Z"
-        },
-        {
-          "title": "Business software and cloud services",
-          "url": "https://www.gov.uk/government/publications/business-software-and-cloud-services",
-          "date": "2026-11-19T10:32:47.000Z"
-        },
-        {
-          "title": "CMA provisionally finds that viagogo may have broken the law on hidden fees",
-          "url": "https://www.gov.uk/government/news/cma-provisionally-finds-that-viagogo-may-have-broken-the-law-on-hidden-fees",
-          "date": "2026-11-19T10:00:22.000Z"
         }
-      ],
-      "error": "HTTP 503"
+      ]
     },
     {
       "name": "Business department",
-      "status": "failed",
-      "checkedAt": "2026-12-01T10:11:07.328Z",
+      "status": "ok",
+      "checkedAt": "2026-12-03T21:11:33.003Z",
       "items": [
+        {
+          "title": "UK-Andean countries committee documents",
+          "url": "https://www.gov.uk/government/publications/uk-andean-countries-committee-documents",
+          "date": "2026-12-03T15:41:52.000Z"
+        },
+        {
+          "title": "British Industrial Competitiveness Scheme: guidance for suppliers",
+          "url": "https://www.gov.uk/government/publications/british-industrial-competitiveness-scheme-guidance-for-suppliers",
+          "date": "2026-12-03T11:45:12.000Z"
+        },
+        {
+          "title": "UK's steel trade measure from 1 July 2026",
+          "url": "https://www.gov.uk/government/publications/uks-steel-trade-measure-from-1-july-2026",
+          "date": "2026-12-03T10:56:18.000Z"
+        },
+        {
+          "title": "Trade remedies notices: coated steel products from India, Taiwan, Turkey and Vietnam (anti-dumping)",
+          "url": "https://www.gov.uk/government/publications/trade-remedies-notices-coated-steel-products-from-india-taiwan-turkey-and-vietnam-anti-dumping",
+          "date": "2026-12-03T10:00:02.000Z"
+        },
+        {
+          "title": "Industry leaders join £35m Government drive to back the next generation of young entrepreneurs",
+          "url": "https://www.gov.uk/government/news/industry-leaders-join-35m-government-drive-to-back-the-next-generation-of-young-entrepreneurs",
+          "date": "2026-12-03T09:51:22.000Z"
+        },
+        {
+          "title": "UK-India FTA baseline business survey: technical note",
+          "url": "https://www.gov.uk/government/publications/uk-india-fta-baseline-business-survey-technical-note",
+          "date": "2026-12-03T09:30:04.000Z"
+        },
+        {
+          "title": "Ofgem skills and capability review: terms of reference",
+          "url": "https://www.gov.uk/government/publications/ofgem-skills-and-capability-review",
+          "date": "2026-12-02T11:37:37.000Z"
+        },
+        {
+          "title": "Implementing the Plan to Make Work Pay and Employment Rights Act",
+          "url": "https://www.gov.uk/government/publications/implementing-the-plan-to-make-work-pay-and-employment-rights-act",
+          "date": "2026-12-02T08:46:01.000Z"
+        },
+        {
+          "title": "Commercialising Knowledge Assets Fund: successful projects",
+          "url": "https://www.gov.uk/government/publications/commercialising-knowledge-assets-fund-successful-projects",
+          "date": "2026-12-01T11:38:16.000Z"
+        },
         {
           "title": "Consolidated list of strategic military and dual-use items that require export authorisation",
           "url": "https://www.gov.uk/government/publications/uk-strategic-export-control-lists-the-consolidated-list-of-strategic-military-and-dual-use-items-that-require-export-authorisation",
           "date": "2026-12-01T10:00:03.000Z"
-        },
-        {
-          "title": "Up to 95% discounts offered through partnership to help small businesses save time and money by adopting AI",
-          "url": "https://www.gov.uk/government/news/up-to-95-discounts-offered-through-partnership-to-help-small-businesses-save-time-and-money-by-adopting-ai",
-          "date": "2026-12-01T09:51:06.000Z"
-        },
-        {
-          "title": "Ticket touting to be banned as Prime Minister accelerates law",
-          "url": "https://www.gov.uk/government/news/ticket-touting-to-be-banned-as-prime-minister-accelerates-law",
-          "date": "2026-12-01T00:01:02.000Z"
-        },
-        {
-          "title": "British Industrial Competitiveness Scheme: business guidance",
-          "url": "https://www.gov.uk/government/publications/british-industrial-competitiveness-scheme-business-guidance",
-          "date": "2026-11-30T17:35:57.000Z"
-        },
-        {
-          "title": "BICS methodology",
-          "url": "https://www.gov.uk/government/publications/bics-methodology",
-          "date": "2026-11-30T17:35:00.000Z"
-        },
-        {
-          "title": "Thousands of manufacturers given more time to apply for energy cost support",
-          "url": "https://www.gov.uk/government/news/thousands-of-manufacturers-given-more-time-to-apply-for-energy-cost-support",
-          "date": "2026-11-30T17:02:16.000Z"
-        },
-        {
-          "title": "The impact of export promotion activities on firm outcomes",
-          "url": "https://www.gov.uk/government/publications/the-impact-of-export-promotion-activities-on-firm-outcomes",
-          "date": "2026-11-30T16:58:50.000Z"
-        },
-        {
-          "title": "Impact of export promotion on firm outcomes: updated evaluation",
-          "url": "https://www.gov.uk/government/publications/impact-of-export-promotion-on-firm-outcomes-updated-evaluation",
-          "date": "2026-11-30T16:58:01.000Z"
-        },
-        {
-          "title": "Make Work Pay evaluation framework",
-          "url": "https://www.gov.uk/government/publications/make-work-pay-evaluation-framework",
-          "date": "2026-11-27T15:58:35.000Z"
-        },
-        {
-          "title": "Mini lab-grown human organs to boost search for new treatments as £20m Cambridge lab opens",
-          "url": "https://www.gov.uk/government/news/mini-lab-grown-human-organs-to-boost-search-for-new-treatments-as-20m-cambridge-lab-opens",
-          "date": "2026-11-27T15:34:47.000Z"
-        },
-        {
-          "title": "Women in Research Charter",
-          "url": "https://www.gov.uk/government/publications/women-in-research-charter",
-          "date": "2026-11-27T15:13:05.000Z"
-        },
-        {
-          "title": "Replacing animals in science strategy: one year on",
-          "url": "https://www.gov.uk/government/publications/replacing-animals-in-science-strategy-one-year-on",
-          "date": "2026-11-27T14:30:00.000Z"
-        },
-        {
-          "title": "Horizon Shortfall Scheme: Independent Senior Lawyer scope of work",
-          "url": "https://www.gov.uk/government/publications/horizon-shortfall-scheme-independent-senior-lawyer-scope-of-work",
-          "date": "2026-11-27T12:45:49.000Z"
-        },
-        {
-          "title": "CPTPP-EU supply chain early warning network: terms of reference",
-          "url": "https://www.gov.uk/government/publications/cptpp-eu-supply-chain-early-warning-network-terms-of-reference",
-          "date": "2026-11-27T09:50:07.000Z"
-        },
-        {
-          "title": "CPTPP: joint ministerial statement from the 11th commission meeting, 27 November 2026",
-          "url": "https://www.gov.uk/government/publications/cptpp-joint-ministerial-statement-from-the-11th-commission-meeting-27-november-2026",
-          "date": "2026-11-27T09:50:03.000Z"
         }
-      ],
-      "error": "HTTP 503"
+      ]
     },
     {
       "name": "Bank of England",
       "status": "ok",
-      "checkedAt": "2026-12-02T17:01:44.573Z",
+      "checkedAt": "2026-12-03T21:11:33.044Z",
       "items": [
         {
           "title": "Statistical Notice 2026/10 - Confidentiality Permission Review 2027",
@@ -418,16 +389,16 @@
     {
       "name": "PRA",
       "status": "ok",
-      "checkedAt": "2026-12-02T17:01:44.670Z",
+      "checkedAt": "2026-12-03T21:11:33.574Z",
       "items": [
-        {
-          "title": "PRA Regulatory Digest – November 2026",
-          "url": "https://www.bankofengland.co.uk/prudential-regulation/regulatory-digest/2026/november",
-          "date": "2026-12-01T10:00:00.000Z"
-        },
         {
           "title": "PS22/26 – Solvency UK Own Funds: Updates and fixes to rules and expectations",
           "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/december/solvency-uk-own-funds-updates-and-fixes-policy-statement",
+          "date": "2026-12-01T10:00:00.000Z"
+        },
+        {
+          "title": "PRA Regulatory Digest – November 2026",
+          "url": "https://www.bankofengland.co.uk/prudential-regulation/regulatory-digest/2026/november",
           "date": "2026-12-01T10:00:00.000Z"
         },
         {
@@ -500,8 +471,13 @@
     {
       "name": "FCA",
       "status": "ok",
-      "checkedAt": "2026-12-02T17:01:47.567Z",
+      "checkedAt": "2026-12-03T21:11:33.630Z",
       "items": [
+        {
+          "title": "Litigation funding: access to justice does not justify breaking the law",
+          "url": "https://www.fca.org.uk/news/blogs/litigation-funding-access-justice-does-not-justify-breaking-law",
+          "date": null
+        },
         {
           "title": "Rapid growth exposes weaknesses and significant poor practices in the claims management market",
           "url": "https://www.fca.org.uk/news/press-releases/rapid-growth-exposes-weaknesses-and-significant-poor-practices-claims-management-market",
@@ -570,11 +546,6 @@
         {
           "title": "Bereaved families need support, not a battle with paperwork",
           "url": "https://www.fca.org.uk/news/press-releases/bereaved-families-need-support-not-battle-paperwork",
-          "date": null
-        },
-        {
-          "title": "Geordie Shore star and illegal finfluencer sentenced for promoting high-risk investments on social media",
-          "url": "https://www.fca.org.uk/news/press-releases/geordie-shore-star-illegal-finfluencer-sentenced-promoting-high-risk-investments-social-media",
           "date": null
         }
       ]
