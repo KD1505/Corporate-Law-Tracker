@@ -1,10 +1,10 @@
 {
-  "attemptedAt": "2026-12-03T21:11:33.630Z",
+  "attemptedAt": "2026-12-04T10:49:45.612Z",
   "sources": [
     {
       "name": "Treasury",
       "status": "ok",
-      "checkedAt": "2026-12-03T21:11:32.423Z",
+      "checkedAt": "2026-12-04T10:49:44.725Z",
       "items": [
         {
           "title": "More help for people sleeping rough",
@@ -86,7 +86,7 @@
     {
       "name": "Companies House",
       "status": "ok",
-      "checkedAt": "2026-12-03T21:11:32.420Z",
+      "checkedAt": "2026-12-04T10:49:45.007Z",
       "items": [
         {
           "title": "List of Authorised Corporate Service Providers (ACSPs)",
@@ -168,7 +168,7 @@
     {
       "name": "CMA policy",
       "status": "ok",
-      "checkedAt": "2026-12-03T21:11:32.799Z",
+      "checkedAt": "2026-12-04T10:49:44.695Z",
       "items": [
         {
           "title": "Proposed NFC access conduct requirement for Apple’s mobile platform",
@@ -250,8 +250,13 @@
     {
       "name": "Business department",
       "status": "ok",
-      "checkedAt": "2026-12-03T21:11:33.003Z",
+      "checkedAt": "2026-12-04T10:49:45.214Z",
       "items": [
+        {
+          "title": "Make Work Pay: modernising the Agency Work Regulatory Framework",
+          "url": "https://www.gov.uk/government/consultations/make-work-pay-modernising-the-agency-work-regulatory-framework",
+          "date": "2026-12-04T09:30:01.000Z"
+        },
         {
           "title": "UK-Andean countries committee documents",
           "url": "https://www.gov.uk/government/publications/uk-andean-countries-committee-documents",
@@ -296,18 +301,13 @@
           "title": "Commercialising Knowledge Assets Fund: successful projects",
           "url": "https://www.gov.uk/government/publications/commercialising-knowledge-assets-fund-successful-projects",
           "date": "2026-12-01T11:38:16.000Z"
-        },
-        {
-          "title": "Consolidated list of strategic military and dual-use items that require export authorisation",
-          "url": "https://www.gov.uk/government/publications/uk-strategic-export-control-lists-the-consolidated-list-of-strategic-military-and-dual-use-items-that-require-export-authorisation",
-          "date": "2026-12-01T10:00:03.000Z"
         }
       ]
     },
     {
       "name": "Bank of England",
       "status": "ok",
-      "checkedAt": "2026-12-03T21:11:33.044Z",
+      "checkedAt": "2026-12-04T10:49:45.244Z",
       "items": [
         {
           "title": "Statistical Notice 2026/10 - Confidentiality Permission Review 2027",
@@ -389,7 +389,7 @@
     {
       "name": "PRA",
       "status": "ok",
-      "checkedAt": "2026-12-03T21:11:33.574Z",
+      "checkedAt": "2026-12-04T10:49:45.405Z",
       "items": [
         {
           "title": "PS22/26 – Solvency UK Own Funds: Updates and fixes to rules and expectations",
@@ -471,8 +471,13 @@
     {
       "name": "FCA",
       "status": "ok",
-      "checkedAt": "2026-12-03T21:11:33.630Z",
+      "checkedAt": "2026-12-04T10:49:45.612Z",
       "items": [
+        {
+          "title": "Globacap Limited enters liquidation",
+          "url": "https://www.fca.org.uk/news/news-stories/globacap-limited-enters-liquidation",
+          "date": null
+        },
         {
           "title": "Litigation funding: access to justice does not justify breaking the law",
           "url": "https://www.fca.org.uk/news/blogs/litigation-funding-access-justice-does-not-justify-breaking-law",
@@ -541,11 +546,6 @@
         {
           "title": "Kandoo Car Credit Ltd enters administration",
           "url": "https://www.fca.org.uk/news/news-stories/kandoo-car-credit-ltd-enters-administration",
-          "date": null
-        },
-        {
-          "title": "Bereaved families need support, not a battle with paperwork",
-          "url": "https://www.fca.org.uk/news/press-releases/bereaved-families-need-support-not-battle-paperwork",
           "date": null
         }
       ]
