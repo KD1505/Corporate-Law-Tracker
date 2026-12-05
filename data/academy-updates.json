@@ -1,7 +1,18 @@
 {
-  "generatedAt": "2026-12-03T19:08:32.224Z",
+  "generatedAt": "2026-12-05T23:32:19.275Z",
   "algorithm": "material-change-only-v1",
   "updates": [
+    {
+      "id": "academy-2026-12-05-0-jsa-advises-zoom-on-significant-strategic-equity",
+      "sourceId": "jsa-advises-zoom-on-significant-strategic-equity-investment-in-international-sports-broadcasting-company",
+      "date": "5 Dec 2026",
+      "category": "Competition / CCI",
+      "headline": "JSA advises Zoom on significant strategic equity investment in International Sports Broadcasting Company",
+      "why": "Zoom Communications Private Limited has made a strategic equity investment in International Sports Broadcasting Company (ISB), a Spain-based global sports broadcasting and services company, through a combination of a primary subscription…",
+      "interviewPrompt": "Explain the trigger, whether standstill applies, and how the point changes conditions precedent, long-stop date or remedies drafting.",
+      "source": "https://www.barandbench.com/law-firms/dealstreet/jsa-advises-zoom-on-significant-strategic-equity-investment-in-international-sports-broadcasting-company",
+      "sourceName": "Bar & Bench - Dealstreet"
+    },
     {
       "id": "academy-2026-12-03-0-vidhigya-associates-advises-modi-family-on-addit",
       "sourceId": "vidhigya-associates-advises-modi-family-on-additional-stake-acquisition-and-open-offer-for-the-south-india-paper-mills",
@@ -430,17 +441,6 @@
       "interviewPrompt": "Explain why the structure matters commercially, then identify the legal risk and the clause/approval that manages it.",
       "source": "https://nsearchives.nseindia.com/corporate/ASTERDM2_06112026193116_Outcomesigned.pdf",
       "sourceName": "NSE filing - Aster DM Quality Care Limited"
-    },
-    {
-      "id": "academy-2026-11-06-2-nse-aequs-06-nov-2026184106",
-      "sourceId": "nse-aequs-06-nov-2026184106",
-      "date": "6 Nov 2026",
-      "category": "FEMA / FDI",
-      "headline": "Aequs Limited: Amalgamation/Merger",
-      "why": "Amalgamation/Merger - Aequs Limited has informed the Exchange about sanction of Scheme of Amalgamation between Aequs Limited (\"Transferee Company) and AeroStructures Manufacturing India Private Limited, Aequs Engineered Plastics Private…",
-      "interviewPrompt": "State the route/cap/pricing/reporting issue, then explain which approval, filing or SPA condition it changes.",
-      "source": "https://nsearchives.nseindia.com/corporate/AEQUSLIMITED_06112026184033_SE_Intimation_Sanction_of_Order.pdf",
-      "sourceName": "NSE filing - Aequs Limited"
     }
   ]
 }
