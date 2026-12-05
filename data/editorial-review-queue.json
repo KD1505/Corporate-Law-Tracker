@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-03T19:08:32.812Z",
-  "totalExceptions": 1477,
+  "generatedAt": "2026-12-05T00:11:00.690Z",
+  "totalExceptions": 1478,
   "queued": 500,
   "note": "A bounded editor review queue, not a claim that all flagged entries have been manually checked.",
   "items": [
@@ -3797,6 +3797,16 @@
       ]
     },
     {
+      "id": "hsf-kramer-schellenberg-wittmer-niederer-kraft-frey-act-on-zydus-pharmas-acquisition-of-sintetica",
+      "headline": "HSF Kramer, Schellenberg Wittmer, Niederer Kraft Frey act on Zydus Pharma's acquisition of Sintetica",
+      "kind": "needs-research",
+      "importance": "lo",
+      "score": 25,
+      "reasons": [
+        "Global transaction lacks a documented Indian market, client or legal-adviser connection"
+      ]
+    },
+    {
       "id": "nse-RTNINDIA-06-Jul-2026115622",
       "headline": "Arbutus Consultancy LLP Files SEBI Takeover Disclosure for RattanIndia Enterprises",
       "kind": "disclosure",
@@ -4989,16 +4999,6 @@
     {
       "id": "nse-PFOCUS-16-Jun-2026191904",
       "headline": "A2R Holdings Discloses Substantial Acquisition in Prime Focus Limited Under SEBI Takeover Code",
-      "kind": "disclosure",
-      "importance": "lo",
-      "score": 17,
-      "reasons": [
-        "Unverified purported legal adviser: —, —"
-      ]
-    },
-    {
-      "id": "nse-DYNAMATECH-16-Jun-2026184913",
-      "headline": "Consortium led by Udayant Malhoutra files substantial acquisition disclosure for Dynamatic Technologies",
       "kind": "disclosure",
       "importance": "lo",
       "score": 17,

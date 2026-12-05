@@ -1,59 +1,77 @@
 # Corporate Law Tracker - Daily Brief
-_3 December 2026_
+_5 December 2026_
 
-6 new development(s).
+8 new development(s).
 
-### Shardul Amarchand Mangaldas, HSF Kramer, TT&A, Baker Mckenzie act on British American Tobacco's complete exit from ITC Hotels
-**PE** · ₹23.4 billion · Cross-border · Reported
+### Trilegal, Dentons Link Legal, Duane Morris & Selvam act on Mahanadi Coalfields ₹8,981 crore IPO
+**IPO** · ₹8,981 cr · India · Reported
 
-British American Tobacco p.l.c. has made a strategic divestment of the entire remaining shareholding of approximately 6.3% held by its wholly owned subsidiary, Tobacco Manufacturers (India) Limited, in ITC Hotels Limited, resulting in…
+Mahanadi Coalfields Limited has successfully listed for an initial public offering of equity shares consisting entirely of an offer for sale from its promoter selling shareholder Coal India Limited, aggregating to ₹8,981.12 crore. Trilegal…
 
-[Open source ↗](https://www.barandbench.com/law-firms/dealstreet/shardul-amarchand-mangaldas-tta-baker-mckenzie-act-on-british-american-tobaccos-complete-exit-from-itc-hotels)
-
----
-
-### Vidhigya Associates advises Modi family on additional stake acquisition and open offer for The South India Paper Mills
-**REG** · India · Reported
-
-Vidhigya Associates, Advocates has advised the Modi family, as acquirers together with persons acting in concert, on the acquisition of a further stake in The South India Paper Mills Limited from the selling shareholders, and on the…
-
-[Open source ↗](https://www.barandbench.com/law-firms/dealstreet/vidhigya-associates-advises-modi-family-on-additional-stake-acquisition-and-open-offer-for-the-south-india-paper-mills)
+[Open source ↗](https://www.barandbench.com/law-firms/dealstreet/trilegal-dentons-link-legal-duane-morris-selvam-act-on-mahanadi-coalfields-8981-crore)
 
 ---
 
-### DMD Advocates, EY Law Ireland advise Carbery Group on strategic investment in Bayfield Food Ingredients
-**MA** · Cross-border · Reported
+### Samara, Norwest jointly acquire controlling stake in DP Chocolates for ₹650 crore; JSA, SAM advise
+**REG** · ₹650 cr · Cross-border · Reported
 
-Carbery Group, a global food and ingredients producer headquartered in Ireland, has made a strategic investment in Bayfield Food Ingredients Private Limited, an innovative flavour and ingredients company serving customers across India and…
+Samara Alternate Investment Fund and Norwest Capital, LLC have jointly acquired a controlling stake in DP Chocolates Private Limited for ₹650 crore. JSA Advocates & Solicitors advised DP Chocolates on this transaction.
 
-[Open source ↗](https://www.barandbench.com/law-firms/dealstreet/dmd-advocates-ey-law-ireland-advise-carbery-group-on-strategic-investment-in-bayfield-food-ingredients)
-
----
-
-### Fox Mandal & Associates advises Mission of Mercy Hospital to partner with Narayana Health for its Park Street hospital
-**MA** · ₹100 cr · India · Reported
-
-Mission of Mercy Hospital & Research Centre has entered into an operation and management agreement with Narayana Health for Mission of Mercy’s hospital and research centre on Park Street, Kolkata. The agreement was entered into by Narayana…
-
-[Open source ↗](https://www.barandbench.com/law-firms/dealstreet/fox-mandal-associates-advises-mission-of-mercy-hospital-to-partner-with-narayana-health-for-its-park-street-hospital)
+[Open source ↗](https://www.barandbench.com/law-firms/dealstreet/samara-norwest-jointly-acquire-controlling-stake-in-dp-chocolates-for-650-crore-jsa-sam-advise)
 
 ---
 
-### DSK Legal advises Gnan Circle on equity investment in Exatron
-**MA** · Bengaluru · Reported
+### SAM, Khaitan, Latham & Watkins act as legal counsel on Razorpay’s proposed IPO with ₹2,700 cr fresh issue
+**IPO** · ₹2,700 cr · Bengaluru · Reported
 
-Gnan Circle Investment Trust and its affiliate has made strategic growth equity investment in Exatron Servers Manufacturing Private Limited. DSK Legal advised Gnan Circle and its affiliate on all legal aspects of the transaction, including…
+Shardul Amarchand Mangaldas & Co has acted as the Indian legal counsel to Razorpay Software Limited and its promoter-selling shareholders, Harshil Mathur and Shashank Kumar, in the company's proposed initial public offering (IPO). SAM's…
 
-[Open source ↗](https://www.barandbench.com/law-firms/dealstreet/dsk-legal-advises-gnan-circle-on-equity-investment-in-exatron)
+[Open source ↗](https://www.barandbench.com/law-firms/dealstreet/sam-khaitan-latham-watkins-act-as-legal-counsel-on-razorpays-proposed-ipo-with-2700-cr-fresh-issue)
 
 ---
 
-### Kochhar & Co assists S.R. Foundation on proposed investment in Rio Innobev
+### Saraf and Partners acts for Resilient on Paytm block trade of ₹2,233 crore
+**REG** · ₹2,233 cr · India · Reported
+
+Resilient Asset Management B V, an entity associated with Vijay Shekhar Sharma, CEO & MD of One97 Communications Limited (Paytm) has made a sale of 1.98% of Paytm’s equity share capital through a block trade executed on the stock…
+
+[Open source ↗](https://www.barandbench.com/law-firms/dealstreet/saraf-and-partners-acts-for-resilient-on-paytm-block-trade-of-2233-crore)
+
+---
+
+### Trilegal, CMS INDUSLAW act on Foodlink ₹360 crore IPO
+**IPO** · ₹360 cr · Bengaluru · Reported
+
+Foodlink F&B Holdings India has raised ₹360.756 crore from an initial public offering of its equity shares. Trilegal advised Foodlink on this IPO.
+
+[Open source ↗](https://www.barandbench.com/law-firms/dealstreet/trilegal-cms-induslaw-act-on-foodlink-360-crore-ipo)
+
+---
+
+### HSF Kramer, Schellenberg Wittmer, Niederer Kraft Frey act on Zydus Pharma's acquisition of Sintetica
+**LIT** · Cross-border · Reported
+
+Zydus Pharmaceuticals UK Limited, a wholly owned subsidiary of Zydus Lifesciences Limited, has entered into an agreement to acquire the entire share capital of Swiss-headquartered Sintetica SA from Ardian and other shareholders. Herbert…
+
+[Open source ↗](https://www.barandbench.com/law-firms/dealstreet/hsf-kramer-schellenberg-wittmer-niederer-kraft-frey-act-on-zydus-pharmas-acquisition-of-sintetica)
+
+---
+
+### ELP advises HRB Group on signing of a 31-key premium wilderness retreat on the edge of Nagarhole National Park
 **MA** · India · Reported
 
-S.R. Foundation is set to make an investment in Rio Innobev Private Limited, structured as a phased investment involving both a subscription to newly issued shares and the acquisition of shares from existing shareholders, with…
+Economic Laws Practice (ELP) has advised HRB Group on the signing of the hotel Mantis Nagarhole, a 31-key premium wilderness retreat on the edge of Karnataka’s Nagarhole National Park, marking the brand’s debut in India. The transaction…
 
-[Open source ↗](https://www.barandbench.com/law-firms/dealstreet/kochhar-co-assists-sr-foundation-on-proposed-investment-in-rio-innobev)
+[Open source ↗](https://www.barandbench.com/law-firms/dealstreet/elp-advises-hrb-group-on-signing-of-a-31-key-premium-wilderness-retreat-on-the-edge-of-nagarhole-national-park)
+
+---
+
+### CMS INDUSLAW advises Bosch on sale of stake in AI Shield to Protectt.AI
+**MA** · India · Reported
+
+Bosch Software Technologies Private Limited has sold off its majority stake in AI Shield Private Limited to Protectt.AI Labs Private Limited. CMS INDUSLAW advised both Bosch and AI Shield on this transaction.
+
+[Open source ↗](https://www.barandbench.com/law-firms/dealstreet/cms-induslaw-advises-bosch-on-sale-of-stake-in-ai-shield-to-protecttai)
 
 ---
 
