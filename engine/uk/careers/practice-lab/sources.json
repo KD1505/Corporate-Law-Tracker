@@ -1,0 +1,86 @@
+{
+  "version": "PL-02-v0.1",
+  "retrievedOn": "2026-11-30",
+  "reviewStatus": "draft; no professional review",
+  "claims": [
+    {
+      "id": "PL02-C01",
+      "clause": "08",
+      "sourceId": "UCTA-1977-S2",
+      "authority": "UK Parliament",
+      "instrument": "Unfair Contract Terms Act 1977",
+      "locator": "s 2(1)-(2), (4)",
+      "url": "https://www.legislation.gov.uk/ukpga/1977/50/section/2",
+      "status": "binding law",
+      "claim": "Cannot limit liability for negligence causing death or personal injury; other negligence loss restrictions subject to reasonableness where section applies.",
+      "applicability": "Assumed B2B English contract, subject to scope and exclusions.",
+      "review": "revised provision retrieved; further scope review required",
+      "effectiveDate": "not independently established for every amendment",
+      "rights": "Link and original paraphrase only"
+    },
+    {
+      "id": "PL02-C02",
+      "clause": "08",
+      "sourceId": "UCTA-1977-S3-S11",
+      "authority": "UK Parliament",
+      "instrument": "Unfair Contract Terms Act 1977",
+      "locator": "ss 3 and 11(1)",
+      "url": "https://www.legislation.gov.uk/ukpga/1977/50/section/3",
+      "additionalUrl": "https://www.legislation.gov.uk/ukpga/1977/50/section/11",
+      "status": "binding law",
+      "claim": "Relevant restrictions on standard written terms of business may depend on reasonableness assessed at contract formation.",
+      "applicability": "Supplier claims standard form; extent of negotiation and statutory scope need review.",
+      "review": "Rechecked revised legislation.gov.uk indexed extracts for ss3 and 11(1); extracts support standard-terms applicability and contract-formation reasonableness; direct full retrieval returned 429/unsupported XHTML, scope and full-text verification still pending.",
+      "effectiveDate": null,
+      "rights": "Link and original paraphrase only",
+      "reviewEvidence": [
+        "https://www.legislation.gov.uk/ukpga/1977/50/section/3?view=plain",
+        "https://www.legislation.gov.uk/ukpga/1977/50/section/11?view=plain",
+        "https://www.legislation.gov.uk/ukpga/1977/50/part/I"
+      ],
+      "lastSubstantiveReviewDate": "2026-11-30"
+    },
+    {
+      "id": "PL02-C03",
+      "clause": "06",
+      "sourceId": "SGSA-1982-S13",
+      "authority": "UK Parliament",
+      "instrument": "Supply of Goods and Services Act 1982",
+      "locator": "s 13",
+      "url": "https://www.legislation.gov.uk/ukpga/1982/29/section/13",
+      "status": "binding law",
+      "claim": "Relevant business service contracts imply reasonable care and skill.",
+      "applicability": "Hosted service contract; check application and valid variation.",
+      "review": "Revised official indexed text directly supports the qualified reasonable-care-and-skill proposition; full retrieval still blocked by unsupported XHTML; verify ss12 and 16 before publication.",
+      "effectiveDate": null,
+      "rights": "Link and original paraphrase only",
+      "reviewEvidence": [
+        "https://www.legislation.gov.uk/ukpga/1982/29/section/13",
+        "https://www.legislation.gov.uk/ukpga/1982/29/part/II"
+      ],
+      "lastSubstantiveReviewDate": "2026-11-30"
+    },
+    {
+      "id": "PL02-C04",
+      "clause": "12",
+      "sourceId": "UKGDPR-ART28",
+      "authority": "UK GDPR and ICO",
+      "instrument": "UK GDPR and ICO controller/processor contract guidance",
+      "locator": "Art 28(2)-(4); ICO What needs to be included in the contract?",
+      "url": "https://www.legislation.gov.uk/eur/2016/679/article/28",
+      "additionalUrl": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/contracts-and-liabilities-between-controllers-and-processors-multi/what-needs-to-be-included-in-the-contract/",
+      "status": "binding law and official guidance (distinct)",
+      "claim": "Controller–processor arrangements require binding terms covering prescribed particulars and obligations.",
+      "applicability": "Only where processing is on behalf of controller; own-purpose analytics require separate assessment.",
+      "review": "Revised 30 September 2026 UK GDPR indexed text confirms Article 28(3) particulars; DUAA Schedule 9 paragraph 9 amends Article 28(5) certification wording. ICO February commencement statement and updated Act schedule located; exact commencement and full Article 28(2)-(4) retrieval remain open; ICO guidance is under review.",
+      "effectiveDate": null,
+      "rights": "Link and original paraphrase only",
+      "reviewEvidence": [
+        "https://www.legislation.gov.uk/eur/2016/679/body/2026-09-30?view=extent",
+        "https://www.legislation.gov.uk/ukpga/2025/18/schedules/2026-11-09?view=extent",
+        "https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/02/statement-on-the-commencement-of-the-data-use-and-access-act-duaa/"
+      ],
+      "lastSubstantiveReviewDate": "2026-11-30"
+    }
+  ]
+}
