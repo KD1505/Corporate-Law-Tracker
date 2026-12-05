@@ -1,9 +1,19 @@
 {
-  "checkedAt": "2026-12-04T10:49:49.401Z",
+  "checkedAt": "2026-12-05T03:03:39.299Z",
   "query": "CMA case pages updated from 2023-01-01; maximum 600 search rows, merger-title filtered",
   "pages": 5,
   "sourceRows": 437,
   "items": [
+    {
+      "path": "/cma-cases/mccormick-slash-unilever-merger-inquiry",
+      "title": "McCormick / Unilever merger inquiry",
+      "sourceUpdated": "2026-12-04T11:30:11Z"
+    },
+    {
+      "path": "/cma-cases/macquarie-asset-management-slash-energy-assets-group-merger-inquiry",
+      "title": "Macquarie Asset Management / Energy Assets Group merger inquiry",
+      "sourceUpdated": "2026-12-04T11:01:33Z"
+    },
     {
       "path": "/cma-cases/co-operative-group-slash-southern-co-operative-merger-inquiry",
       "title": "Co-operative Group / Southern Co-operative merger inquiry",
@@ -33,11 +43,6 @@
       "path": "/cma-cases/akzonobel-slash-axalta-merger-inquiry",
       "title": "AkzoNobel / Axalta merger inquiry",
       "sourceUpdated": "2026-11-25T07:31:09Z"
-    },
-    {
-      "path": "/cma-cases/mccormick-slash-unilever-merger-inquiry",
-      "title": "McCormick / Unilever merger inquiry",
-      "sourceUpdated": "2026-11-25T07:00:26Z"
     },
     {
       "path": "/cma-cases/nexfibre-slash-substantial-merger-inquiry",
@@ -83,11 +88,6 @@
       "path": "/cma-cases/aramark-slash-entier-merger-inquiry",
       "title": "Aramark / Entier merger inquiry",
       "sourceUpdated": "2026-10-27T13:00:32Z"
-    },
-    {
-      "path": "/cma-cases/macquarie-asset-management-slash-energy-assets-group-merger-inquiry",
-      "title": "Macquarie Asset Management / Energy Assets Group merger inquiry",
-      "sourceUpdated": "2026-10-27T12:31:57Z"
     },
     {
       "path": "/cma-cases/prologis-slash-segro-merger-inquiry",
