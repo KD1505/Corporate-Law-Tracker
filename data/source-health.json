@@ -1,12 +1,12 @@
 {
-  "asOf": "2026-12-05T23:27:22.472Z",
+  "asOf": "2026-12-06T23:35:35.987Z",
   "monitors": [
     {
       "source": "BSE",
       "kind": "exchange announcement API + bounded official RSS fallback",
       "status": "RSS fallback responded; no qualifying records",
-      "lastAttempt": "2026-12-05T23:27:22.472Z",
-      "lastSuccess": "2026-12-05T23:27:22.472Z",
+      "lastAttempt": "2026-12-06T23:35:35.987Z",
+      "lastSuccess": "2026-12-06T23:35:35.987Z",
       "recentQualifyingRecords": 0,
       "contentFreshnessProven": false,
       "error": "BSE page 1 failed: bse 403",
@@ -16,7 +16,7 @@
       "source": "NSE",
       "kind": "exchange announcement API + bounded official RSS fallback",
       "status": "failed",
-      "lastAttempt": "2026-12-05T23:27:22.472Z",
+      "lastAttempt": "2026-12-06T23:35:35.987Z",
       "lastSuccess": "2026-12-05T00:06:02.342Z",
       "recentQualifyingRecords": 0,
       "contentFreshnessProven": false,
