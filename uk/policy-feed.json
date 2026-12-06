@@ -1,15 +1,15 @@
 {
-  "attemptedAt": "2026-12-05T03:03:36.100Z",
+  "attemptedAt": "2026-12-06T02:42:46.486Z",
   "sources": [
     {
       "name": "Treasury",
       "status": "ok",
-      "checkedAt": "2026-12-05T03:03:35.238Z",
+      "checkedAt": "2026-12-06T02:42:46.199Z",
       "items": [
         {
           "title": "Chancellor ends ‘decades-long injustice’ for former miners with £1.2bn pension scheme transfer",
           "url": "https://www.gov.uk/government/news/chancellor-ends-decades-long-injustice-for-former-miners-with-12bn-pension-scheme-transfer",
-          "date": "2026-12-04T17:18:29.000Z"
+          "date": "2026-12-04T17:18:00.000Z"
         },
         {
           "title": "More help for people sleeping rough",
@@ -86,7 +86,7 @@
     {
       "name": "Companies House",
       "status": "ok",
-      "checkedAt": "2026-12-05T03:03:35.236Z",
+      "checkedAt": "2026-12-06T02:42:46.197Z",
       "items": [
         {
           "title": "List of Authorised Corporate Service Providers (ACSPs)",
@@ -168,7 +168,7 @@
     {
       "name": "CMA policy",
       "status": "ok",
-      "checkedAt": "2026-12-05T03:03:35.643Z",
+      "checkedAt": "2026-12-06T02:42:46.201Z",
       "items": [
         {
           "title": "CMA panel member biographies and disclosures of interest",
@@ -250,8 +250,23 @@
     {
       "name": "Business department",
       "status": "ok",
-      "checkedAt": "2026-12-05T03:03:35.801Z",
+      "checkedAt": "2026-12-06T02:42:46.360Z",
       "items": [
+        {
+          "title": "Thousands of new jobs for young people as reindustrialisation to drive opportunity across the country",
+          "url": "https://www.gov.uk/government/news/thousands-of-new-jobs-for-young-people-as-reindustrialisation-to-drive-opportunity-across-the-country",
+          "date": "2026-12-06T00:01:10.000Z"
+        },
+        {
+          "title": "Britain's quantum pioneers backed to kickstart new era of reindustrialisation",
+          "url": "https://www.gov.uk/government/news/britains-quantum-pioneers-backed-to-kickstart-new-era-of-reindustrialisation",
+          "date": "2026-12-05T09:00:03.000Z"
+        },
+        {
+          "title": "UK Quantum Growth Alliance plans to accelerate quantum adoption",
+          "url": "https://www.gov.uk/government/publications/uk-quantum-growth-alliance-plans-to-accelerate-quantum-adoption",
+          "date": "2026-12-05T08:00:05.000Z"
+        },
         {
           "title": "Industry leaders join £35m Government drive to back the next generation of young entrepreneurs",
           "url": "https://www.gov.uk/government/news/industry-leaders-join-35m-government-drive-to-back-the-next-generation-of-young-entrepreneurs",
@@ -307,7 +322,7 @@
     {
       "name": "Bank of England",
       "status": "ok",
-      "checkedAt": "2026-12-05T03:03:35.939Z",
+      "checkedAt": "2026-12-06T02:42:46.438Z",
       "items": [
         {
           "title": "Nathanaël Benjamin reappointed to the Financial Policy Committee",
@@ -389,16 +404,16 @@
     {
       "name": "PRA",
       "status": "ok",
-      "checkedAt": "2026-12-05T03:03:36.033Z",
+      "checkedAt": "2026-12-06T02:42:46.439Z",
       "items": [
-        {
-          "title": "PRA Regulatory Digest – November 2026",
-          "url": "https://www.bankofengland.co.uk/prudential-regulation/regulatory-digest/2026/november",
-          "date": "2026-12-01T10:00:00.000Z"
-        },
         {
           "title": "PS22/26 – Solvency UK Own Funds: Updates and fixes to rules and expectations",
           "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/december/solvency-uk-own-funds-updates-and-fixes-policy-statement",
+          "date": "2026-12-01T10:00:00.000Z"
+        },
+        {
+          "title": "PRA Regulatory Digest – November 2026",
+          "url": "https://www.bankofengland.co.uk/prudential-regulation/regulatory-digest/2026/november",
           "date": "2026-12-01T10:00:00.000Z"
         },
         {
@@ -471,7 +486,7 @@
     {
       "name": "FCA",
       "status": "ok",
-      "checkedAt": "2026-12-05T03:03:36.100Z",
+      "checkedAt": "2026-12-06T02:42:46.486Z",
       "items": [
         {
           "title": "Globacap Limited enters liquidation",
