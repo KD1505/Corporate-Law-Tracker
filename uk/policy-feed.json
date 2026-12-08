@@ -1,11 +1,36 @@
 {
-  "attemptedAt": "2026-12-07T02:53:07.603Z",
+  "attemptedAt": "2026-12-08T07:17:56.015Z",
   "sources": [
     {
       "name": "Treasury",
       "status": "ok",
-      "checkedAt": "2026-12-07T02:53:06.721Z",
+      "checkedAt": "2026-12-08T07:17:54.747Z",
       "items": [
+        {
+          "title": "Financial Inclusion Committee",
+          "url": "https://www.gov.uk/government/publications/financial-inclusion-committee",
+          "date": "2026-12-07T14:53:37.000Z"
+        },
+        {
+          "title": "Britain steps up push to lead next generation of global financial markets",
+          "url": "https://www.gov.uk/government/news/britain-steps-up-push-to-lead-next-generation-of-global-financial-marke",
+          "date": "2026-12-07T10:25:00.000Z"
+        },
+        {
+          "title": "DAO 09/26 Fraud Risk",
+          "url": "https://www.gov.uk/government/publications/dao-0926-fraud-risk",
+          "date": "2026-12-07T10:00:06.000Z"
+        },
+        {
+          "title": "DEMAT: The Dematerialisation Market Action Taskforce",
+          "url": "https://www.gov.uk/government/publications/demat-the-dematerialisation-market-action-taskforce",
+          "date": "2026-12-07T10:00:06.000Z"
+        },
+        {
+          "title": "Update on post-issuance plans for the Digital Gilt Instrument (DIGIT) pilot",
+          "url": "https://www.gov.uk/government/publications/update-on-post-issuance-plans-for-the-digital-gilt-instrument-digit-pilot",
+          "date": "2026-12-07T10:00:00.000Z"
+        },
         {
           "title": "Chancellor ends ‘decades-long injustice’ for former miners with £1.2bn pension scheme transfer",
           "url": "https://www.gov.uk/government/news/chancellor-ends-decades-long-injustice-for-former-miners-with-12bn-pension-scheme-transfer",
@@ -14,7 +39,7 @@
         {
           "title": "More help for people sleeping rough",
           "url": "https://www.gov.uk/government/news/more-help-for-people-sleeping-rough",
-          "date": "2026-12-03T11:02:03.000Z"
+          "date": "2026-12-03T11:02:00.000Z"
         },
         {
           "title": "UK official holdings of international reserves: November 2026",
@@ -55,38 +80,13 @@
           "title": "Contingent liability approval framework",
           "url": "https://www.gov.uk/government/publications/contingent-liability-approval-framework",
           "date": "2026-11-30T15:22:56.000Z"
-        },
-        {
-          "title": "Office for Budget Responsibility appoints two new non-executive members",
-          "url": "https://www.gov.uk/government/news/office-for-budget-responsibility-appoints-two-new-non-executive-members--2",
-          "date": "2026-11-30T11:00:00.000Z"
-        },
-        {
-          "title": "HM Treasury's Statement on Bank Sepah International Plc",
-          "url": "https://www.gov.uk/government/news/hm-treasurys-statement-on-bank-sepah-international-plc",
-          "date": "2026-11-30T09:30:25.000Z"
-        },
-        {
-          "title": "Economic Evidence to the Pay Review Bodies: 2027-28 Pay Round",
-          "url": "https://www.gov.uk/government/publications/economic-evidence-to-the-pay-review-bodies-2027-28-pay-round",
-          "date": "2026-11-27T16:36:00.000Z"
-        },
-        {
-          "title": "IFRS 18 Exposure Draft",
-          "url": "https://www.gov.uk/government/consultations/ifrs-18-presentation-and-disclosure-in-financial-statements-exposure-draft",
-          "date": "2026-11-27T16:15:05.000Z"
-        },
-        {
-          "title": "FRAB minutes and associated papers: 19 November 2026",
-          "url": "https://www.gov.uk/government/publications/frab-minutes-and-associated-papers-19-november-2026",
-          "date": "2026-11-27T11:41:19.000Z"
         }
       ]
     },
     {
       "name": "Companies House",
       "status": "ok",
-      "checkedAt": "2026-12-07T02:53:06.256Z",
+      "checkedAt": "2026-12-08T07:17:54.176Z",
       "items": [
         {
           "title": "List of Authorised Corporate Service Providers (ACSPs)",
@@ -168,7 +168,7 @@
     {
       "name": "CMA policy",
       "status": "ok",
-      "checkedAt": "2026-12-07T02:53:06.767Z",
+      "checkedAt": "2026-12-08T07:17:54.177Z",
       "items": [
         {
           "title": "CMA panel member biographies and disclosures of interest",
@@ -250,80 +250,95 @@
     {
       "name": "Business department",
       "status": "ok",
-      "checkedAt": "2026-12-07T02:53:07.489Z",
+      "checkedAt": "2026-12-08T07:17:54.941Z",
       "items": [
         {
-          "title": "Thousands of new jobs for young people as reindustrialisation to drive opportunity across the country",
-          "url": "https://www.gov.uk/government/news/thousands-of-new-jobs-for-young-people-as-reindustrialisation-to-drive-opportunity-across-the-country",
-          "date": "2026-12-06T00:01:10.000Z"
+          "title": "Over £300 million of investment delivered in six months to reindustrialise Britain through advanced computing hardware",
+          "url": "https://www.gov.uk/government/news/over-300-million-of-investment-delivered-in-six-months-to-reindustrialise-britain-through-advanced-computing-hardware",
+          "date": "2026-12-08T00:01:01.000Z"
         },
         {
-          "title": "Britain's quantum pioneers backed to kickstart new era of reindustrialisation",
-          "url": "https://www.gov.uk/government/news/britains-quantum-pioneers-backed-to-kickstart-new-era-of-reindustrialisation",
-          "date": "2026-12-05T09:00:03.000Z"
+          "title": "UK-Switzerland Free Trade Agreement: Minister of State for Trade's request for Food Standards Agency and Food Standards Scotland advice",
+          "url": "https://www.gov.uk/government/publications/uk-switzerland-free-trade-agreement-minister-of-state-for-trades-request-for-food-standards-agency-and-food-standards-scotland-advice",
+          "date": "2026-12-07T14:55:32.000Z"
         },
         {
-          "title": "UK Quantum Growth Alliance plans to accelerate quantum adoption",
-          "url": "https://www.gov.uk/government/publications/uk-quantum-growth-alliance-plans-to-accelerate-quantum-adoption",
-          "date": "2026-12-05T08:00:05.000Z"
+          "title": "UK-Switzerland Free Trade Agreement: Minister of State for Trade's request for Trade and Agriculture Commission advice",
+          "url": "https://www.gov.uk/government/publications/uk-switzerland-free-trade-agreement-minister-of-state-for-trades-request-for-trade-and-agriculture-commission-advice",
+          "date": "2026-12-07T14:55:29.000Z"
         },
         {
-          "title": "Industry leaders join £35m Government drive to back the next generation of young entrepreneurs",
-          "url": "https://www.gov.uk/government/news/industry-leaders-join-35m-government-drive-to-back-the-next-generation-of-young-entrepreneurs",
-          "date": "2026-12-04T17:08:37.000Z"
+          "title": "Industrial Strategy Jobs Plans",
+          "url": "https://www.gov.uk/government/publications/industrial-strategy-jobs-plans",
+          "date": "2026-12-07T11:31:52.000Z"
         },
         {
-          "title": "Make Work Pay: modernising the Agency Work Regulatory Framework",
-          "url": "https://www.gov.uk/government/consultations/make-work-pay-modernising-the-agency-work-regulatory-framework",
-          "date": "2026-12-04T09:30:01.000Z"
+          "title": "UK signs best ever services trade deal with Switzerland",
+          "url": "https://www.gov.uk/government/news/uk-signs-best-ever-services-trade-deal-with-switzerland",
+          "date": "2026-12-07T11:07:00.000Z"
         },
         {
-          "title": "UK-Andean countries committee documents",
-          "url": "https://www.gov.uk/government/publications/uk-andean-countries-committee-documents",
-          "date": "2026-12-03T15:41:52.000Z"
+          "title": "UK-Switzerland Free Trade Agreement: associated documents",
+          "url": "https://www.gov.uk/government/publications/uk-switzerland-free-trade-agreement-associated-documents",
+          "date": "2026-12-07T11:00:02.000Z"
         },
         {
-          "title": "British Industrial Competitiveness Scheme: guidance for suppliers",
-          "url": "https://www.gov.uk/government/publications/british-industrial-competitiveness-scheme-guidance-for-suppliers",
-          "date": "2026-12-03T11:45:12.000Z"
+          "title": "UK-Switzerland Free Trade Agreement: draft explanatory memorandum",
+          "url": "https://www.gov.uk/government/publications/uk-switzerland-free-trade-agreement-draft-explanatory-memorandum",
+          "date": "2026-12-07T11:00:02.000Z"
         },
         {
-          "title": "UK's steel trade measure from 1 July 2026",
-          "url": "https://www.gov.uk/government/publications/uks-steel-trade-measure-from-1-july-2026",
-          "date": "2026-12-03T10:56:18.000Z"
+          "title": "UK-Switzerland Free Trade Agreement: Industrial Strategy factsheet",
+          "url": "https://www.gov.uk/government/publications/uk-switzerland-free-trade-agreement-industrial-strategy-factsheet",
+          "date": "2026-12-07T11:00:02.000Z"
         },
         {
-          "title": "Trade remedies notices: coated steel products from India, Taiwan, Turkey and Vietnam (anti-dumping)",
-          "url": "https://www.gov.uk/government/publications/trade-remedies-notices-coated-steel-products-from-india-taiwan-turkey-and-vietnam-anti-dumping",
-          "date": "2026-12-03T10:00:02.000Z"
+          "title": "UK-Switzerland FTA Chapter 9: Digital",
+          "url": "https://www.gov.uk/government/publications/uk-switzerland-fta-chapter-9-digital",
+          "date": "2026-12-07T11:00:01.000Z"
         },
         {
-          "title": "UK-India FTA baseline business survey: technical note",
-          "url": "https://www.gov.uk/government/publications/uk-india-fta-baseline-business-survey-technical-note",
-          "date": "2026-12-03T09:30:04.000Z"
+          "title": "UK-Switzerland FTA Chapter 15: Trade and Sustainable Development",
+          "url": "https://www.gov.uk/government/publications/uk-switzerland-fta-chapter-15-trade-and-sustainable-development",
+          "date": "2026-12-07T11:00:01.000Z"
         },
         {
-          "title": "Ofgem skills and capability review: terms of reference",
-          "url": "https://www.gov.uk/government/publications/ofgem-skills-and-capability-review",
-          "date": "2026-12-02T11:37:37.000Z"
+          "title": "UK-Switzerland FTA Chapter 20: Institutional Provisions",
+          "url": "https://www.gov.uk/government/publications/uk-switzerland-fta-chapter-20-institutional-provisions",
+          "date": "2026-12-07T11:00:01.000Z"
         },
         {
-          "title": "Implementing the Plan to Make Work Pay and Employment Rights Act",
-          "url": "https://www.gov.uk/government/publications/implementing-the-plan-to-make-work-pay-and-employment-rights-act",
-          "date": "2026-12-02T08:46:01.000Z"
+          "title": "UK-Switzerland FTA Chapter 4: Sanitary and Phytosanitary (SPS) Measures",
+          "url": "https://www.gov.uk/government/publications/uk-switzerland-fta-chapter-4-sanitary-and-phytosanitary-sps-measures",
+          "date": "2026-12-07T11:00:01.000Z"
         },
         {
-          "title": "Commercialising Knowledge Assets Fund: successful projects",
-          "url": "https://www.gov.uk/government/publications/commercialising-knowledge-assets-fund-successful-projects",
-          "date": "2026-12-01T11:38:16.000Z"
+          "title": "UK-Switzerland FTA Chapter 21: Dispute Settlement",
+          "url": "https://www.gov.uk/government/publications/uk-switzerland-fta-chapter-21-dispute-settlement",
+          "date": "2026-12-07T11:00:01.000Z"
+        },
+        {
+          "title": "UK-Switzerland FTA Chapter 11: Consumer Protection",
+          "url": "https://www.gov.uk/government/publications/uk-switzerland-fta-chapter-11-consumer-protection",
+          "date": "2026-12-07T11:00:01.000Z"
+        },
+        {
+          "title": "UK-Switzerland FTA Chapter 18: Transparency",
+          "url": "https://www.gov.uk/government/publications/uk-switzerland-fta-chapter-18-transparency",
+          "date": "2026-12-07T11:00:01.000Z"
         }
       ]
     },
     {
       "name": "Bank of England",
       "status": "ok",
-      "checkedAt": "2026-12-07T02:53:06.999Z",
+      "checkedAt": "2026-12-08T07:17:55.483Z",
       "items": [
+        {
+          "title": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
+          "url": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
+          "date": "2026-12-07T08:30:00.000Z"
+        },
         {
           "title": "Nathanaël Benjamin reappointed to the Financial Policy Committee",
           "url": "https://www.bankofengland.co.uk/news/2026/december/nathanael-benjamin-reappointed-to-the-financial-policy-committee",
@@ -393,27 +408,22 @@
           "title": "Bank rate increased to 4% - November 2026 Monetary Policy Summary and Minutes",
           "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026",
           "date": "2026-11-05T12:00:00.000Z"
-        },
-        {
-          "title": "Summary of the RTGS CHAPS Industry Forum - 13 October 2026",
-          "url": "https://www.bankofengland.co.uk/minutes/2026/october/rtgs-chaps-industry-forum-13-october-2026",
-          "date": "2026-11-04T14:51:45.000Z"
         }
       ]
     },
     {
       "name": "PRA",
       "status": "ok",
-      "checkedAt": "2026-12-07T02:53:07.208Z",
+      "checkedAt": "2026-12-08T07:17:55.928Z",
       "items": [
-        {
-          "title": "PRA Regulatory Digest – November 2026",
-          "url": "https://www.bankofengland.co.uk/prudential-regulation/regulatory-digest/2026/november",
-          "date": "2026-12-01T10:00:00.000Z"
-        },
         {
           "title": "PS22/26 – Solvency UK Own Funds: Updates and fixes to rules and expectations",
           "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/december/solvency-uk-own-funds-updates-and-fixes-policy-statement",
+          "date": "2026-12-01T10:00:00.000Z"
+        },
+        {
+          "title": "PRA Regulatory Digest – November 2026",
+          "url": "https://www.bankofengland.co.uk/prudential-regulation/regulatory-digest/2026/november",
           "date": "2026-12-01T10:00:00.000Z"
         },
         {
@@ -486,8 +496,13 @@
     {
       "name": "FCA",
       "status": "ok",
-      "checkedAt": "2026-12-07T02:53:07.603Z",
+      "checkedAt": "2026-12-08T07:17:56.014Z",
       "items": [
+        {
+          "title": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
+          "url": "https://www.fca.org.uk/news/press-releases/fca-bank-england-transform-uk-wholesale-markets-tokenisation",
+          "date": null
+        },
         {
           "title": "Globacap Limited enters liquidation",
           "url": "https://www.fca.org.uk/news/news-stories/globacap-limited-enters-liquidation",
@@ -556,11 +571,6 @@
         {
           "title": "Smarter regulation means understanding the trade-offs",
           "url": "https://www.fca.org.uk/news/blogs/smarter-regulation-means-understanding-trade-offs",
-          "date": null
-        },
-        {
-          "title": "Kandoo Car Credit Ltd enters administration",
-          "url": "https://www.fca.org.uk/news/news-stories/kandoo-car-credit-ltd-enters-administration",
           "date": null
         }
       ]
