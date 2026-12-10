@@ -1,59 +1,32 @@
 # Corporate Law Tracker - Daily Brief
-_8 December 2026_
+_9 December 2026_
 
-6 new development(s).
+3 new development(s).
 
-### JSA advises Acme Formulation founder Viral Shah on stake sale to BDR Pharma
-**MA** · Cross-border · Reported
+### 🔴 CAM advises PV Krishna Reddy on raising ₹6,700 crore through structured NCD financing to consolidate his ownership in MEIL
+**BANK** · ₹6,700 cr · Cross-border · Reported
 
-Viral Shah, the founder of Acme Formulation Private Limited, is set to exit from Acme through the sale of his shareholding to BDR Pharmaceuticals International Private Limited. As part of the transaction, BDR Pharma will acquire Acme's…
+Cyril Amarchand Mangaldas has advised PV Krishna Reddy, the MD and promoter of Megha Engineering & Infrastructures Limited, and MEIL group entities on a structured financing of ₹6,700 crore. Part of the transaction proceeds enabled PV…
 
-[Open source ↗](https://www.barandbench.com/law-firms/dealstreet/jsa-advises-acme-formulation-founder-viral-shah-on-stake-sale-to-bdr-pharma)
-
----
-
-### Thinklaw, IC RegFin Legal act on VimproTech and Tips transferring businesses to LEAP India for ₹142 crore
-**MA** · ₹142 cr · Mumbai · Reported
-
-M/s VimproTech and M/s Total International Packing Solutions have transferred their respective business undertakings, on a slump sale basis, to wholly owned subsidiaries of LEAP India Limited, for a combined deal value of ₹142 crore.…
-
-[Open source ↗](https://www.barandbench.com/law-firms/dealstreet/thinklaw-advises-vimprotech-and-tips-on-142-crore-transfer-of-business-undertakings-to-leap-india)
+[Open source ↗](https://www.barandbench.com/law-firms/dealstreet/cam-advises-pv-krishna-reddy-on-raising-6700-crore-through-structured-ncd-financing-to-consolidate-his-ownership-in-meil)
 
 ---
 
-### CMS INDUSLAW advises Flair on bulk share sale
+### DSK Legal, Trilegal, JSA, Phoenix Legal, Aretha Legal act on FarMart $35 million Series C fundraise
+**PE** · $35 mn · India · Reported
+
+FarMart Service Private Limited has raised $35 million from a Series C fundraise led by Impact Fund Denmark, Belgian Investment Company for Developing Countries SA/NV and Orios Fund IIIa. DSK Legal advised and assisted FarMart and its…
+
+[Open source ↗](https://www.barandbench.com/law-firms/dealstreet/dsk-legal-trilegal-jsa-phoenix-legal-aretha-legal-act-on-farmart-35-million-series-c-fundraise)
+
+---
+
+### Khaitan & Co advises Berger Paints on acquisition of Rocland
 **MA** · India · Reported
 
-Certain promoters of Flair Writing Industries Limited have made a sale of 3,800,000 equity shares of the Company through the bulk trade, to facilitate compliance with the minimum public shareholding requirement. CMS INDUSLAW advised Flair,…
+Berger Paints India Limited has acquired 100% of the equity share capital of Rocland Private Limited from its shareholders, Mr. Ajay Mahadeo Singam and RCR Industrial Flooring S.L., by way of share purchase.
 
-[Open source ↗](https://www.barandbench.com/law-firms/dealstreet/cms-induslaw-advises-flair-on-bulk-share-sale)
-
----
-
-### Antares Legal advises Vegapay on Series A fundraise
-**PE** · $10 mn · India · Reported
-
-Vegapay Technology Private Limited has raised $10 million from a Series A fundraise co-led by Vertex Ventures and Prosus, with participation from existing investors Elevation Capital and Eximius Ventures. Antares Legal advised Vegapay on…
-
-[Open source ↗](https://www.barandbench.com/law-firms/dealstreet/antares-legal-advises-vegapay-on-series-a-fundraise)
-
----
-
-### ELP advises SLK Group on signing of hotels Pullman Bengaluru Airport, ibis Bengaluru Airport
-**MA** · Bengaluru · Reported
-
-SLK Group has signed the dual-branded development of Pullman Bengaluru Airport and ibis Bengaluru Airport with Accor. Economic Laws Practice advised SLK Group on this transaction.
-
-[Open source ↗](https://www.barandbench.com/law-firms/dealstreet/elp-advises-slk-group-on-signing-of-hotels-pullman-bengaluru-airport-ibis-bengaluru-airport)
-
----
-
-### GameChanger Law advises investors on Anubal Fusion fundraise
-**PE** · ₹25 cr · Delhi-NCR · Reported
-
-Anubal Fusion Private Limited has raised ₹25 crore from a fundraise co-led by Rainmatter and Speciale Invest, with participation from BYT Capital, Manish Gandhi, Dr Ravindranath, Mukul Jain and Dr Pravin Kini. GameChanger Law Advisors…
-
-[Open source ↗](https://www.barandbench.com/law-firms/dealstreet/gamechanger-law-advises-investors-on-anubal-fusion-fundraise)
+[Open source ↗](https://www.barandbench.com/law-firms/dealstreet/khaitan-co-advises-berger-paints-on-acquisition-of-rocland)
 
 ---
 

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T05:51:56.305Z",
-  "totalExceptions": 1478,
+  "generatedAt": "2026-12-09T03:08:18.920Z",
+  "totalExceptions": 1479,
   "queued": 500,
   "note": "A bounded editor review queue, not a claim that all flagged entries have been manually checked.",
   "items": [
@@ -132,6 +132,16 @@
       "kind": "deal",
       "importance": "hi",
       "score": 62,
+      "reasons": [
+        "High-impact record without a matched specific official filing"
+      ]
+    },
+    {
+      "id": "cam-advises-pv-krishna-reddy-on-raising-6700-crore-through-structured-ncd-financing-to-consolidate-his-ownership-in-meil",
+      "headline": "CAM advises PV Krishna Reddy on raising ₹6,700 crore through structured NCD financing to consolidate his ownership in MEIL",
+      "kind": "deal",
+      "importance": "hi",
+      "score": 60,
       "reasons": [
         "High-impact record without a matched specific official filing"
       ]
@@ -4989,16 +4999,6 @@
     {
       "id": "nse-OMFREIGHT-16-Jun-2026192040",
       "headline": "Harmesh Rahul Joshi files substantial acquisition disclosure in Om Freight Forwarders",
-      "kind": "disclosure",
-      "importance": "lo",
-      "score": 17,
-      "reasons": [
-        "Unverified purported legal adviser: —, —"
-      ]
-    },
-    {
-      "id": "nse-PFOCUS-16-Jun-2026191904",
-      "headline": "A2R Holdings Discloses Substantial Acquisition in Prime Focus Limited Under SEBI Takeover Code",
       "kind": "disclosure",
       "importance": "lo",
       "score": 17,
