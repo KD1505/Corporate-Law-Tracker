@@ -1,11 +1,26 @@
 {
-  "attemptedAt": "2026-12-09T06:06:42.914Z",
+  "attemptedAt": "2026-12-10T09:57:46.365Z",
   "sources": [
     {
       "name": "Treasury",
       "status": "ok",
-      "checkedAt": "2026-12-09T06:06:42.640Z",
+      "checkedAt": "2026-12-10T09:57:46.130Z",
       "items": [
+        {
+          "title": "Chancellor India deal to bring UK thousands of jobs and millions in investment",
+          "url": "https://www.gov.uk/government/news/chancellor-india-deal-to-bring-uk-thousands-of-jobs-and-millions-in-investment--2",
+          "date": "2026-12-10T09:37:00.000Z"
+        },
+        {
+          "title": "Independent experts appointed to recover public money taken by Covid fraudsters",
+          "url": "https://www.gov.uk/government/news/independent-experts-appointed-to-recover-public-money-taken-by-covid-fraudsters",
+          "date": "2026-12-09T12:30:05.000Z"
+        },
+        {
+          "title": "Specialised Committee on Participation in Union Programmes Provisional Agenda 10 December 2026",
+          "url": "https://www.gov.uk/government/publications/specialised-committee-on-participation-in-union-programmes-provisional-agenda-10-december-2026",
+          "date": "2026-12-09T12:00:11.000Z"
+        },
         {
           "title": "Reference Document for The Customs Tariff (Establishment) (EU Exit) Regulations 2020",
           "url": "https://www.gov.uk/government/publications/reference-document-for-the-customs-tariff-establishment-eu-exit-regulations-2020",
@@ -65,38 +80,33 @@
           "title": "More help for people sleeping rough",
           "url": "https://www.gov.uk/government/news/more-help-for-people-sleeping-rough",
           "date": "2026-12-03T11:02:00.000Z"
-        },
-        {
-          "title": "UK official holdings of international reserves: November 2026",
-          "url": "https://www.gov.uk/government/publications/uk-official-holdings-of-international-reserves-november-2026",
-          "date": "2026-12-03T09:30:08.000Z"
-        },
-        {
-          "title": "HM Treasury framework documents",
-          "url": "https://www.gov.uk/government/publications/hm-treasury-framework-documents",
-          "date": "2026-12-02T15:56:03.000Z"
-        },
-        {
-          "title": "Preston guidance: November 2026",
-          "url": "https://www.gov.uk/government/publications/preston-guidance-november-2026",
-          "date": "2026-12-02T15:25:07.000Z"
         }
       ]
     },
     {
       "name": "Companies House",
       "status": "ok",
-      "checkedAt": "2026-12-09T06:06:42.308Z",
+      "checkedAt": "2026-12-10T09:57:45.783Z",
       "items": [
-        {
-          "title": "List of Authorised Corporate Service Providers (ACSPs)",
-          "url": "https://www.gov.uk/government/publications/list-of-authorised-corporate-service-providers-acsps",
-          "date": "2026-12-03T15:45:34.000Z"
-        },
         {
           "title": "Ceased or suspended Authorised Corporate Service Providers (ACSPs)",
           "url": "https://www.gov.uk/government/publications/ceased-or-suspended-authorised-corporate-service-providers-acsps",
-          "date": "2026-12-03T15:45:21.000Z"
+          "date": "2026-12-10T09:37:14.000Z"
+        },
+        {
+          "title": "List of Authorised Corporate Service Providers (ACSPs)",
+          "url": "https://www.gov.uk/government/publications/list-of-authorised-corporate-service-providers-acsps",
+          "date": "2026-12-10T09:36:59.000Z"
+        },
+        {
+          "title": "Companies House purchase ledger spend 2026",
+          "url": "https://www.gov.uk/government/publications/companies-house-purchase-ledger-spend-2026",
+          "date": "2026-12-10T09:36:38.000Z"
+        },
+        {
+          "title": "Companies House government procurement card (GPC) spending 2026",
+          "url": "https://www.gov.uk/government/publications/companies-house-government-procurement-card-gpc-spending-2026",
+          "date": "2026-12-10T09:36:22.000Z"
         },
         {
           "title": "Filing limited liability partnership (LLP) accounts at Companies House",
@@ -107,16 +117,6 @@
           "title": "Update on customer requests to remove information",
           "url": "https://www.gov.uk/government/news/update-on-customer-requests-to-remove-information",
           "date": "2026-12-02T17:14:06.000Z"
-        },
-        {
-          "title": "Companies House purchase ledger spend 2026",
-          "url": "https://www.gov.uk/government/publications/companies-house-purchase-ledger-spend-2026",
-          "date": "2026-12-02T09:28:59.000Z"
-        },
-        {
-          "title": "Companies House government procurement card (GPC) spending 2026",
-          "url": "https://www.gov.uk/government/publications/companies-house-government-procurement-card-gpc-spending-2026",
-          "date": "2026-12-02T09:28:43.000Z"
         },
         {
           "title": "Give notice of subscribers: company not having share capital",
@@ -163,8 +163,18 @@
     {
       "name": "CMA policy",
       "status": "ok",
-      "checkedAt": "2026-12-09T06:06:42.307Z",
+      "checkedAt": "2026-12-10T09:57:46.166Z",
       "items": [
+        {
+          "title": "CMA launches investigation into Meta preventing rival AI agents being used via WhatsApp",
+          "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp",
+          "date": "2026-12-09T15:13:07.000Z"
+        },
+        {
+          "title": "Merger investigation outcomes",
+          "url": "https://www.gov.uk/government/publications/merger-investigation-outcomes",
+          "date": "2026-12-09T11:25:21.000Z"
+        },
         {
           "title": "CMA panel member biographies and disclosures of interest",
           "url": "https://www.gov.uk/government/publications/cma-panel-member-biographies-and-disclosures-of-interest",
@@ -229,24 +239,59 @@
           "title": "McCormick offers remedies to resolve competition concerns in Unilever Foods deal",
           "url": "https://www.gov.uk/government/news/mccormick-offers-remedies-to-resolve-competition-concerns-in-unilever-foods-deal",
           "date": "2026-11-25T07:02:33.000Z"
-        },
-        {
-          "title": "Reviewing the Mobile Radio Network Services Market Investigation Order 2023",
-          "url": "https://www.gov.uk/government/consultations/reviewing-the-mobile-radio-network-services-market-investigation-order-2023",
-          "date": "2026-11-24T13:02:26.000Z"
-        },
-        {
-          "title": "BAE Systems undertakings review",
-          "url": "https://www.gov.uk/government/consultations/bae-systems-undertakings-review",
-          "date": "2026-11-23T14:00:37.000Z"
         }
       ]
     },
     {
       "name": "Business department",
       "status": "ok",
-      "checkedAt": "2026-12-09T06:06:42.789Z",
+      "checkedAt": "2026-12-10T09:57:46.317Z",
       "items": [
+        {
+          "title": "Support for investment and skilled jobs as £120 million fund fired up to back UK ceramics",
+          "url": "https://www.gov.uk/government/news/support-for-investment-and-skilled-jobs-as-120-million-fund-fired-up-to-back-uk-ceramics",
+          "date": "2026-12-10T00:01:06.000Z"
+        },
+        {
+          "title": "Ceramics Industry Support Scheme: applicant guidance",
+          "url": "https://www.gov.uk/government/publications/ceramics-industry-support-scheme-applicant-guidance",
+          "date": "2026-12-10T00:01:05.000Z"
+        },
+        {
+          "title": "Whistleblowing: list of prescribed people and bodies",
+          "url": "https://www.gov.uk/government/publications/blowing-the-whistle-list-of-prescribed-people-and-bodies--2",
+          "date": "2026-12-09T14:57:51.000Z"
+        },
+        {
+          "title": "Horizon Convictions Redress Scheme (HCRS): Independent Panel terms of reference",
+          "url": "https://www.gov.uk/government/publications/horizon-convictions-redress-scheme-hcrs-independent-panel-terms-of-reference",
+          "date": "2026-12-09T12:31:34.000Z"
+        },
+        {
+          "title": "Estimate of Data Centre Capacity: Great Britain 2024",
+          "url": "https://www.gov.uk/government/publications/estimate-of-data-centre-capacity-great-britain-2024",
+          "date": "2026-12-09T11:34:22.000Z"
+        },
+        {
+          "title": "British Industrial Competitiveness Scheme: business guidance",
+          "url": "https://www.gov.uk/government/publications/british-industrial-competitiveness-scheme-business-guidance",
+          "date": "2026-12-09T10:21:12.000Z"
+        },
+        {
+          "title": "Economic security: behavioural evidence stocktake",
+          "url": "https://www.gov.uk/government/publications/economic-security-behavioural-evidence-stocktake",
+          "date": "2026-12-09T10:14:59.000Z"
+        },
+        {
+          "title": "Trade union executive elections: guide for trade unions and their members",
+          "url": "https://www.gov.uk/government/publications/trade-union-executive-elections-guide-for-trade-unions-and-their-members",
+          "date": "2026-12-09T09:10:21.000Z"
+        },
+        {
+          "title": "Trade union political funds",
+          "url": "https://www.gov.uk/government/publications/trade-union-political-funds",
+          "date": "2026-12-09T09:07:41.000Z"
+        },
         {
           "title": "UK's steel trade measure from 1 July 2026",
           "url": "https://www.gov.uk/government/publications/uks-steel-trade-measure-from-1-july-2026",
@@ -276,59 +321,19 @@
           "title": "Model Agreement - Management of Intellectual Property Rights Agreement (Managing Party with Sole Ownership)",
           "url": "https://www.gov.uk/government/publications/model-agreement-management-of-intellectual-property-rights-agreement-managing-party-with-sole-ownership",
           "date": "2026-12-08T13:58:18.000Z"
-        },
-        {
-          "title": "Model Agreement - Management of Jointly Owned Intellectual Property Rights Agreement (Joint Management and Ownership)",
-          "url": "https://www.gov.uk/government/publications/model-agreement-management-of-jointly-owned-intellectual-property-rights-agreement-joint-management-and-ownership",
-          "date": "2026-12-08T13:58:05.000Z"
-        },
-        {
-          "title": "Model Agreement - Exclusive Copyright Licence",
-          "url": "https://www.gov.uk/government/publications/model-agreement-exclusive-copyright-licence",
-          "date": "2026-12-08T13:58:00.000Z"
-        },
-        {
-          "title": "Model Agreement - Exclusive Patent and Know-how Licence",
-          "url": "https://www.gov.uk/government/publications/model-agreement-exclusive-patent-and-know-how-licence",
-          "date": "2026-12-08T13:58:00.000Z"
-        },
-        {
-          "title": "Model Agreement - Management of Jointly Owned Intellectual Property Rights Agreement (Managing Party with Joint Ownership)",
-          "url": "https://www.gov.uk/government/publications/model-agreement-management-of-jointly-owned-intellectual-property-rights-agreement-managing-party-with-joint-ownership",
-          "date": "2026-12-08T13:57:48.000Z"
-        },
-        {
-          "title": "Model Agreement - Non-exclusive Patent and Know-how Licence",
-          "url": "https://www.gov.uk/government/publications/model-agreement-non-exclusive-patent-and-know-how-licence",
-          "date": "2026-12-08T13:57:00.000Z"
-        },
-        {
-          "title": "Model Agreement - Non-exclusive Copyright Licence",
-          "url": "https://www.gov.uk/government/publications/model-agreement-non-exclusive-copyright-licence",
-          "date": "2026-12-08T13:57:00.000Z"
-        },
-        {
-          "title": "Over £300 million of investment delivered in six months to reindustrialise Britain through advanced computing hardware",
-          "url": "https://www.gov.uk/government/news/over-300-million-of-investment-delivered-in-six-months-to-reindustrialise-britain-through-advanced-computing-hardware",
-          "date": "2026-12-08T00:01:01.000Z"
-        },
-        {
-          "title": "UK-Switzerland Free Trade Agreement: Minister of State for Trade's request for Food Standards Agency and Food Standards Scotland advice",
-          "url": "https://www.gov.uk/government/publications/uk-switzerland-free-trade-agreement-minister-of-state-for-trades-request-for-food-standards-agency-and-food-standards-scotland-advice",
-          "date": "2026-12-07T14:55:32.000Z"
-        },
-        {
-          "title": "UK-Switzerland Free Trade Agreement: Minister of State for Trade's request for Trade and Agriculture Commission advice",
-          "url": "https://www.gov.uk/government/publications/uk-switzerland-free-trade-agreement-minister-of-state-for-trades-request-for-trade-and-agriculture-commission-advice",
-          "date": "2026-12-07T14:55:29.000Z"
         }
       ]
     },
     {
       "name": "Bank of England",
       "status": "ok",
-      "checkedAt": "2026-12-09T06:06:42.829Z",
+      "checkedAt": "2026-12-10T09:57:46.296Z",
       "items": [
+        {
+          "title": "First meeting of the Systemic Resilience Council",
+          "url": "https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council",
+          "date": "2026-12-09T15:00:00.000Z"
+        },
         {
           "title": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
           "url": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
@@ -398,18 +403,13 @@
           "title": "Exchange of letters between the Governor and the Chancellor on the Asset Purchase Facility - November 2026",
           "url": "https://www.bankofengland.co.uk/letter/2026/asset-purchase-facility-november-2026",
           "date": "2026-11-10T12:00:00.000Z"
-        },
-        {
-          "title": "Bank rate increased to 4% - November 2026 Monetary Policy Summary and Minutes",
-          "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026",
-          "date": "2026-11-05T12:00:00.000Z"
         }
       ]
     },
     {
       "name": "PRA",
       "status": "ok",
-      "checkedAt": "2026-12-09T06:06:42.828Z",
+      "checkedAt": "2026-12-10T09:57:46.300Z",
       "items": [
         {
           "title": "CP18/26 – Depositor Protection and further Financial Services Compensation Scheme (FSCS) related policy changes",
@@ -491,8 +491,13 @@
     {
       "name": "FCA",
       "status": "ok",
-      "checkedAt": "2026-12-09T06:06:42.914Z",
+      "checkedAt": "2026-12-10T09:57:46.365Z",
       "items": [
+        {
+          "title": "Home and travel insurance: update on our commitments",
+          "url": "https://www.fca.org.uk/news/statements/home-travel-insurance-update-commitments",
+          "date": null
+        },
         {
           "title": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
           "url": "https://www.fca.org.uk/news/press-releases/fca-bank-england-transform-uk-wholesale-markets-tokenisation",
@@ -561,11 +566,6 @@
         {
           "title": "How should investors evaluate performance?",
           "url": "https://www.fca.org.uk/news/blogs/how-should-investors-evaluate-performance",
-          "date": null
-        },
-        {
-          "title": "Smarter regulation means understanding the trade-offs",
-          "url": "https://www.fca.org.uk/news/blogs/smarter-regulation-means-understanding-trade-offs",
           "date": null
         }
       ]

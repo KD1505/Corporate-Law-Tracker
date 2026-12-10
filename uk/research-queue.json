@@ -1,5 +1,5 @@
 {
-  "attemptedAt": "2026-12-09T06:06:59.716Z",
+  "attemptedAt": "2026-12-10T09:58:02.860Z",
   "notice": "Unreviewed issuer-level filing and global counsel news leads; not verified deals, client attributions or evidence of UK relevance. Related dossier IDs are issuer watch links only. Failure retains last successful metadata.",
   "sources": [
     {
@@ -11,7 +11,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0001045609.json",
       "status": "ok",
-      "checkedAt": "2026-12-09T06:06:45.750Z",
+      "checkedAt": "2026-12-10T09:57:49.094Z",
       "items": [
         {
           "title": "8-K · Prologis, Inc.",
@@ -129,7 +129,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0000063754.json",
       "status": "ok",
-      "checkedAt": "2026-12-09T06:06:46.913Z",
+      "checkedAt": "2026-12-10T09:57:50.208Z",
       "items": [
         {
           "title": "10-Q · MCCORMICK & CO INC",
@@ -247,7 +247,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0000840489.json",
       "status": "ok",
-      "checkedAt": "2026-12-09T06:06:48.071Z",
+      "checkedAt": "2026-12-10T09:57:51.412Z",
       "items": [
         {
           "title": "8-K · FirstCash Holdings, Inc.",
@@ -365,8 +365,15 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0000839923.json",
       "status": "ok",
-      "checkedAt": "2026-12-09T06:06:49.233Z",
+      "checkedAt": "2026-12-10T09:57:52.525Z",
       "items": [
+        {
+          "title": "6-K · VODAFONE GROUP PUBLIC LTD CO",
+          "date": "2026-12-09",
+          "url": "https://www.sec.gov/Archives/edgar/data/839923/000165495426010455/a5584g.htm",
+          "accession": "0001654954-26-010455",
+          "items": ""
+        },
         {
           "title": "6-K · VODAFONE GROUP PUBLIC LTD CO",
           "date": "2026-12-07",
@@ -464,13 +471,6 @@
           "url": "https://www.sec.gov/Archives/edgar/data/839923/000165495426009158/a6741a.htm",
           "accession": "0001654954-26-009158",
           "items": ""
-        },
-        {
-          "title": "6-K · VODAFONE GROUP PUBLIC LTD CO",
-          "date": "2026-10-22",
-          "url": "https://www.sec.gov/Archives/edgar/data/839923/000165495426009110/a1139a.htm",
-          "accession": "0001654954-26-009110",
-          "items": ""
         }
       ]
     },
@@ -483,7 +483,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0000051434.json",
       "status": "ok",
-      "checkedAt": "2026-12-09T06:06:50.394Z",
+      "checkedAt": "2026-12-10T09:57:53.639Z",
       "items": [
         {
           "title": "8-K · INTERNATIONAL PAPER CO /NEW/",
@@ -601,7 +601,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0000883241.json",
       "status": "ok",
-      "checkedAt": "2026-12-09T06:06:51.555Z",
+      "checkedAt": "2026-12-10T09:57:54.753Z",
       "items": [
         {
           "title": "8-K · SYNOPSYS INC",
@@ -719,8 +719,15 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0000789019.json",
       "status": "ok",
-      "checkedAt": "2026-12-09T06:06:52.686Z",
+      "checkedAt": "2026-12-10T09:57:55.864Z",
       "items": [
+        {
+          "title": "8-K · MICROSOFT CORP",
+          "date": "2026-12-09",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526492053/d189247d8k.htm",
+          "accession": "0001193125-26-492053",
+          "items": "5.07"
+        },
         {
           "title": "8-K · MICROSOFT CORP",
           "date": "2026-11-05",
@@ -818,13 +825,6 @@
           "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526027198/msft-20260128.htm",
           "accession": "0001193125-26-027198",
           "items": "2.02,9.01"
-        },
-        {
-          "title": "8-K · MICROSOFT CORP",
-          "date": "2025-12-08",
-          "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312525311196/d34077d8k.htm",
-          "accession": "0001193125-25-311196",
-          "items": "5.02,5.07"
         }
       ]
     },
@@ -837,7 +837,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0001645590.json",
       "status": "ok",
-      "checkedAt": "2026-12-09T06:06:53.838Z",
+      "checkedAt": "2026-12-10T09:57:57.127Z",
       "items": [
         {
           "title": "8-K · Hewlett Packard Enterprise Co",
@@ -955,8 +955,15 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0000796343.json",
       "status": "ok",
-      "checkedAt": "2026-12-09T06:06:54.969Z",
+      "checkedAt": "2026-12-10T09:57:58.241Z",
       "items": [
+        {
+          "title": "8-K · ADOBE INC.",
+          "date": "2026-12-09",
+          "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbe-20261209.htm",
+          "accession": "0000796343-26-000177",
+          "items": "2.02,9.01"
+        },
         {
           "title": "8-K/A · ADOBE INC.",
           "date": "2026-12-01",
@@ -1054,13 +1061,6 @@
           "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634325000107/adbe-20250829.htm",
           "accession": "0000796343-25-000107",
           "items": ""
-        },
-        {
-          "title": "8-K · ADOBE INC.",
-          "date": "2025-09-11",
-          "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634325000102/adbe-20250911.htm",
-          "accession": "0000796343-25-000102",
-          "items": "2.02,9.01"
         }
       ]
     },
@@ -1073,8 +1073,15 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0001730168.json",
       "status": "ok",
-      "checkedAt": "2026-12-09T06:06:56.102Z",
+      "checkedAt": "2026-12-10T09:57:59.356Z",
       "items": [
+        {
+          "title": "8-K · Broadcom Inc.",
+          "date": "2026-12-09",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm",
+          "accession": "0001730168-26-000089",
+          "items": "2.02,8.01,9.01"
+        },
         {
           "title": "8-K · Broadcom Inc.",
           "date": "2026-10-27",
@@ -1085,7 +1092,7 @@
         {
           "title": "S-4 · Broadcom Inc.",
           "date": "2026-09-10",
-          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526387881/d154803ds4.htm",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526387881/d154803dexfilingfees.htm",
           "accession": "0001193125-26-387881",
           "items": ""
         },
@@ -1172,13 +1179,6 @@
           "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526140574/d109450d8k.htm",
           "accession": "0001193125-26-140574",
           "items": "5.02"
-        },
-        {
-          "title": "10-Q · Broadcom Inc.",
-          "date": "2026-03-11",
-          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000016/avgo-20260201.htm",
-          "accession": "0001730168-26-000016",
-          "items": ""
         }
       ]
     },
@@ -1191,7 +1191,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0001579878.json",
       "status": "ok",
-      "checkedAt": "2026-12-09T06:06:57.297Z",
+      "checkedAt": "2026-12-10T09:58:00.466Z",
       "items": [
         {
           "title": "10-Q · Figma, Inc.",
@@ -1298,7 +1298,7 @@
       "name": "Clifford Chance news",
       "url": "https://www.cliffordchance.com/rss/rss-feed-news.xml",
       "status": "ok",
-      "checkedAt": "2026-12-09T06:06:58.616Z",
+      "checkedAt": "2026-12-10T09:58:01.759Z",
       "items": [
         {
           "title": "Clifford Chance advises on financing of 2.6GW Taweelah C Power Plant in Abu Dhabi",
