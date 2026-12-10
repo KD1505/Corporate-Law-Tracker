@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T03:08:18.920Z",
-  "totalExceptions": 1479,
+  "generatedAt": "2026-12-10T07:11:44.305Z",
+  "totalExceptions": 1482,
   "queued": 500,
   "note": "A bounded editor review queue, not a claim that all flagged entries have been manually checked.",
   "items": [
@@ -132,6 +132,16 @@
       "kind": "deal",
       "importance": "hi",
       "score": 62,
+      "reasons": [
+        "High-impact record without a matched specific official filing"
+      ]
+    },
+    {
+      "id": "jsa-advises-idfc-first-bank-on-7500-crore-fundraise",
+      "headline": "JSA advises IDFC FIRST Bank on ₹7,500 crore fundraise",
+      "kind": "deal",
+      "importance": "hi",
+      "score": 60,
       "reasons": [
         "High-impact record without a matched specific official filing"
       ]
@@ -4989,16 +4999,6 @@
     {
       "id": "nse-GILLETTE-16-Jun-2026192150",
       "headline": "P&G files substantial acquisition disclosure for Gillette India under SEBI Takeover Code",
-      "kind": "disclosure",
-      "importance": "lo",
-      "score": 17,
-      "reasons": [
-        "Unverified purported legal adviser: —, —"
-      ]
-    },
-    {
-      "id": "nse-OMFREIGHT-16-Jun-2026192040",
-      "headline": "Harmesh Rahul Joshi files substantial acquisition disclosure in Om Freight Forwarders",
       "kind": "disclosure",
       "importance": "lo",
       "score": 17,

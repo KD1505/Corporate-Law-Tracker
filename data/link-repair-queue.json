@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-09T03:08:18.934Z",
-  "sourceCheckAt": "2026-12-09",
-  "flaggedURLs": 224,
-  "queuedURLs": 224,
+  "generatedAt": "2026-12-10T07:11:44.328Z",
+  "sourceCheckAt": "2026-12-10",
+  "flaggedURLs": 225,
+  "queuedURLs": 225,
   "note": "Historical automated 404/410 observations require independent reconfirmation, especially on regulator websites.",
   "items": [
     {
@@ -18,6 +18,14 @@
       "httpStatus": 404,
       "affectedRecords": [
         "nse-BHARATGEAR-04-Jun-2026173124"
+      ],
+      "maxPriority": 61
+    },
+    {
+      "url": "https://www.rcfltd.com/en",
+      "httpStatus": 404,
+      "affectedRecords": [
+        "nse-RCF-28-Feb-2026131917"
       ],
       "maxPriority": 61
     },

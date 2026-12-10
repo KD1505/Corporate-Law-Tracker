@@ -1,7 +1,29 @@
 {
-  "generatedAt": "2026-12-05T23:32:19.275Z",
+  "generatedAt": "2026-12-10T07:11:43.697Z",
   "algorithm": "material-change-only-v1",
   "updates": [
+    {
+      "id": "academy-2026-12-10-0-nse-rss-947343828bbf2ba9f906d6",
+      "sourceId": "nse-rss-947343828bbf2ba9f906d6",
+      "date": "10 Dec 2026",
+      "category": "FEMA / FDI",
+      "headline": "Bhagyanagar India Limited",
+      "why": "Bhagyanagar India Limited - Bhagyanagar India Limited has informed the Exchange about Listing and Trading approval for equity shares of Tieramet Limited issued and allotted pursuant to Composite Scheme of Arrangement. |SUBJECT: General…",
+      "interviewPrompt": "State the route/cap/pricing/reporting issue, then explain which approval, filing or SPA condition it changes.",
+      "source": "https://nsearchives.nseindia.in/corporate/BHAGYANGR_10122026095518_SEletterTradingApproval.pdf",
+      "sourceName": "NSE RSS"
+    },
+    {
+      "id": "academy-2026-12-10-1-nse-rss-ac4ea0a4dc38126ffed0c0",
+      "sourceId": "nse-rss-ac4ea0a4dc38126ffed0c0",
+      "date": "10 Dec 2026",
+      "category": "IBC / Distressed M&A",
+      "headline": "MBL Infrastructure Limited",
+      "why": "MBL Infrastructure Limited - Approval of Resolution Plan of Suratgarh Bikaner Toll Road Company Pvt Ltd by Committee of Creditors |SUBJECT: General Updates",
+      "interviewPrompt": "Explain what changes for bidder eligibility, process certainty, liabilities and implementation of the resolution plan.",
+      "source": "https://nsearchives.nseindia.in/corporate/MBLINFRA_10122026113457_Approvalofresolutionplan10122026.pdf",
+      "sourceName": "NSE RSS"
+    },
     {
       "id": "academy-2026-12-05-0-jsa-advises-zoom-on-significant-strategic-equity",
       "sourceId": "jsa-advises-zoom-on-significant-strategic-equity-investment-in-international-sports-broadcasting-company",
@@ -419,28 +441,6 @@
       "interviewPrompt": "Identify the SAST/LODR/PIT trigger, disclosure or open-offer consequence, and the timetable impact.",
       "source": "https://nsearchives.nseindia.com/corporate/AARON_07112026120814_Intimation_under_Reg_29_2__of_SAST_AIL.pdf",
       "sourceName": "NSE filing - Aaron Industries Limited"
-    },
-    {
-      "id": "academy-2026-11-06-0-nse-pakka-06-nov-2026225846",
-      "sourceId": "nse-pakka-06-nov-2026225846",
-      "date": "6 Nov 2026",
-      "category": "Companies Act",
-      "headline": "PAKKA LIMITED: Disclosure of material issue",
-      "why": "Disclosure of material issue - PAKKA LIMITED has informed regarding Sanction of the Scheme of Amalgamation of Pakka Impact Limited with Pakka Limited by the Hon ble National Company Law Tribunal, Allahabad Bench, Prayagraj",
-      "interviewPrompt": "Identify the corporate approval/capital step, the document or filing affected, and the consequence of getting it wrong.",
-      "source": "https://nsearchives.nseindia.com/corporate/yashpakka_06112026225835_Disclosure_under_Regulation_30_SEBI_LODR.pdf",
-      "sourceName": "NSE filing - PAKKA LIMITED"
-    },
-    {
-      "id": "academy-2026-11-06-1-nse-asterdm-06-nov-2026193146",
-      "sourceId": "nse-asterdm-06-nov-2026193146",
-      "date": "6 Nov 2026",
-      "category": "Deal Structuring",
-      "headline": "Aster DM Quality Care Limited: Acquisition",
-      "why": "Acquisition - Aster DM Quality Care Limited has informed the Exchange about Board's approval for conversion of a pre-existing loan extended by the Company to Sri Sainatha Multispeciality Hospitals Private Limited ( Sri Saintha ), a wholly…",
-      "interviewPrompt": "Explain why the structure matters commercially, then identify the legal risk and the clause/approval that manages it.",
-      "source": "https://nsearchives.nseindia.com/corporate/ASTERDM2_06112026193116_Outcomesigned.pdf",
-      "sourceName": "NSE filing - Aster DM Quality Care Limited"
     }
   ]
 }

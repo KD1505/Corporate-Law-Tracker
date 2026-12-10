@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T03:08:18.917Z",
+  "generatedAt": "2026-12-10T07:11:44.300Z",
   "groups": [
     {
       "headlineKey": "sammaan capital limited updates",
@@ -9782,6 +9782,26 @@
       ]
     },
     {
+      "headlineKey": "bhagyanagar india limited",
+      "count": 2,
+      "entries": [
+        {
+          "id": "NSE-rss-947343828bbf2ba9f906d6",
+          "headline": "Bhagyanagar India Limited",
+          "time": "10 Dec 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.in/corporate/BHAGYANGR_10122026095518_SEletterTradingApproval.pdf"
+        },
+        {
+          "id": "NSE-rss-920f8c032d59fbe120b510",
+          "headline": "Bhagyanagar India Limited",
+          "time": "19 Nov 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.com/corporate/BHAGYANGR_19112026174550_Intimation_regarding_inprinciple_approval.pdf"
+        }
+      ]
+    },
+    {
       "headlineKey": "gujarat alkalies and chemicals limited general updates",
       "count": 2,
       "entries": [
@@ -11738,26 +11758,6 @@
           "time": "29 Jun 2026",
           "kind": "needs-research",
           "source": "https://nsearchives.nseindia.com/corporate/PINELABS_29062026191855_SFNPL.pdf"
-        }
-      ]
-    },
-    {
-      "headlineKey": "eternal limited sale or disposal",
-      "count": 2,
-      "entries": [
-        {
-          "id": "nse-ETERNAL-21-Oct-2026153341",
-          "headline": "ETERNAL LIMITED: Sale or disposal",
-          "time": "21 Oct 2026",
-          "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/ZOMATO_21102026153325_OutcomeSIGNED.pdf"
-        },
-        {
-          "id": "nse-ETERNAL-22-Jul-2026151134",
-          "headline": "ETERNAL LIMITED: Sale or disposal",
-          "time": "22 Jul 2026",
-          "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/ZOMATO_22072026151124_Eternalouctomesigned.pdf"
         }
       ]
     }
