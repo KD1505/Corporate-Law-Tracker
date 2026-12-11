@@ -1,11 +1,26 @@
 {
-  "attemptedAt": "2026-12-10T09:57:46.365Z",
+  "attemptedAt": "2026-12-11T11:08:45.382Z",
   "sources": [
     {
       "name": "Treasury",
       "status": "ok",
-      "checkedAt": "2026-12-10T09:57:46.130Z",
+      "checkedAt": "2026-12-11T11:08:44.499Z",
       "items": [
+        {
+          "title": "New UK-India mayoral partnership for West Midlands to bring investment and growth",
+          "url": "https://www.gov.uk/government/news/new-uk-india-mayoral-partnership-for-west-midlands-to-bring-investment-and-growth",
+          "date": "2026-12-10T16:14:58.000Z"
+        },
+        {
+          "title": "The Bank of England’s wholesale cash distribution oversight regime - Annual Report 2026",
+          "url": "https://www.gov.uk/government/publications/the-bank-of-englands-wholesale-cash-distribution-oversight-regime-annual-report-2026",
+          "date": "2026-12-10T11:59:24.000Z"
+        },
+        {
+          "title": "Business Secretary appoints Lord Stockwood as new UK Investment Adviser",
+          "url": "https://www.gov.uk/government/news/business-secretary-appoints-lord-stockwood-as-new-uk-investment-adviser",
+          "date": "2026-12-10T11:55:54.000Z"
+        },
         {
           "title": "Chancellor India deal to bring UK thousands of jobs and millions in investment",
           "url": "https://www.gov.uk/government/news/chancellor-india-deal-to-bring-uk-thousands-of-jobs-and-millions-in-investment--2",
@@ -65,29 +80,19 @@
           "title": "DEMAT: The Dematerialisation Market Action Taskforce",
           "url": "https://www.gov.uk/government/publications/demat-the-dematerialisation-market-action-taskforce",
           "date": "2026-12-07T10:00:06.000Z"
-        },
-        {
-          "title": "Update on post-issuance plans for the Digital Gilt Instrument (DIGIT) pilot",
-          "url": "https://www.gov.uk/government/publications/update-on-post-issuance-plans-for-the-digital-gilt-instrument-digit-pilot",
-          "date": "2026-12-07T10:00:00.000Z"
-        },
-        {
-          "title": "Chancellor ends ‘decades-long injustice’ for former miners with £1.2bn pension scheme transfer",
-          "url": "https://www.gov.uk/government/news/chancellor-ends-decades-long-injustice-for-former-miners-with-12bn-pension-scheme-transfer",
-          "date": "2026-12-04T17:18:00.000Z"
-        },
-        {
-          "title": "More help for people sleeping rough",
-          "url": "https://www.gov.uk/government/news/more-help-for-people-sleeping-rough",
-          "date": "2026-12-03T11:02:00.000Z"
         }
       ]
     },
     {
       "name": "Companies House",
       "status": "ok",
-      "checkedAt": "2026-12-10T09:57:45.783Z",
+      "checkedAt": "2026-12-11T11:08:44.501Z",
       "items": [
+        {
+          "title": "Filing your Companies House accounts",
+          "url": "https://www.gov.uk/government/publications/filing-your-companies-house-accounts",
+          "date": "2026-12-10T16:02:18.000Z"
+        },
         {
           "title": "Ceased or suspended Authorised Corporate Service Providers (ACSPs)",
           "url": "https://www.gov.uk/government/publications/ceased-or-suspended-authorised-corporate-service-providers-acsps",
@@ -152,19 +157,29 @@
           "title": "Confirmation statement (CS01)",
           "url": "https://www.gov.uk/government/publications/confirmation-statement-form-cs01-new-version",
           "date": "2026-10-29T13:53:03.000Z"
-        },
-        {
-          "title": "Companies House third-party code of conduct",
-          "url": "https://www.gov.uk/government/publications/companies-house-third-party-code-of-conduct",
-          "date": "2026-10-28T10:12:13.000Z"
         }
       ]
     },
     {
       "name": "CMA policy",
       "status": "ok",
-      "checkedAt": "2026-12-10T09:57:46.166Z",
+      "checkedAt": "2026-12-11T11:08:44.498Z",
       "items": [
+        {
+          "title": "Postcode lottery at the pump costing some drivers hundreds a year",
+          "url": "https://www.gov.uk/government/news/postcode-lottery-at-the-pump-costing-some-drivers-hundreds-a-year",
+          "date": "2026-12-11T07:01:04.000Z"
+        },
+        {
+          "title": "Road fuel annual monitoring report: December 2026",
+          "url": "https://www.gov.uk/government/publications/road-fuel-annual-monitoring-report-december-2026",
+          "date": "2026-12-11T07:00:07.000Z"
+        },
+        {
+          "title": "Competition Act 1998 cases in the sectors regulated by UKCN members",
+          "url": "https://www.gov.uk/government/publications/competition-act-1998-cases-in-the-sectors-regulated-by-ukcn-members",
+          "date": "2026-12-10T12:00:15.000Z"
+        },
         {
           "title": "CMA launches investigation into Meta preventing rival AI agents being used via WhatsApp",
           "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp",
@@ -224,29 +239,49 @@
           "title": "Private dental services market study: interim report",
           "url": "https://www.gov.uk/government/consultations/private-dental-services-market-study-interim-report",
           "date": "2026-11-26T07:00:00.000Z"
-        },
-        {
-          "title": "Major fragrance suppliers fined £85 million by the CMA for illegal collusion",
-          "url": "https://www.gov.uk/government/news/major-fragrance-suppliers-fined-85-million-by-the-cma-for-illegal-collusion",
-          "date": "2026-11-25T14:00:13.000Z"
-        },
-        {
-          "title": "CMA considers remedies to resolve coatings merger concerns",
-          "url": "https://www.gov.uk/government/news/cma-considers-remedies-to-resolve-coatings-merger-concerns",
-          "date": "2026-11-25T07:31:35.000Z"
-        },
-        {
-          "title": "McCormick offers remedies to resolve competition concerns in Unilever Foods deal",
-          "url": "https://www.gov.uk/government/news/mccormick-offers-remedies-to-resolve-competition-concerns-in-unilever-foods-deal",
-          "date": "2026-11-25T07:02:33.000Z"
         }
       ]
     },
     {
       "name": "Business department",
       "status": "ok",
-      "checkedAt": "2026-12-10T09:57:46.317Z",
+      "checkedAt": "2026-12-11T11:08:44.918Z",
       "items": [
+        {
+          "title": "Make Work Pay: revised code of practice on dismissal and re-engagement",
+          "url": "https://www.gov.uk/government/consultations/make-work-pay-revised-code-of-practice-on-dismissal-and-re-engagement",
+          "date": "2026-12-11T10:42:04.000Z"
+        },
+        {
+          "title": "Understanding business decision-making: dismissal and re-engagement",
+          "url": "https://www.gov.uk/government/publications/understanding-business-decision-making-dismissal-and-re-engagement",
+          "date": "2026-12-11T10:41:39.000Z"
+        },
+        {
+          "title": "More clinical trials in the UK to help tackle conditions like obesity and diabetes",
+          "url": "https://www.gov.uk/government/news/more-clinical-trials-in-the-uk-to-help-tackle-conditions-like-obesity-and-diabetes",
+          "date": "2026-12-11T10:10:01.000Z"
+        },
+        {
+          "title": "UK support to Ukraine: factsheet",
+          "url": "https://www.gov.uk/government/publications/uk-support-to-ukraine-factsheet",
+          "date": "2026-12-10T13:01:00.000Z"
+        },
+        {
+          "title": "Business Secretary appoints Lord Stockwood as new UK Investment Adviser",
+          "url": "https://www.gov.uk/government/news/business-secretary-appoints-lord-stockwood-as-new-uk-investment-adviser",
+          "date": "2026-12-10T11:55:54.000Z"
+        },
+        {
+          "title": "Subscription contracts",
+          "url": "https://www.gov.uk/government/publications/subscription-contracts",
+          "date": "2026-12-10T11:35:51.000Z"
+        },
+        {
+          "title": "Horizon Convictions Redress Scheme (HCRS): legal cost framework",
+          "url": "https://www.gov.uk/government/publications/horizon-convictions-redress-scheme-hcrs-legal-cost-framework",
+          "date": "2026-12-10T10:03:56.000Z"
+        },
         {
           "title": "Support for investment and skilled jobs as £120 million fund fired up to back UK ceramics",
           "url": "https://www.gov.uk/government/news/support-for-investment-and-skilled-jobs-as-120-million-fund-fired-up-to-back-uk-ceramics",
@@ -286,49 +321,19 @@
           "title": "Trade union executive elections: guide for trade unions and their members",
           "url": "https://www.gov.uk/government/publications/trade-union-executive-elections-guide-for-trade-unions-and-their-members",
           "date": "2026-12-09T09:10:21.000Z"
-        },
-        {
-          "title": "Trade union political funds",
-          "url": "https://www.gov.uk/government/publications/trade-union-political-funds",
-          "date": "2026-12-09T09:07:41.000Z"
-        },
-        {
-          "title": "UK's steel trade measure from 1 July 2026",
-          "url": "https://www.gov.uk/government/publications/uks-steel-trade-measure-from-1-july-2026",
-          "date": "2026-12-08T18:00:02.000Z"
-        },
-        {
-          "title": "UK-Pakistan 2026 JETCO Joint Statement",
-          "url": "https://www.gov.uk/government/news/uk-pakistan-2026-jetco-joint-statement",
-          "date": "2026-12-08T16:38:00.000Z"
-        },
-        {
-          "title": "Reference Documents for The Customs Tariff (Preferential Trade Arrangements) (EU Exit) Regulations 2020",
-          "url": "https://www.gov.uk/government/publications/reference-documents-for-the-customs-tariff-preferential-trade-arrangements-eu-exit-regulations-2020",
-          "date": "2026-12-08T14:54:01.000Z"
-        },
-        {
-          "title": "Industrial Strategy Jobs Plans",
-          "url": "https://www.gov.uk/government/publications/industrial-strategy-jobs-plans",
-          "date": "2026-12-08T14:50:10.000Z"
-        },
-        {
-          "title": "Model Agreement - Confirmatory Assignment",
-          "url": "https://www.gov.uk/government/publications/model-agreement-confirmatory-assignment",
-          "date": "2026-12-08T13:59:00.000Z"
-        },
-        {
-          "title": "Model Agreement - Management of Intellectual Property Rights Agreement (Managing Party with Sole Ownership)",
-          "url": "https://www.gov.uk/government/publications/model-agreement-management-of-intellectual-property-rights-agreement-managing-party-with-sole-ownership",
-          "date": "2026-12-08T13:58:18.000Z"
         }
       ]
     },
     {
       "name": "Bank of England",
       "status": "ok",
-      "checkedAt": "2026-12-10T09:57:46.296Z",
+      "checkedAt": "2026-12-11T11:08:44.975Z",
       "items": [
+        {
+          "title": "New rules ensure safeguards for insurers’ use of funded reinsurance",
+          "url": "https://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-safeguards-for-insurers-use-of-funded-reinsurance",
+          "date": "2026-12-11T10:00:00.000Z"
+        },
         {
           "title": "First meeting of the Systemic Resilience Council",
           "url": "https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council",
@@ -398,32 +403,37 @@
           "title": "The Bank of England, the Monetary Authority of Singapore, and the Bank of Thailand: Project Meridian FX APAC",
           "url": "https://www.bankofengland.co.uk/news/2026/november/the-boe-monetary-authority-of-singapore-and-bank-of-thailand-media-release",
           "date": "2026-11-13T09:00:00.000Z"
-        },
-        {
-          "title": "Exchange of letters between the Governor and the Chancellor on the Asset Purchase Facility - November 2026",
-          "url": "https://www.bankofengland.co.uk/letter/2026/asset-purchase-facility-november-2026",
-          "date": "2026-11-10T12:00:00.000Z"
         }
       ]
     },
     {
       "name": "PRA",
       "status": "ok",
-      "checkedAt": "2026-12-10T09:57:46.300Z",
+      "checkedAt": "2026-12-11T11:08:45.121Z",
       "items": [
+        {
+          "title": "PS23/26 – Funded reinsurance",
+          "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/december/funded-reinsurance-policy-statement",
+          "date": "2026-12-11T10:00:00.000Z"
+        },
+        {
+          "title": "SS5/24 – Funded reinsurance",
+          "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2024/july/funded-reinsurance-implementation-approach",
+          "date": "2026-12-11T10:00:00.000Z"
+        },
         {
           "title": "CP18/26 – Depositor Protection and further Financial Services Compensation Scheme (FSCS) related policy changes",
           "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/december/depositor-protection-and-further-fscs-related-policy-changes-consultation-paper",
           "date": "2026-12-08T10:00:00.000Z"
         },
         {
-          "title": "PRA Regulatory Digest – November 2026",
-          "url": "https://www.bankofengland.co.uk/prudential-regulation/regulatory-digest/2026/november",
+          "title": "PS22/26 – Solvency UK Own Funds: Updates and fixes to rules and expectations",
+          "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/december/solvency-uk-own-funds-updates-and-fixes-policy-statement",
           "date": "2026-12-01T10:00:00.000Z"
         },
         {
-          "title": "PS22/26 – Solvency UK Own Funds: Updates and fixes to rules and expectations",
-          "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/december/solvency-uk-own-funds-updates-and-fixes-policy-statement",
+          "title": "PRA Regulatory Digest – November 2026",
+          "url": "https://www.bankofengland.co.uk/prudential-regulation/regulatory-digest/2026/november",
           "date": "2026-12-01T10:00:00.000Z"
         },
         {
@@ -475,24 +485,24 @@
           "title": "CP16/26 – Clarifying the Prudential Regulation Authority’s approach to the implementation of the O-SII buffer",
           "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/clarifying-the-pra-approach-to-the-implementation-of-the-o-sii-buffer-consultation-paper",
           "date": "2026-11-18T10:00:00.000Z"
-        },
-        {
-          "title": "PS20/26 – Amendments to the Large Exposures Framework – Part 2",
-          "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/amendments-to-the-large-exposures-framework-part-2-policy-statement",
-          "date": "2026-11-10T10:00:00.000Z"
-        },
-        {
-          "title": "CP15/26 – Northern Ireland Credit Unions: Implementing legislative changes",
-          "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/nicu-implementing-legislative-changes-consultation-paper",
-          "date": "2026-11-03T10:00:00.000Z"
         }
       ]
     },
     {
       "name": "FCA",
       "status": "ok",
-      "checkedAt": "2026-12-10T09:57:46.365Z",
+      "checkedAt": "2026-12-11T11:08:45.382Z",
       "items": [
+        {
+          "title": "FCA confirms changes to listing rules for closed-ended investment funds",
+          "url": "https://www.fca.org.uk/news/press-releases/fca-confirms-changes-listing-rules-closed-ended-investment-funds",
+          "date": null
+        },
+        {
+          "title": "Making fca.org.uk simpler, clearer and easier to use",
+          "url": "https://www.fca.org.uk/news/blogs/making-fca-org-simpler-clearer-and-easier-use",
+          "date": null
+        },
         {
           "title": "Home and travel insurance: update on our commitments",
           "url": "https://www.fca.org.uk/news/statements/home-travel-insurance-update-commitments",
@@ -556,16 +566,6 @@
         {
           "title": "Check the firm before you invest, FCA warns, as AI scams rise",
           "url": "https://www.fca.org.uk/news/press-releases/check-firm-you-invest-fca-warns-ai-scams-rise",
-          "date": null
-        },
-        {
-          "title": "Motor finance compensation scheme calculation",
-          "url": "https://www.fca.org.uk/news/statements/motor-finance-compensation-scheme-calculation",
-          "date": null
-        },
-        {
-          "title": "How should investors evaluate performance?",
-          "url": "https://www.fca.org.uk/news/blogs/how-should-investors-evaluate-performance",
           "date": null
         }
       ]
