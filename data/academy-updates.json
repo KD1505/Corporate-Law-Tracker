@@ -1,7 +1,40 @@
 {
-  "generatedAt": "2026-12-10T07:11:43.697Z",
+  "generatedAt": "2026-12-11T08:45:43.534Z",
   "algorithm": "material-change-only-v1",
   "updates": [
+    {
+      "id": "academy-2026-12-11-0-nse-rss-a92bec2745ddb018e7bd82",
+      "sourceId": "nse-rss-a92bec2745ddb018e7bd82",
+      "date": "11 Dec 2026",
+      "category": "FEMA / FDI",
+      "headline": "NBCC (India) Limited",
+      "why": "NBCC (India) Limited - NBCC (India) Limited has informed the Exchange regarding 'Update in the matter of Scheme of Arrangement for Merger between HSCC (India) Limited with NBCC (India) Limited and their respective Shareholders and…",
+      "interviewPrompt": "State the route/cap/pricing/reporting issue, then explain which approval, filing or SPA condition it changes.",
+      "source": "https://nsearchives.nseindia.in/corporate/NBCC_11122026133632_IntimationofDateofHeraingNSEBSE11122026.pdf",
+      "sourceName": "NSE RSS"
+    },
+    {
+      "id": "academy-2026-12-11-1-bse-rss-81858f9dbb85c93fc9ce23",
+      "sourceId": "bse-rss-81858f9dbb85c93fc9ce23",
+      "date": "11 Dec 2026",
+      "category": "Listed M&A / SEBI",
+      "headline": "Shalimar Paints Ltd-$ (509874)",
+      "why": "Shalimar Paints Ltd-$ (509874) - The Exchange has received the disclosure under Regulation 29(2) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 for Altitude Investment Fund PCC - Cell 1",
+      "interviewPrompt": "Identify the SAST/LODR/PIT trigger, disclosure or open-offer consequence, and the timetable impact.",
+      "source": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/E05185B3_AAB0_4084_9B13_EAF4F906C8D5_133513.pdf",
+      "sourceName": "BSE RSS"
+    },
+    {
+      "id": "academy-2026-12-11-2-bse-rss-0e38b844f5016e621e4fbf",
+      "sourceId": "bse-rss-0e38b844f5016e621e4fbf",
+      "date": "11 Dec 2026",
+      "category": "Listed M&A / SEBI",
+      "headline": "Allcargo Logistics Ltd (532749)",
+      "why": "Allcargo Logistics Ltd (532749) - The Exchange has received the disclosure under Regulation 10(7) in respect of acquisition under Regulation 10(1)(a)(i)of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 for Shashi…",
+      "interviewPrompt": "Identify the SAST/LODR/PIT trigger, disclosure or open-offer consequence, and the timetable impact.",
+      "source": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/17EA8EE1_BDF8_4AFD_84EF_2B605384D815_133356.pdf",
+      "sourceName": "BSE RSS"
+    },
     {
       "id": "academy-2026-12-10-0-nse-rss-947343828bbf2ba9f906d6",
       "sourceId": "nse-rss-947343828bbf2ba9f906d6",
@@ -408,39 +441,6 @@
       "interviewPrompt": "State the route/cap/pricing/reporting issue, then explain which approval, filing or SPA condition it changes.",
       "source": "https://nsearchives.nseindia.com/corporate/GODHA_08112026184946_1st_CoC_Outcome_-_Auri_Grow_India_Limited_NSE.pdf",
       "sourceName": "NSE filing - Auri Grow India Limited"
-    },
-    {
-      "id": "academy-2026-11-07-0-nse-meesho-07-nov-2026173222",
-      "sourceId": "nse-meesho-07-nov-2026173222",
-      "date": "7 Nov 2026",
-      "category": "Listed M&A / SEBI",
-      "headline": "Meesho Limited: General Updates",
-      "why": "General Updates - Meesho Limited has informed the Exchange under Regulation 30 of SEBI (LODR) Regulations, 2015 - Update on acquisition",
-      "interviewPrompt": "Identify the SAST/LODR/PIT trigger, disclosure or open-offer consequence, and the timetable impact.",
-      "source": "https://nsearchives.nseindia.com/corporate/MEESHO_07112026173212_MLBM_Intimation_under_reg_30_-_KC_acqusition__1_.pdf",
-      "sourceName": "NSE filing - Meesho Limited"
-    },
-    {
-      "id": "academy-2026-11-07-1-nse-kross-07-nov-2026142035",
-      "sourceId": "nse-kross-07-nov-2026142035",
-      "date": "7 Nov 2026",
-      "category": "FEMA / FDI",
-      "headline": "Kross Limited: Updates",
-      "why": "Updates - Kross Limited has informed the Exchange regarding 'Disclosure under Regulation 29 (2) of Securities and Exchange Board of India (Substantial acquisition of Shares and Takeovers) Regulations, 2011'.",
-      "interviewPrompt": "State the route/cap/pricing/reporting issue, then explain which approval, filing or SPA condition it changes.",
-      "source": "https://nsearchives.nseindia.com/corporate/8910457293_07112026142006_Reg_29_2__06112026.pdf",
-      "sourceName": "NSE filing - Kross Limited"
-    },
-    {
-      "id": "academy-2026-11-07-2-nse-aaron-07-nov-2026120828",
-      "sourceId": "nse-aaron-07-nov-2026120828",
-      "date": "7 Nov 2026",
-      "category": "Listed M&A / SEBI",
-      "headline": "Aaron Industries Limited: Updates",
-      "why": "Updates - Aaron Industries Limited has informed the Exchange regarding 'Disclosure received under Regulation 29(2) of the SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011'.",
-      "interviewPrompt": "Identify the SAST/LODR/PIT trigger, disclosure or open-offer consequence, and the timetable impact.",
-      "source": "https://nsearchives.nseindia.com/corporate/AARON_07112026120814_Intimation_under_Reg_29_2__of_SAST_AIL.pdf",
-      "sourceName": "NSE filing - Aaron Industries Limited"
     }
   ]
 }

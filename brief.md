@@ -1,113 +1,167 @@
 # Corporate Law Tracker - Daily Brief
-_10 December 2026_
+_11 December 2026_
 
-12 new development(s).
+18 new development(s).
 
-### 🔴 JSA advises IDFC FIRST Bank on ₹7,500 crore fundraise
-**IPO** · ₹7,500 cr · Cross-border · Reported
+### 🔴 Cyril Amarchand Mangaldas, Trilegal, A&O Shearman act on Encube ₹2,830 crore IPO
+**IPO** · ₹2,830 cr · Cross-border · Reported
 
-IDFC FIRST Bank Limited has raised ₹7,500 crore through a preferential issue of equity shares and warrants to a consortium of leading global and domestic institutional investors, comprising Abu Dhabi Investment Authority, Canada Pension…
+Encube Ethicals Limited has made an initial public offering of equity shares aggregating to ₹2,830 crore, comprising an offer for sale by promoter Mehul Madhusudan Shah and investor Frontier Investment Holdings Pte. Ltd.
 
-[Open source ↗](https://www.barandbench.com/law-firms/dealstreet/jsa-advises-idfc-first-bank-on-7500-crore-fundraise)
-
----
-
-### CAM, Khaitan, SAM act on Sahajanand Medical Technologies ₹475 crore IPO
-**IPO** · ₹475 cr · India · Reported
-
-Sahajanand Medical Technologies Limited has raised ₹475.481 crore from an initial public offering of equity shares comprising an offer for sale by selling shareholders, including Shree Hari Trust, Dhirajkumar Savjibhai Vasoya, Samara…
-
-[Open source ↗](https://www.barandbench.com/law-firms/dealstreet/cam-khaitan-sam-act-on-sahajanand-medical-technologies-475-crore-ipo)
+[Open source ↗](https://www.barandbench.com/law-firms/dealstreet/cyril-amarchand-mangaldas-trilegal-act-on-encube-2830-crore-ipo)
 
 ---
 
-### Cyril Amarchand Mangaldas, AZB act on Arka Fincap securing investment from TPG's The Rise Funds
-**BANK** · ₹525 cr · India · Reported
+### CMS INDUSLAW, JSA, Cooley act on Sky Gold and Diamonds ₹1,701 crore QIP
+**IPO** · ₹1,701 cr · India · Reported
 
-TPG's The Rise Funds has signed definitive agreements with Arka Fincap Limited for an initial investment of ₹525 crore, with the potential for an additional ₹275 crore through a subsequent tranche, subject to the achievement of specified…
+Sky Gold and Diamonds Limited has raised ₹1,701 crore from a qualified institutions placement of 20,106,382 equity shares. CMS INDUSLAW advised Sky Gold and Diamonds on this QIP.
 
-[Open source ↗](https://www.barandbench.com/law-firms/dealstreet/cyril-amarchand-mangaldas-azb-act-on-arka-fincap-securing-investment-from-tpgs-the-rise-funds)
-
----
-
-### Saraf & Partners, S&R advise on Fortis Healthcare's ₹2,182 crore acquisition of Gleneagles Healthcare India
-**PE** · ₹2,182 cr · India · Reported
-
-Fortis Healthcare Limited has entered into definitive agreements for the acquisition of approximately 99.20% of the equity share capital (on a fully diluted basis) of Gleneagles Healthcare India Private Limited from Northern TK Venture…
-
-[Open source ↗](https://www.barandbench.com/law-firms/dealstreet/fortis-healthcare-acquires-gleneagles-healthcare-india-in-2182-crore-acquisition-saraf-partners-sr-associates-advise)
+[Open source ↗](https://www.barandbench.com/law-firms/dealstreet/cms-induslaw-jsa-cooley-act-on-sky-gold-and-diamonds-1701-crore-qip)
 
 ---
 
-### JSA, Duane Morris & Selvam act on Interarch QIP
-**IPO** · ₹ 2 · India · Reported
+### Dar Credit & Capital Limited
+**BANK** · ₹1,00,000 · India · Reported
 
-Interarch Building Solutions Limited has made a Qualified Institutions Placement of 58,33,333 equity shares of face value of ₹ 2 each, representing 6.94% of the pre-QIP equity share capital of the Company. JSA Advocates & Solicitors…
+Dar Credit & Capital Limited - Dar Credit & Capital Limited has informed the Exchange regarding Outcome of Finance Management Committee Meeting held on December 11, 2026 for the allotment of 1,000 Non- Convertible Debentures having face…
 
-[Open source ↗](https://www.barandbench.com/law-firms/dealstreet/jsa-duane-morris-selvam-act-on-interarch-qip)
-
----
-
-### Khaitan, Baker McKenzie, AZB, LKS, DMD act on Yonex acquiring 50% stake in distributor Sunrise Sports
-**REG** · India · Reported
-
-","playBackSpeedTitle":"Playback…
-
-[Open source ↗](https://www.barandbench.com/law-firms/dealstreet/khaitan-baker-mckenzie-azb-lks-dmd-act-on-yonex-acquiring-50-stake-in-distributor-sunrise-sports)
+[Open source ↗](https://nsearchives.nseindia.in/corporate/DARCREDIT_11122026112513_Outcome_of_the_FMC_for_allotment.pdf)
 
 ---
 
-### Argus Partners advises Conscient on JV with Hines Group for development of premium luxury residential project in Gurugram
-**REG** · Delhi-NCR · Reported
+### Shardul Amarchand Mangaldas advises Aether Industries on joint venture with BASF for manufacturing light stabilizers in India
+**PE** · India · Reported
 
-","playBackSpeedTitle":"Playback…
+Aether Industries Limited has signed a joint venture agreement with BASF Nederland B.V., a wholly owned subsidiary of BASF SE, Germany, to establish a greenfield manufacturing facility in India for light stabilizers, with an initial focus…
 
-[Open source ↗](https://www.barandbench.com/law-firms/dealstreet/argus-partners-advises-conscient-on-jv-with-hines-group-for-development-of-premium-luxury-residential-project-in-gurugram)
+[Open source ↗](https://www.barandbench.com/law-firms/dealstreet/shardul-amarchand-mangaldas-advises-aether-industries-on-joint-venture-with-basf-for-manufacturing-light-stabilizers-in-india)
 
 ---
 
-### BEGUR & PARTNERS assists Singularity on investment in CYRAN AI
+### Shalimar Paints Ltd-$ (509874)
+**MA** · India · ✓ Verified
+
+Shalimar Paints Ltd-$ (509874) - The Exchange has received the disclosure under Regulation 29(2) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 for Altitude Investment Fund PCC - Cell 1
+
+[Open source ↗](https://www.bseindia.com/xml-data/corpfiling/AttachLive/E05185B3_AAB0_4084_9B13_EAF4F906C8D5_133513.pdf)
+
+---
+
+### Allcargo Logistics Ltd (532749)
+**MA** · India · ✓ Verified
+
+Allcargo Logistics Ltd (532749) - The Exchange has received the disclosure under Regulation 10(7) in respect of acquisition under Regulation 10(1)(a)(i)of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 for Shashi…
+
+[Open source ↗](https://www.bseindia.com/xml-data/corpfiling/AttachLive/17EA8EE1_BDF8_4AFD_84EF_2B605384D815_133356.pdf)
+
+---
+
+### Asahi Songwon Colors Ltd (532853)
+**MA** · India · ✓ Verified
+
+Asahi Songwon Colors Ltd (532853) - The Exchange has received the disclosure under Regulation 29(2) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 for Gokul Mrugesh Jaykrishna & PACs
+
+[Open source ↗](https://www.bseindia.com/xml-data/corpfiling/AttachLive/6213DB51_95B2_46DB_8939_0DDA33E8A4C6_133106.pdf)
+
+---
+
+### Fortis acquires Suguna Hospital for ₹277 crore; DSK Legal, CMJ Law Offices advise
+**MA** · ₹277 cr · Bengaluru · Reported
+
+International Hospital Limited, a wholly-owned subsidiary of Fortis Healthcare Limited has acquired the entire business and operations of Suguna Ramaiah Hospitals Private Limited on a slump sale basis for ₹277 crore from Dr. Ramaiah…
+
+[Open source ↗](https://www.barandbench.com/law-firms/dealstreet/fortis-acquires-suguna-hospital-for-277-crore-dsk-legal-cmj-law-offices-advise)
+
+---
+
+### NBCC (India) Limited
 **MA** · India · Reported
 
-Singularity Strategic Autonomy Fund, managed by Singularity AMC, has made an investment in CYRAN AI. BEGUR & PARTNERS advised Singularity on this investment.
+NBCC (India) Limited - NBCC (India) Limited has informed the Exchange regarding 'Update in the matter of Scheme of Arrangement for Merger between HSCC (India) Limited with NBCC (India) Limited and their respective Shareholders and…
 
-[Open source ↗](https://www.barandbench.com/law-firms/dealstreet/begur-partners-assists-singularity-on-investment-in-cyran-ai)
+[Open source ↗](https://nsearchives.nseindia.in/corporate/NBCC_11122026133632_IntimationofDateofHeraingNSEBSE11122026.pdf)
 
 ---
 
-### Alkem Laboratories Limited
+### Tech Mahindra Limited
 **MA** · India · Reported
 
-Alkem Laboratories Limited - Alkem Laboratories Limited has informed the Exchange regarding Acquisition (including agreement to acquire) |SUBJECT: Acquisition (including agreement to acquire)-XBRL
+Tech Mahindra Limited - TECH MAHINDRA LIMITED has informed the Exchange regarding Acquisition of to be incorporated companies |SUBJECT: Acquisition of 'to be incorporated companies'-XBRL
 
-[Open source ↗](https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_13311_WebXMLFile_20261210_102118081.xml)
+[Open source ↗](https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_2421_WebXMLFile_20261211_132107854.xml)
 
 ---
 
-### Bhagyanagar India Limited
+### DiGiSPICE Technologies Limited
 **MA** · India · Reported
 
-Bhagyanagar India Limited - Bhagyanagar India Limited has informed the Exchange about Listing and Trading approval for equity shares of Tieramet Limited issued and allotted pursuant to Composite Scheme of Arrangement. |SUBJECT: General…
+DiGiSPICE Technologies Limited - DIGISPICE TECHNOLOGIES LIMITED has informed the Exchange regarding Update-Acquisition/Scheme/Sale/Disposal-XBRL |SUBJECT: Update-Amalgamation/ Merger-XBRL
 
-[Open source ↗](https://nsearchives.nseindia.in/corporate/BHAGYANGR_10122026095518_SEletterTradingApproval.pdf)
+[Open source ↗](https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_2751_WebXMLFile_20261211_125201006.xml)
 
 ---
 
-### MBL Infrastructure Limited
+### Carborundum Universal Limited
+**MA** · India · Reported
+
+Carborundum Universal Limited - Carborundum Universal Limited has informed the Exchange regarding Acquisition of to be incorporated companies |SUBJECT: Acquisition of 'to be incorporated companies'-XBRL
+
+[Open source ↗](https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_261_WebXMLFile_20261211_121233978.xml)
+
+---
+
+### Mirza International Limited
+**MA** · India · Reported
+
+Mirza International Limited - Mirza International Limited has informed the Exchange regarding De-merger |SUBJECT: De-merger-XBRL
+
+[Open source ↗](https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_1487_WebXMLFile_20261211_121138680.xml)
+
+---
+
+### Mirza International Limited
+**MA** · India · Reported
+
+Mirza International Limited - Mirza International Limited has informed the Exchange about Scheme of Arrangement |SUBJECT: Scheme of Arrangement
+
+[Open source ↗](https://nsearchives.nseindia.in/corporate/MIRZAINT_11122026120926_Letter_to_SE_11122026.pdf)
+
+---
+
+### Texmaco Rail & Engineering Limited
+**MA** · India · Reported
+
+Texmaco Rail & Engineering Limited - TEXMACO RAIL & ENGINEERING LIMITED has informed the Exchange regarding Acquisition of to be incorporated companies |SUBJECT: Acquisition of 'to be incorporated companies'-XBRL
+
+[Open source ↗](https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_4128_WebXMLFile_20261211_112036902.xml)
+
+---
+
+### NDR INVIT Trust
+**IPO** · India · Reported
+
+NDR INVIT Trust - NDR INVIT Trust has informed the Exchange regarding 'Initial Public Offer of NDR InvIT Trust - Filing of Offer Document with Securities and Exchange Board of India'. |SUBJECT: Updates
+
+[Open source ↗](https://nsearchives.nseindia.in/corporate/NDRINVIT_11122026115406_FINALINTIMATIONTONSE.pdf)
+
+---
+
+### TV Vision Limited
 **IBC** · India · Reported
 
-MBL Infrastructure Limited - Approval of Resolution Plan of Suratgarh Bikaner Toll Road Company Pvt Ltd by Committee of Creditors |SUBJECT: General Updates
+TV Vision Limited - TV VISION LIMITED has informed the Exchange about Corporate Insolvency Resolution Process for the event related to Prior or Post-facto intimation of the meetings of Committee of Creditors |SUBJECT: Corporate Insolvency…
 
-[Open source ↗](https://nsearchives.nseindia.in/corporate/MBLINFRA_10122026113457_Approvalofresolutionplan10122026.pdf)
+[Open source ↗](https://nsearchives.nseindia.in/corporate/xbrl/CIRP_14193_WebXMLFile_20261211_131814848.xml)
 
 ---
 
-### Shirpur Gold Refinery Limited
+### TV Vision Limited
 **IBC** · India · Reported
 
-Shirpur Gold Refinery Limited - Shirpur Gold Refinery Limited has informed the Exchange about Corporate Insolvency Resolution Process |SUBJECT: Corporate Insolvency Resolution Process
+TV Vision Limited - TV Vision Limited has informed the Exchange about Corporate Insolvency Resolution Process |SUBJECT: Corporate Insolvency Resolution Process
 
-[Open source ↗](https://nsearchives.nseindia.in/corporate/SHIRPUR-G_10122026094532_Plan_Approval_Order_-_Shirpur.pdf)
+[Open source ↗](https://nsearchives.nseindia.in/corporate/TVVISION_11122026131506_Intimation_of_5th_CoC_Meeting_sd.pdf)
 
 ---
 

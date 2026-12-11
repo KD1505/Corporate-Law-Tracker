@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T07:11:44.305Z",
-  "totalExceptions": 1482,
+  "generatedAt": "2026-12-11T08:45:44.071Z",
+  "totalExceptions": 1483,
   "queued": 500,
   "note": "A bounded editor review queue, not a claim that all flagged entries have been manually checked.",
   "items": [
@@ -252,6 +252,16 @@
       "kind": "deal",
       "importance": "hi",
       "score": 60,
+      "reasons": [
+        "High-impact record without a matched specific official filing"
+      ]
+    },
+    {
+      "id": "cyril-amarchand-mangaldas-trilegal-act-on-encube-2830-crore-ipo",
+      "headline": "Cyril Amarchand Mangaldas, Trilegal, A&O Shearman act on Encube ₹2,830 crore IPO",
+      "kind": "deal",
+      "importance": "hi",
+      "score": 58,
       "reasons": [
         "High-impact record without a matched specific official filing"
       ]
@@ -4994,16 +5004,6 @@
       "score": 17,
       "reasons": [
         "Unverified purported legal adviser: —"
-      ]
-    },
-    {
-      "id": "nse-GILLETTE-16-Jun-2026192150",
-      "headline": "P&G files substantial acquisition disclosure for Gillette India under SEBI Takeover Code",
-      "kind": "disclosure",
-      "importance": "lo",
-      "score": 17,
-      "reasons": [
-        "Unverified purported legal adviser: —, —"
       ]
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T07:11:44.300Z",
+  "generatedAt": "2026-12-11T08:45:44.066Z",
   "groups": [
     {
       "headlineKey": "sammaan capital limited updates",
@@ -9782,6 +9782,26 @@
       ]
     },
     {
+      "headlineKey": "mirza international limited",
+      "count": 2,
+      "entries": [
+        {
+          "id": "NSE-rss-75e81af0e6264f3bcc923c",
+          "headline": "Mirza International Limited",
+          "time": "11 Dec 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_1487_WebXMLFile_20261211_121138680.xml"
+        },
+        {
+          "id": "NSE-rss-0078fbb450a5831bfa4acf",
+          "headline": "Mirza International Limited",
+          "time": "11 Dec 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.in/corporate/MIRZAINT_11122026120926_Letter_to_SE_11122026.pdf"
+        }
+      ]
+    },
+    {
       "headlineKey": "bhagyanagar india limited",
       "count": 2,
       "entries": [
@@ -11738,26 +11758,6 @@
           "time": "24 Sept 2026",
           "kind": "disclosure",
           "source": "https://nsearchives.nseindia.com/corporate/BONLON_24092026163054_INTIMATION_FOR_IN-PRINCIPLE_APPROVAL_RECEIVED_FOR_RIGHT_ISSUE_FINAL.pdf"
-        }
-      ]
-    },
-    {
-      "headlineKey": "pine labs limited acquisition",
-      "count": 2,
-      "entries": [
-        {
-          "id": "nse-PINELABS-21-Oct-2026171915",
-          "headline": "Pine Labs Limited: Acquisition",
-          "time": "21 Oct 2026",
-          "kind": "needs-research",
-          "source": "https://nsearchives.nseindia.com/corporate/PINELABS_21102026171907_SFNPL_Intimation_PLL_Acquisition_Oct_2026.pdf"
-        },
-        {
-          "id": "nse-PINELABS-29-Jun-2026191913",
-          "headline": "Pine Labs Limited: Acquisition",
-          "time": "29 Jun 2026",
-          "kind": "needs-research",
-          "source": "https://nsearchives.nseindia.com/corporate/PINELABS_29062026191855_SFNPL.pdf"
         }
       ]
     }
