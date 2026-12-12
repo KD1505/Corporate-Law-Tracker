@@ -1,11 +1,21 @@
 {
-  "attemptedAt": "2026-12-11T11:08:45.382Z",
+  "attemptedAt": "2026-12-12T11:30:14.736Z",
   "sources": [
     {
       "name": "Treasury",
       "status": "ok",
-      "checkedAt": "2026-12-11T11:08:44.499Z",
+      "checkedAt": "2026-12-12T11:30:13.320Z",
       "items": [
+        {
+          "title": "14th India - UK Economic and Financial Dialogue",
+          "url": "https://www.gov.uk/government/publications/14th-india-uk-economic-and-financial-dialogue",
+          "date": "2026-12-11T17:15:00.000Z"
+        },
+        {
+          "title": "VAT Treatment of Taxi and Private Hire Vehicle Operators",
+          "url": "https://www.gov.uk/government/consultations/vat-treatment-of-taxi-and-private-hire-vehicle-operators",
+          "date": "2026-12-11T13:09:08.000Z"
+        },
         {
           "title": "New UK-India mayoral partnership for West Midlands to bring investment and growth",
           "url": "https://www.gov.uk/government/news/new-uk-india-mayoral-partnership-for-west-midlands-to-bring-investment-and-growth",
@@ -70,23 +80,13 @@
           "title": "Britain steps up push to lead next generation of global financial markets",
           "url": "https://www.gov.uk/government/news/britain-steps-up-push-to-lead-next-generation-of-global-financial-marke",
           "date": "2026-12-07T10:25:00.000Z"
-        },
-        {
-          "title": "DAO 09/26 Fraud Risk",
-          "url": "https://www.gov.uk/government/publications/dao-0926-fraud-risk",
-          "date": "2026-12-07T10:00:06.000Z"
-        },
-        {
-          "title": "DEMAT: The Dematerialisation Market Action Taskforce",
-          "url": "https://www.gov.uk/government/publications/demat-the-dematerialisation-market-action-taskforce",
-          "date": "2026-12-07T10:00:06.000Z"
         }
       ]
     },
     {
       "name": "Companies House",
       "status": "ok",
-      "checkedAt": "2026-12-11T11:08:44.501Z",
+      "checkedAt": "2026-12-12T11:30:13.321Z",
       "items": [
         {
           "title": "Filing your Companies House accounts",
@@ -163,17 +163,17 @@
     {
       "name": "CMA policy",
       "status": "ok",
-      "checkedAt": "2026-12-11T11:08:44.498Z",
+      "checkedAt": "2026-12-12T11:30:13.896Z",
       "items": [
         {
           "title": "Postcode lottery at the pump costing some drivers hundreds a year",
           "url": "https://www.gov.uk/government/news/postcode-lottery-at-the-pump-costing-some-drivers-hundreds-a-year",
-          "date": "2026-12-11T07:01:04.000Z"
+          "date": "2026-12-11T07:01:00.000Z"
         },
         {
           "title": "Road fuel annual monitoring report: December 2026",
           "url": "https://www.gov.uk/government/publications/road-fuel-annual-monitoring-report-december-2026",
-          "date": "2026-12-11T07:00:07.000Z"
+          "date": "2026-12-11T07:00:00.000Z"
         },
         {
           "title": "Competition Act 1998 cases in the sectors regulated by UKCN members",
@@ -245,7 +245,7 @@
     {
       "name": "Business department",
       "status": "ok",
-      "checkedAt": "2026-12-11T11:08:44.918Z",
+      "checkedAt": "2026-12-12T11:30:14.697Z",
       "items": [
         {
           "title": "Make Work Pay: revised code of practice on dismissal and re-engagement",
@@ -260,7 +260,7 @@
         {
           "title": "More clinical trials in the UK to help tackle conditions like obesity and diabetes",
           "url": "https://www.gov.uk/government/news/more-clinical-trials-in-the-uk-to-help-tackle-conditions-like-obesity-and-diabetes",
-          "date": "2026-12-11T10:10:01.000Z"
+          "date": "2026-12-11T10:10:00.000Z"
         },
         {
           "title": "UK support to Ukraine: factsheet",
@@ -290,7 +290,7 @@
         {
           "title": "Ceramics Industry Support Scheme: applicant guidance",
           "url": "https://www.gov.uk/government/publications/ceramics-industry-support-scheme-applicant-guidance",
-          "date": "2026-12-10T00:01:05.000Z"
+          "date": "2026-12-10T00:01:00.000Z"
         },
         {
           "title": "Whistleblowing: list of prescribed people and bodies",
@@ -316,18 +316,13 @@
           "title": "Economic security: behavioural evidence stocktake",
           "url": "https://www.gov.uk/government/publications/economic-security-behavioural-evidence-stocktake",
           "date": "2026-12-09T10:14:59.000Z"
-        },
-        {
-          "title": "Trade union executive elections: guide for trade unions and their members",
-          "url": "https://www.gov.uk/government/publications/trade-union-executive-elections-guide-for-trade-unions-and-their-members",
-          "date": "2026-12-09T09:10:21.000Z"
         }
       ]
     },
     {
       "name": "Bank of England",
       "status": "ok",
-      "checkedAt": "2026-12-11T11:08:44.975Z",
+      "checkedAt": "2026-12-12T11:30:14.523Z",
       "items": [
         {
           "title": "New rules ensure safeguards for insurers’ use of funded reinsurance",
@@ -409,16 +404,16 @@
     {
       "name": "PRA",
       "status": "ok",
-      "checkedAt": "2026-12-11T11:08:45.121Z",
+      "checkedAt": "2026-12-12T11:30:14.656Z",
       "items": [
-        {
-          "title": "PS23/26 – Funded reinsurance",
-          "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/december/funded-reinsurance-policy-statement",
-          "date": "2026-12-11T10:00:00.000Z"
-        },
         {
           "title": "SS5/24 – Funded reinsurance",
           "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2024/july/funded-reinsurance-implementation-approach",
+          "date": "2026-12-11T10:00:00.000Z"
+        },
+        {
+          "title": "PS23/26 – Funded reinsurance",
+          "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/december/funded-reinsurance-policy-statement",
           "date": "2026-12-11T10:00:00.000Z"
         },
         {
@@ -491,8 +486,18 @@
     {
       "name": "FCA",
       "status": "ok",
-      "checkedAt": "2026-12-11T11:08:45.382Z",
+      "checkedAt": "2026-12-12T11:30:14.736Z",
       "items": [
+        {
+          "title": "High Court freezes assets of Hunter Jones",
+          "url": "https://www.fca.org.uk/news/press-releases/high-court-freezes-assets-hunter-jones",
+          "date": null
+        },
+        {
+          "title": "Grosvenor Funding Ltd and Grosvenor Funding (North West) Limited refused Annex 1 registration",
+          "url": "https://www.fca.org.uk/news/news-stories/grosvenor-funding-ltd-and-grosvenor-funding-north-west-limited-refused-annex-1-registration",
+          "date": null
+        },
         {
           "title": "FCA confirms changes to listing rules for closed-ended investment funds",
           "url": "https://www.fca.org.uk/news/press-releases/fca-confirms-changes-listing-rules-closed-ended-investment-funds",
@@ -556,16 +561,6 @@
         {
           "title": "Cyber resilience: building confidence as threats evolve",
           "url": "https://www.fca.org.uk/news/speeches/cyber-resilience-building-confidence-threats-evolve",
-          "date": null
-        },
-        {
-          "title": "Authorities complete 2026 review of payments Memorandum of Understanding",
-          "url": "https://www.fca.org.uk/news/statements/payments-authorities-mou-review-2026",
-          "date": null
-        },
-        {
-          "title": "Check the firm before you invest, FCA warns, as AI scams rise",
-          "url": "https://www.fca.org.uk/news/press-releases/check-firm-you-invest-fca-warns-ai-scams-rise",
           "date": null
         }
       ]

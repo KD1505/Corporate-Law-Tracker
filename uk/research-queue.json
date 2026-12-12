@@ -1,5 +1,5 @@
 {
-  "attemptedAt": "2026-12-11T11:09:03.037Z",
+  "attemptedAt": "2026-12-12T11:30:33.705Z",
   "notice": "Unreviewed issuer-level filing and global counsel news leads; not verified deals, client attributions or evidence of UK relevance. Related dossier IDs are issuer watch links only. Failure retains last successful metadata.",
   "sources": [
     {
@@ -11,7 +11,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0001045609.json",
       "status": "ok",
-      "checkedAt": "2026-12-11T11:08:48.664Z",
+      "checkedAt": "2026-12-12T11:30:19.610Z",
       "items": [
         {
           "title": "8-K · Prologis, Inc.",
@@ -129,7 +129,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0000063754.json",
       "status": "ok",
-      "checkedAt": "2026-12-11T11:08:49.891Z",
+      "checkedAt": "2026-12-12T11:30:20.736Z",
       "items": [
         {
           "title": "8-K · MCCORMICK & CO INC",
@@ -247,7 +247,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0000840489.json",
       "status": "ok",
-      "checkedAt": "2026-12-11T11:08:51.076Z",
+      "checkedAt": "2026-12-12T11:30:21.893Z",
       "items": [
         {
           "title": "8-K · FirstCash Holdings, Inc.",
@@ -365,8 +365,15 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0000839923.json",
       "status": "ok",
-      "checkedAt": "2026-12-11T11:08:52.295Z",
+      "checkedAt": "2026-12-12T11:30:23.051Z",
       "items": [
+        {
+          "title": "6-K · VODAFONE GROUP PUBLIC LTD CO",
+          "date": "2026-12-11",
+          "url": "https://www.sec.gov/Archives/edgar/data/839923/000165495426010497/a9862g.htm",
+          "accession": "0001654954-26-010497",
+          "items": ""
+        },
         {
           "title": "6-K · VODAFONE GROUP PUBLIC LTD CO",
           "date": "2026-12-09",
@@ -464,13 +471,6 @@
           "url": "https://www.sec.gov/Archives/edgar/data/839923/000165495426009171/a6970a.htm",
           "accession": "0001654954-26-009171",
           "items": ""
-        },
-        {
-          "title": "6-K · VODAFONE GROUP PUBLIC LTD CO",
-          "date": "2026-10-27",
-          "url": "https://www.sec.gov/Archives/edgar/data/839923/000165495426009158/a6741a.htm",
-          "accession": "0001654954-26-009158",
-          "items": ""
         }
       ]
     },
@@ -483,8 +483,22 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0000051434.json",
       "status": "ok",
-      "checkedAt": "2026-12-11T11:08:53.591Z",
+      "checkedAt": "2026-12-12T11:30:24.174Z",
       "items": [
+        {
+          "title": "8-K · INTERNATIONAL PAPER CO /NEW/",
+          "date": "2026-12-11",
+          "url": "https://www.sec.gov/Archives/edgar/data/51434/000162828026078656/ip-20261210.htm",
+          "accession": "0001628280-26-078656",
+          "items": "1.01,2.03,9.01"
+        },
+        {
+          "title": "8-K · INTERNATIONAL PAPER CO /NEW/",
+          "date": "2026-12-11",
+          "url": "https://www.sec.gov/Archives/edgar/data/51434/000162828026078650/ip-20261207.htm",
+          "accession": "0001628280-26-078650",
+          "items": "2.01,2.06,5.02,7.01,9.01"
+        },
         {
           "title": "8-K · INTERNATIONAL PAPER CO /NEW/",
           "date": "2026-12-02",
@@ -575,20 +589,6 @@
           "url": "https://www.sec.gov/Archives/edgar/data/51434/000005143426000074/ip-20260331.htm",
           "accession": "0000051434-26-000074",
           "items": ""
-        },
-        {
-          "title": "8-K · INTERNATIONAL PAPER CO /NEW/",
-          "date": "2026-04-30",
-          "url": "https://www.sec.gov/Archives/edgar/data/51434/000005143426000067/ip-20260430.htm",
-          "accession": "0000051434-26-000067",
-          "items": "2.02,9.01"
-        },
-        {
-          "title": "10-K · INTERNATIONAL PAPER CO /NEW/",
-          "date": "2026-02-27",
-          "url": "https://www.sec.gov/Archives/edgar/data/51434/000005143426000055/ip-20251231.htm",
-          "accession": "0000051434-26-000055",
-          "items": ""
         }
       ]
     },
@@ -601,7 +601,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0000883241.json",
       "status": "ok",
-      "checkedAt": "2026-12-11T11:08:54.730Z",
+      "checkedAt": "2026-12-12T11:30:25.293Z",
       "items": [
         {
           "title": "8-K · SYNOPSYS INC",
@@ -719,7 +719,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0000789019.json",
       "status": "ok",
-      "checkedAt": "2026-12-11T11:08:55.868Z",
+      "checkedAt": "2026-12-12T11:30:26.414Z",
       "items": [
         {
           "title": "8-K · MICROSOFT CORP",
@@ -837,7 +837,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0001645590.json",
       "status": "ok",
-      "checkedAt": "2026-12-11T11:08:56.984Z",
+      "checkedAt": "2026-12-12T11:30:27.535Z",
       "items": [
         {
           "title": "8-K · Hewlett Packard Enterprise Co",
@@ -955,7 +955,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0000796343.json",
       "status": "ok",
-      "checkedAt": "2026-12-11T11:08:58.102Z",
+      "checkedAt": "2026-12-12T11:30:28.659Z",
       "items": [
         {
           "title": "8-K · ADOBE INC.",
@@ -1073,7 +1073,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0001730168.json",
       "status": "ok",
-      "checkedAt": "2026-12-11T11:08:59.226Z",
+      "checkedAt": "2026-12-12T11:30:29.780Z",
       "items": [
         {
           "title": "8-K · Broadcom Inc.",
@@ -1191,7 +1191,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0001579878.json",
       "status": "ok",
-      "checkedAt": "2026-12-11T11:09:00.463Z",
+      "checkedAt": "2026-12-12T11:30:30.900Z",
       "items": [
         {
           "title": "10-Q · Figma, Inc.",
@@ -1298,7 +1298,7 @@
       "name": "Clifford Chance news",
       "url": "https://www.cliffordchance.com/rss/rss-feed-news.xml",
       "status": "ok",
-      "checkedAt": "2026-12-11T11:09:01.937Z",
+      "checkedAt": "2026-12-12T11:30:32.606Z",
       "items": [
         {
           "title": "Clifford Chance advises lenders on financing for Advent's majority investment in NZCR Group",
