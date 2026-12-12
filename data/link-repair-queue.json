@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-11T08:45:44.091Z",
-  "sourceCheckAt": "2026-12-11",
-  "flaggedURLs": 225,
-  "queuedURLs": 225,
+  "generatedAt": "2026-12-12T09:01:34.294Z",
+  "sourceCheckAt": "2026-12-12",
+  "flaggedURLs": 219,
+  "queuedURLs": 219,
   "note": "Historical automated 404/410 observations require independent reconfirmation, especially on regulator websites.",
   "items": [
     {
@@ -892,30 +892,6 @@
       "maxPriority": 21
     },
     {
-      "url": "https://www.nseindia.com/regulations/listing-regulations.html",
-      "httpStatus": 404,
-      "affectedRecords": [
-        "nse-GATECHDVR-21-Aug-2026144542"
-      ],
-      "maxPriority": 21
-    },
-    {
-      "url": "https://www.nseindia.com/corporate/content/listed_companies.htm",
-      "httpStatus": 404,
-      "affectedRecords": [
-        "nse-ELGIEQUIP-20-Aug-2026185808"
-      ],
-      "maxPriority": 21
-    },
-    {
-      "url": "https://www.nseindia.com/corporates/corporate_filings.html",
-      "httpStatus": 404,
-      "affectedRecords": [
-        "nse-AHLEAST-20-Aug-2026180900"
-      ],
-      "maxPriority": 21
-    },
-    {
       "url": "https://www.sebi.gov.in/legal/regulations/nov-2011/substantial-acquisition-of-shares-and-takeovers-regulations-2011_34969.html",
       "httpStatus": 404,
       "affectedRecords": [
@@ -1465,22 +1441,6 @@
       "maxPriority": 17
     },
     {
-      "url": "https://www.nseindia.com/corporate/listing",
-      "httpStatus": 404,
-      "affectedRecords": [
-        "nse-KMSUGAR-20-Aug-2026144238"
-      ],
-      "maxPriority": 17
-    },
-    {
-      "url": "https://www.nseindia.com/corporates/corporate_index.html",
-      "httpStatus": 404,
-      "affectedRecords": [
-        "nse-KSHITIJPOL-20-Aug-2026232210"
-      ],
-      "maxPriority": 17
-    },
-    {
       "url": "https://www.sebi.gov.in/legal/regulations/jun-2011/substantial-acquisition-of-shares-and-takeovers-regulations-2011_34505.html",
       "httpStatus": 404,
       "affectedRecords": [
@@ -1509,15 +1469,6 @@
       "httpStatus": 404,
       "affectedRecords": [
         "nse-RHIM-18-Aug-2026164059"
-      ],
-      "maxPriority": 17
-    },
-    {
-      "url": "https://www.nseindia.com/corporates/listingCompanies.html",
-      "httpStatus": 404,
-      "affectedRecords": [
-        "nse-VALUEIND-18-Aug-2026181451",
-        "nse-VARROC-30-Jun-2026130723"
       ],
       "maxPriority": 17
     },

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T08:45:44.071Z",
-  "totalExceptions": 1483,
+  "generatedAt": "2026-12-12T09:01:34.270Z",
+  "totalExceptions": 1510,
   "queued": 500,
   "note": "A bounded editor review queue, not a claim that all flagged entries have been manually checked.",
   "items": [
@@ -3047,6 +3047,16 @@
       ]
     },
     {
+      "id": "nse-KWIL-11-Dec-2026162634",
+      "headline": "Kwality Wall's (India) Limited: News Verification",
+      "kind": "deal",
+      "importance": "lo",
+      "score": 3,
+      "reasons": [
+        "No published source attached"
+      ]
+    },
+    {
       "id": "nse-TALWALKARS-22-Oct-2026200107",
       "headline": "Talwalkars Better Value Fitness Limited: Suspension of Trading",
       "kind": "deal",
@@ -4994,16 +5004,6 @@
       "score": 17,
       "reasons": [
         "Unverified purported legal adviser: —, —"
-      ]
-    },
-    {
-      "id": "nse-NUCLEUS-16-Jun-2026192453",
-      "headline": "Vishnu R Dusad files Regulation 31(4) disclosure under SEBI Takeover Regulations for Nucleus Software",
-      "kind": "disclosure",
-      "importance": "lo",
-      "score": 17,
-      "reasons": [
-        "Unverified purported legal adviser: —"
       ]
     }
   ]

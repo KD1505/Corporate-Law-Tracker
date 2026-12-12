@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T08:45:44.066Z",
+  "generatedAt": "2026-12-12T09:01:34.265Z",
   "groups": [
     {
       "headlineKey": "sammaan capital limited updates",
@@ -225,8 +225,15 @@
     },
     {
       "headlineKey": "skil infrastructure limited corporate insolvency resolution process",
-      "count": 28,
+      "count": 29,
       "entries": [
+        {
+          "id": "nse-SKIL-09-Dec-2026175848",
+          "headline": "SKIL Infrastructure Limited: Corporate Insolvency Resolution Process",
+          "time": "9 Dec 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.in/corporate/Skilinfra_09122026175835_SKIL_March2026_Results_Merged.pdf"
+        },
         {
           "id": "nse-SKIL-11-Nov-2026185020",
           "headline": "SKIL Infrastructure Limited: Corporate Insolvency Resolution Process",
@@ -324,13 +331,117 @@
           "time": "25 Sept 2026",
           "kind": "deal",
           "source": "https://nsearchives.nseindia.com/corporate/Skilinfra_25092026130455_SKIL_Letter_Intimation_12th_COC.pdf"
+        }
+      ]
+    },
+    {
+      "headlineKey": "astron paper board mill limited corporate insolvency resolution process",
+      "count": 20,
+      "entries": [
+        {
+          "id": "nse-ASTRON-09-Dec-2026190103",
+          "headline": "Astron Paper & Board Mill Limited: Corporate Insolvency Resolution Process",
+          "time": "9 Dec 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.in/corporate/ASTRON_09122026190055_Non-Payment.pdf"
         },
         {
-          "id": "nse-SKIL-23-Sep-2026161059",
-          "headline": "SKIL Infrastructure Limited: Corporate Insolvency Resolution Process",
-          "time": "23 Sept 2026",
+          "id": "nse-ASTRON-09-Dec-2026185937",
+          "headline": "Astron Paper & Board Mill Limited: Corporate Insolvency Resolution Process",
+          "time": "9 Dec 2026",
           "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/Skilinfra_23092026161041_Letter_Outcome_11th_COC.pdf"
+          "source": "https://nsearchives.nseindia.in/corporate/ASTRON_09122026185911_Non-Compliance.pdf"
+        },
+        {
+          "id": "nse-ASTRON-28-Nov-2026170017",
+          "headline": "Astron Paper & Board Mill Limited: Corporate Insolvency Resolution Process",
+          "time": "28 Nov 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.in/corporate/ASTRON_28112026165940_Commencement_of_E-Voting_of_8th_CoC.pdf"
+        },
+        {
+          "id": "nse-ASTRON-07-Nov-2026171212",
+          "headline": "Astron Paper & Board Mill Limited: Corporate Insolvency Resolution Process",
+          "time": "7 Nov 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.com/corporate/ASTRON_07112026171147_Intimation_8th_Oct_2026.pdf"
+        },
+        {
+          "id": "nse-ASTRON-07-Nov-2026171059",
+          "headline": "Astron Paper & Board Mill Limited: Corporate Insolvency Resolution Process",
+          "time": "7 Nov 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.com/corporate/ASTRON_07112026171030_Intimation_7th_Nov_2026.pdf"
+        },
+        {
+          "id": "nse-ASTRON-07-Nov-2026170930",
+          "headline": "Astron Paper & Board Mill Limited: Corporate Insolvency Resolution Process",
+          "time": "7 Nov 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.com/corporate/ASTRON_07112026170800_E_Voting_6th_Meeting.pdf"
+        },
+        {
+          "id": "nse-ASTRON-04-Nov-2026175740",
+          "headline": "Astron Paper & Board Mill Limited: Corporate Insolvency Resolution Process",
+          "time": "4 Nov 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.com/corporate/ASTRON_04112026175719_Letter_7th_CoC_Signed.pdf"
+        },
+        {
+          "id": "nse-ASTRON-15-Oct-2026180426",
+          "headline": "Astron Paper & Board Mill Limited: Corporate Insolvency Resolution Process",
+          "time": "15 Oct 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.com/corporate/ASTRON_15102026180409_Exchange_Intimation_-6th_CoC_Meeting.pdf"
+        },
+        {
+          "id": "nse-ASTRON-08-Oct-2026143021",
+          "headline": "Astron Paper & Board Mill Limited: Corporate Insolvency Resolution Process",
+          "time": "8 Oct 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.com/corporate/ASTRON_08102026142934_Outcome-_5th_meeting.pdf"
+        },
+        {
+          "id": "nse-ASTRON-22-Sep-2026173904",
+          "headline": "Astron Paper & Board Mill Limited: Corporate Insolvency Resolution Process",
+          "time": "22 Sept 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.com/corporate/ASTRON_22092026173840_Outcome-_4th_meeting.pdf"
+        },
+        {
+          "id": "nse-ASTRON-19-Sep-2026152115",
+          "headline": "Astron Paper & Board Mill Limited: Corporate Insolvency Resolution Process",
+          "time": "19 Sept 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.com/corporate/ASTRON_19092026151922_Letter-_5th_meeting.pdf"
+        },
+        {
+          "id": "nse-ASTRON-17-Sep-2026193434",
+          "headline": "Astron Paper & Board Mill Limited: Corporate Insolvency Resolution Process",
+          "time": "17 Sept 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.com/corporate/ASTRON_17092026193324_Intimation_to_NSE.pdf"
+        },
+        {
+          "id": "nse-ASTRON-16-Sep-2026161203",
+          "headline": "Astron Paper & Board Mill Limited: Corporate Insolvency Resolution Process",
+          "time": "16 Sept 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.com/corporate/ASTRON_16092026161154_Intimation_regarding_initiation_of_Comtempt_Proceedings.pdf"
+        },
+        {
+          "id": "nse-ASTRON-16-Sep-2026161102",
+          "headline": "Astron Paper & Board Mill Limited: Corporate Insolvency Resolution Process",
+          "time": "16 Sept 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.com/corporate/ASTRON_16092026161054_Intimation_regarding_E_Voting_in_4th_CoC.pdf"
+        },
+        {
+          "id": "nse-ASTRON-16-Sep-2026160958",
+          "headline": "Astron Paper & Board Mill Limited: Corporate Insolvency Resolution Process",
+          "time": "16 Sept 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.com/corporate/ASTRON_16092026160948_Intimation_regarding_delay_in_conducting_AGM.pdf"
         }
       ]
     },
@@ -446,113 +557,113 @@
       ]
     },
     {
-      "headlineKey": "astron paper board mill limited corporate insolvency resolution process",
-      "count": 18,
+      "headlineKey": "tv vision limited corporate insolvency resolution process",
+      "count": 15,
       "entries": [
         {
-          "id": "nse-ASTRON-28-Nov-2026170017",
-          "headline": "Astron Paper & Board Mill Limited: Corporate Insolvency Resolution Process",
-          "time": "28 Nov 2026",
+          "id": "nse-TVVISION-11-Dec-2026185606",
+          "headline": "TV Vision Limited: Corporate Insolvency Resolution Process",
+          "time": "11 Dec 2026",
           "kind": "deal",
-          "source": "https://nsearchives.nseindia.in/corporate/ASTRON_28112026165940_Commencement_of_E-Voting_of_8th_CoC.pdf"
+          "source": "https://nsearchives.nseindia.in/corporate/TVVISION_11122026185557_Outcome_of_5th_CoC_Meeting_sd.pdf"
         },
         {
-          "id": "nse-ASTRON-07-Nov-2026171212",
-          "headline": "Astron Paper & Board Mill Limited: Corporate Insolvency Resolution Process",
-          "time": "7 Nov 2026",
+          "id": "nse-TVVISION-11-Dec-2026131515",
+          "headline": "TV Vision Limited: Corporate Insolvency Resolution Process",
+          "time": "11 Dec 2026",
           "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/ASTRON_07112026171147_Intimation_8th_Oct_2026.pdf"
+          "source": "https://nsearchives.nseindia.in/corporate/TVVISION_11122026131506_Intimation_of_5th_CoC_Meeting_sd.pdf"
         },
         {
-          "id": "nse-ASTRON-07-Nov-2026171059",
-          "headline": "Astron Paper & Board Mill Limited: Corporate Insolvency Resolution Process",
-          "time": "7 Nov 2026",
+          "id": "nse-TVVISION-09-Dec-2026183425",
+          "headline": "TV Vision Limited: Corporate Insolvency Resolution Process",
+          "time": "9 Dec 2026",
           "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/ASTRON_07112026171030_Intimation_7th_Nov_2026.pdf"
+          "source": "https://nsearchives.nseindia.in/corporate/TVVISION_09122026183224_Outcome_of_4th_COC_Meeting_signed.pdf"
         },
         {
-          "id": "nse-ASTRON-07-Nov-2026170930",
-          "headline": "Astron Paper & Board Mill Limited: Corporate Insolvency Resolution Process",
-          "time": "7 Nov 2026",
+          "id": "nse-TVVISION-03-Nov-2026181426",
+          "headline": "TV Vision Limited: Corporate Insolvency Resolution Process",
+          "time": "3 Nov 2026",
           "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/ASTRON_07112026170800_E_Voting_6th_Meeting.pdf"
+          "source": "https://nsearchives.nseindia.com/corporate/TVVISION_03112026181410_Outcome_of_3rd_CoC_Meeting_sd.pdf"
         },
         {
-          "id": "nse-ASTRON-04-Nov-2026175740",
-          "headline": "Astron Paper & Board Mill Limited: Corporate Insolvency Resolution Process",
-          "time": "4 Nov 2026",
+          "id": "nse-TVVISION-16-Oct-2026175708",
+          "headline": "TV Vision Limited: Corporate Insolvency Resolution Process",
+          "time": "16 Oct 2026",
           "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/ASTRON_04112026175719_Letter_7th_CoC_Signed.pdf"
+          "source": "https://nsearchives.nseindia.com/corporate/TVVISION_16102026175700_Intimation_of_3rd_CoC_Meeting_sd.pdf"
         },
         {
-          "id": "nse-ASTRON-15-Oct-2026180426",
-          "headline": "Astron Paper & Board Mill Limited: Corporate Insolvency Resolution Process",
-          "time": "15 Oct 2026",
+          "id": "nse-TVVISION-06-Oct-2026182647",
+          "headline": "TV Vision Limited: Corporate Insolvency Resolution Process",
+          "time": "6 Oct 2026",
           "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/ASTRON_15102026180409_Exchange_Intimation_-6th_CoC_Meeting.pdf"
+          "source": "https://nsearchives.nseindia.com/corporate/TVVISION_06102026182614_Intimation_EOI_-sd.pdf"
         },
         {
-          "id": "nse-ASTRON-08-Oct-2026143021",
-          "headline": "Astron Paper & Board Mill Limited: Corporate Insolvency Resolution Process",
-          "time": "8 Oct 2026",
+          "id": "nse-TVVISION-02-Oct-2026144635",
+          "headline": "TV Vision Limited: Corporate Insolvency Resolution Process",
+          "time": "2 Oct 2026",
           "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/ASTRON_08102026142934_Outcome-_5th_meeting.pdf"
+          "source": "https://nsearchives.nseindia.com/corporate/TVVISION_02102026144607_Outcome_2nd_COC_meeting_Signed.pdf"
         },
         {
-          "id": "nse-ASTRON-22-Sep-2026173904",
-          "headline": "Astron Paper & Board Mill Limited: Corporate Insolvency Resolution Process",
-          "time": "22 Sept 2026",
+          "id": "nse-TVVISION-25-Sep-2026142931",
+          "headline": "TV Vision Limited: Corporate Insolvency Resolution Process",
+          "time": "25 Sept 2026",
           "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/ASTRON_22092026173840_Outcome-_4th_meeting.pdf"
+          "source": "https://nsearchives.nseindia.com/corporate/TVVISION_25092026142923_Intimation_of_CoC_Meeting_Signed.pdf"
         },
         {
-          "id": "nse-ASTRON-19-Sep-2026152115",
-          "headline": "Astron Paper & Board Mill Limited: Corporate Insolvency Resolution Process",
-          "time": "19 Sept 2026",
+          "id": "nse-TVVISION-18-Sep-2026205714",
+          "headline": "TV Vision Limited: Corporate Insolvency Resolution Process",
+          "time": "18 Sept 2026",
           "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/ASTRON_19092026151922_Letter-_5th_meeting.pdf"
+          "source": "https://nsearchives.nseindia.com/corporate/TVVISION_18092026205621_Appointment_of_RP_signed.pdf"
         },
         {
-          "id": "nse-ASTRON-17-Sep-2026193434",
-          "headline": "Astron Paper & Board Mill Limited: Corporate Insolvency Resolution Process",
-          "time": "17 Sept 2026",
+          "id": "nse-TVVISION-18-Sep-2026204819",
+          "headline": "TV Vision Limited: Corporate Insolvency Resolution Process",
+          "time": "18 Sept 2026",
           "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/ASTRON_17092026193324_Intimation_to_NSE.pdf"
+          "source": "https://nsearchives.nseindia.com/corporate/TVVISION_18092026204804_Outcome_of_1st_COC_meeting_Signed.pdf"
         },
         {
-          "id": "nse-ASTRON-16-Sep-2026161203",
-          "headline": "Astron Paper & Board Mill Limited: Corporate Insolvency Resolution Process",
-          "time": "16 Sept 2026",
+          "id": "nse-TVVISION-29-Aug-2026200530",
+          "headline": "TV Vision Limited: Corporate Insolvency Resolution Process",
+          "time": "29 Aug 2026",
           "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/ASTRON_16092026161154_Intimation_regarding_initiation_of_Comtempt_Proceedings.pdf"
+          "source": "https://nsearchives.nseindia.com/corporate/TVVISION_29082026200519_Intimation_of_CoC_Meeting-1-sd.pdf"
         },
         {
-          "id": "nse-ASTRON-16-Sep-2026161102",
-          "headline": "Astron Paper & Board Mill Limited: Corporate Insolvency Resolution Process",
-          "time": "16 Sept 2026",
+          "id": "nse-TVVISION-29-Aug-2026200142",
+          "headline": "TV Vision Limited: Corporate Insolvency Resolution Process",
+          "time": "29 Aug 2026",
           "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/ASTRON_16092026161054_Intimation_regarding_E_Voting_in_4th_CoC.pdf"
+          "source": "https://nsearchives.nseindia.com/corporate/TVVISION_29082026200126_Intimation_to_Stk_exchange_list_of_claims_-_sd.pdf"
         },
         {
-          "id": "nse-ASTRON-16-Sep-2026160958",
-          "headline": "Astron Paper & Board Mill Limited: Corporate Insolvency Resolution Process",
-          "time": "16 Sept 2026",
+          "id": "nse-TVVISION-02-Aug-2026002534",
+          "headline": "TV Vision Limited: Corporate Insolvency Resolution Process",
+          "time": "2 Aug 2026",
           "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/ASTRON_16092026160948_Intimation_regarding_delay_in_conducting_AGM.pdf"
+          "source": "https://nsearchives.nseindia.com/corporate/TVVISION_02082026002314_Intimation_to_SE_PA_TVVL_signed.pdf"
         },
         {
-          "id": "nse-ASTRON-16-Sep-2026160854",
-          "headline": "Astron Paper & Board Mill Limited: Corporate Insolvency Resolution Process",
-          "time": "16 Sept 2026",
+          "id": "nse-TVVISION-31-Jul-2026165652",
+          "headline": "TV Vision Limited: Corporate Insolvency Resolution Process",
+          "time": "31 Jul 2026",
           "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/ASTRON_16092026160842_Intimation_regarding_application_under_section_19_2_.pdf"
+          "source": "https://nsearchives.nseindia.com/corporate/TVVISION_31072026165615_Intimation_to_SE_Detailed_Order_TVVL.pdf"
         },
         {
-          "id": "nse-ASTRON-02-Sep-2026174616",
-          "headline": "Astron Paper & Board Mill Limited: Corporate Insolvency Resolution Process",
-          "time": "2 Sept 2026",
+          "id": "nse-TVVISION-30-Jul-2026173228",
+          "headline": "TV Vision Limited: Corporate Insolvency Resolution Process",
+          "time": "30 Jul 2026",
           "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/ASTRON_02092026174556_Letter-_4th_meeting.pdf"
+          "source": "https://nsearchives.nseindia.com/corporate/TVVISION_30072026173212_Intimation_to_SE_Order_awaited_TVVL.pdf"
         }
       ]
     },
@@ -869,92 +980,92 @@
       ]
     },
     {
-      "headlineKey": "tv vision limited corporate insolvency resolution process",
+      "headlineKey": "osia hyper retail limited corporate insolvency resolution process",
       "count": 12,
       "entries": [
         {
-          "id": "nse-TVVISION-03-Nov-2026181426",
-          "headline": "TV Vision Limited: Corporate Insolvency Resolution Process",
-          "time": "3 Nov 2026",
+          "id": "nse-OSIAHYPER-11-Dec-2026203349",
+          "headline": "Osia Hyper Retail Limited: Corporate Insolvency Resolution Process",
+          "time": "11 Dec 2026",
           "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/TVVISION_03112026181410_Outcome_of_3rd_CoC_Meeting_sd.pdf"
+          "source": "https://nsearchives.nseindia.in/corporate/OSIAHYPER_11122026203324_Outcome_of_BM_and_Newspaper_Publication.pdf"
         },
         {
-          "id": "nse-TVVISION-16-Oct-2026175708",
-          "headline": "TV Vision Limited: Corporate Insolvency Resolution Process",
-          "time": "16 Oct 2026",
+          "id": "nse-OSIAHYPER-23-Oct-2026133319",
+          "headline": "Osia Hyper Retail Limited: Corporate Insolvency Resolution Process",
+          "time": "23 Oct 2026",
           "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/TVVISION_16102026175700_Intimation_of_3rd_CoC_Meeting_sd.pdf"
+          "source": "https://nsearchives.nseindia.com/corporate/OSIAHYPER_23102026133211_Postfactointimation.pdf"
         },
         {
-          "id": "nse-TVVISION-06-Oct-2026182647",
-          "headline": "TV Vision Limited: Corporate Insolvency Resolution Process",
+          "id": "nse-OSIAHYPER-21-Oct-2026160116",
+          "headline": "Osia Hyper Retail Limited: Corporate Insolvency Resolution Process",
+          "time": "21 Oct 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.com/corporate/OSIAHYPER_21102026155927_Intimation_of_Meeting_of_8th_CoC_Meeting_Osia.pdf"
+        },
+        {
+          "id": "nse-OSIAHYPER-06-Oct-2026164802",
+          "headline": "Osia Hyper Retail Limited: Corporate Insolvency Resolution Process",
           "time": "6 Oct 2026",
           "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/TVVISION_06102026182614_Intimation_EOI_-sd.pdf"
+          "source": "https://nsearchives.nseindia.com/corporate/OSIAHYPER_06102026164539_IntimationFormGOsia.pdf"
         },
         {
-          "id": "nse-TVVISION-02-Oct-2026144635",
-          "headline": "TV Vision Limited: Corporate Insolvency Resolution Process",
-          "time": "2 Oct 2026",
+          "id": "nse-OSIAHYPER-29-Sep-2026170434",
+          "headline": "Osia Hyper Retail Limited: Corporate Insolvency Resolution Process",
+          "time": "29 Sept 2026",
           "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/TVVISION_02102026144607_Outcome_2nd_COC_meeting_Signed.pdf"
+          "source": "https://nsearchives.nseindia.com/corporate/OSIAHYPER_29092026170417_NSE_Outcome_of_the7thCoC_Meeting.pdf"
         },
         {
-          "id": "nse-TVVISION-25-Sep-2026142931",
-          "headline": "TV Vision Limited: Corporate Insolvency Resolution Process",
+          "id": "nse-OSIAHYPER-25-Sep-2026155645",
+          "headline": "Osia Hyper Retail Limited: Corporate Insolvency Resolution Process",
           "time": "25 Sept 2026",
           "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/TVVISION_25092026142923_Intimation_of_CoC_Meeting_Signed.pdf"
+          "source": "https://nsearchives.nseindia.com/corporate/OSIAHYPER_25092026155633_Intimation_to_NSE.pdf"
         },
         {
-          "id": "nse-TVVISION-18-Sep-2026205714",
-          "headline": "TV Vision Limited: Corporate Insolvency Resolution Process",
-          "time": "18 Sept 2026",
+          "id": "nse-OSIAHYPER-25-Sep-2026155416",
+          "headline": "Osia Hyper Retail Limited: Corporate Insolvency Resolution Process",
+          "time": "25 Sept 2026",
           "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/TVVISION_18092026205621_Appointment_of_RP_signed.pdf"
+          "source": "https://nsearchives.nseindia.com/corporate/OSIAHYPER_25092026155359_RP_Appointment_order.pdf"
         },
         {
-          "id": "nse-TVVISION-18-Sep-2026204819",
-          "headline": "TV Vision Limited: Corporate Insolvency Resolution Process",
-          "time": "18 Sept 2026",
+          "id": "nse-OSIAHYPER-17-Sep-2026182135",
+          "headline": "Osia Hyper Retail Limited: Corporate Insolvency Resolution Process",
+          "time": "17 Sept 2026",
           "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/TVVISION_18092026204804_Outcome_of_1st_COC_meeting_Signed.pdf"
+          "source": "https://nsearchives.nseindia.com/corporate/OSIAHYPER_17092026182033_RP_Appointment_Letter.pdf"
         },
         {
-          "id": "nse-TVVISION-29-Aug-2026200530",
-          "headline": "TV Vision Limited: Corporate Insolvency Resolution Process",
-          "time": "29 Aug 2026",
+          "id": "nse-OSIAHYPER-11-Sep-2026183417",
+          "headline": "Osia Hyper Retail Limited: Corporate Insolvency Resolution Process",
+          "time": "11 Sept 2026",
           "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/TVVISION_29082026200519_Intimation_of_CoC_Meeting-1-sd.pdf"
+          "source": "https://nsearchives.nseindia.com/corporate/OSIAHYPER_11092026183319_Disclosure_of_the_6th_CoC_Meeting___1_.pdf"
         },
         {
-          "id": "nse-TVVISION-29-Aug-2026200142",
-          "headline": "TV Vision Limited: Corporate Insolvency Resolution Process",
-          "time": "29 Aug 2026",
+          "id": "nse-OSIAHYPER-08-Sep-2026134357",
+          "headline": "Osia Hyper Retail Limited: Corporate Insolvency Resolution Process",
+          "time": "8 Sept 2026",
           "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/TVVISION_29082026200126_Intimation_to_Stk_exchange_list_of_claims_-_sd.pdf"
+          "source": "https://nsearchives.nseindia.com/corporate/OSIAHYPER_08092026134335_Disclosure_of_the_6th_CoC_Meeting_.pdf"
         },
         {
-          "id": "nse-TVVISION-02-Aug-2026002534",
-          "headline": "TV Vision Limited: Corporate Insolvency Resolution Process",
-          "time": "2 Aug 2026",
+          "id": "nse-OSIAHYPER-01-Aug-2026182324",
+          "headline": "Osia Hyper Retail Limited: Corporate Insolvency Resolution Process",
+          "time": "1 Aug 2026",
           "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/TVVISION_02082026002314_Intimation_to_SE_PA_TVVL_signed.pdf"
+          "source": "https://nsearchives.nseindia.com/corporate/OSIAHYPER_01082026182115_OutcomeOfThe4thCoCMeeting.pdf"
         },
         {
-          "id": "nse-TVVISION-31-Jul-2026165652",
-          "headline": "TV Vision Limited: Corporate Insolvency Resolution Process",
-          "time": "31 Jul 2026",
+          "id": "nse-OSIAHYPER-28-Jul-2026122100",
+          "headline": "Osia Hyper Retail Limited: Corporate Insolvency Resolution Process",
+          "time": "28 Jul 2026",
           "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/TVVISION_31072026165615_Intimation_to_SE_Detailed_Order_TVVL.pdf"
-        },
-        {
-          "id": "nse-TVVISION-30-Jul-2026173228",
-          "headline": "TV Vision Limited: Corporate Insolvency Resolution Process",
-          "time": "30 Jul 2026",
-          "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/TVVISION_30072026173212_Intimation_to_SE_Order_awaited_TVVL.pdf"
+          "source": "https://nsearchives.nseindia.com/corporate/OSIAHYPER_28072026121433_Disclosure_of_the_4th_CoC_Meeting_28072026.pdf"
         }
       ]
     },
@@ -1139,85 +1250,78 @@
       ]
     },
     {
-      "headlineKey": "osia hyper retail limited corporate insolvency resolution process",
-      "count": 11,
+      "headlineKey": "samvardhana motherson international limited general updates",
+      "count": 10,
       "entries": [
         {
-          "id": "nse-OSIAHYPER-23-Oct-2026133319",
-          "headline": "Osia Hyper Retail Limited: Corporate Insolvency Resolution Process",
-          "time": "23 Oct 2026",
-          "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/OSIAHYPER_23102026133211_Postfactointimation.pdf"
+          "id": "nse-MOTHERSON-11-Dec-2026141512",
+          "headline": "Samvardhana Motherson International Limited: General Updates",
+          "time": "11 Dec 2026",
+          "kind": "disclosure",
+          "source": "https://nsearchives.nseindia.in/corporate/MOTHERSON_11122026141501_Disclosure_Autocruis_11122026.pdf"
         },
         {
-          "id": "nse-OSIAHYPER-21-Oct-2026160116",
-          "headline": "Osia Hyper Retail Limited: Corporate Insolvency Resolution Process",
-          "time": "21 Oct 2026",
-          "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/OSIAHYPER_21102026155927_Intimation_of_Meeting_of_8th_CoC_Meeting_Osia.pdf"
+          "id": "nse-MOTHERSON-05-Nov-2026150659",
+          "headline": "Samvardhana Motherson International Limited: General Updates",
+          "time": "5 Nov 2026",
+          "kind": "disclosure",
+          "source": "https://nsearchives.nseindia.com/corporate/MOTHERSON_05112026150641_Acquisition.pdf"
         },
         {
-          "id": "nse-OSIAHYPER-06-Oct-2026164802",
-          "headline": "Osia Hyper Retail Limited: Corporate Insolvency Resolution Process",
-          "time": "6 Oct 2026",
-          "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/OSIAHYPER_06102026164539_IntimationFormGOsia.pdf"
+          "id": "nse-MOTHERSON-24-Sep-2026180943",
+          "headline": "Samvardhana Motherson International Limited: General Updates",
+          "time": "24 Sept 2026",
+          "kind": "disclosure",
+          "source": "https://nsearchives.nseindia.com/corporate/MOTHERSON_24092026180921_SE_Disclosure_-_AES.pdf"
         },
         {
-          "id": "nse-OSIAHYPER-29-Sep-2026170434",
-          "headline": "Osia Hyper Retail Limited: Corporate Insolvency Resolution Process",
-          "time": "29 Sept 2026",
-          "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/OSIAHYPER_29092026170417_NSE_Outcome_of_the7thCoC_Meeting.pdf"
+          "id": "nse-MOTHERSON-17-Aug-2026182909",
+          "headline": "Samvardhana Motherson International Limited: General Updates",
+          "time": "17 Aug 2026",
+          "kind": "disclosure",
+          "source": "https://nsearchives.nseindia.com/corporate/MOTHERSON_17082026182852_Update_on_acquisition_of_Shenzhen_Autocruis_Technology_Co_Ltd.pdf"
         },
         {
-          "id": "nse-OSIAHYPER-25-Sep-2026155645",
-          "headline": "Osia Hyper Retail Limited: Corporate Insolvency Resolution Process",
-          "time": "25 Sept 2026",
-          "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/OSIAHYPER_25092026155633_Intimation_to_NSE.pdf"
+          "id": "nse-MOTHERSON-03-Aug-2026214319",
+          "headline": "Samvardhana Motherson International Limited: General Updates",
+          "time": "3 Aug 2026",
+          "kind": "disclosure",
+          "source": "https://nsearchives.nseindia.com/corporate/MOTHERSON_03082026214312_SE_Disclosure_MSSL_Global_RSA.pdf"
         },
         {
-          "id": "nse-OSIAHYPER-25-Sep-2026155416",
-          "headline": "Osia Hyper Retail Limited: Corporate Insolvency Resolution Process",
-          "time": "25 Sept 2026",
-          "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/OSIAHYPER_25092026155359_RP_Appointment_order.pdf"
+          "id": "nse-MOTHERSON-22-Jul-2026103809",
+          "headline": "Samvardhana Motherson International Limited: General Updates",
+          "time": "22 Jul 2026",
+          "kind": "disclosure",
+          "source": "https://nsearchives.nseindia.com/corporate/MOTHERSON_22072026103752_SAMIL_SE_Disclosure_Final_Closing_Yutaka_21072026_Clean.pdf"
         },
         {
-          "id": "nse-OSIAHYPER-17-Sep-2026182135",
-          "headline": "Osia Hyper Retail Limited: Corporate Insolvency Resolution Process",
-          "time": "17 Sept 2026",
-          "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/OSIAHYPER_17092026182033_RP_Appointment_Letter.pdf"
+          "id": "nse-MOTHERSON-17-Jul-2026222742",
+          "headline": "Samvardhana Motherson International Limited: General Updates",
+          "time": "17 Jul 2026",
+          "kind": "disclosure",
+          "source": "https://nsearchives.nseindia.com/corporate/MOTHERSON_17072026222732_Update_on_Yutaka_Acquisition_17072026.pdf"
         },
         {
-          "id": "nse-OSIAHYPER-11-Sep-2026183417",
-          "headline": "Osia Hyper Retail Limited: Corporate Insolvency Resolution Process",
-          "time": "11 Sept 2026",
-          "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/OSIAHYPER_11092026183319_Disclosure_of_the_6th_CoC_Meeting___1_.pdf"
+          "id": "nse-MOTHERSON-14-Jul-2026194413",
+          "headline": "Samvardhana Motherson International Limited: General Updates",
+          "time": "14 Jul 2026",
+          "kind": "disclosure",
+          "source": "https://nsearchives.nseindia.com/corporate/MOTHERSON_14072026194359_SE_Disclosure_Yutaka_14072026.pdf"
         },
         {
-          "id": "nse-OSIAHYPER-08-Sep-2026134357",
-          "headline": "Osia Hyper Retail Limited: Corporate Insolvency Resolution Process",
-          "time": "8 Sept 2026",
-          "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/OSIAHYPER_08092026134335_Disclosure_of_the_6th_CoC_Meeting_.pdf"
+          "id": "nse-MOTHERSON-03-Jul-2026202444",
+          "headline": "Samvardhana Motherson International Limited: General Updates",
+          "time": "3 Jul 2026",
+          "kind": "disclosure",
+          "source": "https://nsearchives.nseindia.com/corporate/MOTHERSON_03072026202412_Disclosure.pdf"
         },
         {
-          "id": "nse-OSIAHYPER-01-Aug-2026182324",
-          "headline": "Osia Hyper Retail Limited: Corporate Insolvency Resolution Process",
-          "time": "1 Aug 2026",
-          "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/OSIAHYPER_01082026182115_OutcomeOfThe4thCoCMeeting.pdf"
-        },
-        {
-          "id": "nse-OSIAHYPER-28-Jul-2026122100",
-          "headline": "Osia Hyper Retail Limited: Corporate Insolvency Resolution Process",
-          "time": "28 Jul 2026",
-          "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/OSIAHYPER_28072026121433_Disclosure_of_the_4th_CoC_Meeting_28072026.pdf"
+          "id": "nse-MOTHERSON-17-Jun-2026113732",
+          "headline": "Samvardhana Motherson International Limited: General Updates",
+          "time": "17 Jun 2026",
+          "kind": "disclosure",
+          "source": "https://nsearchives.nseindia.com/corporate/MOTHERSON_17062026113712_SE_Disclosure_17062026.pdf"
         }
       ]
     },
@@ -1602,6 +1706,144 @@
       ]
     },
     {
+      "headlineKey": "tci express limited updates",
+      "count": 9,
+      "entries": [
+        {
+          "id": "nse-TCIEXP-10-Dec-2026161040",
+          "headline": "TCI Express Limited: Updates",
+          "time": "10 Dec 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.in/corporate/TCIEXP_10122026161032_StockExchangeIntimationTCIExpressconso.pdf"
+        },
+        {
+          "id": "nse-TCIEXP-09-Dec-2026172154",
+          "headline": "TCI Express Limited: Updates",
+          "time": "9 Dec 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.in/corporate/TCIEXP_09122026172002_StockExchangeIntimationChander.pdf"
+        },
+        {
+          "id": "nse-TCIEXP-01-Oct-2026154538",
+          "headline": "TCI Express Limited: Updates",
+          "time": "1 Oct 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.com/corporate/TCIEXP_01102026154529_StockExcahngeIntimationTakover.pdf"
+        },
+        {
+          "id": "nse-TCIEXP-30-Sep-2026160000",
+          "headline": "TCI Express Limited: Updates",
+          "time": "30 Sept 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.com/corporate/TCIEXP_30092026155942_StockExchangeIntimationReg29.pdf"
+        },
+        {
+          "id": "nse-TCIEXP-10-Sep-2026113216",
+          "headline": "TCI Express Limited: Updates",
+          "time": "10 Sept 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.com/corporate/TCIEXP_10092026113201_Takeover_Regulation__Disclosure.pdf"
+        },
+        {
+          "id": "nse-TCIEXP-03-Sep-2026220410",
+          "headline": "TCI Express Limited: Updates",
+          "time": "3 Sept 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.com/corporate/TCIEXP_03092026220358_Takeover_Regulation_-Disclosure.pdf"
+        },
+        {
+          "id": "nse-TCIEXP-29-Aug-2026172400",
+          "headline": "TCI Express Limited: Updates",
+          "time": "29 Aug 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.com/corporate/TCIEXP_29082026172352_Takeover_Regulation_Disclosure.pdf"
+        },
+        {
+          "id": "nse-TCIEXP-17-Jul-2026172705",
+          "headline": "TCI Express Limited: Updates",
+          "time": "17 Jul 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.com/corporate/TCIEXP_17072026172634_StockExcahnge.pdf"
+        },
+        {
+          "id": "nse-TCIEXP-01-Jul-2026130159",
+          "headline": "TCI Express Limited: Updates",
+          "time": "1 Jul 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.com/corporate/TCIEXP_01072026130145_StockExchangeUplaoding-Takeover.pdf"
+        }
+      ]
+    },
+    {
+      "headlineKey": "shakti pumps india limited acquisition",
+      "count": 9,
+      "entries": [
+        {
+          "id": "nse-SHAKTIPUMP-09-Dec-2026172932",
+          "headline": "Shakti Pumps (India) Limited: Acquisition",
+          "time": "9 Dec 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.in/corporate/SHAKTIPUMP_09122026172846_IntimationunderReg30ShaktiEnergy.pdf"
+        },
+        {
+          "id": "nse-SHAKTIPUMP-22-Oct-2026144122",
+          "headline": "Shakti Pumps (India) Limited: Acquisition",
+          "time": "22 Oct 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.com/corporate/SHAKTIPUMP_22102026144057_IntimationunderReg30.pdf"
+        },
+        {
+          "id": "nse-SHAKTIPUMP-12-Oct-2026155106",
+          "headline": "Shakti Pumps (India) Limited: Acquisition",
+          "time": "12 Oct 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.com/corporate/SHAKTIPUMP_12102026154933_IntimationunderReg30.pdf"
+        },
+        {
+          "id": "nse-SHAKTIPUMP-12-Oct-2026154135",
+          "headline": "Shakti Pumps (India) Limited: Acquisition",
+          "time": "12 Oct 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.com/corporate/SHAKTIPUMP_12102026153740_IntimationunderReg30.pdf"
+        },
+        {
+          "id": "nse-SHAKTIPUMP-08-Oct-2026154711",
+          "headline": "Shakti Pumps (India) Limited: Acquisition",
+          "time": "8 Oct 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.com/corporate/SHAKTIPUMP_08102026154638_IntimationunderReg30ShaktiEnergy.pdf"
+        },
+        {
+          "id": "nse-SHAKTIPUMP-14-Sep-2026174815",
+          "headline": "Shakti Pumps (India) Limited: Acquisition",
+          "time": "14 Sept 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.com/corporate/SHAKTIPUMP_14092026174733_IntimationunderReg30ShaktiEnergy.pdf"
+        },
+        {
+          "id": "nse-SHAKTIPUMP-05-Sep-2026145459",
+          "headline": "Shakti Pumps (India) Limited: Acquisition",
+          "time": "5 Sept 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.com/corporate/SHAKTIPUMP_05092026145433_IntimationunderReg30ShaktiEnergy.pdf"
+        },
+        {
+          "id": "nse-SHAKTIPUMP-17-Jul-2026141912",
+          "headline": "Shakti Pumps (India) Limited: Acquisition",
+          "time": "17 Jul 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.com/corporate/SHAKTIPUMP_17072026141839_IntimationunderReg30ShaktiEV.pdf"
+        },
+        {
+          "id": "nse-SHAKTIPUMP-12-Jun-2026150106",
+          "headline": "Shakti Pumps (India) Limited: Acquisition",
+          "time": "12 Jun 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.com/corporate/SHAKTIPUMP_12062026150056_IntimationunderReg30ShaktiEnergy.pdf"
+        }
+      ]
+    },
+    {
       "headlineKey": "simbhaoli sugars limited corporate insolvency resolution process",
       "count": 9,
       "entries": [
@@ -1805,75 +2047,6 @@
           "time": "4 Nov 2026",
           "kind": "deal",
           "source": "https://nsearchives.nseindia.com/corporate/team_sandeshc_04112026152355_Dis22.pdf"
-        }
-      ]
-    },
-    {
-      "headlineKey": "samvardhana motherson international limited general updates",
-      "count": 9,
-      "entries": [
-        {
-          "id": "nse-MOTHERSON-05-Nov-2026150659",
-          "headline": "Samvardhana Motherson International Limited: General Updates",
-          "time": "5 Nov 2026",
-          "kind": "disclosure",
-          "source": "https://nsearchives.nseindia.com/corporate/MOTHERSON_05112026150641_Acquisition.pdf"
-        },
-        {
-          "id": "nse-MOTHERSON-24-Sep-2026180943",
-          "headline": "Samvardhana Motherson International Limited: General Updates",
-          "time": "24 Sept 2026",
-          "kind": "disclosure",
-          "source": "https://nsearchives.nseindia.com/corporate/MOTHERSON_24092026180921_SE_Disclosure_-_AES.pdf"
-        },
-        {
-          "id": "nse-MOTHERSON-17-Aug-2026182909",
-          "headline": "Samvardhana Motherson International Limited: General Updates",
-          "time": "17 Aug 2026",
-          "kind": "disclosure",
-          "source": "https://nsearchives.nseindia.com/corporate/MOTHERSON_17082026182852_Update_on_acquisition_of_Shenzhen_Autocruis_Technology_Co_Ltd.pdf"
-        },
-        {
-          "id": "nse-MOTHERSON-03-Aug-2026214319",
-          "headline": "Samvardhana Motherson International Limited: General Updates",
-          "time": "3 Aug 2026",
-          "kind": "disclosure",
-          "source": "https://nsearchives.nseindia.com/corporate/MOTHERSON_03082026214312_SE_Disclosure_MSSL_Global_RSA.pdf"
-        },
-        {
-          "id": "nse-MOTHERSON-22-Jul-2026103809",
-          "headline": "Samvardhana Motherson International Limited: General Updates",
-          "time": "22 Jul 2026",
-          "kind": "disclosure",
-          "source": "https://nsearchives.nseindia.com/corporate/MOTHERSON_22072026103752_SAMIL_SE_Disclosure_Final_Closing_Yutaka_21072026_Clean.pdf"
-        },
-        {
-          "id": "nse-MOTHERSON-17-Jul-2026222742",
-          "headline": "Samvardhana Motherson International Limited: General Updates",
-          "time": "17 Jul 2026",
-          "kind": "disclosure",
-          "source": "https://nsearchives.nseindia.com/corporate/MOTHERSON_17072026222732_Update_on_Yutaka_Acquisition_17072026.pdf"
-        },
-        {
-          "id": "nse-MOTHERSON-14-Jul-2026194413",
-          "headline": "Samvardhana Motherson International Limited: General Updates",
-          "time": "14 Jul 2026",
-          "kind": "disclosure",
-          "source": "https://nsearchives.nseindia.com/corporate/MOTHERSON_14072026194359_SE_Disclosure_Yutaka_14072026.pdf"
-        },
-        {
-          "id": "nse-MOTHERSON-03-Jul-2026202444",
-          "headline": "Samvardhana Motherson International Limited: General Updates",
-          "time": "3 Jul 2026",
-          "kind": "disclosure",
-          "source": "https://nsearchives.nseindia.com/corporate/MOTHERSON_03072026202412_Disclosure.pdf"
-        },
-        {
-          "id": "nse-MOTHERSON-17-Jun-2026113732",
-          "headline": "Samvardhana Motherson International Limited: General Updates",
-          "time": "17 Jun 2026",
-          "kind": "disclosure",
-          "source": "https://nsearchives.nseindia.com/corporate/MOTHERSON_17062026113712_SE_Disclosure_17062026.pdf"
         }
       ]
     },
@@ -2205,68 +2378,6 @@
           "time": "25 Jun 2026",
           "kind": "needs-research",
           "source": "https://nsearchives.nseindia.com/corporate/AUROPHARMA_25062026184115_LtrToSEsUpdateSwarnakshu25062026.pdf"
-        }
-      ]
-    },
-    {
-      "headlineKey": "shakti pumps india limited acquisition",
-      "count": 8,
-      "entries": [
-        {
-          "id": "nse-SHAKTIPUMP-22-Oct-2026144122",
-          "headline": "Shakti Pumps (India) Limited: Acquisition",
-          "time": "22 Oct 2026",
-          "kind": "needs-research",
-          "source": "https://nsearchives.nseindia.com/corporate/SHAKTIPUMP_22102026144057_IntimationunderReg30.pdf"
-        },
-        {
-          "id": "nse-SHAKTIPUMP-12-Oct-2026155106",
-          "headline": "Shakti Pumps (India) Limited: Acquisition",
-          "time": "12 Oct 2026",
-          "kind": "needs-research",
-          "source": "https://nsearchives.nseindia.com/corporate/SHAKTIPUMP_12102026154933_IntimationunderReg30.pdf"
-        },
-        {
-          "id": "nse-SHAKTIPUMP-12-Oct-2026154135",
-          "headline": "Shakti Pumps (India) Limited: Acquisition",
-          "time": "12 Oct 2026",
-          "kind": "needs-research",
-          "source": "https://nsearchives.nseindia.com/corporate/SHAKTIPUMP_12102026153740_IntimationunderReg30.pdf"
-        },
-        {
-          "id": "nse-SHAKTIPUMP-08-Oct-2026154711",
-          "headline": "Shakti Pumps (India) Limited: Acquisition",
-          "time": "8 Oct 2026",
-          "kind": "needs-research",
-          "source": "https://nsearchives.nseindia.com/corporate/SHAKTIPUMP_08102026154638_IntimationunderReg30ShaktiEnergy.pdf"
-        },
-        {
-          "id": "nse-SHAKTIPUMP-14-Sep-2026174815",
-          "headline": "Shakti Pumps (India) Limited: Acquisition",
-          "time": "14 Sept 2026",
-          "kind": "needs-research",
-          "source": "https://nsearchives.nseindia.com/corporate/SHAKTIPUMP_14092026174733_IntimationunderReg30ShaktiEnergy.pdf"
-        },
-        {
-          "id": "nse-SHAKTIPUMP-05-Sep-2026145459",
-          "headline": "Shakti Pumps (India) Limited: Acquisition",
-          "time": "5 Sept 2026",
-          "kind": "needs-research",
-          "source": "https://nsearchives.nseindia.com/corporate/SHAKTIPUMP_05092026145433_IntimationunderReg30ShaktiEnergy.pdf"
-        },
-        {
-          "id": "nse-SHAKTIPUMP-17-Jul-2026141912",
-          "headline": "Shakti Pumps (India) Limited: Acquisition",
-          "time": "17 Jul 2026",
-          "kind": "needs-research",
-          "source": "https://nsearchives.nseindia.com/corporate/SHAKTIPUMP_17072026141839_IntimationunderReg30ShaktiEV.pdf"
-        },
-        {
-          "id": "nse-SHAKTIPUMP-12-Jun-2026150106",
-          "headline": "Shakti Pumps (India) Limited: Acquisition",
-          "time": "12 Jun 2026",
-          "kind": "needs-research",
-          "source": "https://nsearchives.nseindia.com/corporate/SHAKTIPUMP_12062026150056_IntimationunderReg30ShaktiEnergy.pdf"
         }
       ]
     },
@@ -2773,61 +2884,6 @@
       ]
     },
     {
-      "headlineKey": "tci express limited updates",
-      "count": 7,
-      "entries": [
-        {
-          "id": "nse-TCIEXP-01-Oct-2026154538",
-          "headline": "TCI Express Limited: Updates",
-          "time": "1 Oct 2026",
-          "kind": "needs-research",
-          "source": "https://nsearchives.nseindia.com/corporate/TCIEXP_01102026154529_StockExcahngeIntimationTakover.pdf"
-        },
-        {
-          "id": "nse-TCIEXP-30-Sep-2026160000",
-          "headline": "TCI Express Limited: Updates",
-          "time": "30 Sept 2026",
-          "kind": "needs-research",
-          "source": "https://nsearchives.nseindia.com/corporate/TCIEXP_30092026155942_StockExchangeIntimationReg29.pdf"
-        },
-        {
-          "id": "nse-TCIEXP-10-Sep-2026113216",
-          "headline": "TCI Express Limited: Updates",
-          "time": "10 Sept 2026",
-          "kind": "needs-research",
-          "source": "https://nsearchives.nseindia.com/corporate/TCIEXP_10092026113201_Takeover_Regulation__Disclosure.pdf"
-        },
-        {
-          "id": "nse-TCIEXP-03-Sep-2026220410",
-          "headline": "TCI Express Limited: Updates",
-          "time": "3 Sept 2026",
-          "kind": "needs-research",
-          "source": "https://nsearchives.nseindia.com/corporate/TCIEXP_03092026220358_Takeover_Regulation_-Disclosure.pdf"
-        },
-        {
-          "id": "nse-TCIEXP-29-Aug-2026172400",
-          "headline": "TCI Express Limited: Updates",
-          "time": "29 Aug 2026",
-          "kind": "needs-research",
-          "source": "https://nsearchives.nseindia.com/corporate/TCIEXP_29082026172352_Takeover_Regulation_Disclosure.pdf"
-        },
-        {
-          "id": "nse-TCIEXP-17-Jul-2026172705",
-          "headline": "TCI Express Limited: Updates",
-          "time": "17 Jul 2026",
-          "kind": "needs-research",
-          "source": "https://nsearchives.nseindia.com/corporate/TCIEXP_17072026172634_StockExcahnge.pdf"
-        },
-        {
-          "id": "nse-TCIEXP-01-Jul-2026130159",
-          "headline": "TCI Express Limited: Updates",
-          "time": "1 Jul 2026",
-          "kind": "needs-research",
-          "source": "https://nsearchives.nseindia.com/corporate/TCIEXP_01072026130145_StockExchangeUplaoding-Takeover.pdf"
-        }
-      ]
-    },
-    {
       "headlineKey": "vedanta limited disclosure under sebi takeover regulations",
       "count": 7,
       "entries": [
@@ -2934,6 +2990,102 @@
           "time": "8 Jul 2026",
           "kind": "disclosure",
           "source": "https://nsearchives.nseindia.com/corporate/SBIN_08072026202646_BSE_NSE_SBIFML_08072026.pdf"
+        }
+      ]
+    },
+    {
+      "headlineKey": "edelweiss financial services limited updates",
+      "count": 6,
+      "entries": [
+        {
+          "id": "nse-EDELWEISS-11-Dec-2026094400",
+          "headline": "Edelweiss Financial Services Limited: Updates",
+          "time": "11 Dec 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.in/corporate/EDELWEISS_11122026094336_EFSL_-_Exchange_Intimation_RS_trade_v1.pdf"
+        },
+        {
+          "id": "nse-EDELWEISS-02-Nov-2026134414",
+          "headline": "Edelweiss Financial Services Limited: Updates",
+          "time": "2 Nov 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.com/corporate/EDELWEISS_02112026134336_EFSLExchangedisclosureforEAAAListingFinal.pdf"
+        },
+        {
+          "id": "nse-EDELWEISS-29-Oct-2026144144",
+          "headline": "Edelweiss Financial Services Limited: Updates",
+          "time": "29 Oct 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.com/corporate/EDELWEISS_29102026143922_Exchange_Intimation.pdf"
+        },
+        {
+          "id": "nse-EDELWEISS-20-Oct-2026144352",
+          "headline": "Edelweiss Financial Services Limited: Updates",
+          "time": "20 Oct 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.com/corporate/EDELWEISS_20102026144319_EFSLExchangeIntimationPriceband.pdf"
+        },
+        {
+          "id": "nse-EDELWEISS-20-Oct-2026105812",
+          "headline": "Edelweiss Financial Services Limited: Updates",
+          "time": "20 Oct 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.com/corporate/EDELWEISS_20102026105739_EFSLExchange_IntimationRHP.pdf"
+        },
+        {
+          "id": "nse-EDELWEISS-10-Sep-2026224535",
+          "headline": "Edelweiss Financial Services Limited: Updates",
+          "time": "10 Sept 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.com/corporate/EDELWEISS_10092026224503_Pragati_21_-_Exchange_Intimation.pdf"
+        }
+      ]
+    },
+    {
+      "headlineKey": "godawari power and ispat limited acquisition",
+      "count": 6,
+      "entries": [
+        {
+          "id": "nse-GPIL-10-Dec-2026171615",
+          "headline": "Godawari Power And Ispat limited: Acquisition",
+          "time": "10 Dec 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.in/corporate/GPIL_10122026171554_GPILNSEBSEOUTCOME10122026.pdf"
+        },
+        {
+          "id": "nse-GPIL-17-Oct-2026163855",
+          "headline": "Godawari Power And Ispat limited: Acquisition",
+          "time": "17 Oct 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.com/corporate/GPIL_17102026163829_GPILNSEBSENEWINCORPORATIONGESPL17102026.pdf"
+        },
+        {
+          "id": "nse-GPIL-01-Oct-2026170540",
+          "headline": "Godawari Power And Ispat limited: Acquisition",
+          "time": "1 Oct 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.com/corporate/GPIL_01102026170529_GPILNSEBSEREG30INCORPORATIONOFCOMPANY01102026.pdf"
+        },
+        {
+          "id": "nse-GPIL-29-Sep-2026163325",
+          "headline": "Godawari Power And Ispat limited: Acquisition",
+          "time": "29 Sept 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.com/corporate/GPIL_29092026162927_GPILNSEBSEGNEPL29092026.pdf"
+        },
+        {
+          "id": "nse-GPIL-04-Jul-2026160451",
+          "headline": "Godawari Power And Ispat limited: Acquisition",
+          "time": "4 Jul 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.com/corporate/GPIL_04072026160425_GPILNSEBSEINVESTMENT04072026.pdf"
+        },
+        {
+          "id": "nse-GPIL-30-Jun-2026170815",
+          "headline": "Godawari Power And Ispat limited: Acquisition",
+          "time": "30 Jun 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.com/corporate/GPIL_30062026170647_GPILNSEBSEACQUISITON30062026.pdf"
         }
       ]
     },
@@ -3994,6 +4146,129 @@
       ]
     },
     {
+      "headlineKey": "triveni engineering industries limited scheme of arrangement",
+      "count": 5,
+      "entries": [
+        {
+          "id": "nse-TRIVENI-11-Dec-2026152141",
+          "headline": "Triveni Engineering & Industries Limited: Scheme of Arrangement",
+          "time": "11 Dec 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.in/corporate/TRIVENI_11122026152129_TEIL_REG_30_SCHEME_11_12_2026.pdf"
+        },
+        {
+          "id": "nse-TRIVENI-09-Oct-2026133643",
+          "headline": "Triveni Engineering & Industries Limited: Scheme of Arrangement",
+          "time": "9 Oct 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.com/corporate/TRIVENI_09102026133634_INTIMATION__TPTL_LISTING.pdf"
+        },
+        {
+          "id": "nse-TRIVENI-16-Sep-2026132135",
+          "headline": "Triveni Engineering & Industries Limited: Scheme of Arrangement",
+          "time": "16 Sept 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.com/corporate/TRIVENI_16092026132125_AC_AND_ID_REPORTS_16_9_2026.pdf"
+        },
+        {
+          "id": "nse-TRIVENI-03-Aug-2026144231",
+          "headline": "Triveni Engineering & Industries Limited: Scheme of Arrangement",
+          "time": "3 Aug 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.com/corporate/TRIVENI_03082026144221_COST_OF_ACQUISITION_TPTL.pdf"
+        },
+        {
+          "id": "nse-TRIVENI-11-Jul-2026100720",
+          "headline": "Triveni Engineering & Industries Limited: Scheme of Arrangement",
+          "time": "11 Jul 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.com/corporate/TRIVENI_11072026100700_TEIL_RECORD_DATE.pdf"
+        }
+      ]
+    },
+    {
+      "headlineKey": "kotak mahindra bank limited general updates",
+      "count": 5,
+      "entries": [
+        {
+          "id": "nse-KOTAKBANK-10-Dec-2026205658",
+          "headline": "Kotak Mahindra Bank Limited: General Updates",
+          "time": "10 Dec 2026",
+          "kind": "disclosure",
+          "source": "https://nsearchives.nseindia.in/corporate/KMBLOMKAR_10122026205609_Final_SEIntimation09122026_vf.pdf"
+        },
+        {
+          "id": "nse-KOTAKBANK-03-Nov-2026201929",
+          "headline": "Kotak Mahindra Bank Limited: General Updates",
+          "time": "3 Nov 2026",
+          "kind": "disclosure",
+          "source": "https://nsearchives.nseindia.com/corporate/KMBLOMKAR_03112026201742_UpdateDeutscheBank.pdf"
+        },
+        {
+          "id": "nse-KOTAKBANK-25-Sep-2026201511",
+          "headline": "Kotak Mahindra Bank Limited: General Updates",
+          "time": "25 Sept 2026",
+          "kind": "disclosure",
+          "source": "https://nsearchives.nseindia.com/corporate/KMBLTAB_25092026201322_KMBLLODRV2250926.pdf"
+        },
+        {
+          "id": "nse-KOTAKBANK-02-Jul-2026115738",
+          "headline": "Kotak Mahindra Bank Limited: General Updates",
+          "time": "2 Jul 2026",
+          "kind": "disclosure",
+          "source": "https://nsearchives.nseindia.com/corporate/KMBLTAB_02072026115724_KMBLDAUpdate02072026.pdf"
+        },
+        {
+          "id": "nse-KOTAKBANK-30-Jun-2026171555",
+          "headline": "Kotak Mahindra Bank Limited: General Updates",
+          "time": "30 Jun 2026",
+          "kind": "disclosure",
+          "source": "https://nsearchives.nseindia.com/corporate/KOTAK_30062026171537_Reg30Disclosure30062026.pdf"
+        }
+      ]
+    },
+    {
+      "headlineKey": "shirpur gold refinery limited corporate insolvency resolution process",
+      "count": 5,
+      "entries": [
+        {
+          "id": "nse-SHIRPUR-G-10-Dec-2026094601",
+          "headline": "Shirpur Gold Refinery Limited: Corporate Insolvency Resolution Process",
+          "time": "10 Dec 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.in/corporate/SHIRPUR-G_10122026094532_Plan_Approval_Order_-_Shirpur.pdf"
+        },
+        {
+          "id": "nse-SHIRPUR-G-09-Dec-2026160932",
+          "headline": "Shirpur Gold Refinery Limited: Corporate Insolvency Resolution Process",
+          "time": "9 Dec 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.in/corporate/SHIRPUR-G_09122026160916_Approval_of_Resolution_Plan_-_SGRL.pdf"
+        },
+        {
+          "id": "nse-SHIRPUR-G-21-Oct-2026150128",
+          "headline": "Shirpur Gold Refinery Limited: Corporate Insolvency Resolution Process",
+          "time": "21 Oct 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.com/corporate/SHIRPUR-G_21102026150112_Sep2026.pdf"
+        },
+        {
+          "id": "nse-SHIRPUR-G-23-Sep-2026171505",
+          "headline": "Shirpur Gold Refinery Limited: Corporate Insolvency Resolution Process",
+          "time": "23 Sept 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.com/corporate/SHIRPUR-G_23092026171427_Shirpur_31st_COC__Outcome.pdf"
+        },
+        {
+          "id": "nse-SHIRPUR-G-21-Sep-2026181740",
+          "headline": "Shirpur Gold Refinery Limited: Corporate Insolvency Resolution Process",
+          "time": "21 Sept 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.com/corporate/SHIRPUR-G_21092026181718_Shirpur_31st_COC__Prior_Intimation.pdf"
+        }
+      ]
+    },
+    {
       "headlineKey": "iifl capital services limited updates",
       "count": 5,
       "entries": [
@@ -4363,47 +4638,6 @@
       ]
     },
     {
-      "headlineKey": "edelweiss financial services limited updates",
-      "count": 5,
-      "entries": [
-        {
-          "id": "nse-EDELWEISS-02-Nov-2026134414",
-          "headline": "Edelweiss Financial Services Limited: Updates",
-          "time": "2 Nov 2026",
-          "kind": "needs-research",
-          "source": "https://nsearchives.nseindia.com/corporate/EDELWEISS_02112026134336_EFSLExchangedisclosureforEAAAListingFinal.pdf"
-        },
-        {
-          "id": "nse-EDELWEISS-29-Oct-2026144144",
-          "headline": "Edelweiss Financial Services Limited: Updates",
-          "time": "29 Oct 2026",
-          "kind": "needs-research",
-          "source": "https://nsearchives.nseindia.com/corporate/EDELWEISS_29102026143922_Exchange_Intimation.pdf"
-        },
-        {
-          "id": "nse-EDELWEISS-20-Oct-2026144352",
-          "headline": "Edelweiss Financial Services Limited: Updates",
-          "time": "20 Oct 2026",
-          "kind": "needs-research",
-          "source": "https://nsearchives.nseindia.com/corporate/EDELWEISS_20102026144319_EFSLExchangeIntimationPriceband.pdf"
-        },
-        {
-          "id": "nse-EDELWEISS-20-Oct-2026105812",
-          "headline": "Edelweiss Financial Services Limited: Updates",
-          "time": "20 Oct 2026",
-          "kind": "needs-research",
-          "source": "https://nsearchives.nseindia.com/corporate/EDELWEISS_20102026105739_EFSLExchange_IntimationRHP.pdf"
-        },
-        {
-          "id": "nse-EDELWEISS-10-Sep-2026224535",
-          "headline": "Edelweiss Financial Services Limited: Updates",
-          "time": "10 Sept 2026",
-          "kind": "needs-research",
-          "source": "https://nsearchives.nseindia.com/corporate/EDELWEISS_10092026224503_Pragati_21_-_Exchange_Intimation.pdf"
-        }
-      ]
-    },
-    {
       "headlineKey": "sigma advanced systems limited press release",
       "count": 5,
       "entries": [
@@ -4482,47 +4716,6 @@
           "time": "19 Jun 2026",
           "kind": "disclosure",
           "source": "https://nsearchives.nseindia.com/corporate/kavinavora_19062026142004_SE_19062026_signed.pdf"
-        }
-      ]
-    },
-    {
-      "headlineKey": "godawari power and ispat limited acquisition",
-      "count": 5,
-      "entries": [
-        {
-          "id": "nse-GPIL-17-Oct-2026163855",
-          "headline": "Godawari Power And Ispat limited: Acquisition",
-          "time": "17 Oct 2026",
-          "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/GPIL_17102026163829_GPILNSEBSENEWINCORPORATIONGESPL17102026.pdf"
-        },
-        {
-          "id": "nse-GPIL-01-Oct-2026170540",
-          "headline": "Godawari Power And Ispat limited: Acquisition",
-          "time": "1 Oct 2026",
-          "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/GPIL_01102026170529_GPILNSEBSEREG30INCORPORATIONOFCOMPANY01102026.pdf"
-        },
-        {
-          "id": "nse-GPIL-29-Sep-2026163325",
-          "headline": "Godawari Power And Ispat limited: Acquisition",
-          "time": "29 Sept 2026",
-          "kind": "needs-research",
-          "source": "https://nsearchives.nseindia.com/corporate/GPIL_29092026162927_GPILNSEBSEGNEPL29092026.pdf"
-        },
-        {
-          "id": "nse-GPIL-04-Jul-2026160451",
-          "headline": "Godawari Power And Ispat limited: Acquisition",
-          "time": "4 Jul 2026",
-          "kind": "needs-research",
-          "source": "https://nsearchives.nseindia.com/corporate/GPIL_04072026160425_GPILNSEBSEINVESTMENT04072026.pdf"
-        },
-        {
-          "id": "nse-GPIL-30-Jun-2026170815",
-          "headline": "Godawari Power And Ispat limited: Acquisition",
-          "time": "30 Jun 2026",
-          "kind": "needs-research",
-          "source": "https://nsearchives.nseindia.com/corporate/GPIL_30062026170647_GPILNSEBSEACQUISITON30062026.pdf"
         }
       ]
     },
@@ -4892,6 +5085,176 @@
           "time": "17 Jun 2026",
           "kind": "disclosure",
           "source": "https://nsearchives.nseindia.com/corporate/team_sandeshc_16062026113311_48.pdf"
+        }
+      ]
+    },
+    {
+      "headlineKey": "kapston services limited general updates",
+      "count": 4,
+      "entries": [
+        {
+          "id": "nse-KAPSTON-11-Dec-2026194318",
+          "headline": "Kapston Services Limited: General Updates",
+          "time": "11 Dec 2026",
+          "kind": "disclosure",
+          "source": "https://nsearchives.nseindia.in/corporate/KAPSTON_11122026194305_KSL_REG_29_2_.pdf"
+        },
+        {
+          "id": "nse-KAPSTON-03-Nov-2026160213",
+          "headline": "Kapston Services Limited: General Updates",
+          "time": "3 Nov 2026",
+          "kind": "disclosure",
+          "source": "https://nsearchives.nseindia.com/corporate/KAPSTON_03112026160034_Kapston_Reg__29__2___Srikanth_Kodali.pdf"
+        },
+        {
+          "id": "nse-KAPSTON-01-Oct-2026134417",
+          "headline": "Kapston Services Limited: General Updates",
+          "time": "1 Oct 2026",
+          "kind": "disclosure",
+          "source": "https://nsearchives.nseindia.com/corporate/KAPSTON_01102026134347_KAPSTONREG29.pdf"
+        },
+        {
+          "id": "nse-KAPSTON-26-Sep-2026153115",
+          "headline": "Kapston Services Limited: General Updates",
+          "time": "26 Sept 2026",
+          "kind": "disclosure",
+          "source": "https://nsearchives.nseindia.com/corporate/KAPSTON_26092026153024_KapstonREG29.pdf"
+        }
+      ]
+    },
+    {
+      "headlineKey": "cupid limited acquisition",
+      "count": 4,
+      "entries": [
+        {
+          "id": "nse-CUPID-11-Dec-2026161047",
+          "headline": "Cupid Limited: Acquisition",
+          "time": "11 Dec 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.in/corporate/CUPID_11122026161042_SE_Intimation_Conversion_of_Warrants-_Update_on_Acquistion.pdf"
+        },
+        {
+          "id": "nse-CUPID-11-Nov-2026183838",
+          "headline": "Cupid Limited: Acquisition",
+          "time": "11 Nov 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.com/corporate/CUPID_11112026183831_Outcome_of_BM_held_on_11112026.pdf"
+        },
+        {
+          "id": "nse-CUPID-15-Oct-2026185804",
+          "headline": "Cupid Limited: Acquisition",
+          "time": "15 Oct 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.com/corporate/CUPID_15102026185754_SE_Intimation_Conversion_of_Warrants-_Update_on_Acquistion.pdf"
+        },
+        {
+          "id": "nse-CUPID-26-Sep-2026170616",
+          "headline": "Cupid Limited: Acquisition",
+          "time": "26 Sept 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.com/corporate/CUPID_26092026170609_SE_Intimation_Conversion_of_Warrants.pdf"
+        }
+      ]
+    },
+    {
+      "headlineKey": "tvs motor company limited acquisition",
+      "count": 4,
+      "entries": [
+        {
+          "id": "nse-TVSMOTOR-10-Dec-2026192830",
+          "headline": "TVS Motor Company Limited: Acquisition",
+          "time": "10 Dec 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.in/corporate/TVSMOTOR_10122026192817_NSEBSEAcquisitionreds_sd.pdf"
+        },
+        {
+          "id": "nse-TVSMOTOR-28-Oct-2026152134",
+          "headline": "TVS Motor Company Limited: Acquisition",
+          "time": "28 Oct 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.com/corporate/TVSMOTOR_28102026152125_STPL_AcquisitionSD.pdf"
+        },
+        {
+          "id": "nse-TVSMOTOR-28-Oct-2026151616",
+          "headline": "TVS Motor Company Limited: Acquisition",
+          "time": "28 Oct 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.com/corporate/TVSMOTOR_28102026151607_TVSM_SchemeSD.pdf"
+        },
+        {
+          "id": "nse-TVSMOTOR-27-Jul-2026203036",
+          "headline": "TVS Motor Company Limited: Acquisition",
+          "time": "27 Jul 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.com/corporate/TVSMOTOR_27072026203022_TVSMNSEBSE_TVSCS_AquisitionSD.pdf"
+        }
+      ]
+    },
+    {
+      "headlineKey": "embassy developments limited general updates",
+      "count": 4,
+      "entries": [
+        {
+          "id": "nse-EMBDL-10-Dec-2026184622",
+          "headline": "Embassy Developments Limited: General Updates",
+          "time": "10 Dec 2026",
+          "kind": "disclosure",
+          "source": "https://nsearchives.nseindia.in/corporate/EMBDL_10122026184538_EDL_PIT_Covering_101226.pdf"
+        },
+        {
+          "id": "nse-EMBDL-29-Oct-2026101627",
+          "headline": "Embassy Developments Limited: General Updates",
+          "time": "29 Oct 2026",
+          "kind": "disclosure",
+          "source": "https://nsearchives.nseindia.com/corporate/EMBDL_29102026101540_EDL_SE_Intimation_Acquisition_of_Embassy_Columbia_-_final.pdf"
+        },
+        {
+          "id": "nse-EMBDL-22-Sep-2026184126",
+          "headline": "Embassy Developments Limited: General Updates",
+          "time": "22 Sept 2026",
+          "kind": "disclosure",
+          "source": "https://nsearchives.nseindia.com/corporate/EMBDL_22092026183937_EDL_Allotment_of_NCDs_2209.pdf"
+        },
+        {
+          "id": "nse-EMBDL-15-Jul-2026210647",
+          "headline": "Embassy Developments Limited: General Updates",
+          "time": "15 Jul 2026",
+          "kind": "disclosure",
+          "source": "https://nsearchives.nseindia.com/corporate/EMBDL_15072026210344_EDL_Allotment_Intimation_15072026.pdf"
+        }
+      ]
+    },
+    {
+      "headlineKey": "larsen toubro limited scheme of arrangement",
+      "count": 4,
+      "entries": [
+        {
+          "id": "nse-LT-09-Dec-2026184505",
+          "headline": "Larsen & Toubro Limited: Scheme of Arrangement",
+          "time": "9 Dec 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.in/corporate/AB_09122026184434_LT_SE_Intimation_PDLMerger1stMotionOrder_091226.pdf"
+        },
+        {
+          "id": "nse-LT-01-Sep-2026184741",
+          "headline": "Larsen & Toubro Limited: Scheme of Arrangement",
+          "time": "1 Sept 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.com/corporate/PAM_01092026184703_Reg30192026.pdf"
+        },
+        {
+          "id": "nse-LT-04-Aug-2026195021",
+          "headline": "Larsen & Toubro Limited: Scheme of Arrangement",
+          "time": "4 Aug 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.com/corporate/PAM_04082026195008_OutcomeNCLTConvenedMeeting04082026_1.pdf"
+        },
+        {
+          "id": "nse-LT-24-Jun-2026190058",
+          "headline": "Larsen & Toubro Limited: Scheme of Arrangement",
+          "time": "24 Jun 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.com/corporate/PAM_24062026190028_Reg3024062026signed1.pdf"
         }
       ]
     },
@@ -5266,40 +5629,6 @@
           "time": "10 Jun 2026",
           "kind": "needs-research",
           "source": "https://nsearchives.nseindia.com/corporate/SOMANYCERAMICS_10062026194633_Regulation30_Acquisitionofshares_Sudha_sd.pdf"
-        }
-      ]
-    },
-    {
-      "headlineKey": "kotak mahindra bank limited general updates",
-      "count": 4,
-      "entries": [
-        {
-          "id": "nse-KOTAKBANK-03-Nov-2026201929",
-          "headline": "Kotak Mahindra Bank Limited: General Updates",
-          "time": "3 Nov 2026",
-          "kind": "disclosure",
-          "source": "https://nsearchives.nseindia.com/corporate/KMBLOMKAR_03112026201742_UpdateDeutscheBank.pdf"
-        },
-        {
-          "id": "nse-KOTAKBANK-25-Sep-2026201511",
-          "headline": "Kotak Mahindra Bank Limited: General Updates",
-          "time": "25 Sept 2026",
-          "kind": "disclosure",
-          "source": "https://nsearchives.nseindia.com/corporate/KMBLTAB_25092026201322_KMBLLODRV2250926.pdf"
-        },
-        {
-          "id": "nse-KOTAKBANK-02-Jul-2026115738",
-          "headline": "Kotak Mahindra Bank Limited: General Updates",
-          "time": "2 Jul 2026",
-          "kind": "disclosure",
-          "source": "https://nsearchives.nseindia.com/corporate/KMBLTAB_02072026115724_KMBLDAUpdate02072026.pdf"
-        },
-        {
-          "id": "nse-KOTAKBANK-30-Jun-2026171555",
-          "headline": "Kotak Mahindra Bank Limited: General Updates",
-          "time": "30 Jun 2026",
-          "kind": "disclosure",
-          "source": "https://nsearchives.nseindia.com/corporate/KOTAK_30062026171537_Reg30Disclosure30062026.pdf"
         }
       ]
     },
@@ -5810,40 +6139,6 @@
           "time": "15 Sept 2026",
           "kind": "needs-research",
           "source": "https://nsearchives.nseindia.com/corporate/ACMECS_15092026185057_Intimation15092026.pdf"
-        }
-      ]
-    },
-    {
-      "headlineKey": "triveni engineering industries limited scheme of arrangement",
-      "count": 4,
-      "entries": [
-        {
-          "id": "nse-TRIVENI-09-Oct-2026133643",
-          "headline": "Triveni Engineering & Industries Limited: Scheme of Arrangement",
-          "time": "9 Oct 2026",
-          "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/TRIVENI_09102026133634_INTIMATION__TPTL_LISTING.pdf"
-        },
-        {
-          "id": "nse-TRIVENI-16-Sep-2026132135",
-          "headline": "Triveni Engineering & Industries Limited: Scheme of Arrangement",
-          "time": "16 Sept 2026",
-          "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/TRIVENI_16092026132125_AC_AND_ID_REPORTS_16_9_2026.pdf"
-        },
-        {
-          "id": "nse-TRIVENI-03-Aug-2026144231",
-          "headline": "Triveni Engineering & Industries Limited: Scheme of Arrangement",
-          "time": "3 Aug 2026",
-          "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/TRIVENI_03082026144221_COST_OF_ACQUISITION_TPTL.pdf"
-        },
-        {
-          "id": "nse-TRIVENI-11-Jul-2026100720",
-          "headline": "Triveni Engineering & Industries Limited: Scheme of Arrangement",
-          "time": "11 Jul 2026",
-          "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/TRIVENI_11072026100700_TEIL_RECORD_DATE.pdf"
         }
       ]
     },
@@ -6596,6 +6891,141 @@
       ]
     },
     {
+      "headlineKey": "teamlease services limited general updates",
+      "count": 3,
+      "entries": [
+        {
+          "id": "nse-TEAMLEASE-11-Dec-2026232926",
+          "headline": "Teamlease Services Limited: General Updates",
+          "time": "11 Dec 2026",
+          "kind": "disclosure",
+          "source": "https://nsearchives.nseindia.in/corporate/TEAMLEASE_11122026232748_TeamLeaseUpdateonSPAExecutionandSaleofStake.pdf"
+        },
+        {
+          "id": "nse-TEAMLEASE-22-Sep-2026162825",
+          "headline": "Teamlease Services Limited: General Updates",
+          "time": "22 Sept 2026",
+          "kind": "disclosure",
+          "source": "https://nsearchives.nseindia.com/corporate/TEAMLEASE_22092026162654_TeamLeaseIntimationonExtinguishmentofCrystalSecurities.pdf"
+        },
+        {
+          "id": "nse-TEAMLEASE-29-Jul-2026162523",
+          "headline": "Teamlease Services Limited: General Updates",
+          "time": "29 Jul 2026",
+          "kind": "disclosure",
+          "source": "https://nsearchives.nseindia.com/corporate/TEAMLEASE_29072026162511_TeamLeaseIntimationonSaleofstakeinCrystalHR.pdf"
+        }
+      ]
+    },
+    {
+      "headlineKey": "kalpataru limited general updates",
+      "count": 3,
+      "entries": [
+        {
+          "id": "nse-KALPATARU-11-Dec-2026182858",
+          "headline": "Kalpataru Limited: General Updates",
+          "time": "11 Dec 2026",
+          "kind": "disclosure",
+          "source": "https://nsearchives.nseindia.in/corporate/ravi_sah_11122026182757_Reg_30_disclosure_-_Purchase_of_shares_of_AREPL_and_AREDPL_by_KPL.pdf"
+        },
+        {
+          "id": "nse-KALPATARU-02-Nov-2026132310",
+          "headline": "Kalpataru Limited: General Updates",
+          "time": "2 Nov 2026",
+          "kind": "disclosure",
+          "source": "https://nsearchives.nseindia.com/corporate/ravi_sah_02112026132238_Reg_30_disclosure_-_Acquisition_of_Agile_Stake_by_KPL.pdf"
+        },
+        {
+          "id": "nse-KALPATARU-08-Jul-2026233338",
+          "headline": "Kalpataru Limited: General Updates",
+          "time": "8 Jul 2026",
+          "kind": "disclosure",
+          "source": "https://nsearchives.nseindia.com/corporate/ravi_sah_08072026233320_KL_Intimation_Fast_track_merger_between_WOS.pdf"
+        }
+      ]
+    },
+    {
+      "headlineKey": "tribhovandas bhimji zaveri limited updates",
+      "count": 3,
+      "entries": [
+        {
+          "id": "nse-TBZ-10-Dec-2026164129",
+          "headline": "Tribhovandas Bhimji Zaveri Limited: Updates",
+          "time": "10 Dec 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.in/corporate/team_bbodade_10122026162303_TBZ.zip"
+        },
+        {
+          "id": "nse-TBZ-07-Sep-2026191527",
+          "headline": "Tribhovandas Bhimji Zaveri Limited: Updates",
+          "time": "7 Sept 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.com/corporate/vipulr_07092026191306_TBZ_DPS_CoverLetter.zip"
+        },
+        {
+          "id": "nse-TBZ-31-Aug-2026212119",
+          "headline": "Tribhovandas Bhimji Zaveri Limited: Updates",
+          "time": "31 Aug 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.com/corporate/TBZ_31082026212015_20260831_Regulation_30_Public_Announcement_LH.pdf"
+        }
+      ]
+    },
+    {
+      "headlineKey": "aditya infotech limited acquisition",
+      "count": 3,
+      "entries": [
+        {
+          "id": "nse-CPPLUS-09-Dec-2026172255",
+          "headline": "Aditya Infotech Limited: Acquisition",
+          "time": "9 Dec 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.in/corporate/CPPLUS_09122026171922_seintimation.pdf"
+        },
+        {
+          "id": "nse-CPPLUS-05-Nov-2026184017",
+          "headline": "Aditya Infotech Limited: Acquisition",
+          "time": "5 Nov 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.com/corporate/CPPLUS_05112026184010_seintimation.pdf"
+        },
+        {
+          "id": "nse-CPPLUS-10-Jun-2026201127",
+          "headline": "Aditya Infotech Limited: Acquisition",
+          "time": "10 Jun 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.com/corporate/CPPLUS_10062026201108_stxintimationcorelink.pdf"
+        }
+      ]
+    },
+    {
+      "headlineKey": "share india securities limited issue of securities",
+      "count": 3,
+      "entries": [
+        {
+          "id": "nse-SHAREINDIA-10-Dec-2026181501",
+          "headline": "Share India Securities Limited: Issue of Securities",
+          "time": "10 Dec 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.in/corporate/SISL_10122026181323_Reg3051Issuance.pdf"
+        },
+        {
+          "id": "nse-SHAREINDIA-26-Oct-2026194343",
+          "headline": "Share India Securities Limited: Issue of Securities",
+          "time": "26 Oct 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.com/corporate/SISL_26102026194223_NCDIssuance26102026.pdf"
+        },
+        {
+          "id": "nse-SHAREINDIA-20-Jul-2026162151",
+          "headline": "Share India Securities Limited: Issue of Securities",
+          "time": "20 Jul 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.com/corporate/SISL_20072026162012_Reg30NCDsIssuance20072026.pdf"
+        }
+      ]
+    },
+    {
       "headlineKey": "elevate campuses limited",
       "count": 3,
       "entries": [
@@ -6808,33 +7238,6 @@
           "time": "28 Oct 2026",
           "kind": "needs-research",
           "source": "https://nsearchives.nseindia.com/corporate/SKYWAYS_28102026183000_Disclosure_under_Reg_30_-_28102026.pdf"
-        }
-      ]
-    },
-    {
-      "headlineKey": "cupid limited acquisition",
-      "count": 3,
-      "entries": [
-        {
-          "id": "nse-CUPID-11-Nov-2026183838",
-          "headline": "Cupid Limited: Acquisition",
-          "time": "11 Nov 2026",
-          "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/CUPID_11112026183831_Outcome_of_BM_held_on_11112026.pdf"
-        },
-        {
-          "id": "nse-CUPID-15-Oct-2026185804",
-          "headline": "Cupid Limited: Acquisition",
-          "time": "15 Oct 2026",
-          "kind": "needs-research",
-          "source": "https://nsearchives.nseindia.com/corporate/CUPID_15102026185754_SE_Intimation_Conversion_of_Warrants-_Update_on_Acquistion.pdf"
-        },
-        {
-          "id": "nse-CUPID-26-Sep-2026170616",
-          "headline": "Cupid Limited: Acquisition",
-          "time": "26 Sept 2026",
-          "kind": "needs-research",
-          "source": "https://nsearchives.nseindia.com/corporate/CUPID_26092026170609_SE_Intimation_Conversion_of_Warrants.pdf"
         }
       ]
     },
@@ -7132,33 +7535,6 @@
           "time": "24 Jul 2026",
           "kind": "needs-research",
           "source": "https://nsearchives.nseindia.com/corporate/CLEANMAX_24072026203509_Reg_30_Intimation_CMES_Sale_and_Acquisition_of_Shares.pdf"
-        }
-      ]
-    },
-    {
-      "headlineKey": "kapston services limited general updates",
-      "count": 3,
-      "entries": [
-        {
-          "id": "nse-KAPSTON-03-Nov-2026160213",
-          "headline": "Kapston Services Limited: General Updates",
-          "time": "3 Nov 2026",
-          "kind": "disclosure",
-          "source": "https://nsearchives.nseindia.com/corporate/KAPSTON_03112026160034_Kapston_Reg__29__2___Srikanth_Kodali.pdf"
-        },
-        {
-          "id": "nse-KAPSTON-01-Oct-2026134417",
-          "headline": "Kapston Services Limited: General Updates",
-          "time": "1 Oct 2026",
-          "kind": "disclosure",
-          "source": "https://nsearchives.nseindia.com/corporate/KAPSTON_01102026134347_KAPSTONREG29.pdf"
-        },
-        {
-          "id": "nse-KAPSTON-26-Sep-2026153115",
-          "headline": "Kapston Services Limited: General Updates",
-          "time": "26 Sept 2026",
-          "kind": "disclosure",
-          "source": "https://nsearchives.nseindia.com/corporate/KAPSTON_26092026153024_KapstonREG29.pdf"
         }
       ]
     },
@@ -7487,60 +7863,6 @@
       ]
     },
     {
-      "headlineKey": "embassy developments limited general updates",
-      "count": 3,
-      "entries": [
-        {
-          "id": "nse-EMBDL-29-Oct-2026101627",
-          "headline": "Embassy Developments Limited: General Updates",
-          "time": "29 Oct 2026",
-          "kind": "disclosure",
-          "source": "https://nsearchives.nseindia.com/corporate/EMBDL_29102026101540_EDL_SE_Intimation_Acquisition_of_Embassy_Columbia_-_final.pdf"
-        },
-        {
-          "id": "nse-EMBDL-22-Sep-2026184126",
-          "headline": "Embassy Developments Limited: General Updates",
-          "time": "22 Sept 2026",
-          "kind": "disclosure",
-          "source": "https://nsearchives.nseindia.com/corporate/EMBDL_22092026183937_EDL_Allotment_of_NCDs_2209.pdf"
-        },
-        {
-          "id": "nse-EMBDL-15-Jul-2026210647",
-          "headline": "Embassy Developments Limited: General Updates",
-          "time": "15 Jul 2026",
-          "kind": "disclosure",
-          "source": "https://nsearchives.nseindia.com/corporate/EMBDL_15072026210344_EDL_Allotment_Intimation_15072026.pdf"
-        }
-      ]
-    },
-    {
-      "headlineKey": "tvs motor company limited acquisition",
-      "count": 3,
-      "entries": [
-        {
-          "id": "nse-TVSMOTOR-28-Oct-2026152134",
-          "headline": "TVS Motor Company Limited: Acquisition",
-          "time": "28 Oct 2026",
-          "kind": "needs-research",
-          "source": "https://nsearchives.nseindia.com/corporate/TVSMOTOR_28102026152125_STPL_AcquisitionSD.pdf"
-        },
-        {
-          "id": "nse-TVSMOTOR-28-Oct-2026151616",
-          "headline": "TVS Motor Company Limited: Acquisition",
-          "time": "28 Oct 2026",
-          "kind": "needs-research",
-          "source": "https://nsearchives.nseindia.com/corporate/TVSMOTOR_28102026151607_TVSM_SchemeSD.pdf"
-        },
-        {
-          "id": "nse-TVSMOTOR-27-Jul-2026203036",
-          "headline": "TVS Motor Company Limited: Acquisition",
-          "time": "27 Jul 2026",
-          "kind": "needs-research",
-          "source": "https://nsearchives.nseindia.com/corporate/TVSMOTOR_27072026203022_TVSMNSEBSE_TVSCS_AquisitionSD.pdf"
-        }
-      ]
-    },
-    {
       "headlineKey": "one 97 communications limited acquisition",
       "count": 3,
       "entries": [
@@ -7699,33 +8021,6 @@
           "time": "13 Oct 2026",
           "kind": "disclosure",
           "source": "https://nsearchives.nseindia.com/corporate/HITECHCORP_13102026182406_Reg_30__Outcome_of_RBB_disclosure.pdf"
-        }
-      ]
-    },
-    {
-      "headlineKey": "shirpur gold refinery limited corporate insolvency resolution process",
-      "count": 3,
-      "entries": [
-        {
-          "id": "nse-SHIRPUR-G-21-Oct-2026150128",
-          "headline": "Shirpur Gold Refinery Limited: Corporate Insolvency Resolution Process",
-          "time": "21 Oct 2026",
-          "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/SHIRPUR-G_21102026150112_Sep2026.pdf"
-        },
-        {
-          "id": "nse-SHIRPUR-G-23-Sep-2026171505",
-          "headline": "Shirpur Gold Refinery Limited: Corporate Insolvency Resolution Process",
-          "time": "23 Sept 2026",
-          "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/SHIRPUR-G_23092026171427_Shirpur_31st_COC__Outcome.pdf"
-        },
-        {
-          "id": "nse-SHIRPUR-G-21-Sep-2026181740",
-          "headline": "Shirpur Gold Refinery Limited: Corporate Insolvency Resolution Process",
-          "time": "21 Sept 2026",
-          "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/SHIRPUR-G_21092026181718_Shirpur_31st_COC__Prior_Intimation.pdf"
         }
       ]
     },
@@ -8945,33 +9240,6 @@
       ]
     },
     {
-      "headlineKey": "larsen toubro limited scheme of arrangement",
-      "count": 3,
-      "entries": [
-        {
-          "id": "nse-LT-01-Sep-2026184741",
-          "headline": "Larsen & Toubro Limited: Scheme of Arrangement",
-          "time": "1 Sept 2026",
-          "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/PAM_01092026184703_Reg30192026.pdf"
-        },
-        {
-          "id": "nse-LT-04-Aug-2026195021",
-          "headline": "Larsen & Toubro Limited: Scheme of Arrangement",
-          "time": "4 Aug 2026",
-          "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/PAM_04082026195008_OutcomeNCLTConvenedMeeting04082026_1.pdf"
-        },
-        {
-          "id": "nse-LT-24-Jun-2026190058",
-          "headline": "Larsen & Toubro Limited: Scheme of Arrangement",
-          "time": "24 Jun 2026",
-          "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/PAM_24062026190028_Reg3024062026signed1.pdf"
-        }
-      ]
-    },
-    {
       "headlineKey": "nk industries limited disclosure under sebi takeover regulations",
       "count": 3,
       "entries": [
@@ -9782,6 +10050,306 @@
       ]
     },
     {
+      "headlineKey": "entero healthcare solutions limited acquisition",
+      "count": 2,
+      "entries": [
+        {
+          "id": "nse-ENTERO-11-Dec-2026195840",
+          "headline": "Entero Healthcare Solutions Limited: Acquisition",
+          "time": "11 Dec 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.in/corporate/ENTERO_11122026195704_BM_Outcome_Genworks.pdf"
+        },
+        {
+          "id": "nse-ENTERO-31-Jul-2026185624",
+          "headline": "Entero Healthcare Solutions Limited: Acquisition",
+          "time": "31 Jul 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.com/corporate/ENTERO_31072026185610_SE_Intimation.pdf"
+        }
+      ]
+    },
+    {
+      "headlineKey": "akg exim limited updates",
+      "count": 2,
+      "entries": [
+        {
+          "id": "nse-AKG-11-Dec-2026172018",
+          "headline": "Akg Exim Limited: Updates",
+          "time": "11 Dec 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.in/corporate/AKG_11122026172008_Reg_29.pdf"
+        },
+        {
+          "id": "nse-AKG-30-Nov-2026123341",
+          "headline": "Akg Exim Limited: Updates",
+          "time": "30 Nov 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.in/corporate/AKG_30112026123327_REG29-.pdf"
+        }
+      ]
+    },
+    {
+      "headlineKey": "power grid corporation of india limited general updates",
+      "count": 2,
+      "entries": [
+        {
+          "id": "nse-POWERGRID-10-Dec-2026233725",
+          "headline": "Power Grid Corporation of India Limited: General Updates",
+          "time": "10 Dec 2026",
+          "kind": "disclosure",
+          "source": "https://nsearchives.nseindia.in/corporate/POWERGRID1_10122026233712_JVIntimation10122026.pdf"
+        },
+        {
+          "id": "nse-POWERGRID-03-Nov-2026120256",
+          "headline": "Power Grid Corporation of India Limited: General Updates",
+          "time": "3 Nov 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.com/corporate/POWERGRID1_03112026120246_BSENSEMerger.pdf"
+        }
+      ]
+    },
+    {
+      "headlineKey": "arisinfra solutions limited acquisition",
+      "count": 2,
+      "entries": [
+        {
+          "id": "nse-ARIS-10-Dec-2026220616",
+          "headline": "Arisinfra Solutions Limited: Acquisition",
+          "time": "10 Dec 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.in/corporate/ARISINFRA2024_10122026220552_Reg_30_Acquisition_Final.pdf"
+        },
+        {
+          "id": "nse-ARIS-28-Sep-2026112621",
+          "headline": "Arisinfra Solutions Limited: Acquisition",
+          "time": "28 Sept 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.com/corporate/ARISINFRA2024_28092026112551_Intimation_Reg30.pdf"
+        }
+      ]
+    },
+    {
+      "headlineKey": "sejal glass limited general updates",
+      "count": 2,
+      "entries": [
+        {
+          "id": "nse-SEJALLTD-10-Dec-2026180601",
+          "headline": "Sejal Glass Limited: General Updates",
+          "time": "10 Dec 2026",
+          "kind": "disclosure",
+          "source": "https://nsearchives.nseindia.in/corporate/SEJALLTD_10122026180539_Letter_to_SE_Signed.pdf"
+        },
+        {
+          "id": "nse-SEJALLTD-01-Dec-2026184800",
+          "headline": "Sejal Glass Limited: General Updates",
+          "time": "1 Dec 2026",
+          "kind": "disclosure",
+          "source": "https://nsearchives.nseindia.in/corporate/SEJALLTD_01122026184634_SE_Intimation_signed.pdf"
+        }
+      ]
+    },
+    {
+      "headlineKey": "the ramco cements limited amalgamation merger",
+      "count": 2,
+      "entries": [
+        {
+          "id": "nse-RAMCOCEM-10-Dec-2026153950",
+          "headline": "The Ramco Cements Limited: Amalgamation/Merger",
+          "time": "10 Dec 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.in/corporate/RAMCOCEM_10122026153932_rwfmergeffectdate.pdf"
+        },
+        {
+          "id": "nse-RAMCOCEM-01-Dec-2026124330",
+          "headline": "The Ramco Cements Limited: Amalgamation/Merger",
+          "time": "1 Dec 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.in/corporate/RAMCOCEM_01122026124255_secom.pdf"
+        }
+      ]
+    },
+    {
+      "headlineKey": "a one steels india limited general updates",
+      "count": 2,
+      "entries": [
+        {
+          "id": "nse-AONESTEELS-09-Dec-2026193103",
+          "headline": "A-One Steels India Limited: General Updates",
+          "time": "9 Dec 2026",
+          "kind": "disclosure",
+          "source": "https://nsearchives.nseindia.in/corporate/AONESTEELS_09122026193054_SE_Intimation__Roofsol__1_.pdf"
+        },
+        {
+          "id": "nse-AONESTEELS-09-Dec-2026190757",
+          "headline": "A-One Steels India Limited: General Updates",
+          "time": "9 Dec 2026",
+          "kind": "disclosure",
+          "source": "https://nsearchives.nseindia.in/corporate/AONESTEELS_09122026190745_SE_Intimation_Acquisition__1_.pdf"
+        }
+      ]
+    },
+    {
+      "headlineKey": "kfin technologies limited amalgamation merger",
+      "count": 2,
+      "entries": [
+        {
+          "id": "nse-KFINTECH-09-Dec-2026170016",
+          "headline": "Kfin Technologies Limited: Amalgamation/Merger",
+          "time": "9 Dec 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.in/corporate/KFINTECHNSE_09122026165946_Intimation.pdf"
+        },
+        {
+          "id": "nse-KFINTECH-01-Sep-2026191554",
+          "headline": "Kfin Technologies Limited: Amalgamation/Merger",
+          "time": "1 Sept 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.com/corporate/KFINTECHNSE_01092026191540_Intimation.pdf"
+        }
+      ]
+    },
+    {
+      "headlineKey": "astra microwave products limited scheme of arrangement",
+      "count": 2,
+      "entries": [
+        {
+          "id": "nse-ASTRAMICRO-09-Dec-2026163438",
+          "headline": "Astra Microwave Products Limited: Scheme of Arrangement",
+          "time": "9 Dec 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.in/corporate/ASTRAMICRO_09122026163314_Reg30FMPSElet.pdf"
+        },
+        {
+          "id": "nse-ASTRAMICRO-29-Oct-2026164321",
+          "headline": "Astra Microwave Products Limited: Scheme of Arrangement",
+          "time": "29 Oct 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.com/corporate/ASTRAMICRO_29102026164303_NOCLetter.pdf"
+        }
+      ]
+    },
+    {
+      "headlineKey": "kellton tech solutions limited press release",
+      "count": 2,
+      "entries": [
+        {
+          "id": "nse-KELLTONTEC-09-Dec-2026095406",
+          "headline": "Kellton Tech Solutions Limited: Press Release",
+          "time": "9 Dec 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.in/corporate/KELLTONTEC_09122026095351_KTSL_Covering_Letter_Press_Release.pdf"
+        },
+        {
+          "id": "nse-KELLTONTEC-06-Jul-2026175856",
+          "headline": "Kellton Tech Solutions Limited: Press Release",
+          "time": "6 Jul 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.com/corporate/KELLTONTEC_06072026175839_KTSL_PR_06072026_.pdf"
+        }
+      ]
+    },
+    {
+      "headlineKey": "hubtown limited general updates",
+      "count": 2,
+      "entries": [
+        {
+          "id": "nse-HUBTOWN-11-Dec-2026220738",
+          "headline": "Hubtown Limited: General Updates",
+          "time": "11 Dec 2026",
+          "kind": "disclosure",
+          "source": "https://nsearchives.nseindia.in/corporate/HUBTOWN_11122026220724_IssueclosureIntimation.pdf"
+        },
+        {
+          "id": "nse-HUBTOWN-09-Dec-2026210703",
+          "headline": "Hubtown Limited: General Updates",
+          "time": "9 Dec 2026",
+          "kind": "disclosure",
+          "source": "https://nsearchives.nseindia.in/corporate/HUBTOWN_09122026210632_HLIntimationListingRegulation30SD.pdf"
+        }
+      ]
+    },
+    {
+      "headlineKey": "sky gold and diamonds limited general updates",
+      "count": 2,
+      "entries": [
+        {
+          "id": "nse-SKYGOLD-11-Dec-2026212429",
+          "headline": "SKY GOLD AND DIAMONDS LIMITED: General Updates",
+          "time": "11 Dec 2026",
+          "kind": "disclosure",
+          "source": "https://nsearchives.nseindia.in/corporate/SKYGOLD_11122026212416_Intimation.pdf"
+        },
+        {
+          "id": "nse-SKYGOLD-18-Sep-2026090734",
+          "headline": "SKY GOLD AND DIAMONDS LIMITED: General Updates",
+          "time": "18 Sept 2026",
+          "kind": "disclosure",
+          "source": "https://nsearchives.nseindia.com/corporate/SKYGOLD_18092026090718_OutcomeBMAcquisition.pdf"
+        }
+      ]
+    },
+    {
+      "headlineKey": "steel authority of india limited offer for sale",
+      "count": 2,
+      "entries": [
+        {
+          "id": "nse-SAIL-10-Dec-2026170015",
+          "headline": "Steel Authority of India Limited: Offer for sale",
+          "time": "10 Dec 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.in/corporate/kavasare_10122026165836_OversubscriptionNotice_saiL.pdf"
+        },
+        {
+          "id": "nse-SAIL-09-Dec-2026211855",
+          "headline": "Steel Authority of India Limited: Offer for sale",
+          "time": "9 Dec 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.in/corporate/kavasare_09122026211359_OFS_Notice.pdf"
+        }
+      ]
+    },
+    {
+      "headlineKey": "omkar speciality chemicals limited updates",
+      "count": 2,
+      "entries": [
+        {
+          "id": "nse-OMKARCHEM-10-Dec-2026183603",
+          "headline": "Omkar Speciality Chemicals Limited: Updates",
+          "time": "10 Dec 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.in/corporate/OMKARCHEM_10122026183550_2024_04.pdf"
+        },
+        {
+          "id": "nse-OMKARCHEM-10-Dec-2026183343",
+          "headline": "Omkar Speciality Chemicals Limited: Updates",
+          "time": "10 Dec 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.in/corporate/OMKARCHEM_10122026183306_2023_03.pdf"
+        }
+      ]
+    },
+    {
+      "headlineKey": "pc jeweller limited disclosure of material issue",
+      "count": 2,
+      "entries": [
+        {
+          "id": "nse-PCJEWELLER-09-Dec-2026234641",
+          "headline": "PC Jeweller Limited: Disclosure of material issue",
+          "time": "9 Dec 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.in/corporate/PCJEWELLER_09122026234631_QIPCommitteeOutcome.pdf"
+        },
+        {
+          "id": "nse-PCJEWELLER-30-Nov-2026222409",
+          "headline": "PC Jeweller Limited: Disclosure of material issue",
+          "time": "30 Nov 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.in/corporate/PCJEWELLER_30112026222353_QIPCommitteeOutcome.pdf"
+        }
+      ]
+    },
+    {
       "headlineKey": "mirza international limited",
       "count": 2,
       "entries": [
@@ -10562,26 +11130,6 @@
       ]
     },
     {
-      "headlineKey": "aditya infotech limited acquisition",
-      "count": 2,
-      "entries": [
-        {
-          "id": "nse-CPPLUS-05-Nov-2026184017",
-          "headline": "Aditya Infotech Limited: Acquisition",
-          "time": "5 Nov 2026",
-          "kind": "needs-research",
-          "source": "https://nsearchives.nseindia.com/corporate/CPPLUS_05112026184010_seintimation.pdf"
-        },
-        {
-          "id": "nse-CPPLUS-10-Jun-2026201127",
-          "headline": "Aditya Infotech Limited: Acquisition",
-          "time": "10 Jun 2026",
-          "kind": "needs-research",
-          "source": "https://nsearchives.nseindia.com/corporate/CPPLUS_10062026201108_stxintimationcorelink.pdf"
-        }
-      ]
-    },
-    {
       "headlineKey": "euro pratik sales limited press release",
       "count": 2,
       "entries": [
@@ -11122,26 +11670,6 @@
       ]
     },
     {
-      "headlineKey": "kalpataru limited general updates",
-      "count": 2,
-      "entries": [
-        {
-          "id": "nse-KALPATARU-02-Nov-2026132310",
-          "headline": "Kalpataru Limited: General Updates",
-          "time": "2 Nov 2026",
-          "kind": "disclosure",
-          "source": "https://nsearchives.nseindia.com/corporate/ravi_sah_02112026132238_Reg_30_disclosure_-_Acquisition_of_Agile_Stake_by_KPL.pdf"
-        },
-        {
-          "id": "nse-KALPATARU-08-Jul-2026233338",
-          "headline": "Kalpataru Limited: General Updates",
-          "time": "8 Jul 2026",
-          "kind": "disclosure",
-          "source": "https://nsearchives.nseindia.com/corporate/ravi_sah_08072026233320_KL_Intimation_Fast_track_merger_between_WOS.pdf"
-        }
-      ]
-    },
-    {
       "headlineKey": "wockhardt limited monitoring agency report",
       "count": 2,
       "entries": [
@@ -11398,366 +11926,6 @@
           "time": "1 Oct 2026",
           "kind": "disclosure",
           "source": "https://nsearchives.nseindia.com/corporate/UNIMECH_01102026175545_Investment_in_Kanoo_01102026.pdf"
-        }
-      ]
-    },
-    {
-      "headlineKey": "wipro limited general updates",
-      "count": 2,
-      "entries": [
-        {
-          "id": "nse-WIPRO-29-Oct-2026154950",
-          "headline": "Wipro Limited: General Updates",
-          "time": "29 Oct 2026",
-          "kind": "disclosure",
-          "source": "https://nsearchives.nseindia.com/corporate/Cslogin_29102026154834_Reg30SEIntimation29102026.pdf"
-        },
-        {
-          "id": "nse-WIPRO-01-Oct-2026155930",
-          "headline": "Wipro Limited: General Updates",
-          "time": "1 Oct 2026",
-          "kind": "needs-research",
-          "source": "https://nsearchives.nseindia.com/corporate/Wipro_Secretarial_01102026155838_Reg30SEIntimation01102026.pdf"
-        }
-      ]
-    },
-    {
-      "headlineKey": "ashiana housing limited general updates",
-      "count": 2,
-      "entries": [
-        {
-          "id": "nse-ASHIANA-29-Oct-2026153533",
-          "headline": "Ashiana Housing Limited: General Updates",
-          "time": "29 Oct 2026",
-          "kind": "disclosure",
-          "source": "https://nsearchives.nseindia.com/corporate/ASHIANA_29102026153521_GurugramDealSigned.pdf"
-        },
-        {
-          "id": "nse-ASHIANA-12-May-2026180754",
-          "headline": "Ashiana Housing Limited: General Updates",
-          "time": "12 May 2026",
-          "kind": "disclosure",
-          "source": "https://nsearchives.nseindia.com/corporate/ASHIANA_12052026180747_IntimationtoNSESIGNED.pdf"
-        }
-      ]
-    },
-    {
-      "headlineKey": "welspun corp limited acquisition",
-      "count": 2,
-      "entries": [
-        {
-          "id": "nse-WELCORP-29-Oct-2026143850",
-          "headline": "Welspun Corp Limited: Acquisition",
-          "time": "29 Oct 2026",
-          "kind": "needs-research",
-          "source": "https://nsearchives.nseindia.com/corporate/WELCORP_29102026143828_SEintimationFinal.pdf"
-        },
-        {
-          "id": "nse-WELCORP-24-Jul-2026142546",
-          "headline": "Welspun Corp Limited: Acquisition",
-          "time": "24 Jul 2026",
-          "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/WELCORP_24072026142528_OutcomeSEfilingsigned.pdf"
-        }
-      ]
-    },
-    {
-      "headlineKey": "restaurant brands asia limited monitoring agency report",
-      "count": 2,
-      "entries": [
-        {
-          "id": "nse-RBA-29-Oct-2026200030",
-          "headline": "Restaurant Brands Asia Limited: Monitoring Agency Report",
-          "time": "29 Oct 2026",
-          "kind": "disclosure",
-          "source": "https://nsearchives.nseindia.com/corporate/RBA_29102026200022_Finalupload.pdf"
-        },
-        {
-          "id": "nse-RBA-03-Aug-2026181628",
-          "headline": "Restaurant Brands Asia Limited: Monitoring Agency Report",
-          "time": "3 Aug 2026",
-          "kind": "disclosure",
-          "source": "https://nsearchives.nseindia.com/corporate/RBA_03082026181544_Finalupload.pdf"
-        }
-      ]
-    },
-    {
-      "headlineKey": "natco pharma limited copy of newspaper publication",
-      "count": 2,
-      "entries": [
-        {
-          "id": "nse-NATCOPHARM-29-Oct-2026171328",
-          "headline": "Natco Pharma Limited: Copy of Newspaper Publication",
-          "time": "29 Oct 2026",
-          "kind": "disclosure",
-          "source": "https://nsearchives.nseindia.com/corporate/NATCOPHARM_29102026171312_PaperPublications_BasisOfAllotment.pdf"
-        },
-        {
-          "id": "nse-NATCOPHARM-26-Sep-2026161357",
-          "headline": "Natco Pharma Limited: Copy of Newspaper Publication",
-          "time": "26 Sept 2026",
-          "kind": "disclosure",
-          "source": "https://nsearchives.nseindia.com/corporate/NATCOPHARM_26092026161344_RecordDatePublication.pdf"
-        }
-      ]
-    },
-    {
-      "headlineKey": "dodla dairy limited general updates",
-      "count": 2,
-      "entries": [
-        {
-          "id": "nse-DODLA-28-Oct-2026220018",
-          "headline": "Dodla Dairy Limited: General Updates",
-          "time": "28 Oct 2026",
-          "kind": "disclosure",
-          "source": "https://nsearchives.nseindia.com/corporate/DODLA_28102026220000_Final_Q2_outocme.pdf"
-        },
-        {
-          "id": "nse-DODLA-01-Oct-2026115147",
-          "headline": "Dodla Dairy Limited: General Updates",
-          "time": "1 Oct 2026",
-          "kind": "disclosure",
-          "source": "https://nsearchives.nseindia.com/corporate/DODLA_01102026115137_Acquistion.pdf"
-        }
-      ]
-    },
-    {
-      "headlineKey": "jindal stainless limited acquisition",
-      "count": 2,
-      "entries": [
-        {
-          "id": "nse-JSL-28-Oct-2026215743",
-          "headline": "Jindal Stainless Limited: Acquisition",
-          "time": "28 Oct 2026",
-          "kind": "needs-research",
-          "source": "https://nsearchives.nseindia.com/corporate/JSL_28102026215716_JSL_Draft_Stock_Exchange_Intimation-Ampin_Acquisition_-_Finalsd.pdf"
-        },
-        {
-          "id": "nse-JSL-16-Oct-2026194619",
-          "headline": "Jindal Stainless Limited: Acquisition",
-          "time": "16 Oct 2026",
-          "kind": "needs-research",
-          "source": "https://nsearchives.nseindia.com/corporate/JSL_16102026194543_JSLStockExchangeIntimationCSLOysterAcquisitionsd.pdf"
-        }
-      ]
-    },
-    {
-      "headlineKey": "kiri industries limited updates",
-      "count": 2,
-      "entries": [
-        {
-          "id": "nse-KIRIINDUS-28-Oct-2026152338",
-          "headline": "Kiri Industries Limited: Updates",
-          "time": "28 Oct 2026",
-          "kind": "needs-research",
-          "source": "https://nsearchives.nseindia.com/corporate/KIRIINDUS_28102026152316_20261028-_Stock_EXchange_Upates-_Aquisition_S.pdf"
-        },
-        {
-          "id": "nse-KIRIINDUS-09-Sep-2026083518",
-          "headline": "Kiri Industries Limited: Updates",
-          "time": "9 Sept 2026",
-          "kind": "needs-research",
-          "source": "https://nsearchives.nseindia.com/corporate/KIRIINDUS_09092026083508_Intimation_of_Acquisition_09092026_S.pdf"
-        }
-      ]
-    },
-    {
-      "headlineKey": "sky gold and diamonds limited outcome of board meeting",
-      "count": 2,
-      "entries": [
-        {
-          "id": "nse-SKYGOLD-27-Oct-2026130828",
-          "headline": "SKY GOLD AND DIAMONDS LIMITED: Outcome of Board Meeting",
-          "time": "27 Oct 2026",
-          "kind": "disclosure",
-          "source": "https://nsearchives.nseindia.com/corporate/SKYGOLD_27102026130654_Outcome27102026.pdf"
-        },
-        {
-          "id": "nse-SKYGOLD-18-Sep-2026090222",
-          "headline": "SKY GOLD AND DIAMONDS LIMITED: Outcome of Board Meeting",
-          "time": "18 Sept 2026",
-          "kind": "disclosure",
-          "source": "https://nsearchives.nseindia.com/corporate/SKYGOLD_18092026090126_OutcomeBMAcquisition.pdf"
-        }
-      ]
-    },
-    {
-      "headlineKey": "maral overseas limited outcome of board meeting",
-      "count": 2,
-      "entries": [
-        {
-          "id": "nse-MARALOVER-27-Oct-2026172446",
-          "headline": "Maral Overseas Limited: Outcome of Board Meeting",
-          "time": "27 Oct 2026",
-          "kind": "disclosure",
-          "source": "https://nsearchives.nseindia.com/corporate/MARALOVER_27102026172345_Stxintimationresultsandoutcomeofboardmeeting.pdf"
-        },
-        {
-          "id": "nse-MARALOVER-27-Oct-2026171814",
-          "headline": "Maral Overseas Limited: Outcome of Board Meeting",
-          "time": "27 Oct 2026",
-          "kind": "disclosure",
-          "source": "https://nsearchives.nseindia.com/corporate/MARALOVER_27102026171708_Stxintimationresultsandoutcomeofboardmeeting.pdf"
-        }
-      ]
-    },
-    {
-      "headlineKey": "mankind pharma limited scheme of arrangement",
-      "count": 2,
-      "entries": [
-        {
-          "id": "nse-MANKIND-26-Oct-2026151739",
-          "headline": "Mankind Pharma Limited: Scheme of Arrangement",
-          "time": "26 Oct 2026",
-          "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/MANKIND1_26102026151729_Outcome26102026sd.pdf"
-        },
-        {
-          "id": "nse-MANKIND-26-Oct-2026151515",
-          "headline": "Mankind Pharma Limited: Scheme of Arrangement",
-          "time": "26 Oct 2026",
-          "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/MANKIND1_26102026151215_Outcome26102026sd.pdf"
-        }
-      ]
-    },
-    {
-      "headlineKey": "avantel limited amalgamation merger",
-      "count": 2,
-      "entries": [
-        {
-          "id": "nse-AVANTEL-26-Oct-2026150413",
-          "headline": "Avantel Limited: Amalgamation/Merger",
-          "time": "26 Oct 2026",
-          "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/AVANTEL_26102026150321_Reg30Intimation26102026.pdf"
-        },
-        {
-          "id": "nse-AVANTEL-18-Sep-2026153533",
-          "headline": "Avantel Limited: Amalgamation/Merger",
-          "time": "18 Sept 2026",
-          "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/AVANTEL_18092026153502_Restructuring18092026.pdf"
-        }
-      ]
-    },
-    {
-      "headlineKey": "ather energy limited monitoring agency report",
-      "count": 2,
-      "entries": [
-        {
-          "id": "nse-ATHERENERG-26-Oct-2026230238",
-          "headline": "Ather Energy Limited: Monitoring Agency Report",
-          "time": "26 Oct 2026",
-          "kind": "disclosure",
-          "source": "https://nsearchives.nseindia.com/corporate/ATHERENERGY_26102026230230_MAReport.pdf"
-        },
-        {
-          "id": "nse-ATHERENERG-03-Aug-2026164904",
-          "headline": "Ather Energy Limited: Monitoring Agency Report",
-          "time": "3 Aug 2026",
-          "kind": "disclosure",
-          "source": "https://nsearchives.nseindia.com/corporate/ATHERENERGY_03082026164227_MAfinal.pdf"
-        }
-      ]
-    },
-    {
-      "headlineKey": "share india securities limited issue of securities",
-      "count": 2,
-      "entries": [
-        {
-          "id": "nse-SHAREINDIA-26-Oct-2026194343",
-          "headline": "Share India Securities Limited: Issue of Securities",
-          "time": "26 Oct 2026",
-          "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/SISL_26102026194223_NCDIssuance26102026.pdf"
-        },
-        {
-          "id": "nse-SHAREINDIA-20-Jul-2026162151",
-          "headline": "Share India Securities Limited: Issue of Securities",
-          "time": "20 Jul 2026",
-          "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/SISL_20072026162012_Reg30NCDsIssuance20072026.pdf"
-        }
-      ]
-    },
-    {
-      "headlineKey": "grasim industries limited news verification",
-      "count": 2,
-      "entries": [
-        {
-          "id": "nse-GRASIM-25-Oct-2026131859",
-          "headline": "Grasim Industries Limited: News Verification",
-          "time": "25 Oct 2026",
-          "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/GRASIM_25102026131505_SEintimation_rumour_verification.pdf"
-        },
-        {
-          "id": "nse-GRASIM-23-Oct-2026180708",
-          "headline": "Grasim Industries Limited: News Verification",
-          "time": "23 Oct 2026",
-          "kind": "deal",
-          "source": ""
-        }
-      ]
-    },
-    {
-      "headlineKey": "xtranet technologies limited acquisition",
-      "count": 2,
-      "entries": [
-        {
-          "id": "nse-XTRANET-23-Oct-2026161930",
-          "headline": "Xtranet Technologies Limited: Acquisition",
-          "time": "23 Oct 2026",
-          "kind": "needs-research",
-          "source": "https://nsearchives.nseindia.com/corporate/XTRANET_23102026161711_Intimation_WOS.pdf"
-        },
-        {
-          "id": "nse-XTRANET-09-Oct-2026152017",
-          "headline": "Xtranet Technologies Limited: Acquisition",
-          "time": "9 Oct 2026",
-          "kind": "needs-research",
-          "source": "https://nsearchives.nseindia.com/corporate/XTRANET_09102026151932_Intimation_Proposed_Wholly_Owned_Subsidiary.pdf"
-        }
-      ]
-    },
-    {
-      "headlineKey": "natco pharma limited committee meeting updates",
-      "count": 2,
-      "entries": [
-        {
-          "id": "nse-NATCOPHARM-23-Oct-2026210524",
-          "headline": "Natco Pharma Limited: Committee Meeting Updates",
-          "time": "23 Oct 2026",
-          "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/NATCOPHARM_23102026210034_Outcome_of_FRC23102026.pdf"
-        },
-        {
-          "id": "nse-NATCOPHARM-28-Sep-2026205207",
-          "headline": "Natco Pharma Limited: Committee Meeting Updates",
-          "time": "28 Sept 2026",
-          "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/NATCOPHARM_28092026205152_Outcome_FundRaising_Committee_Meeting_28092026.pdf"
-        }
-      ]
-    },
-    {
-      "headlineKey": "bonlon industries limited general updates",
-      "count": 2,
-      "entries": [
-        {
-          "id": "nse-BONLON-22-Oct-2026175521",
-          "headline": "Bonlon Industries Limited: General Updates",
-          "time": "22 Oct 2026",
-          "kind": "disclosure",
-          "source": "https://nsearchives.nseindia.com/corporate/BONLON_22102026175453_Cancellation_of_RIC_Meeting.pdf"
-        },
-        {
-          "id": "nse-BONLON-24-Sep-2026163132",
-          "headline": "Bonlon Industries Limited: General Updates",
-          "time": "24 Sept 2026",
-          "kind": "disclosure",
-          "source": "https://nsearchives.nseindia.com/corporate/BONLON_24092026163054_INTIMATION_FOR_IN-PRINCIPLE_APPROVAL_RECEIVED_FOR_RIGHT_ISSUE_FINAL.pdf"
         }
       ]
     }

@@ -1,7 +1,40 @@
 {
-  "generatedAt": "2026-12-11T08:45:43.534Z",
+  "generatedAt": "2026-12-12T09:01:33.727Z",
   "algorithm": "material-change-only-v1",
   "updates": [
+    {
+      "id": "academy-2026-12-12-0-nse-ramcocem-10-dec-2026153950",
+      "sourceId": "nse-ramcocem-10-dec-2026153950",
+      "date": "10 Dec 2026",
+      "category": "Companies Act",
+      "headline": "The Ramco Cements Limited: Amalgamation/Merger",
+      "why": "Amalgamation/Merger - The Ramco Cements Limited has informed the Exchange about Effective date of Scheme of Amalgamation",
+      "interviewPrompt": "Identify the corporate approval/capital step, the document or filing affected, and the consequence of getting it wrong.",
+      "source": "https://nsearchives.nseindia.in/corporate/RAMCOCEM_10122026153932_rwfmergeffectdate.pdf",
+      "sourceName": "NSE filing - The Ramco Cements Limited"
+    },
+    {
+      "id": "academy-2026-12-12-1-nse-hdfclife-12-dec-2026114638",
+      "sourceId": "nse-hdfclife-12-dec-2026114638",
+      "date": "12 Dec 2026",
+      "category": "Companies Act",
+      "headline": "HDFC Life Insurance Company Limited: General Updates",
+      "why": "General Updates - HDFC Life Insurance Company Limited has informed the Exchange about IRDAI Approval - Acquisition of equity shares of HDFC Life Insurance Company Limited by ICICI Prudential Mutual Fund through its various Schemes.",
+      "interviewPrompt": "Identify the corporate approval/capital step, the document or filing affected, and the consequence of getting it wrong.",
+      "source": "https://nsearchives.nseindia.in/corporate/HDFCLIFE2_12122026114453_SE_Intimation.pdf",
+      "sourceName": "NSE filing - HDFC Life Insurance Company Limited"
+    },
+    {
+      "id": "academy-2026-12-12-2-nse-kapston-11-dec-2026194318",
+      "sourceId": "nse-kapston-11-dec-2026194318",
+      "date": "11 Dec 2026",
+      "category": "Listed M&A / SEBI",
+      "headline": "Kapston Services Limited: General Updates",
+      "why": "General Updates - Kapston Services Limited has informed the Exchange about Disclosure under Regulation 29(2) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 Disposal of shares",
+      "interviewPrompt": "Identify the SAST/LODR/PIT trigger, disclosure or open-offer consequence, and the timetable impact.",
+      "source": "https://nsearchives.nseindia.in/corporate/KAPSTON_11122026194305_KSL_REG_29_2_.pdf",
+      "sourceName": "NSE filing - Kapston Services Limited"
+    },
     {
       "id": "academy-2026-12-11-0-nse-rss-a92bec2745ddb018e7bd82",
       "sourceId": "nse-rss-a92bec2745ddb018e7bd82",
@@ -408,39 +441,6 @@
       "interviewPrompt": "Identify the corporate approval/capital step, the document or filing affected, and the consequence of getting it wrong.",
       "source": "https://nsearchives.nseindia.com/corporate/STARHEALTH_09112026182917_09112026.pdf",
       "sourceName": "NSE filing - Star Health and Allied Insurance Company Limited"
-    },
-    {
-      "id": "academy-2026-11-10-2-nse-chembondch-09-nov-2026181039",
-      "sourceId": "nse-chembondch-09-nov-2026181039",
-      "date": "9 Nov 2026",
-      "category": "FEMA / FDI",
-      "headline": "Chembond Chemicals Limited: Disclosure under SEBI Takeover Regulations",
-      "why": "Disclosure under SEBI Takeover Regulations - Nirmal V. Shah has Submitted to the Exchange a copy of Disclosure under Regulation 29 (2) of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers)…",
-      "interviewPrompt": "State the route/cap/pricing/reporting issue, then explain which approval, filing or SPA condition it changes.",
-      "source": "https://nsearchives.nseindia.com/corporate/team_bbodade_09112026163402_SAST0811.pdf",
-      "sourceName": "NSE filing - Chembond Chemicals Limited"
-    },
-    {
-      "id": "academy-2026-11-08-0-nse-aurigrow-08-nov-2026185303",
-      "sourceId": "nse-aurigrow-08-nov-2026185303",
-      "date": "8 Nov 2026",
-      "category": "FEMA / FDI",
-      "headline": "Auri Grow India Limited: Corporate Insolvency Resolution Process",
-      "why": "Corporate Insolvency Resolution Process - Auri Grow India Limited has informed the Exchange about Corporate Insolvency Resolution Process",
-      "interviewPrompt": "State the route/cap/pricing/reporting issue, then explain which approval, filing or SPA condition it changes.",
-      "source": "https://nsearchives.nseindia.com/corporate/GODHA_08112026185248_2nd_CoC_Outcome_-_Auri_Grow_India_Limited_NSE.pdf",
-      "sourceName": "NSE filing - Auri Grow India Limited"
-    },
-    {
-      "id": "academy-2026-11-08-1-nse-aurigrow-08-nov-2026185041",
-      "sourceId": "nse-aurigrow-08-nov-2026185041",
-      "date": "8 Nov 2026",
-      "category": "FEMA / FDI",
-      "headline": "Auri Grow India Limited: Corporate Insolvency Resolution Process",
-      "why": "Corporate Insolvency Resolution Process - Auri Grow India Limited has informed the Exchange about Corporate Insolvency Resolution Process",
-      "interviewPrompt": "State the route/cap/pricing/reporting issue, then explain which approval, filing or SPA condition it changes.",
-      "source": "https://nsearchives.nseindia.com/corporate/GODHA_08112026184946_1st_CoC_Outcome_-_Auri_Grow_India_Limited_NSE.pdf",
-      "sourceName": "NSE filing - Auri Grow India Limited"
     }
   ]
 }
