@@ -1,0 +1,47 @@
+name: IndexNow public page notifications
+on:
+  pull_request:
+    paths:
+      - 'engine/seo/**'
+      - '.github/workflows/indexnow.yml'
+  schedule:
+    - cron: '15 8 * * *'
+  workflow_dispatch:
+    inputs:
+      submit:
+        type: boolean
+        default: false
+        description: 'Send production-verified changes to IndexNow'
+permissions:
+  contents: read
+concurrency:
+  group: clt-indexnow
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - name: Unit tests
+        run: python3 -m unittest discover -s engine/seo -p 'test_*.py'
+      - name: Restore prior accepted fingerprints
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        uses: actions/cache/restore@v4
+        with:
+          path: ${{ runner.temp }}/clt-indexnow.json
+          key: clt-indexnow-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: clt-indexnow-v1-
+      - name: Dry run
+        run: python3 engine/seo/indexnow.py --state "$RUNNER_TEMP/clt-indexnow.json"
+      - name: Notify IndexNow
+        if: github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || inputs.submit == true)
+        run: python3 engine/seo/indexnow.py --state "$RUNNER_TEMP/clt-indexnow.json" --submit
+      - name: Persist accepted fingerprints
+        if: success() && github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || inputs.submit == true) && hashFiles(format('{0}/clt-indexnow.json', runner.temp)) != ''
+        uses: actions/cache/save@v4
+        with:
+          path: ${{ runner.temp }}/clt-indexnow.json
+          key: clt-indexnow-v1-${{ github.run_id }}-${{ github.run_attempt }}
