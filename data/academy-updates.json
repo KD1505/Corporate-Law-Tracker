@@ -1,7 +1,40 @@
 {
-  "generatedAt": "2026-12-12T09:01:33.727Z",
+  "generatedAt": "2026-12-13T07:04:57.792Z",
   "algorithm": "material-change-only-v1",
   "updates": [
+    {
+      "id": "academy-2026-12-13-0-nse-visl-11-dec-2026191413",
+      "sourceId": "nse-visl-11-dec-2026191413",
+      "date": "11 Dec 2026",
+      "category": "Listed M&A / SEBI",
+      "headline": "Vedanta Iron and Steel Limited: Amalgamation/Merger",
+      "why": "Amalgamation/Merger - Please find enclosed the intimation under Regulation 30 of LODR.",
+      "interviewPrompt": "Identify the SAST/LODR/PIT trigger, disclosure or open-offer consequence, and the timetable impact.",
+      "source": "https://nsearchives.nseindia.in/corporate/VEDANTAIRONSTEEL_11122026191348_sAVED.pdf",
+      "sourceName": "NSE filing - Vedanta Iron and Steel Limited"
+    },
+    {
+      "id": "academy-2026-12-13-1-nse-akg-11-dec-2026172018",
+      "sourceId": "nse-akg-11-dec-2026172018",
+      "date": "11 Dec 2026",
+      "category": "Listed M&A / SEBI",
+      "headline": "Akg Exim Limited: Updates",
+      "why": "Updates - Akg Exim Limited has informed the Exchange regarding 'Disclosure under Regulation 29(2) of the SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011'.",
+      "interviewPrompt": "Identify the SAST/LODR/PIT trigger, disclosure or open-offer consequence, and the timetable impact.",
+      "source": "https://nsearchives.nseindia.in/corporate/AKG_11122026172008_Reg_29.pdf",
+      "sourceName": "NSE filing - Akg Exim Limited"
+    },
+    {
+      "id": "academy-2026-12-13-2-nse-priviscl-11-dec-2026171938",
+      "sourceId": "nse-priviscl-11-dec-2026171938",
+      "date": "11 Dec 2026",
+      "category": "Companies Act",
+      "headline": "Privi Speciality Chemicals Limited: Amalgamation/Merger",
+      "why": "Amalgamation/Merger - Privi Speciality Chemicals Limited has informed the Exchange about the Notice pursuant to the Order dated November 6,2026 passed by the Hon ble NCLT, Mumbai Bench in the matter of Scheme of Amalgamation",
+      "interviewPrompt": "Identify the corporate approval/capital step, the document or filing affected, and the consequence of getting it wrong.",
+      "source": "https://nsearchives.nseindia.in/corporate/FAIRCHEMDP_11122026171906_NoticetoNSEPSCLbyCompanysigned.pdf",
+      "sourceName": "NSE filing - Privi Speciality Chemicals Limited"
+    },
     {
       "id": "academy-2026-12-12-0-nse-ramcocem-10-dec-2026153950",
       "sourceId": "nse-ramcocem-10-dec-2026153950",
@@ -408,39 +441,6 @@
       "interviewPrompt": "Identify the SAST/LODR/PIT trigger, disclosure or open-offer consequence, and the timetable impact.",
       "source": "https://nsearchives.nseindia.com/corporate/team_bbodade_11112026181147_Dis3.pdf",
       "sourceName": "NSE filing - IIFL Capital Services Limited"
-    },
-    {
-      "id": "academy-2026-11-10-0-nse-jindalphot-10-nov-2026192356",
-      "sourceId": "nse-jindalphot-10-nov-2026192356",
-      "date": "10 Nov 2026",
-      "category": "Listed M&A / SEBI",
-      "headline": "Jindal Photo Limited: Copy of Newspaper Publication",
-      "why": "Copy of Newspaper Publication - Intimation regarding publication of Post Offer Public Announcement ( Post Offer PA ) announcing the successful completion of the Delisting Offer of equity shares of Jindal Photo Limited from BSE Limited and…",
-      "interviewPrompt": "Identify the SAST/LODR/PIT trigger, disclosure or open-offer consequence, and the timetable impact.",
-      "source": "https://nsearchives.nseindia.com/corporate/JINDALPHOT_10112026192328_Intimation_Publication_of__Post_Offer_Announcement_JPL.pdf",
-      "sourceName": "NSE filing - Jindal Photo Limited"
-    },
-    {
-      "id": "academy-2026-11-10-0-nse-mgel-09-nov-2026184248",
-      "sourceId": "nse-mgel-09-nov-2026184248",
-      "date": "9 Nov 2026",
-      "category": "FEMA / FDI",
-      "headline": "Mangalam Global Enterprise Limited: Disclosure under SEBI Takeover Regulations",
-      "why": "Disclosure under SEBI Takeover Regulations - Mangalam Global Enterprise Limited has Submitted to the Exchange a copy of Disclosure under Regulation 10 (5) of the Securities and Exchange Board of India (Substantial Acquisition of Shares and…",
-      "interviewPrompt": "State the route/cap/pricing/reporting issue, then explain which approval, filing or SPA condition it changes.",
-      "source": "https://nsearchives.nseindia.com/corporate/team_sandeshc_09112026183558_Dis2.pdf",
-      "sourceName": "NSE filing - Mangalam Global Enterprise Limited"
-    },
-    {
-      "id": "academy-2026-11-10-1-nse-starhealth-09-nov-2026183009",
-      "sourceId": "nse-starhealth-09-nov-2026183009",
-      "date": "9 Nov 2026",
-      "category": "Companies Act",
-      "headline": "Star Health and Allied Insurance Company Limited: General Updates",
-      "why": "General Updates - Star Health And Allied Insurance Company Limited has informed the Exchange regarding approval of IRDAI for acquisition of equity shares of Star Health & Allied Insurance Company Limited (Company) by the schemes of HDFC…",
-      "interviewPrompt": "Identify the corporate approval/capital step, the document or filing affected, and the consequence of getting it wrong.",
-      "source": "https://nsearchives.nseindia.com/corporate/STARHEALTH_09112026182917_09112026.pdf",
-      "sourceName": "NSE filing - Star Health and Allied Insurance Company Limited"
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-12T09:01:34.294Z",
-  "sourceCheckAt": "2026-12-12",
-  "flaggedURLs": 219,
-  "queuedURLs": 219,
+  "generatedAt": "2026-12-13T07:04:58.245Z",
+  "sourceCheckAt": "2026-12-13",
+  "flaggedURLs": 217,
+  "queuedURLs": 217,
   "note": "Historical automated 404/410 observations require independent reconfirmation, especially on regulator websites.",
   "items": [
     {
@@ -1019,23 +1019,6 @@
       "affectedRecords": [
         "nse-SUPREMEENG-12-Aug-2026180859",
         "nse-GEECEE-19-Jun-2026182109"
-      ],
-      "maxPriority": 21
-    },
-    {
-      "url": "https://nsearchives.nseindia.com/corporate/DPSCLTD_12082026172728_IntimationofPostponementofBoardMeeting12082026.pdf",
-      "httpStatus": 404,
-      "affectedRecords": [
-        "nse-DPSCLTD-12-Aug-2026172743",
-        "nse-DPSCLTD-12-Aug-2026172743"
-      ],
-      "maxPriority": 21
-    },
-    {
-      "url": "https://www.nseindia.com/corporates/corporateInformation.jsp",
-      "httpStatus": 404,
-      "affectedRecords": [
-        "nse-DPSCLTD-12-Aug-2026172743"
       ],
       "maxPriority": 21
     },
