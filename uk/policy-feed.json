@@ -1,10 +1,10 @@
 {
-  "attemptedAt": "2026-12-13T09:18:09.974Z",
+  "attemptedAt": "2026-12-14T09:42:21.615Z",
   "sources": [
     {
       "name": "Treasury",
       "status": "ok",
-      "checkedAt": "2026-12-13T09:18:09.519Z",
+      "checkedAt": "2026-12-14T09:42:20.125Z",
       "items": [
         {
           "title": "14th India - UK Economic and Financial Dialogue",
@@ -86,7 +86,7 @@
     {
       "name": "Companies House",
       "status": "ok",
-      "checkedAt": "2026-12-13T09:18:09.518Z",
+      "checkedAt": "2026-12-14T09:42:20.515Z",
       "items": [
         {
           "title": "Incorporation and names",
@@ -168,8 +168,13 @@
     {
       "name": "CMA policy",
       "status": "ok",
-      "checkedAt": "2026-12-13T09:18:09.517Z",
+      "checkedAt": "2026-12-14T09:42:20.646Z",
       "items": [
+        {
+          "title": "nexfibre / Substantial merger blocked over broadband price rise concerns",
+          "url": "https://www.gov.uk/government/news/nexfibre-substantial-merger-blocked-over-broadband-price-rise-concerns",
+          "date": "2026-12-14T07:00:38.000Z"
+        },
         {
           "title": "Postcode lottery at the pump costing some drivers hundreds a year",
           "url": "https://www.gov.uk/government/news/postcode-lottery-at-the-pump-costing-some-drivers-hundreds-a-year",
@@ -239,18 +244,13 @@
           "title": "CMA study reveals catalogue of concerns in private dentistry market",
           "url": "https://www.gov.uk/government/news/cma-study-reveals-catalogue-of-concerns-in-private-dentistry-market",
           "date": "2026-11-26T07:00:20.000Z"
-        },
-        {
-          "title": "Private dental services market study: interim report",
-          "url": "https://www.gov.uk/government/consultations/private-dental-services-market-study-interim-report",
-          "date": "2026-11-26T07:00:00.000Z"
         }
       ]
     },
     {
       "name": "Business department",
       "status": "ok",
-      "checkedAt": "2026-12-13T09:18:09.933Z",
+      "checkedAt": "2026-12-14T09:42:21.375Z",
       "items": [
         {
           "title": "Make Work Pay: revised code of practice on dismissal and re-engagement",
@@ -327,7 +327,7 @@
     {
       "name": "Bank of England",
       "status": "ok",
-      "checkedAt": "2026-12-13T09:18:09.739Z",
+      "checkedAt": "2026-12-14T09:42:21.022Z",
       "items": [
         {
           "title": "New rules ensure safeguards for insurers’ use of funded reinsurance",
@@ -409,16 +409,16 @@
     {
       "name": "PRA",
       "status": "ok",
-      "checkedAt": "2026-12-13T09:18:09.737Z",
+      "checkedAt": "2026-12-14T09:42:21.144Z",
       "items": [
-        {
-          "title": "PS23/26 – Funded reinsurance",
-          "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/december/funded-reinsurance-policy-statement",
-          "date": "2026-12-11T10:00:00.000Z"
-        },
         {
           "title": "SS5/24 – Funded reinsurance",
           "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2024/july/funded-reinsurance-implementation-approach",
+          "date": "2026-12-11T10:00:00.000Z"
+        },
+        {
+          "title": "PS23/26 – Funded reinsurance",
+          "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/december/funded-reinsurance-policy-statement",
           "date": "2026-12-11T10:00:00.000Z"
         },
         {
@@ -491,8 +491,13 @@
     {
       "name": "FCA",
       "status": "ok",
-      "checkedAt": "2026-12-13T09:18:09.974Z",
+      "checkedAt": "2026-12-14T09:42:21.615Z",
       "items": [
+        {
+          "title": "FCA makes investment costs clearer and simpler",
+          "url": "https://www.fca.org.uk/news/press-releases/fca-makes-investment-costs-clearer-and-simpler",
+          "date": null
+        },
         {
           "title": "High Court freezes assets of Hunter Jones",
           "url": "https://www.fca.org.uk/news/press-releases/high-court-freezes-assets-hunter-jones",
@@ -561,11 +566,6 @@
         {
           "title": "Bank Sepah International Plc intention to enter administration",
           "url": "https://www.fca.org.uk/news/statements/bank-sepah-international-plc-intention-enter-administration",
-          "date": null
-        },
-        {
-          "title": "Cyber resilience: building confidence as threats evolve",
-          "url": "https://www.fca.org.uk/news/speeches/cyber-resilience-building-confidence-threats-evolve",
           "date": null
         }
       ]

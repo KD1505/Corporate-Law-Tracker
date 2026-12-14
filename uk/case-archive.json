@@ -1,9 +1,14 @@
 {
-  "checkedAt": "2026-12-13T09:18:12.720Z",
+  "checkedAt": "2026-12-14T09:42:25.384Z",
   "query": "CMA case pages updated from 2023-01-01; maximum 600 search rows, merger-title filtered",
   "pages": 5,
   "sourceRows": 440,
   "items": [
+    {
+      "path": "/cma-cases/nexfibre-slash-substantial-merger-inquiry",
+      "title": "nexfibre / Substantial merger inquiry",
+      "sourceUpdated": "2026-12-14T07:01:28Z"
+    },
     {
       "path": "/cma-cases/nrg-fleet-services-slash-specialist-fleet-services-merger-inquiry",
       "title": "NRG Fleet Services / Specialist Fleet Services merger inquiry",
@@ -53,11 +58,6 @@
       "path": "/cma-cases/akzonobel-slash-axalta-merger-inquiry",
       "title": "AkzoNobel / Axalta merger inquiry",
       "sourceUpdated": "2026-11-25T07:31:09Z"
-    },
-    {
-      "path": "/cma-cases/nexfibre-slash-substantial-merger-inquiry",
-      "title": "nexfibre / Substantial merger inquiry",
-      "sourceUpdated": "2026-11-18T15:04:01Z"
     },
     {
       "path": "/cma-cases/ocs-slash-mitie-merger-inquiry",
