@@ -1,7 +1,29 @@
 {
-  "generatedAt": "2026-12-13T07:04:57.792Z",
+  "generatedAt": "2026-12-14T07:16:10.543Z",
   "algorithm": "material-change-only-v1",
   "updates": [
+    {
+      "id": "academy-2026-12-14-0-rajani-associates-advises-automobile-corporation",
+      "sourceId": "rajani-associates-advises-automobile-corporation-of-india-on-buyback-of-shares",
+      "date": "14 Dec 2026",
+      "category": "FEMA / FDI",
+      "headline": "Rajani Associates advises Automobile Corporation of India on buyback of shares",
+      "why": "Automobile Corporation of Goa Limited has executed a buy-back of shares through a tender offer process, aggregating to ₹29 crore. Rajani Associates advised Automobile Corporation of India on this transaction.",
+      "interviewPrompt": "State the route/cap/pricing/reporting issue, then explain which approval, filing or SPA condition it changes.",
+      "source": "https://www.barandbench.com/law-firms/dealstreet/rajani-associates-advises-automobile-corporation-of-india-on-buyback-of-shares",
+      "sourceName": "Bar & Bench - Dealstreet"
+    },
+    {
+      "id": "academy-2026-12-14-1-nse-rss-9b239c1cea9740d87e4791",
+      "sourceId": "nse-rss-9b239c1cea9740d87e4791",
+      "date": "14 Dec 2026",
+      "category": "Deal Structuring",
+      "headline": "Quadrant Future Tek Limited",
+      "why": "Quadrant Future Tek Limited - Parminder Kaur and Anumeet Kaur has submitted to the Exchange a copy of Disclosures under Regulation 10(6)-Report to stock Exchange in respect of any acquisition made in reliance upon exemption provided for in…",
+      "interviewPrompt": "Explain why the structure matters commercially, then identify the legal risk and the clause/approval that manages it.",
+      "source": "https://nsearchives.nseindia.in/corporate/team_sandeshc_14122026112640_Disclosure1.pdf",
+      "sourceName": "NSE RSS"
+    },
     {
       "id": "academy-2026-12-13-0-nse-visl-11-dec-2026191413",
       "sourceId": "nse-visl-11-dec-2026191413",
@@ -418,28 +440,6 @@
       "why": "Open Offer - ICICI Securities Limited has submitted to the Exchange a copy of the Open Offer from IIFL Capital Services Limited.",
       "interviewPrompt": "Identify the SAST/LODR/PIT trigger, disclosure or open-offer consequence, and the timetable impact.",
       "source": "https://nsearchives.nseindia.com/corporate/team_bbodade_11112026175801_Dis1.pdf",
-      "sourceName": "NSE filing - IIFL Capital Services Limited"
-    },
-    {
-      "id": "academy-2026-11-11-1-nse-iiflcaps-11-nov-2026183112",
-      "sourceId": "nse-iiflcaps-11-nov-2026183112",
-      "date": "11 Nov 2026",
-      "category": "Listed M&A / SEBI",
-      "headline": "IIFL Capital Services Limited: Open Offer",
-      "why": "Open Offer - ICICI Securities Limited has submitted a copy of the Letter of Offer from IIFL Capital Services Limited to the Exchange.",
-      "interviewPrompt": "Identify the SAST/LODR/PIT trigger, disclosure or open-offer consequence, and the timetable impact.",
-      "source": "https://nsearchives.nseindia.com/corporate/team_bbodade_11112026180807_Dis2.pdf",
-      "sourceName": "NSE filing - IIFL Capital Services Limited"
-    },
-    {
-      "id": "academy-2026-11-11-2-nse-iiflcaps-11-nov-2026182933",
-      "sourceId": "nse-iiflcaps-11-nov-2026182933",
-      "date": "11 Nov 2026",
-      "category": "Listed M&A / SEBI",
-      "headline": "IIFL Capital Services Limited: Open Offer",
-      "why": "Open Offer - ICICI Securities Limited has submitted a copy of the Letter of Offer from IIFL Capital Services Limited to the Exchange.",
-      "interviewPrompt": "Identify the SAST/LODR/PIT trigger, disclosure or open-offer consequence, and the timetable impact.",
-      "source": "https://nsearchives.nseindia.com/corporate/team_bbodade_11112026181147_Dis3.pdf",
       "sourceName": "NSE filing - IIFL Capital Services Limited"
     }
   ]
