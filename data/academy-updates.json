@@ -1,7 +1,40 @@
 {
-  "generatedAt": "2026-12-14T07:16:10.543Z",
+  "generatedAt": "2026-12-15T13:34:03.596Z",
   "algorithm": "material-change-only-v1",
   "updates": [
+    {
+      "id": "academy-2026-12-15-0-nse-rss-fd33e058133c782209d6e7",
+      "sourceId": "nse-rss-fd33e058133c782209d6e7",
+      "date": "15 Dec 2026",
+      "category": "Listed M&A / SEBI",
+      "headline": "Manika Plastech Limited",
+      "why": "Manika Plastech Limited - Manika Plastech Limited has informed the Exchange regarding 'Declaration under Regulation 29(2) & 29(3) of SEBI (Substantial Acquisition of Shares & Takeover) Regulations, 2011'. |SUBJECT: Updates",
+      "interviewPrompt": "Identify the SAST/LODR/PIT trigger, disclosure or open-offer consequence, and the timetable impact.",
+      "source": "https://nsearchives.nseindia.in/corporate/MANIKAPLASTECH_15122026185735_Reg_29_of_SEBI_SAST.pdf",
+      "sourceName": "NSE RSS"
+    },
+    {
+      "id": "academy-2026-12-15-1-nse-rss-bd18e66f523077c5681619",
+      "sourceId": "nse-rss-bd18e66f523077c5681619",
+      "date": "15 Dec 2026",
+      "category": "FEMA / FDI",
+      "headline": "Skipper Limited",
+      "why": "Skipper Limited - Intimation under Regulation 30 of the Securities and Exchange Board of India (ListingObligations and Disclosure Requirements) Regulation, 2015 - Execution of Share Purchase Agreementfor acquisition of Sansha Fastener…",
+      "interviewPrompt": "State the route/cap/pricing/reporting issue, then explain which approval, filing or SPA condition it changes.",
+      "source": "https://nsearchives.nseindia.in/corporate/skipper_15122026181828_SPAINTIMATION.pdf",
+      "sourceName": "NSE RSS"
+    },
+    {
+      "id": "academy-2026-12-15-2-nse-rss-015293822be5f6ccb6cf74",
+      "sourceId": "nse-rss-015293822be5f6ccb6cf74",
+      "date": "15 Dec 2026",
+      "category": "FEMA / FDI",
+      "headline": "Skipper Limited",
+      "why": "Skipper Limited - Intimation under Regulation 30 of the Securities and Exchange Board of India (ListingObligations and Disclosure Requirements) Regulation, 2015 - Execution of Share Purchase Agreement for acquisition of Sansha Fastener…",
+      "interviewPrompt": "State the route/cap/pricing/reporting issue, then explain which approval, filing or SPA condition it changes.",
+      "source": "https://nsearchives.nseindia.in/corporate/skipper_15122026181435_SPAINTIMATION.pdf",
+      "sourceName": "NSE RSS"
+    },
     {
       "id": "academy-2026-12-14-0-rajani-associates-advises-automobile-corporation",
       "sourceId": "rajani-associates-advises-automobile-corporation-of-india-on-buyback-of-shares",
@@ -408,39 +441,6 @@
       "interviewPrompt": "Identify the corporate approval/capital step, the document or filing affected, and the consequence of getting it wrong.",
       "source": "https://nsearchives.nseindia.com/corporate/VISASTEEL_12112026180944_Outcome.pdf",
       "sourceName": "NSE filing - VISA Chrome Limited"
-    },
-    {
-      "id": "academy-2026-11-12-1-nse-iiflcaps-12-nov-2026154826",
-      "sourceId": "nse-iiflcaps-12-nov-2026154826",
-      "date": "12 Nov 2026",
-      "category": "Listed M&A / SEBI",
-      "headline": "IIFL Capital Services Limited: Open Offer",
-      "why": "Open Offer - ICICI Securities Limited has submitted a copy of the Letter of Offer of IIFL Capital Services Limited to the Exchange.",
-      "interviewPrompt": "Identify the SAST/LODR/PIT trigger, disclosure or open-offer consequence, and the timetable impact.",
-      "source": "https://nsearchives.nseindia.com/corporate/team_bbodade_12112026144529_Dis11.pdf",
-      "sourceName": "NSE filing - IIFL Capital Services Limited"
-    },
-    {
-      "id": "academy-2026-11-12-2-nse-praxis-12-nov-2026174402",
-      "sourceId": "nse-praxis-12-nov-2026174402",
-      "date": "12 Nov 2026",
-      "category": "Deal Structuring",
-      "headline": "Praxis Home Retail Limited: Committee Meeting Updates",
-      "why": "Committee Meeting Updates - Praxis Home Retail Limited has informed the Exchange regarding outcome of the Committee of Directors Meeting held on November 12, 2026, pertaining to the approval of the terms of the Rights Issue, including the…",
-      "interviewPrompt": "Explain why the structure matters commercially, then identify the legal risk and the clause/approval that manages it.",
-      "source": "https://nsearchives.nseindia.com/corporate/PRAXIS_12112026174215_PHRL_-_SE_Outcome__2nd_meeting_.pdf",
-      "sourceName": "NSE filing - Praxis Home Retail Limited"
-    },
-    {
-      "id": "academy-2026-11-11-0-nse-iiflcaps-11-nov-2026183341",
-      "sourceId": "nse-iiflcaps-11-nov-2026183341",
-      "date": "11 Nov 2026",
-      "category": "Listed M&A / SEBI",
-      "headline": "IIFL Capital Services Limited: Open Offer",
-      "why": "Open Offer - ICICI Securities Limited has submitted to the Exchange a copy of the Open Offer from IIFL Capital Services Limited.",
-      "interviewPrompt": "Identify the SAST/LODR/PIT trigger, disclosure or open-offer consequence, and the timetable impact.",
-      "source": "https://nsearchives.nseindia.com/corporate/team_bbodade_11112026175801_Dis1.pdf",
-      "sourceName": "NSE filing - IIFL Capital Services Limited"
     }
   ]
 }

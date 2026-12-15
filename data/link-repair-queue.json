@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-14T07:16:10.987Z",
-  "sourceCheckAt": "2026-12-14",
-  "flaggedURLs": 217,
-  "queuedURLs": 217,
+  "generatedAt": "2026-12-15T13:34:04.155Z",
+  "sourceCheckAt": "2026-12-15",
+  "flaggedURLs": 218,
+  "queuedURLs": 218,
   "note": "Historical automated 404/410 observations require independent reconfirmation, especially on regulator websites.",
   "items": [
     {
@@ -1720,6 +1720,14 @@
         "nse-PARSVNATH-16-Jun-2026183343"
       ],
       "maxPriority": 17
+    },
+    {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a55e9494-6f37-499b-91e8-3d29973bc1ab.pdf",
+      "httpStatus": 404,
+      "affectedRecords": [
+        "BSE-rss-6c377a40ca7dc119f36aa9"
+      ],
+      "maxPriority": 13
     },
     {
       "url": "https://www.sebi.gov.in/legal/regulations/nov-1994/substantial-acquisition-of-shares-and-takeovers--regulations--2011_37863.html",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T07:16:10.964Z",
+  "generatedAt": "2026-12-15T13:34:04.127Z",
   "groups": [
     {
       "headlineKey": "sammaan capital limited updates",
@@ -10050,6 +10050,46 @@
       ]
     },
     {
+      "headlineKey": "camlin fine sciences limited",
+      "count": 2,
+      "entries": [
+        {
+          "id": "NSE-rss-f4a2393a63b52faaf38eec",
+          "headline": "Camlin Fine Sciences Limited",
+          "time": "15 Dec 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.in/corporate/CAMLINFINE_15122026183653_Outcome_of_SIAC_-_15122026.pdf"
+        },
+        {
+          "id": "NSE-rss-845d92f59fcbace54cfa79",
+          "headline": "Camlin Fine Sciences Limited",
+          "time": "15 Dec 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.in/corporate/CAMLINFINE_15122026184918_Outcome_of_SIAC_-_15122026.pdf"
+        }
+      ]
+    },
+    {
+      "headlineKey": "jaykay enterprises limited",
+      "count": 2,
+      "entries": [
+        {
+          "id": "NSE-rss-63eaf1a440448f64c51f16",
+          "headline": "Jaykay Enterprises Limited",
+          "time": "15 Dec 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_25540_WebXMLFile_20261215_161340826.xml"
+        },
+        {
+          "id": "NSE-rss-7d250e1f4af1a8291ed497",
+          "headline": "Jaykay Enterprises Limited",
+          "time": "15 Dec 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.in/corporate/JAYKAY_15122026160638_SEs_Intimation_sd.pdf"
+        }
+      ]
+    },
+    {
       "headlineKey": "entero healthcare solutions limited acquisition",
       "count": 2,
       "entries": [
@@ -11886,46 +11926,6 @@
           "time": "13 Jul 2026",
           "kind": "disclosure",
           "source": "https://nsearchives.nseindia.com/corporate/GRASIM_13072026192147_SEIntimation.pdf"
-        }
-      ]
-    },
-    {
-      "headlineKey": "delhivery limited acquisition",
-      "count": 2,
-      "entries": [
-        {
-          "id": "nse-DELHIVERY-30-Oct-2026165142",
-          "headline": "Delhivery Limited: Acquisition",
-          "time": "30 Oct 2026",
-          "kind": "needs-research",
-          "source": "https://nsearchives.nseindia.com/corporate/DELHIVERYLTD_30102026165135_OutcomeOfBM.pdf"
-        },
-        {
-          "id": "nse-DELHIVERY-08-Aug-2026165512",
-          "headline": "Delhivery Limited: Acquisition",
-          "time": "8 Aug 2026",
-          "kind": "needs-research",
-          "source": "https://nsearchives.nseindia.com/corporate/DELHIVERYLTD_08082026165500_Outcome08082026_sd.pdf"
-        }
-      ]
-    },
-    {
-      "headlineKey": "unimech aerospace and manufacturing limited general updates",
-      "count": 2,
-      "entries": [
-        {
-          "id": "nse-UNIMECH-29-Oct-2026185505",
-          "headline": "Unimech Aerospace and Manufacturing Limited: General Updates",
-          "time": "29 Oct 2026",
-          "kind": "disclosure",
-          "source": "https://nsearchives.nseindia.com/corporate/UNIMECH_29102026185453_Acquisition_of_Shares_of_Hobel.pdf"
-        },
-        {
-          "id": "nse-UNIMECH-01-Oct-2026175555",
-          "headline": "Unimech Aerospace and Manufacturing Limited: General Updates",
-          "time": "1 Oct 2026",
-          "kind": "disclosure",
-          "source": "https://nsearchives.nseindia.com/corporate/UNIMECH_01102026175545_Investment_in_Kanoo_01102026.pdf"
         }
       ]
     }

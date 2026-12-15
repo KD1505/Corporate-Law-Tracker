@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T07:16:10.969Z",
-  "totalExceptions": 1510,
+  "generatedAt": "2026-12-15T13:34:04.131Z",
+  "totalExceptions": 1514,
   "queued": 500,
   "note": "A bounded editor review queue, not a claim that all flagged entries have been manually checked.",
   "items": [
@@ -3367,6 +3367,16 @@
       ]
     },
     {
+      "id": "jsa-trilegal-elp-hogan-lovells-cadwalader-act-on-travelplus-662-crore-ipo",
+      "headline": "JSA, Trilegal, ELP, Hogan Lovells Cadwalader act on TravelPlus ₹662 crore IPO",
+      "kind": "needs-research",
+      "importance": "md",
+      "score": 35,
+      "reasons": [
+        "Scraped player metadata; editorial review required"
+      ]
+    },
+    {
       "id": "nse-JMFINANCIL-04-Nov-2026175444",
       "headline": "JM Financial Limited: Press Release",
       "kind": "needs-research",
@@ -4994,16 +5004,6 @@
       "score": 17,
       "reasons": [
         "Unverified purported legal adviser: —"
-      ]
-    },
-    {
-      "id": "nse-SWARAJ-22-Jun-2026143918",
-      "headline": "Mohammed Sabir Khan Triggers Substantial Acquisition Disclosure in Swaraj Suiting Limited",
-      "kind": "disclosure",
-      "importance": "lo",
-      "score": 17,
-      "reasons": [
-        "Unverified purported legal adviser: —, —"
       ]
     }
   ]
