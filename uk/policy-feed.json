@@ -1,11 +1,21 @@
 {
-  "attemptedAt": "2026-12-14T09:42:21.615Z",
+  "attemptedAt": "2026-12-15T15:41:42.031Z",
   "sources": [
     {
       "name": "Treasury",
       "status": "ok",
-      "checkedAt": "2026-12-14T09:42:20.125Z",
+      "checkedAt": "2026-12-15T15:41:41.316Z",
       "items": [
+        {
+          "title": "Carbon Border Adjustment Mechanism: force of law notices and reference document",
+          "url": "https://www.gov.uk/government/publications/carbon-border-adjustment-mechanism-force-of-law-notice-and-reference-document",
+          "date": "2026-12-15T08:41:30.000Z"
+        },
+        {
+          "title": "Treasury Minutes progress report – December 2026",
+          "url": "https://www.gov.uk/government/publications/treasury-minutes-progress-report-december-2026",
+          "date": "2026-12-14T15:28:31.000Z"
+        },
         {
           "title": "14th India - UK Economic and Financial Dialogue",
           "url": "https://www.gov.uk/government/publications/14th-india-uk-economic-and-financial-dialogue",
@@ -70,23 +80,13 @@
           "title": "Reference Documents for The Customs Tariff (Preferential Trade Arrangements) (EU Exit) Regulations 2020",
           "url": "https://www.gov.uk/government/publications/reference-documents-for-the-customs-tariff-preferential-trade-arrangements-eu-exit-regulations-2020",
           "date": "2026-12-08T14:54:01.000Z"
-        },
-        {
-          "title": "Financial Inclusion Committee",
-          "url": "https://www.gov.uk/government/publications/financial-inclusion-committee",
-          "date": "2026-12-07T14:53:37.000Z"
-        },
-        {
-          "title": "Britain steps up push to lead next generation of global financial markets",
-          "url": "https://www.gov.uk/government/news/britain-steps-up-push-to-lead-next-generation-of-global-financial-marke",
-          "date": "2026-12-07T10:25:00.000Z"
         }
       ]
     },
     {
       "name": "Companies House",
       "status": "ok",
-      "checkedAt": "2026-12-14T09:42:20.515Z",
+      "checkedAt": "2026-12-15T15:41:41.315Z",
       "items": [
         {
           "title": "Incorporation and names",
@@ -168,8 +168,23 @@
     {
       "name": "CMA policy",
       "status": "ok",
-      "checkedAt": "2026-12-14T09:42:20.646Z",
+      "checkedAt": "2026-12-15T15:41:41.683Z",
       "items": [
+        {
+          "title": "Apple’s app certainty and interoperability commitments update",
+          "url": "https://www.gov.uk/government/publications/apples-app-certainty-and-interoperability-commitments-update",
+          "date": "2026-12-15T13:00:13.000Z"
+        },
+        {
+          "title": "Google’s app certainty commitments update",
+          "url": "https://www.gov.uk/government/publications/googles-app-certainty-commitments-update",
+          "date": "2026-12-15T13:00:00.000Z"
+        },
+        {
+          "title": "CMA orders Meta to allow rival AI agents access to WhatsApp",
+          "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp",
+          "date": "2026-12-14T18:11:24.000Z"
+        },
         {
           "title": "nexfibre / Substantial merger blocked over broadband price rise concerns",
           "url": "https://www.gov.uk/government/news/nexfibre-substantial-merger-blocked-over-broadband-price-rise-concerns",
@@ -219,115 +234,60 @@
           "title": "CMA Consumer Forum meeting notes: 15 October 2026",
           "url": "https://www.gov.uk/government/publications/cma-consumer-forum-meeting-notes-15-october-2026",
           "date": "2026-12-03T12:47:45.000Z"
-        },
-        {
-          "title": "Proposed decision: SMS investigation into Microsoft’s business software ecosystem",
-          "url": "https://www.gov.uk/government/consultations/proposed-decision-sms-investigation-into-microsofts-business-software-ecosystem",
-          "date": "2026-12-02T11:00:37.000Z"
-        },
-        {
-          "title": "CMA: prompt payment data, July to September 2026",
-          "url": "https://www.gov.uk/government/publications/cma-prompt-payment-data-july-to-september-2026",
-          "date": "2026-11-27T12:01:37.000Z"
-        },
-        {
-          "title": "CMA: workforce management information October 2026",
-          "url": "https://www.gov.uk/government/publications/cma-workforce-management-information-october-2026",
-          "date": "2026-11-27T12:00:45.000Z"
-        },
-        {
-          "title": "CMA correspondence in relation to private provision in the dentistry market",
-          "url": "https://www.gov.uk/government/publications/cma-correspondence-in-relation-to-private-provision-in-the-dentistry-market",
-          "date": "2026-11-26T07:00:26.000Z"
-        },
-        {
-          "title": "CMA study reveals catalogue of concerns in private dentistry market",
-          "url": "https://www.gov.uk/government/news/cma-study-reveals-catalogue-of-concerns-in-private-dentistry-market",
-          "date": "2026-11-26T07:00:20.000Z"
         }
       ]
     },
     {
       "name": "Business department",
       "status": "ok",
-      "checkedAt": "2026-12-14T09:42:21.375Z",
+      "checkedAt": "2026-12-15T15:41:41.832Z",
       "items": [
         {
-          "title": "Make Work Pay: revised code of practice on dismissal and re-engagement",
-          "url": "https://www.gov.uk/government/consultations/make-work-pay-revised-code-of-practice-on-dismissal-and-re-engagement",
-          "date": "2026-12-11T10:42:04.000Z"
+          "title": "Make Work Pay: employment status reform and protections for the self-employed",
+          "url": "https://www.gov.uk/government/consultations/makework-pay-employment-status-reform-and-protections-for-the-self-employed",
+          "date": "2026-12-15T13:30:00.000Z"
         },
         {
-          "title": "Understanding business decision-making: dismissal and re-engagement",
-          "url": "https://www.gov.uk/government/publications/understanding-business-decision-making-dismissal-and-re-engagement",
-          "date": "2026-12-11T10:41:39.000Z"
+          "title": "Post Office Capture financial redress data for 2026",
+          "url": "https://www.gov.uk/government/publications/post-office-capture-financial-redress-data-for-2026",
+          "date": "2026-12-15T11:43:23.000Z"
         },
         {
-          "title": "More clinical trials in the UK to help tackle conditions like obesity and diabetes",
-          "url": "https://www.gov.uk/government/news/more-clinical-trials-in-the-uk-to-help-tackle-conditions-like-obesity-and-diabetes",
-          "date": "2026-12-11T10:10:00.000Z"
+          "title": "Post Office Horizon financial redress and legal costs data for 2026",
+          "url": "https://www.gov.uk/government/publications/post-office-horizon-financial-redress-and-legal-costs-data-for-2026",
+          "date": "2026-12-15T11:42:59.000Z"
         },
         {
-          "title": "UK support to Ukraine: factsheet",
-          "url": "https://www.gov.uk/government/publications/uk-support-to-ukraine-factsheet",
-          "date": "2026-12-10T13:01:00.000Z"
+          "title": "BIST standards for official statistics",
+          "url": "https://www.gov.uk/government/publications/dbt-standards-for-official-statistics",
+          "date": "2026-12-15T10:03:46.000Z"
         },
         {
-          "title": "Business Secretary appoints Lord Stockwood as new UK Investment Adviser",
-          "url": "https://www.gov.uk/government/news/business-secretary-appoints-lord-stockwood-as-new-uk-investment-adviser",
-          "date": "2026-12-10T11:55:54.000Z"
+          "title": "Help to Grow: Management – mid-year reports",
+          "url": "https://www.gov.uk/government/publications/help-to-grow-management-mid-year-reports",
+          "date": "2026-12-15T09:30:04.000Z"
         },
         {
-          "title": "Subscription contracts",
-          "url": "https://www.gov.uk/government/publications/subscription-contracts",
-          "date": "2026-12-10T11:35:51.000Z"
+          "title": "Help to Grow: Management course enrolments and participant completions",
+          "url": "https://www.gov.uk/government/publications/help-to-grow-management-course-enrolments-and-participant-completions",
+          "date": "2026-12-15T09:30:03.000Z"
         },
         {
-          "title": "Horizon Convictions Redress Scheme (HCRS): legal cost framework",
-          "url": "https://www.gov.uk/government/publications/horizon-convictions-redress-scheme-hcrs-legal-cost-framework",
-          "date": "2026-12-10T10:03:56.000Z"
+          "title": "Export Wins globally: 2026-27 financial year confirmed results",
+          "url": "https://www.gov.uk/government/publications/export-wins-globally-2026-27-financial-year-confirmed-results",
+          "date": "2026-12-15T09:30:02.000Z"
         },
         {
-          "title": "Support for investment and skilled jobs as £120 million fund fired up to back UK ceramics",
-          "url": "https://www.gov.uk/government/news/support-for-investment-and-skilled-jobs-as-120-million-fund-fired-up-to-back-uk-ceramics",
-          "date": "2026-12-10T00:01:06.000Z"
-        },
-        {
-          "title": "Ceramics Industry Support Scheme: applicant guidance",
-          "url": "https://www.gov.uk/government/publications/ceramics-industry-support-scheme-applicant-guidance",
-          "date": "2026-12-10T00:01:00.000Z"
-        },
-        {
-          "title": "Whistleblowing: list of prescribed people and bodies",
-          "url": "https://www.gov.uk/government/publications/blowing-the-whistle-list-of-prescribed-people-and-bodies--2",
-          "date": "2026-12-09T14:57:51.000Z"
-        },
-        {
-          "title": "Horizon Convictions Redress Scheme (HCRS): Independent Panel terms of reference",
-          "url": "https://www.gov.uk/government/publications/horizon-convictions-redress-scheme-hcrs-independent-panel-terms-of-reference",
-          "date": "2026-12-09T12:31:34.000Z"
-        },
-        {
-          "title": "Estimate of Data Centre Capacity: Great Britain 2024",
-          "url": "https://www.gov.uk/government/publications/estimate-of-data-centre-capacity-great-britain-2024",
-          "date": "2026-12-09T11:34:22.000Z"
-        },
-        {
-          "title": "British Industrial Competitiveness Scheme: business guidance",
-          "url": "https://www.gov.uk/government/publications/british-industrial-competitiveness-scheme-business-guidance",
-          "date": "2026-12-09T10:21:12.000Z"
-        },
-        {
-          "title": "Economic security: behavioural evidence stocktake",
-          "url": "https://www.gov.uk/government/publications/economic-security-behavioural-evidence-stocktake",
-          "date": "2026-12-09T10:14:59.000Z"
+          "title": "Research Collaboration Advice Team (RCAT) Survey 2025",
+          "url": "https://www.gov.uk/government/publications/research-collaboration-advice-team-rcat-survey-2025",
+          "date": "2026-12-15T09:30:01.000Z"
         }
       ]
     },
     {
       "name": "Bank of England",
       "status": "ok",
-      "checkedAt": "2026-12-14T09:42:21.022Z",
+      "checkedAt": "2026-12-15T15:41:41.848Z",
       "items": [
         {
           "title": "New rules ensure safeguards for insurers’ use of funded reinsurance",
@@ -409,7 +369,7 @@
     {
       "name": "PRA",
       "status": "ok",
-      "checkedAt": "2026-12-14T09:42:21.144Z",
+      "checkedAt": "2026-12-15T15:41:41.877Z",
       "items": [
         {
           "title": "SS5/24 – Funded reinsurance",
@@ -427,13 +387,13 @@
           "date": "2026-12-08T10:00:00.000Z"
         },
         {
-          "title": "PRA Regulatory Digest – November 2026",
-          "url": "https://www.bankofengland.co.uk/prudential-regulation/regulatory-digest/2026/november",
+          "title": "PS22/26 – Solvency UK Own Funds: Updates and fixes to rules and expectations",
+          "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/december/solvency-uk-own-funds-updates-and-fixes-policy-statement",
           "date": "2026-12-01T10:00:00.000Z"
         },
         {
-          "title": "PS22/26 – Solvency UK Own Funds: Updates and fixes to rules and expectations",
-          "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/december/solvency-uk-own-funds-updates-and-fixes-policy-statement",
+          "title": "PRA Regulatory Digest – November 2026",
+          "url": "https://www.bankofengland.co.uk/prudential-regulation/regulatory-digest/2026/november",
           "date": "2026-12-01T10:00:00.000Z"
         },
         {
@@ -491,8 +451,18 @@
     {
       "name": "FCA",
       "status": "ok",
-      "checkedAt": "2026-12-14T09:42:21.615Z",
+      "checkedAt": "2026-12-15T15:41:42.031Z",
       "items": [
+        {
+          "title": "Medway Credit Union Limited enters administration",
+          "url": "https://www.fca.org.uk/news/news-stories/medway-credit-union-limited-enters-administration",
+          "date": null
+        },
+        {
+          "title": "FCA will not defend motor finance scheme legal challenges and sets out no scheme plans",
+          "url": "https://www.fca.org.uk/news/statements/fca-not-defend-motor-finance-scheme-legal-challenges-sets-out-no-scheme-plans",
+          "date": null
+        },
         {
           "title": "FCA makes investment costs clearer and simpler",
           "url": "https://www.fca.org.uk/news/press-releases/fca-makes-investment-costs-clearer-and-simpler",
@@ -556,16 +526,6 @@
         {
           "title": "M.R. Ratcliffe Consultants Limited enters administration",
           "url": "https://www.fca.org.uk/news/news-stories/mr-ratcliffe-consultants-limited-enters-administration",
-          "date": null
-        },
-        {
-          "title": "Financial capability in a digital age",
-          "url": "https://www.fca.org.uk/news/speeches/financial-capability-digital-age",
-          "date": null
-        },
-        {
-          "title": "Bank Sepah International Plc intention to enter administration",
-          "url": "https://www.fca.org.uk/news/statements/bank-sepah-international-plc-intention-enter-administration",
           "date": null
         }
       ]

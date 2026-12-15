@@ -1,13 +1,23 @@
 {
-  "checkedAt": "2026-12-14T09:42:25.384Z",
+  "checkedAt": "2026-12-15T15:41:45.421Z",
   "query": "CMA case pages updated from 2023-01-01; maximum 600 search rows, merger-title filtered",
   "pages": 5,
   "sourceRows": 440,
   "items": [
     {
+      "path": "/cma-cases/mccormick-slash-unilever-merger-inquiry",
+      "title": "McCormick / Unilever merger inquiry",
+      "sourceUpdated": "2026-12-15T10:30:08Z"
+    },
+    {
       "path": "/cma-cases/nexfibre-slash-substantial-merger-inquiry",
       "title": "nexfibre / Substantial merger inquiry",
-      "sourceUpdated": "2026-12-14T07:01:28Z"
+      "sourceUpdated": "2026-12-14T16:36:35Z"
+    },
+    {
+      "path": "/cma-cases/akzonobel-slash-axalta-merger-inquiry",
+      "title": "AkzoNobel / Axalta merger inquiry",
+      "sourceUpdated": "2026-12-14T13:00:20Z"
     },
     {
       "path": "/cma-cases/nrg-fleet-services-slash-specialist-fleet-services-merger-inquiry",
@@ -23,11 +33,6 @@
       "path": "/cma-cases/macquarie-asset-management-slash-energy-assets-group-merger-inquiry",
       "title": "Macquarie Asset Management / Energy Assets Group merger inquiry",
       "sourceUpdated": "2026-12-09T13:01:29Z"
-    },
-    {
-      "path": "/cma-cases/mccormick-slash-unilever-merger-inquiry",
-      "title": "McCormick / Unilever merger inquiry",
-      "sourceUpdated": "2026-12-04T11:30:11Z"
     },
     {
       "path": "/cma-cases/co-operative-group-slash-southern-co-operative-merger-inquiry",
@@ -53,11 +58,6 @@
       "path": "/cma-cases/global-slash-alight-merger-inquiry",
       "title": "Global / Alight merger inquiry",
       "sourceUpdated": "2026-11-25T13:00:26Z"
-    },
-    {
-      "path": "/cma-cases/akzonobel-slash-axalta-merger-inquiry",
-      "title": "AkzoNobel / Axalta merger inquiry",
-      "sourceUpdated": "2026-11-25T07:31:09Z"
     },
     {
       "path": "/cma-cases/ocs-slash-mitie-merger-inquiry",
