@@ -1,7 +1,40 @@
 {
-  "generatedAt": "2026-12-15T13:34:03.596Z",
+  "generatedAt": "2026-12-16T08:14:53.835Z",
   "algorithm": "material-change-only-v1",
   "updates": [
+    {
+      "id": "academy-2026-12-16-0-nse-rss-bf85987536da5373aa2ea2",
+      "sourceId": "nse-rss-bf85987536da5373aa2ea2",
+      "date": "16 Dec 2026",
+      "category": "Companies Act",
+      "headline": "Prime Focus Limited",
+      "why": "Prime Focus Limited - PRIME FOCUS LIMITED has informed the Exchange regarding Update-Acquisition/Scheme/Sale/Disposal-XBRL |SUBJECT: Update-Sale or disposal of unit(s)/division(s)/subsidiary-XBRL",
+      "interviewPrompt": "Identify the corporate approval/capital step, the document or filing affected, and the consequence of getting it wrong.",
+      "source": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_2413_WebXMLFile_20261216_133731199.xml",
+      "sourceName": "NSE RSS"
+    },
+    {
+      "id": "academy-2026-12-16-1-bse-rss-fe81d996341ec96fc87601",
+      "sourceId": "bse-rss-fe81d996341ec96fc87601",
+      "date": "16 Dec 2026",
+      "category": "Listed M&A / SEBI",
+      "headline": "MRO-Tek Networks Ltd (532376)",
+      "why": "MRO-Tek Networks Ltd (532376) - The Exchange has received the disclosure under Regulation 29(1) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 for Khushali Aniruddha Mehta",
+      "interviewPrompt": "Identify the SAST/LODR/PIT trigger, disclosure or open-offer consequence, and the timetable impact.",
+      "source": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/F2DC97F0_261E_4C81_AF2F_F3CA658452E6_133418.pdf",
+      "sourceName": "BSE RSS"
+    },
+    {
+      "id": "academy-2026-12-16-2-nse-rss-24b718c818c662e583de33",
+      "sourceId": "nse-rss-24b718c818c662e583de33",
+      "date": "16 Dec 2026",
+      "category": "Companies Act",
+      "headline": "Prime Focus Limited",
+      "why": "Prime Focus Limited - PRIME FOCUS LIMITED has informed the Exchange regarding Update-Acquisition/Scheme/Sale/Disposal-XBRL |SUBJECT: Update-Sale or disposal of unit(s)/division(s)/subsidiary-XBRL",
+      "interviewPrompt": "Identify the corporate approval/capital step, the document or filing affected, and the consequence of getting it wrong.",
+      "source": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_2413_WebXMLFile_20261216_133320253.xml",
+      "sourceName": "NSE RSS"
+    },
     {
       "id": "academy-2026-12-15-0-nse-rss-fd33e058133c782209d6e7",
       "sourceId": "nse-rss-fd33e058133c782209d6e7",
@@ -408,39 +441,6 @@
       "interviewPrompt": "Explain what changes for bidder eligibility, process certainty, liabilities and implementation of the resolution plan.",
       "source": "https://nsearchives.nseindia.com/corporate/ANILSHINDE_12112026181908_SEIntimationTorkMotors.pdf",
       "sourceName": "NSE filing - Bharat Forge Limited"
-    },
-    {
-      "id": "academy-2026-11-19-1-nse-jsfb-12-nov-2026150921",
-      "sourceId": "nse-jsfb-12-nov-2026150921",
-      "date": "12 Nov 2026",
-      "category": "Listed M&A / SEBI",
-      "headline": "Jana Small Finance Bank Limited: Updates",
-      "why": "Updates - Jana Small Finance Bank Limited has informed the Exchange regarding - 'Pursuant to Regulation 30 and 51 of the SEBI LODR Regulations, 2015, as amended, we hereby inform you that M/s. Jana Small Finance Bank Ltd..",
-      "interviewPrompt": "Identify the SAST/LODR/PIT trigger, disclosure or open-offer consequence, and the timetable impact.",
-      "source": "https://nsearchives.nseindia.com/corporate/amrita_singh_jana_bank_in_12112026150101_JHL_JCL_Amalgamation_Signed.pdf",
-      "sourceName": "NSE filing - Jana Small Finance Bank Limited"
-    },
-    {
-      "id": "academy-2026-11-19-2-nse-sunshine-12-nov-2026205456",
-      "sourceId": "nse-sunshine-12-nov-2026205456",
-      "date": "12 Nov 2026",
-      "category": "Listed M&A / SEBI",
-      "headline": "Sunshine Pictures Limited: Monitoring Agency Report",
-      "why": "Monitoring Agency Report - Pursuant to Regulations 30 and 33 read with Schedule Ill of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (\"SEBI Listing Regulations\"), we wish to inform you that the Board of…",
-      "interviewPrompt": "Identify the SAST/LODR/PIT trigger, disclosure or open-offer consequence, and the timetable impact.",
-      "source": "https://nsearchives.nseindia.com/corporate/SUNSHINE_12112026205444_OutcomeofBMMonitoringAgencyReport.pdf",
-      "sourceName": "NSE filing - Sunshine Pictures Limited"
-    },
-    {
-      "id": "academy-2026-11-12-0-nse-visachrome-12-nov-2026181001",
-      "sourceId": "nse-visachrome-12-nov-2026181001",
-      "date": "12 Nov 2026",
-      "category": "Companies Act",
-      "headline": "VISA Chrome Limited: Scheme of Arrangement",
-      "why": "Scheme of Arrangement - VISA Chrome Limited has informed the Exchange about Scheme of Arrangement",
-      "interviewPrompt": "Identify the corporate approval/capital step, the document or filing affected, and the consequence of getting it wrong.",
-      "source": "https://nsearchives.nseindia.com/corporate/VISASTEEL_12112026180944_Outcome.pdf",
-      "sourceName": "NSE filing - VISA Chrome Limited"
     }
   ]
 }

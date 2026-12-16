@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T13:34:04.131Z",
-  "totalExceptions": 1514,
+  "generatedAt": "2026-12-16T08:14:54.278Z",
+  "totalExceptions": 1515,
   "queued": 500,
   "note": "A bounded editor review queue, not a claim that all flagged entries have been manually checked.",
   "items": [
@@ -252,6 +252,16 @@
       "kind": "deal",
       "importance": "hi",
       "score": 60,
+      "reasons": [
+        "High-impact record without a matched specific official filing"
+      ]
+    },
+    {
+      "id": "azb-shardul-amarchand-mangaldas-sidley-austin-act-on-au-small-finance-bank-6000-crore-qip",
+      "headline": "AZB, Shardul Amarchand Mangaldas, Sidley Austin act on AU Small Finance Bank ₹6,000 crore QIP",
+      "kind": "deal",
+      "importance": "hi",
+      "score": 58,
       "reasons": [
         "High-impact record without a matched specific official filing"
       ]
@@ -4992,16 +5002,6 @@
       "kind": "disclosure",
       "importance": "lo",
       "score": 21,
-      "reasons": [
-        "Unverified purported legal adviser: —"
-      ]
-    },
-    {
-      "id": "nse-NHPC-14-Aug-2026164842",
-      "headline": "NHPC announces newspaper publication of JPCL amalgamation scheme hearing notice",
-      "kind": "disclosure",
-      "importance": "lo",
-      "score": 17,
       "reasons": [
         "Unverified purported legal adviser: —"
       ]

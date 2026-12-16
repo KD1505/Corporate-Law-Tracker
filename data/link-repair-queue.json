@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-15T13:34:04.155Z",
-  "sourceCheckAt": "2026-12-15",
-  "flaggedURLs": 218,
-  "queuedURLs": 218,
+  "generatedAt": "2026-12-16T08:14:54.310Z",
+  "sourceCheckAt": "2026-12-16",
+  "flaggedURLs": 217,
+  "queuedURLs": 217,
   "note": "Historical automated 404/410 observations require independent reconfirmation, especially on regulator websites.",
   "items": [
     {
@@ -788,14 +788,6 @@
       "maxPriority": 27
     },
     {
-      "url": "https://www.hindustancopper.com/en/investor-relations/",
-      "httpStatus": 404,
-      "affectedRecords": [
-        "nse-HINDCOPPER-24-Aug-2026194953"
-      ],
-      "maxPriority": 26
-    },
-    {
       "url": "https://startuptalky.com/peeko-raises-67-4-crore-series-a-led-by-chiratae-ventures/",
       "httpStatus": 404,
       "affectedRecords": [
@@ -818,6 +810,14 @@
         "nse-STYL-25-Aug-2026225346"
       ],
       "maxPriority": 25
+    },
+    {
+      "url": "https://nsdl.com/web/node/41259",
+      "httpStatus": 404,
+      "affectedRecords": [
+        "kochhar-co-advises-grip-fio-advisors-on-launch-of-grip-primeyield-i"
+      ],
+      "maxPriority": 23
     },
     {
       "url": "https://www.sebi.gov.in/legal/regulations/sep-2015/securities-and-exchange-board-of-india-listing-obligations-and-disclosure-requirements-regulations-2015_38041.html",
@@ -1056,14 +1056,6 @@
     },
     {
       "url": "https://www.nseindia.com/corporate/ADANIENT-QIP-allotment-070726.pdf",
-      "httpStatus": 404,
-      "affectedRecords": [
-        "nse-ADANIENT-07-Jul-2026232629"
-      ],
-      "maxPriority": 21
-    },
-    {
-      "url": "https://www.adanienterprises.com/investor-relations/announcements",
       "httpStatus": 404,
       "affectedRecords": [
         "nse-ADANIENT-07-Jul-2026232629"
