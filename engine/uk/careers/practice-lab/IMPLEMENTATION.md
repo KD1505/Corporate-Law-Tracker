@@ -27,3 +27,15 @@ Next integration acceptance sequence: (1) pin v0.2 evidence and agreement revisi
 Outstanding human action PL-02-R01: independent UK commercial lawyer to review the integrated agreement, evidence, replacement clauses and dated legal source ledger, including DUAA applicability. Request only once the review bundle is assembled; blocks publication, not draft development. Founder approval alone does not satisfy this gate. No personal information or reviewer approval is inferred.
 
 Careers, commercial and research roadmaps on main inspected; preserve their canonical data, source lineage, correction and consent controls. Keep changes confined to Practice Lab draft branch; no merge, production release or changes to India.
+
+## Tranche 4 — DUAA commencement applicability controls (17 December 2026)
+For PL-02 and PL-04, apply these dated primary-source checks to the scenario facts before approving any reference answer. This is an editorial review input, not independent approval.
+
+| Check | Primary authority | Required scenario reconciliation |
+|---|---|---|
+| Controller complaint duties | https://www.legislation.gov.uk/uksi/2026/82/regulation/7/made and https://www.legislation.gov.uk/ukpga/2025/18/section/103 | Section 164A(3)–(4) duties apply to complaints received on or after 19 June 2026. Record receipt date and controller identity; do not assign controller duties automatically to a processor. |
+| Complaints and notices | https://www.legislation.gov.uk/uksi/2026/82/regulation/3/made and https://www.legislation.gov.uk/ukpga/2025/18/schedule/10/2026-12-04 | Section 103 and Schedule 10 commenced 19 June 2026 insofar as not already in force. Check complaint escalation and privacy-notice wording separately from contractual incident notification. |
+| Regulatory transition | https://www.legislation.gov.uk/uksi/2026/1015/made/data.html | Sections 118–119 commenced 30 September 2026; check regulator terminology against scenario date and continuity provisions. |
+| Later commencement | https://www.legislation.gov.uk/uksi/2026/1272/made | Use the latest commencement instrument and its earlier-order table as a discovery index, not proof that every amendment applies. |
+
+Acceptance cases for future regression fixtures: complaint received 18 June versus 19 June 2026; controller versus processor; regulatory correspondence before versus after 30 September 2026. Keep missing scenario dates unresolved rather than inventing them. Consolidated Article 28, clause-level mapping and independent review remain open. No release status changes.
