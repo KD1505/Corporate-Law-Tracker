@@ -1,7 +1,18 @@
 {
-  "generatedAt": "2026-12-16T08:14:53.835Z",
+  "generatedAt": "2026-12-17T21:32:17.102Z",
   "algorithm": "material-change-only-v1",
   "updates": [
+    {
+      "id": "academy-2026-12-17-0-resolt-partners-advises-ixigo-on-150-million-maj",
+      "sourceId": "resolt-partners-advises-ixigo-on-150-million-majority-acquisition-and-open-offer-of-yatra-india",
+      "date": "17 Dec 2026",
+      "category": "FEMA / FDI",
+      "headline": "Resolüt Partners advises ixigo on ~$150 million majority acquisition and open offer of Yatra India",
+      "why": "Le Travenues Technology Limited (ixigo) is set to acquire a controlling stake of up to 62.66% in Yatra Online Limited from subsidiaries of its Nasdaq-listed parent, Yatra Online, Inc., for a consideration of up to ~$110 million. In…",
+      "interviewPrompt": "State the route/cap/pricing/reporting issue, then explain which approval, filing or SPA condition it changes.",
+      "source": "https://www.barandbench.com/law-firms/dealstreet/resolt-partners-advises-ixigo-on-150-million-majority-acquisition-and-open-offer-of-yatra-india",
+      "sourceName": "Bar & Bench - Dealstreet"
+    },
     {
       "id": "academy-2026-12-16-0-nse-rss-bf85987536da5373aa2ea2",
       "sourceId": "nse-rss-bf85987536da5373aa2ea2",
@@ -430,17 +441,6 @@
       "interviewPrompt": "Identify the corporate approval/capital step, the document or filing affected, and the consequence of getting it wrong.",
       "source": "https://nsearchives.nseindia.com/corporate/xbrl/REG30_Restructuring_19784_WebXMLFile_20261119_193301178.xml",
       "sourceName": "NSE RSS"
-    },
-    {
-      "id": "academy-2026-11-19-0-nse-bharatforg-12-nov-2026181926",
-      "sourceId": "nse-bharatforg-12-nov-2026181926",
-      "date": "12 Nov 2026",
-      "category": "IBC / Distressed M&A",
-      "headline": "Bharat Forge Limited: Updates",
-      "why": "Updates - Bharat Forge Limited has informed the Exchange regarding 'Approval of Resolution Plan for Tork Motors Private Limited'.",
-      "interviewPrompt": "Explain what changes for bidder eligibility, process certainty, liabilities and implementation of the resolution plan.",
-      "source": "https://nsearchives.nseindia.com/corporate/ANILSHINDE_12112026181908_SEIntimationTorkMotors.pdf",
-      "sourceName": "NSE filing - Bharat Forge Limited"
     }
   ]
 }

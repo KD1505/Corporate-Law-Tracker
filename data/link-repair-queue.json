@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-16T23:38:34.118Z",
-  "sourceCheckAt": "2026-12-16",
-  "flaggedURLs": 217,
-  "queuedURLs": 217,
+  "generatedAt": "2026-12-17T21:32:17.548Z",
+  "sourceCheckAt": "2026-12-17",
+  "flaggedURLs": 221,
+  "queuedURLs": 221,
   "note": "Historical automated 404/410 observations require independent reconfirmation, especially on regulator websites.",
   "items": [
     {
@@ -1712,6 +1712,38 @@
         "nse-PARSVNATH-16-Jun-2026183343"
       ],
       "maxPriority": 17
+    },
+    {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/546b57ef-22d9-498a-b919-bb73bfc7dc1d.pdf",
+      "httpStatus": 404,
+      "affectedRecords": [
+        "BSE-rss-782fc82fcf4edc4165aecc"
+      ],
+      "maxPriority": 13
+    },
+    {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3cd41eed-1e71-47ff-8ee6-082c9bc3a2b4.pdf",
+      "httpStatus": 404,
+      "affectedRecords": [
+        "BSE-rss-74dee88dfe35217c305af0"
+      ],
+      "maxPriority": 13
+    },
+    {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/485e9c58-abd5-40a5-a7b2-c432811ef8d2.pdf",
+      "httpStatus": 404,
+      "affectedRecords": [
+        "BSE-rss-cda7fe8df15122cdc87252"
+      ],
+      "maxPriority": 13
+    },
+    {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8DE602A8-778B-402F-A293-A0D8C907B2EC-130954.pdf",
+      "httpStatus": 404,
+      "affectedRecords": [
+        "BSE-rss-4268c437dbb6eec3721255"
+      ],
+      "maxPriority": 13
     },
     {
       "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a55e9494-6f37-499b-91e8-3d29973bc1ab.pdf",
