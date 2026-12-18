@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-17T21:32:17.548Z",
-  "sourceCheckAt": "2026-12-17",
-  "flaggedURLs": 221,
-  "queuedURLs": 221,
+  "generatedAt": "2026-12-18T21:22:58.836Z",
+  "sourceCheckAt": "2026-12-18",
+  "flaggedURLs": 218,
+  "queuedURLs": 218,
   "note": "Historical automated 404/410 observations require independent reconfirmation, especially on regulator websites.",
   "items": [
     {
@@ -200,15 +200,6 @@
         "khaitan-co-acts-on-matel-130-crore-series-b-fundraise"
       ],
       "maxPriority": 35
-    },
-    {
-      "url": "https://www.nseindia.com/regulations/listing-agreement",
-      "httpStatus": 404,
-      "affectedRecords": [
-        "nse-JSFB-25-Aug-2026151236",
-        "nse-SAMMAANCAP-25-Aug-2026192657"
-      ],
-      "maxPriority": 33
     },
     {
       "url": "https://www.sebi.gov.in/legal/regulations/jan-2018/securities-and-exchange-board-of-india-listing-obligations-and-disclosure-requirements-regulations-2015_40955.html",
@@ -958,14 +949,6 @@
       "maxPriority": 21
     },
     {
-      "url": "https://www.nseindia.com/resources/rules-regulations",
-      "httpStatus": 404,
-      "affectedRecords": [
-        "nse-VHLTD-14-Aug-2026145105"
-      ],
-      "maxPriority": 21
-    },
-    {
       "url": "https://www.sebi.gov.in/legal/regulations/nov-1994/securities-and-exchange-board-of-india-substantial-acquisition-of-shares-and-takeovers-regulations-2011~p/regulations/",
       "httpStatus": 404,
       "affectedRecords": [
@@ -1357,14 +1340,6 @@
         "nse-NEUEON-25-Jun-2026175411"
       ],
       "maxPriority": 21
-    },
-    {
-      "url": "https://www.nseindia.com/corporates/corporate_tickers.html",
-      "httpStatus": 404,
-      "affectedRecords": [
-        "nse-SKIL-24-Aug-2026165839"
-      ],
-      "maxPriority": 17
     },
     {
       "url": "https://www.sebi.gov.in/legal/regulations/nov-1994/securities-and-exchange-board-of-india-substantial-acquisition-of-shares-and-takeovers-regulations-2011_32830.html",

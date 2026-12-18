@@ -1,6 +1,40 @@
 {
-  "updatedAt": "2026-12-17T21:32:17.491Z",
+  "updatedAt": "2026-12-18T21:22:58.781Z",
   "candidates": [
+    {
+      "company": "Ambuja Cements Limited",
+      "category": "Scheme of Arrangement",
+      "windowStart": "17 Dec 2026",
+      "windowEnd": "18 Dec 2026",
+      "ids": [
+        "nse-AMBUJACEM-17-Dec-2026184753",
+        "nse-AMBUJACEM-18-Dec-2026182700"
+      ],
+      "note": "Potentially related public announcements. Grouped by company, disclosure label and date proximity only; may represent distinct transactions or obligations."
+    },
+    {
+      "company": "Tata Steel Limited",
+      "category": "Scheme of Arrangement",
+      "windowStart": "1 Oct 2026",
+      "windowEnd": "17 Dec 2026",
+      "ids": [
+        "nse-TATASTEEL-01-Oct-2026210442",
+        "nse-TATASTEEL-03-Nov-2026124635",
+        "nse-TATASTEEL-17-Dec-2026195844"
+      ],
+      "note": "Potentially related public announcements. Grouped by company, disclosure label and date proximity only; may represent distinct transactions or obligations."
+    },
+    {
+      "company": "Camlin Fine Sciences Limited",
+      "category": "Rights Issue",
+      "windowStart": "15 Dec 2026",
+      "windowEnd": "15 Dec 2026",
+      "ids": [
+        "nse-CAMLINFINE-15-Dec-2026192108",
+        "nse-CAMLINFINE-15-Dec-2026183722"
+      ],
+      "note": "Potentially related public announcements. Grouped by company, disclosure label and date proximity only; may represent distinct transactions or obligations."
+    },
     {
       "company": "Triveni Engineering & Industries Limited",
       "category": "Scheme of Arrangement",
@@ -63,17 +97,6 @@
       "ids": [
         "nse-HINDWAREAP-16-Oct-2026170029",
         "nse-HINDWAREAP-06-Nov-2026181801"
-      ],
-      "note": "Potentially related public announcements. Grouped by company, disclosure label and date proximity only; may represent distinct transactions or obligations."
-    },
-    {
-      "company": "Tata Steel Limited",
-      "category": "Scheme of Arrangement",
-      "windowStart": "1 Oct 2026",
-      "windowEnd": "3 Nov 2026",
-      "ids": [
-        "nse-TATASTEEL-01-Oct-2026210442",
-        "nse-TATASTEEL-03-Nov-2026124635"
       ],
       "note": "Potentially related public announcements. Grouped by company, disclosure label and date proximity only; may represent distinct transactions or obligations."
     },

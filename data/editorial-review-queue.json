@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T21:32:17.516Z",
-  "totalExceptions": 1515,
+  "generatedAt": "2026-12-18T21:22:58.807Z",
+  "totalExceptions": 1567,
   "queued": 500,
   "note": "A bounded editor review queue, not a claim that all flagged entries have been manually checked.",
   "items": [
@@ -252,6 +252,16 @@
       "kind": "deal",
       "importance": "hi",
       "score": 60,
+      "reasons": [
+        "High-impact record without a matched specific official filing"
+      ]
+    },
+    {
+      "id": "cyril-amarchand-mangaldas-sr-associates-linklaters-act-on-integris-medtech-1112-crore-ipo",
+      "headline": "Cyril Amarchand Mangaldas, S&R Associates, Linklaters act on Integris Medtech ₹1,112 crore IPO",
+      "kind": "deal",
+      "importance": "hi",
+      "score": 58,
       "reasons": [
         "High-impact record without a matched specific official filing"
       ]
@@ -4989,16 +4999,6 @@
     {
       "id": "nse-EPACK-18-Jun-2026110334",
       "headline": "Bajrang Bothra files substantial acquisition disclosure under SEBI Takeover Code for EPACK Durable",
-      "kind": "disclosure",
-      "importance": "lo",
-      "score": 21,
-      "reasons": [
-        "Unverified purported legal adviser: —"
-      ]
-    },
-    {
-      "id": "nse-MHRIL-18-Jun-2026102815",
-      "headline": "M&M files SEBI Regulation 31(4) disclosure regarding substantial acquisition in MHRIL",
       "kind": "disclosure",
       "importance": "lo",
       "score": 21,

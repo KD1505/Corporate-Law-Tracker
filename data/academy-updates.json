@@ -1,7 +1,40 @@
 {
-  "generatedAt": "2026-12-17T21:32:17.102Z",
+  "generatedAt": "2026-12-18T21:22:58.366Z",
   "algorithm": "material-change-only-v1",
   "updates": [
+    {
+      "id": "academy-2026-12-18-0-nse-bluspring-18-dec-2026223922",
+      "sourceId": "nse-bluspring-18-dec-2026223922",
+      "date": "18 Dec 2026",
+      "category": "Companies Act",
+      "headline": "Bluspring Enterprises Limited: Amalgamation/Merger",
+      "why": "Amalgamation/Merger - Bluspring Enterprises Limited has informed the Exchange about Scheme of Amalgamation of wholly-owned subsidiaries of the Company and the Effective Date of the Scheme.",
+      "interviewPrompt": "Identify the corporate approval/capital step, the document or filing affected, and the consequence of getting it wrong.",
+      "source": "https://nsearchives.nseindia.in/corporate/BLUSPRING_18122026223910_StxIntimationEffectiveDateBNHOPLSESI.pdf",
+      "sourceName": "NSE filing - Bluspring Enterprises Limited"
+    },
+    {
+      "id": "academy-2026-12-18-1-nse-jswenergy-16-dec-2026214753",
+      "sourceId": "nse-jswenergy-16-dec-2026214753",
+      "date": "16 Dec 2026",
+      "category": "FEMA / FDI",
+      "headline": "JSW Energy Limited: General Updates",
+      "why": "General Updates - JSW Energy Limited has informed the Exchange about Effective Date of the Scheme of Arrangement between GE Power India Limited ( GEPIL or Demerged Company ) and JSW Energy Limited ( Company or Resulting Company ) and…",
+      "interviewPrompt": "State the route/cap/pricing/reporting issue, then explain which approval, filing or SPA condition it changes.",
+      "source": "https://nsearchives.nseindia.in/corporate/KRUTIKAJSWEL_16122026214735_SEintimationeffectivedate.pdf",
+      "sourceName": "NSE filing - JSW Energy Limited"
+    },
+    {
+      "id": "academy-2026-12-18-2-nse-nhpc-16-dec-2026180018",
+      "sourceId": "nse-nhpc-16-dec-2026180018",
+      "date": "16 Dec 2026",
+      "category": "Companies Act",
+      "headline": "NHPC Limited: General Updates",
+      "why": "General Updates - NHPC Limited has informed the Exchange about effective date of Scheme of Amalgamation of Jalpower Corporation Limited with NHPC Limited",
+      "interviewPrompt": "Identify the corporate approval/capital step, the document or filing affected, and the consequence of getting it wrong.",
+      "source": "https://nsearchives.nseindia.in/corporate/NHPC_16122026175958_STX_Amalgamation_JPCL_.pdf",
+      "sourceName": "NSE filing - NHPC Limited"
+    },
     {
       "id": "academy-2026-12-17-0-resolt-partners-advises-ixigo-on-150-million-maj",
       "sourceId": "resolt-partners-advises-ixigo-on-150-million-majority-acquisition-and-open-offer-of-yatra-india",
@@ -408,39 +441,6 @@
       "interviewPrompt": "Identify the corporate approval/capital step, the document or filing affected, and the consequence of getting it wrong.",
       "source": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3cf67013-e76e-47ca-97d9-21e188a9b6a2.pdf",
       "sourceName": "BSE RSS"
-    },
-    {
-      "id": "academy-2026-11-19-0-nse-rss-ea4053985280d170fab5b2",
-      "sourceId": "nse-rss-ea4053985280d170fab5b2",
-      "date": "19 Nov 2026",
-      "category": "Listed M&A / SEBI",
-      "headline": "Siddhika Coatings Limited",
-      "why": "Siddhika Coatings Limited - Siddhika Coatings Limited has informed the Exchange regarding 'Submission of disclosure under Regulation 29(2) of SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011'. |SUBJECT: Updates",
-      "interviewPrompt": "Identify the SAST/LODR/PIT trigger, disclosure or open-offer consequence, and the timetable impact.",
-      "source": "https://nsearchives.nseindia.com/corporate/Siddhika_19112026195013_Updates.pdf",
-      "sourceName": "NSE RSS"
-    },
-    {
-      "id": "academy-2026-11-19-1-nse-rss-e1a00d910b994b18acee7c",
-      "sourceId": "nse-rss-e1a00d910b994b18acee7c",
-      "date": "19 Nov 2026",
-      "category": "Deal Structuring",
-      "headline": "Vishnusurya Projects and Infra Limited",
-      "why": "Vishnusurya Projects and Infra Limited - Vishnusurya Projects and Infra Limited has informed the Exchange regarding Outcome of Board Meeting held on November 19, 2026 for the Approval of Entering into a Joint Venture Agreement with Garuda…",
-      "interviewPrompt": "Explain why the structure matters commercially, then identify the legal risk and the clause/approval that manages it.",
-      "source": "https://nsearchives.nseindia.com/corporate/VISHNUSURYA_19112026193926_BoardMeetingOutcome18112026.pdf",
-      "sourceName": "NSE RSS"
-    },
-    {
-      "id": "academy-2026-11-19-2-nse-rss-d54e6bc99b023e0bf72a0a",
-      "sourceId": "nse-rss-d54e6bc99b023e0bf72a0a",
-      "date": "19 Nov 2026",
-      "category": "Companies Act",
-      "headline": "One 97 Communications Limited",
-      "why": "One 97 Communications Limited - ONE 97 COMMUNICATIONS LIMITED has informed the Exchange regarding Update-Acquisition/Scheme/Sale/Disposal-XBRL |SUBJECT: Update-Acquisition (including agreement to acquire)-XBRL",
-      "interviewPrompt": "Identify the corporate approval/capital step, the document or filing affected, and the consequence of getting it wrong.",
-      "source": "https://nsearchives.nseindia.com/corporate/xbrl/REG30_Restructuring_19784_WebXMLFile_20261119_193301178.xml",
-      "sourceName": "NSE RSS"
     }
   ]
 }
