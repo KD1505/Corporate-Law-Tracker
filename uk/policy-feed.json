@@ -1,11 +1,21 @@
 {
-  "attemptedAt": "2026-12-17T01:55:53.455Z",
+  "attemptedAt": "2026-12-18T00:59:19.803Z",
   "sources": [
     {
       "name": "Treasury",
       "status": "ok",
-      "checkedAt": "2026-12-17T01:55:52.163Z",
+      "checkedAt": "2026-12-18T00:59:18.652Z",
       "items": [
+        {
+          "title": "DEMAT: The Dematerialisation Market Action Taskforce",
+          "url": "https://www.gov.uk/government/publications/demat-the-dematerialisation-market-action-taskforce",
+          "date": "2026-12-17T16:19:43.000Z"
+        },
+        {
+          "title": "Open letters between HM Treasury and Bank of England, December 2026",
+          "url": "https://www.gov.uk/government/publications/open-letters-between-hm-treasury-and-bank-of-england-december-2026",
+          "date": "2026-12-17T12:13:39.000Z"
+        },
         {
           "title": "Millions urged to take steps to receive £100 Household Energy Payment from government they are entitled to this winter",
           "url": "https://www.gov.uk/government/news/millions-urged-to-take-steps-to-receive-100-household-energy-payment-from-government-they-are-entitled-to-this-winter",
@@ -70,48 +80,38 @@
           "title": "HM Treasury’s Gender Pay Gap Report 2025 to 2026",
           "url": "https://www.gov.uk/government/publications/hm-treasurys-gender-pay-gap-report-2025-to-2026",
           "date": "2026-12-15T16:00:10.000Z"
-        },
-        {
-          "title": "HM Treasury and Prudential Regulation Authority Performance Reviews",
-          "url": "https://www.gov.uk/government/publications/hm-treasury-and-prudential-regulation-authority-performance-reviews",
-          "date": "2026-12-15T16:00:09.000Z"
-        },
-        {
-          "title": "Carbon Border Adjustment Mechanism: force of law notices and reference document",
-          "url": "https://www.gov.uk/government/publications/carbon-border-adjustment-mechanism-force-of-law-notice-and-reference-document",
-          "date": "2026-12-15T08:41:30.000Z"
         }
       ]
     },
     {
       "name": "Companies House",
       "status": "ok",
-      "checkedAt": "2026-12-17T01:55:52.577Z",
+      "checkedAt": "2026-12-18T00:59:18.924Z",
       "items": [
+        {
+          "title": "Incorporation and names",
+          "url": "https://www.gov.uk/government/publications/incorporation-and-names",
+          "date": "2026-12-17T10:47:38.000Z"
+        },
+        {
+          "title": "Ceased or suspended Authorised Corporate Service Providers (ACSPs)",
+          "url": "https://www.gov.uk/government/publications/ceased-or-suspended-authorised-corporate-service-providers-acsps",
+          "date": "2026-12-17T09:10:04.000Z"
+        },
+        {
+          "title": "List of Authorised Corporate Service Providers (ACSPs)",
+          "url": "https://www.gov.uk/government/publications/list-of-authorised-corporate-service-providers-acsps",
+          "date": "2026-12-17T09:09:32.000Z"
+        },
         {
           "title": "Technical interface specifications for Companies House software",
           "url": "https://www.gov.uk/government/publications/technical-interface-specifications-for-companies-house-software",
           "date": "2026-12-16T11:31:21.000Z"
         },
         {
-          "title": "Incorporation and names",
-          "url": "https://www.gov.uk/government/publications/incorporation-and-names",
-          "date": "2026-12-13T00:01:04.000Z"
-        },
-        {
           "title": "Filing your Companies House accounts",
           "url": "https://www.gov.uk/government/publications/filing-your-companies-house-accounts",
           "date": "2026-12-10T16:02:18.000Z"
-        },
-        {
-          "title": "Ceased or suspended Authorised Corporate Service Providers (ACSPs)",
-          "url": "https://www.gov.uk/government/publications/ceased-or-suspended-authorised-corporate-service-providers-acsps",
-          "date": "2026-12-10T09:37:14.000Z"
-        },
-        {
-          "title": "List of Authorised Corporate Service Providers (ACSPs)",
-          "url": "https://www.gov.uk/government/publications/list-of-authorised-corporate-service-providers-acsps",
-          "date": "2026-12-10T09:36:59.000Z"
         },
         {
           "title": "Companies House purchase ledger spend 2026",
@@ -168,8 +168,13 @@
     {
       "name": "CMA policy",
       "status": "ok",
-      "checkedAt": "2026-12-17T01:55:52.161Z",
+      "checkedAt": "2026-12-18T00:59:19.065Z",
       "items": [
+        {
+          "title": "Healthcare Ireland to sell all Hutchinson Homes sites to resolve competition concerns",
+          "url": "https://www.gov.uk/government/news/healthcare-ireland-to-sell-all-hutchinson-homes-sites-to-resolve-competition-concerns",
+          "date": "2026-12-17T12:00:02.000Z"
+        },
         {
           "title": "CMA: meetings with other organisations, Q2 2026 to 2027",
           "url": "https://www.gov.uk/government/publications/cma-meetings-with-other-organisations-q2-2026-to-2027",
@@ -229,19 +234,69 @@
           "title": "CMA response to Lord President of the Court of Session’s Draft Regulatory Statement",
           "url": "https://www.gov.uk/government/publications/cma-response-to-lord-president-of-the-court-of-sessions-draft-regulatory-statement",
           "date": "2026-12-04T12:02:36.000Z"
-        },
-        {
-          "title": "Proposed NFC access conduct requirement for Apple’s mobile platform",
-          "url": "https://www.gov.uk/government/consultations/proposed-nfc-access-conduct-requirement-for-apples-mobile-platform",
-          "date": "2026-12-03T13:59:13.000Z"
         }
       ]
     },
     {
       "name": "Business department",
       "status": "ok",
-      "checkedAt": "2026-12-17T01:55:52.781Z",
+      "checkedAt": "2026-12-18T00:59:19.219Z",
       "items": [
+        {
+          "title": "Research Collaboration Advice Team (RCAT): privacy notice",
+          "url": "https://www.gov.uk/government/publications/research-collaboration-advice-team-rcat-privacy-notice",
+          "date": "2026-12-17T14:40:34.000Z"
+        },
+        {
+          "title": "Core Regulatory Skills Framework",
+          "url": "https://www.gov.uk/government/publications/core-regulatory-skills-framework",
+          "date": "2026-12-17T14:24:23.000Z"
+        },
+        {
+          "title": "Horizon Shortfall Scheme Appeals: proving your identity",
+          "url": "https://www.gov.uk/government/publications/horizon-shortfall-scheme-appeals-proving-your-identity",
+          "date": "2026-12-17T14:17:13.000Z"
+        },
+        {
+          "title": "New medicines could reach patients faster as Prime Minister puts AI to work on drug discovery",
+          "url": "https://www.gov.uk/government/news/new-medicines-could-reach-patients-faster-as-prime-minister-puts-ai-to-work-on-drug-discovery",
+          "date": "2026-12-17T14:02:49.000Z"
+        },
+        {
+          "title": "Lower tariffs for UK following new deal with Morocco",
+          "url": "https://www.gov.uk/government/news/lower-tariffs-for-uk-following-new-deal-with-morocco",
+          "date": "2026-12-17T13:00:09.000Z"
+        },
+        {
+          "title": "Non-compete clauses and the use of wider restrictive practices",
+          "url": "https://www.gov.uk/government/consultations/non-compete-clauses-and-the-use-of-wider-restrictive-practices",
+          "date": "2026-12-17T13:00:00.000Z"
+        },
+        {
+          "title": "Trade remedies notices: countervailing duty on biodiesel products originating from the USA and Canada",
+          "url": "https://www.gov.uk/government/publications/trade-remedies-notices-countervailing-duty-on-biodiesel-from-canada-and-usa",
+          "date": "2026-12-17T11:00:02.000Z"
+        },
+        {
+          "title": "Women on boards: executive search firms signed up to the code of conduct",
+          "url": "https://www.gov.uk/government/publications/women-on-boards-executive-search-firms-signed-up-to-the-code-of-conduct",
+          "date": "2026-12-17T10:43:19.000Z"
+        },
+        {
+          "title": "Notice to exporters 2026/27: Changes to ECJU's public performance targets",
+          "url": "https://www.gov.uk/government/publications/notice-to-exporters-202627-changes-to-ecjus-public-performance-targets",
+          "date": "2026-12-17T10:31:06.000Z"
+        },
+        {
+          "title": "Trade remedies notice: safeguard investigation on imports of poly(ethylene terephthalate)",
+          "url": "https://www.gov.uk/government/publications/trade-remedies-notice-safeguard-investigation-on-imports-of-polyethylene-terephthalate",
+          "date": "2026-12-17T10:00:04.000Z"
+        },
+        {
+          "title": "Live events ticket resale: consumer survey findings 2026",
+          "url": "https://www.gov.uk/government/publications/live-events-ticket-resale-consumer-survey-findings-2026",
+          "date": "2026-12-17T09:30:09.000Z"
+        },
         {
           "title": "Export client reported impact survey questionnaires",
           "url": "https://www.gov.uk/government/publications/export-client-reported-impact-survey-questionnaires",
@@ -256,74 +311,34 @@
           "title": "Export client reported impact survey",
           "url": "https://www.gov.uk/government/publications/export-client-reported-impact-survey",
           "date": "2026-12-16T15:59:34.000Z"
-        },
-        {
-          "title": "UK Emissions Trading Scheme and Carbon Price Support: apply for compensation",
-          "url": "https://www.gov.uk/government/publications/uk-emissions-trading-scheme-and-carbon-price-support-apply-for-compensation",
-          "date": "2026-12-16T15:27:46.000Z"
-        },
-        {
-          "title": "DBT: workforce management information November 2026",
-          "url": "https://www.gov.uk/government/publications/dbt-workforce-management-information-november-2026",
-          "date": "2026-12-16T15:00:56.000Z"
-        },
-        {
-          "title": "National AI in research survey 2026: results",
-          "url": "https://www.gov.uk/government/publications/national-ai-in-research-survey-2026-results",
-          "date": "2026-12-16T14:00:05.000Z"
-        },
-        {
-          "title": "Accessibility statement for BIST statistics",
-          "url": "https://www.gov.uk/government/publications/accessibility-statement-for-dbt-statistics",
-          "date": "2026-12-16T13:27:26.000Z"
-        },
-        {
-          "title": "National accreditation logo and symbols: conditions for use",
-          "url": "https://www.gov.uk/government/publications/national-accreditation-logo-and-symbols-conditions-for-use",
-          "date": "2026-12-16T13:27:14.000Z"
-        },
-        {
-          "title": "Horizon Shortfall Scheme Appeals (HSSA): registration form",
-          "url": "https://www.gov.uk/government/publications/horizon-shortfall-scheme-appeals-hssa-registration-form",
-          "date": "2026-12-16T13:19:25.000Z"
-        },
-        {
-          "title": "Business Recovery Grant: irregular payments guidance for local authorities",
-          "url": "https://www.gov.uk/government/publications/business-recovery-grant-irregular-payments-guidance-for-local-authorities",
-          "date": "2026-12-16T13:13:38.000Z"
-        },
-        {
-          "title": "BIST Audit and Risk Assurance Committee: terms of reference",
-          "url": "https://www.gov.uk/government/publications/bist-audit-and-risk-assurance-committee-terms-of-reference",
-          "date": "2026-12-16T12:48:34.000Z"
-        },
-        {
-          "title": "Department for Business, Innovation, Science and Trade information asset register",
-          "url": "https://www.gov.uk/government/publications/department-for-business-and-trade-information-asset-register",
-          "date": "2026-12-16T12:47:30.000Z"
-        },
-        {
-          "title": "BIST major projects: appointment letters for Senior Responsible Owners",
-          "url": "https://www.gov.uk/government/publications/bist-major-projects-appointment-letters-for-senior-responsible-owners",
-          "date": "2026-12-16T11:15:13.000Z"
-        },
-        {
-          "title": "Supply chain resilience",
-          "url": "https://www.gov.uk/government/publications/supply-chain-resilience",
-          "date": "2026-12-16T11:12:44.000Z"
-        },
-        {
-          "title": "Distributing tips fairly: draft revised statutory code of practice",
-          "url": "https://www.gov.uk/government/publications/distributing-tips-fairly-draft-revised-statutory-code-of-practice",
-          "date": "2026-12-16T11:04:32.000Z"
         }
       ]
     },
     {
       "name": "Bank of England",
       "status": "ok",
-      "checkedAt": "2026-12-17T01:55:53.007Z",
+      "checkedAt": "2026-12-18T00:59:19.491Z",
       "items": [
+        {
+          "title": "Transcript of the Governor's pooled broadcast interview given on 17 December 2026",
+          "url": "https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026",
+          "date": "2026-12-17T15:00:00.000Z"
+        },
+        {
+          "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+          "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+          "date": "2026-12-17T12:00:00.000Z"
+        },
+        {
+          "title": "Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026",
+          "url": "https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026",
+          "date": "2026-12-17T12:00:00.000Z"
+        },
+        {
+          "title": "Monetary Policy Committee dates for 2028",
+          "url": "https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028",
+          "date": "2026-12-17T12:00:00.000Z"
+        },
         {
           "title": "Index-linked Treasury Stock",
           "url": "https://www.bankofengland.co.uk/news/2026/december/index-linked-treasury-stock-dec-2026",
@@ -378,33 +393,13 @@
           "title": "Financial Policy Committee Record – November 2026",
           "url": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026",
           "date": "2026-11-26T10:30:00.000Z"
-        },
-        {
-          "title": "Regulators implement growth-friendly securitisation reforms",
-          "url": "https://www.bankofengland.co.uk/news/2026/november/regulators-implement-growth-friendly-securitisation-reforms",
-          "date": "2026-11-25T10:00:00.000Z"
-        },
-        {
-          "title": "Daniel E. Pinto appointed to the Bank of England’s Financial Policy Committee",
-          "url": "https://www.bankofengland.co.uk/news/2026/november/daniel-pinto-appointment-fpc",
-          "date": "2026-11-24T16:00:00.000Z"
-        },
-        {
-          "title": "General insurance stress test highlights value of rehearsing crisis response and recovery",
-          "url": "https://www.bankofengland.co.uk/news/2026/november/general-insurance-stress-test-highlights-value-of-rehearsing-crisis-response-and-recovery",
-          "date": "2026-11-23T10:00:00.000Z"
-        },
-        {
-          "title": "Cyber resilience guidance consultation and AI and quantum effective practices",
-          "url": "https://www.bankofengland.co.uk/news/2026/november/cyber-resilience-guidance-consultation-and-ai-and-quantum-effective-practices",
-          "date": "2026-11-19T08:00:00.000Z"
         }
       ]
     },
     {
       "name": "PRA",
       "status": "ok",
-      "checkedAt": "2026-12-17T01:55:53.217Z",
+      "checkedAt": "2026-12-18T00:59:19.612Z",
       "items": [
         {
           "title": "LIAF03/26 – Low Impact Amendments Finalisation December 2026",
@@ -417,13 +412,13 @@
           "date": "2026-12-16T10:00:00.000Z"
         },
         {
-          "title": "PS23/26 – Funded reinsurance",
-          "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/december/funded-reinsurance-policy-statement",
+          "title": "SS5/24 – Funded reinsurance",
+          "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2024/july/funded-reinsurance-implementation-approach",
           "date": "2026-12-11T10:00:00.000Z"
         },
         {
-          "title": "SS5/24 – Funded reinsurance",
-          "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2024/july/funded-reinsurance-implementation-approach",
+          "title": "PS23/26 – Funded reinsurance",
+          "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/december/funded-reinsurance-policy-statement",
           "date": "2026-12-11T10:00:00.000Z"
         },
         {
@@ -432,13 +427,13 @@
           "date": "2026-12-08T10:00:00.000Z"
         },
         {
-          "title": "PS22/26 – Solvency UK Own Funds: Updates and fixes to rules and expectations",
-          "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/december/solvency-uk-own-funds-updates-and-fixes-policy-statement",
+          "title": "PRA Regulatory Digest – November 2026",
+          "url": "https://www.bankofengland.co.uk/prudential-regulation/regulatory-digest/2026/november",
           "date": "2026-12-01T10:00:00.000Z"
         },
         {
-          "title": "PRA Regulatory Digest – November 2026",
-          "url": "https://www.bankofengland.co.uk/prudential-regulation/regulatory-digest/2026/november",
+          "title": "PS22/26 – Solvency UK Own Funds: Updates and fixes to rules and expectations",
+          "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/december/solvency-uk-own-funds-updates-and-fixes-policy-statement",
           "date": "2026-12-01T10:00:00.000Z"
         },
         {
@@ -486,8 +481,18 @@
     {
       "name": "FCA",
       "status": "ok",
-      "checkedAt": "2026-12-17T01:55:53.455Z",
+      "checkedAt": "2026-12-18T00:59:19.803Z",
       "items": [
+        {
+          "title": "Making mortgages fit real lives, for all of life",
+          "url": "https://www.fca.org.uk/news/blogs/making-mortgages-fit-real-lives-all-life",
+          "date": null
+        },
+        {
+          "title": "FCA confirms changes to help widen access to home ownership",
+          "url": "https://www.fca.org.uk/news/press-releases/fca-confirms-changes-help-widen-access-home-ownership",
+          "date": null
+        },
         {
           "title": "Medway Credit Union Limited enters administration",
           "url": "https://www.fca.org.uk/news/news-stories/medway-credit-union-limited-enters-administration",
@@ -551,16 +556,6 @@
         {
           "title": "Simpler rules set to give firms freedom to help people make decisions about their financial lives",
           "url": "https://www.fca.org.uk/news/press-releases/simpler-rules-set-give-firms-freedom-help-people-make-decisions-about-their-financial-lives",
-          "date": null
-        },
-        {
-          "title": "The danger of waiting for certainty",
-          "url": "https://www.fca.org.uk/news/speeches/danger-waiting-certainty",
-          "date": null
-        },
-        {
-          "title": "M.R. Ratcliffe Consultants Limited enters administration",
-          "url": "https://www.fca.org.uk/news/news-stories/mr-ratcliffe-consultants-limited-enters-administration",
           "date": null
         }
       ]
