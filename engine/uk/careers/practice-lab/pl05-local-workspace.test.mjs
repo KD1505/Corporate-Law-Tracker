@@ -1,0 +1,12 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {emptyDraft,storageKey,saveLocal,loadLocal,exportSection} from './pl05-local-workspace.mjs';
+const schema=JSON.parse(readFileSync(new URL('./PL-05-workspace-schema.json',import.meta.url),'utf8'));
+const memory=()=>{const m=new Map();return {getItem:k=>m.get(k)??null,setItem:(k,v)=>m.set(k,v)};};
+test('empty draft contains every section',()=>{const d=emptyDraft(schema);assert.deepEqual(Object.keys(d.sections).sort(),schema.sections.map(s=>s.id).sort());});
+test('round trip and explicit consent',()=>{const s=memory(),d=emptyDraft(schema);d.sections.decision.recommendation='synthetic';saveLocal(schema,d,s);const current=emptyDraft(schema);assert.equal(loadLocal(schema,current,s,false),current);assert.equal(loadLocal(schema,current,s,true).sections.decision.recommendation,'synthetic');});
+test('revision isolation and missing storage',()=>{const s=memory(),d=emptyDraft(schema);saveLocal(schema,d,s);assert.notEqual(storageKey(schema),storageKey({...schema,revision:'other'}));assert.equal(loadLocal(schema,d,memory(),true),d);});
+test('corrupt storage preserves current draft',()=>{const s=memory(),d=emptyDraft(schema),before=JSON.stringify(d);s.setItem(storageKey(schema),'invalid');assert.throws(()=>loadLocal(schema,d,s,true));assert.equal(JSON.stringify(d),before);});
+test('storage errors propagate without mutating draft',()=>{const d=emptyDraft(schema),before=JSON.stringify(d);const s={setItem(){throw Error('quota');},getItem(){throw Error('blocked');}};assert.throws(()=>saveLocal(schema,d,s),/quota/);assert.throws(()=>loadLocal(schema,d,s,true),/blocked/);assert.equal(JSON.stringify(d),before);});
+test('CSV export labels revision and neutralises formulas',()=>{const d=emptyDraft(schema);d.sections.decision.recommendation='=1+1';const csv=exportSection(schema,d,'decision');assert.ok(csv.includes('"revision"'));assert.ok(csv.includes('"\'=1+1"'));assert.throws(()=>exportSection(schema,d,'unknown'));});
