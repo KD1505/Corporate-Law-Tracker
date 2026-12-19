@@ -42,3 +42,23 @@ test('unknown roles and missing or invalid dates stay unresolved',()=>{
    assert.equal(regulatorContinuity('2026-10-01',true,null),'unresolved');
    assert.equal(regulatorContinuity('2026-09-31',true,false),'unresolved');
  });
+
+ // SI 2026/1272 reg 2: commencement alone does not authorise disclosure.
+ function section45Commencement(date, authority) {
+   if (typeof date !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(date)) return 'unresolved';
+   const parsed = new Date(date+'T00:00:00Z');
+   if (!Number.isFinite(parsed.valueOf()) || parsed.toISOString().slice(0,10)!==date) return 'unresolved';
+   if (date < '2026-12-04') return 'before-commencement';
+   if (['HMRC','Welsh Revenue Authority','Revenue Scotland'].includes(authority)) return 'excluded-by-order';
+   if (authority !== 'confirmed-other-public-authority') return 'unresolved';
+   return 'commenced-conditions-still-required';
+ }
+ test('section 45 commencement boundary is not disclosure permission',()=>{
+   assert.equal(section45Commencement('2026-12-03','confirmed-other-public-authority'),'before-commencement');
+   assert.equal(section45Commencement('2026-12-04','confirmed-other-public-authority'),'commenced-conditions-still-required');
+ });
+ test('section 45 revenue exceptions and unknown facts remain distinct',()=>{
+   for (const authority of ['HMRC','Welsh Revenue Authority','Revenue Scotland']) assert.equal(section45Commencement('2026-12-04',authority),'excluded-by-order');
+   for (const authority of [null,'unknown','private-provider']) assert.equal(section45Commencement('2026-12-04',authority),'unresolved');
+   for (const date of [null,'2026-12-32','2026-12-4']) assert.equal(section45Commencement(date,'confirmed-other-public-authority'),'unresolved');
+ });
