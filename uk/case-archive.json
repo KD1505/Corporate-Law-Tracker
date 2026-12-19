@@ -1,9 +1,14 @@
 {
-  "checkedAt": "2026-12-18T00:59:22.953Z",
+  "checkedAt": "2026-12-19T00:53:36.251Z",
   "query": "CMA case pages updated from 2023-01-01; maximum 600 search rows, merger-title filtered",
   "pages": 5,
   "sourceRows": 440,
   "items": [
+    {
+      "path": "/cma-cases/macquarie-asset-management-slash-energy-assets-group-merger-inquiry",
+      "title": "Macquarie Asset Management / Energy Assets Group merger inquiry",
+      "sourceUpdated": "2026-12-18T13:31:07Z"
+    },
     {
       "path": "/cma-cases/healthcare-ireland-slash-hutchinson-homes-merger-inquiry",
       "title": "Healthcare Ireland / Hutchinson Homes merger inquiry",
@@ -38,11 +43,6 @@
       "path": "/cma-cases/akzonobel-slash-axalta-merger-inquiry",
       "title": "AkzoNobel / Axalta merger inquiry",
       "sourceUpdated": "2026-12-14T13:00:20Z"
-    },
-    {
-      "path": "/cma-cases/macquarie-asset-management-slash-energy-assets-group-merger-inquiry",
-      "title": "Macquarie Asset Management / Energy Assets Group merger inquiry",
-      "sourceUpdated": "2026-12-09T13:01:29Z"
     },
     {
       "path": "/cma-cases/co-operative-group-slash-southern-co-operative-merger-inquiry",
