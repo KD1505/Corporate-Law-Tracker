@@ -1,0 +1,108 @@
+{
+  "project": "PL-05",
+  "revision": "selected-alder-meridian-draft-1",
+  "status": "draft",
+  "candidateSource": "PL-05-CANDIDATE-DRAFT.md",
+  "evidenceIds": [
+    "E01",
+    "E02",
+    "E03",
+    "E04",
+    "E05",
+    "E06",
+    "E07",
+    "E08"
+  ],
+  "sections": [
+    {
+      "id": "ownership",
+      "label": "Ownership and control",
+      "columns": [
+        "entity",
+        "parent",
+        "declared interest",
+        "calculation",
+        "control evidence",
+        "unknowns",
+        "evidence IDs"
+      ]
+    },
+    {
+      "id": "evidence",
+      "label": "Evidence assessment",
+      "columns": [
+        "evidence ID",
+        "classification",
+        "verification method",
+        "gap",
+        "next action"
+      ]
+    },
+    {
+      "id": "risk",
+      "label": "Risk register",
+      "columns": [
+        "evidence IDs",
+        "risk",
+        "rationale",
+        "control",
+        "owner",
+        "escalation trigger"
+      ]
+    },
+    {
+      "id": "screening",
+      "label": "Screening disposition",
+      "columns": [
+        "evidence IDs",
+        "missing identifiers",
+        "verification steps",
+        "authorised reviewer"
+      ]
+    },
+    {
+      "id": "decision",
+      "label": "Decision memo",
+      "fields": [
+        "recommendation",
+        "rationale",
+        "conditions",
+        "decision owner",
+        "limitations"
+      ]
+    },
+    {
+      "id": "request",
+      "label": "Applicant information request",
+      "fields": [
+        "draft"
+      ]
+    },
+    {
+      "id": "trail",
+      "label": "Decision trail",
+      "columns": [
+        "evidence IDs",
+        "action",
+        "owner",
+        "status",
+        "rationale"
+      ]
+    }
+  ],
+  "privacy": {
+    "storage": "local-only",
+    "publicPortfolioDefault": false,
+    "realPersonalDataAllowed": false
+  },
+  "release": {
+    "navigation": false,
+    "legalReview": false,
+    "independentReview": false
+  },
+  "importPolicy": {
+    "requireExactProjectAndRevision": true,
+    "replacementConsent": true,
+    "preserveExistingOnFailure": true
+  }
+}
