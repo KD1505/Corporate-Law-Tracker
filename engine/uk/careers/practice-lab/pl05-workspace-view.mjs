@@ -12,7 +12,7 @@ export function mountWorkspace(root,schema,workspace) {
   const output=el('textarea');output.readOnly=true;output.setAttribute('aria-label','Exported draft');
   function act(fn){try{fn();status.textContent='Action completed.';}catch(e){status.textContent='Action failed. Your working draft is preserved.';}}
   function button(label,fn){const b=el('button',label);b.type='button';b.addEventListener('click',()=>act(fn));return b;}
-  function field(label,value,change){const l=el('label',label+' ');const t=el('textarea');t.value=value;t.maxLength=20000;t.rows=2;t.addEventListener('input',()=>act(()=>change(t.value)));l.append(t);return l;}
+  function field(label,value,change){const l=el('label',label+' ');const t=el('textarea');t.value=value;t.maxLength=20000;t.rows=2;let accepted=value;t.addEventListener('input',()=>act(()=>{try{change(t.value);accepted=t.value;}catch(e){t.value=accepted;throw e;}}));l.append(t);return l;}
   function render(){
     const draft=workspace.snapshot();body.replaceChildren();
     for(const s of schema.sections){
