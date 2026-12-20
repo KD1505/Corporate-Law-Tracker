@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtemp, writeFile, rm } from 'node:fs/promises';
+import { mkdtemp, writeFile, rm, mkdir, symlink } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { createHash } from 'node:crypto';
@@ -22,4 +22,22 @@ test('draft artefact checks reject stale hashes, shared answers and unsafe paths
     assert.ok((await check([c,r])).includes('hash mismatch: reference.txt'));
     assert.ok((await check([c,{...r,sha256:c.sha256}])).includes('candidate/reference identical: reference.txt'));
   } finally { await rm(root,{recursive:true,force:true}); }
+});
+
+test('rejects external symlink and directory artefacts', async () => {
+  const root = await mkdtemp(join(tmpdir(),'pl-root-'));
+  const outside = await mkdtemp(join(tmpdir(),'pl-outside-'));
+  try {
+    await writeFile(join(outside,'secret.txt'),'synthetic');
+    await symlink(join(outside,'secret.txt'),join(root,'candidate.txt'));
+    await mkdir(join(root,'directory'));
+    await writeFile(join(root,'reference.txt'),'reference');
+    const r = {path:'reference.txt',role:'reference',sha256:hash('reference')};
+    const check = item => validateArtefacts(root,{revision:'PL-02-v0.2',artefacts:[item,r]});
+    assert.ok((await check({path:'candidate.txt',role:'candidate',sha256:hash('synthetic')})).includes('unsafe resolved path: candidate.txt'));
+    assert.ok((await check({path:'directory',role:'candidate',sha256:hash('synthetic')})).includes('not a regular file: directory'));
+  } finally {
+    await rm(root,{recursive:true,force:true});
+    await rm(outside,{recursive:true,force:true});
+  }
 });
