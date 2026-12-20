@@ -62,3 +62,19 @@ test('unknown roles and missing or invalid dates stay unresolved',()=>{
    for (const authority of [null,'unknown','private-provider']) assert.equal(section45Commencement('2026-12-04',authority),'unresolved');
    for (const date of [null,'2026-12-32','2026-12-4']) assert.equal(section45Commencement(date,'confirmed-other-public-authority'),'unresolved');
  });
+
+// Schedule 6 commencement annotation: SI 2026/82 reg 2(z8), subject to reg 5.
+// Editorial routing only: do not infer the decision date from a complaint or review date.
+// https://www.legislation.gov.uk/ukpga/2025/18/schedule/6/2026-12-04
+function automatedDecisionTransition(decisionDate) {
+  if (typeof decisionDate !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(decisionDate)) return 'unresolved';
+  const parsed = new Date(decisionDate+'T00:00:00Z');
+  if (!Number.isFinite(parsed.valueOf()) || parsed.toISOString().slice(0,10)!==decisionDate) return 'unresolved';
+  return decisionDate < '2026-02-05' ? 'pre-commencement-transition-review' : 'post-commencement-scope-review';
+}
+test('automated decision transition routes by decision date without deciding legality',()=>{
+  assert.equal(automatedDecisionTransition('2026-02-04'),'pre-commencement-transition-review');
+  assert.equal(automatedDecisionTransition('2026-02-05'),'post-commencement-scope-review');
+  assert.equal(automatedDecisionTransition('2026-02-06'),'post-commencement-scope-review');
+  for (const date of [null,undefined,'','2026-02-30','2026-2-5']) assert.equal(automatedDecisionTransition(date),'unresolved');
+});
