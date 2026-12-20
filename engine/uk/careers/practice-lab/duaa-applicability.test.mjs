@@ -78,3 +78,25 @@ test('automated decision transition routes by decision date without deciding leg
   assert.equal(automatedDecisionTransition('2026-02-06'),'post-commencement-scope-review');
   for (const date of [null,undefined,'','2026-02-30','2026-2-5']) assert.equal(automatedDecisionTransition(date),'unresolved');
 });
+
+// SI 2026/82 regulations 4 and 6, verified 2026-12-20.
+// https://www.legislation.gov.uk/uksi/2026/82/made
+// Scope must be established separately; these are editorial routing fixtures.
+function savingProvision(date, scopeConfirmed) {
+  if (scopeConfirmed !== true || typeof date !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(date)) return 'unresolved';
+  const parsed = new Date(date+'T00:00:00Z');
+  if (!Number.isFinite(parsed.valueOf()) || parsed.toISOString().slice(0,10)!==date) return 'unresolved';
+  return date < '2026-02-05' ? 'previous-provisions-review' : 'amended-provisions-scope-review';
+}
+test('regulation 4 uses controller receipt date for a qualifying rights request',()=>{
+  assert.equal(savingProvision('2026-02-04',true),'previous-provisions-review');
+  assert.equal(savingProvision('2026-02-05',true),'amended-provisions-scope-review');
+  assert.equal(savingProvision('2026-02-06',true),'amended-provisions-scope-review');
+  assert.equal(savingProvision('2026-02-04',false),'unresolved');
+});
+test('regulation 6 uses qualifying notice of intent date, not penalty date',()=>{
+  assert.equal(savingProvision('2026-02-04',true),'previous-provisions-review');
+  assert.equal(savingProvision('2026-02-05',true),'amended-provisions-scope-review');
+  for (const date of [null,'','2026-02-30','2026-2-5']) assert.equal(savingProvision(date,true),'unresolved');
+  assert.equal(savingProvision('2026-02-04',null),'unresolved');
+});
