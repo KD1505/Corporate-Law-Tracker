@@ -39,3 +39,9 @@ For PL-02 and PL-04, apply these dated primary-source checks to the scenario fac
 | Later commencement | https://www.legislation.gov.uk/uksi/2026/1272/made | Use the latest commencement instrument and its earlier-order table as a discovery index, not proof that every amendment applies. |
 
 Acceptance cases for future regression fixtures: complaint received 18 June versus 19 June 2026; controller versus processor; regulatory correspondence before versus after 30 September 2026. Keep missing scenario dates unresolved rather than inventing them. Consolidated Article 28, clause-level mapping and independent review remain open. No release status changes.
+
+## Tranche 5 — release evidence acceptance (20 December 2026)
+
+For PL-02 native artefacts and PL-05/06 selected scenario integration, require a release manifest recording scenario revision, candidate and reference file paths, SHA-256 of each generated artefact, evidence IDs, and exact tested commit. A changed source or artefact invalidates its previous acceptance. Candidate exports must exclude reference-only text and metadata; inspect DOCX XML and XLSX hidden sheets, comments and formulas as well as visible content. Test rejected cross-version restores without loss of the existing draft. Record browser viewport, keyboard sequence and actual result; a successful build is not browser acceptance. No public portfolio or publication from a draft manifest.
+
+DUAA section 45: https://www.legislation.gov.uk/uksi/2026/1272/regulation/2/made and https://www.legislation.gov.uk/ukpga/2025/18/section/45/data.htm checked 20 December 2026. Commenced 4 December 2026 except HMRC, Welsh Revenue Authority and Revenue Scotland. Registration alone is insufficient: reconcile individual request, registered service scope, public-function provenance and statutory disclosure restrictions. Keep unresolved facts unresolved. This check is not independent review.
