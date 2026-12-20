@@ -12,3 +12,19 @@ for (const [project,schema] of Object.entries(selectedScenarios)) {
 }
 test('rejects unknown project',()=>assert.throws(()=>restoreSelectedDraft('PL-99','{}')));
 test('rejects oversized payload',()=>assert.throws(()=>restoreSelectedDraft('PL-05',' '.repeat(200001))));
+
+for (const [project,schema] of Object.entries(selectedScenarios)) {
+ test(project+' nested schema is immutable',()=>{
+  assert.ok(Object.isFrozen(schema));
+  assert.ok(Object.isFrozen(schema.evidence));
+  assert.ok(Object.isFrozen(schema.fields));
+  assert.throws(()=>schema.fields.push('reference'),TypeError);
+  assert.throws(()=>schema.evidence.push('foreign'),TypeError);
+ });
+ test(project+' rejects unexpected envelope properties',()=>{
+  const valid={project,revision:schema.revision,answers:{}};
+  for(const extra of ['reference','__proto__','constructor']) {
+   assert.throws(()=>restoreSelectedDraft(project,JSON.stringify({...valid,[extra]:{}})),/Unexpected draft property/);
+  }
+ });
+}
