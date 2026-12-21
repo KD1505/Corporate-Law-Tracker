@@ -1,23 +1,23 @@
 # Corporate Law Tracker - Daily Brief
-_20 December 2026_
+_21 December 2026_
 
 2 new development(s).
 
-### Khaitan & Co, Trilegal, Linklaters act on InCred Holding ₹1,494 crore IPO
-**IPO** · ₹1,494 cr · India · Reported
+### CAM, Trilegal, JSA, Sidley Austin act on Veritas Finance ₹1,183 crore IPO
+**IPO** · ₹1,183 cr · India · Reported
 
-InCred Holdings has raised ₹1,494 crore from an initial public offering of equity shares comprising a fresh issue and an offer for sale by selling shareholders. Khaitan & Co advised InCred Holdings on this IPO, as per the DRHP.
+Veritas Finance Limited has raised ₹1,183.572 crore from an initial public offering of equity shares comprising a fresh issue and an offer for sale by selling shareholders. Cyril Amarchand Mangaldas advised Veritas Finance on this IPO.
 
-[Open source ↗](https://www.barandbench.com/law-firms/dealstreet/khaitan-co-trilegal-linklaters-act-on-incred-holding-1494-crore-ipo)
+[Open source ↗](https://www.barandbench.com/law-firms/dealstreet/cam-trilegal-jsa-sidley-austin-act-on-veritas-finance-1183-crore-ipo)
 
 ---
 
-### Khaitan & Co acts on Constl ₹550 crore fundraise
-**PE** · ₹550 cr · India · Reported
+### Luthra advises HUDCO on sanctioning ₹5,000 crore to Adani Urban Developers for Dharavi Redevelopment Project
+**BANK** · ₹5,000 cr · Mumbai · Reported
 
-Space World Digital Solutions Private Limited, dba Constl, a subsidiary of Space World Group LLP, has raised up to ₹550 crore from affiliates of 360 ONE Alternates Asset Management Limited through primary issuance of securities. Khaitan &…
+Housing and Urban Development Corporation Limited has sanctioned a rupee term loan of ₹5,000 crore to Adani Urban Developers Private Limited to support Phase 1 of the Dharavi Redevelopment Project in Mumbai. Luthra and Luthra Law Offices…
 
-[Open source ↗](https://www.barandbench.com/law-firms/dealstreet/khaitan-co-acts-on-constl-550-crore-fundraise)
+[Open source ↗](https://www.barandbench.com/law-firms/dealstreet/luthra-advises-hudco-on-sanctioning-5000-crore-to-adani-urban-developers-for-dharavi-redevelopment-project)
 
 ---
 
