@@ -1,3 +1,4 @@
+import {createHash} from 'node:crypto';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
@@ -21,4 +22,14 @@ test('candidate source and editorial source remain physically separate',()=>{
  assert.notEqual(agreement,replacement);
  assert.doesNotMatch(agreement,/Separate proposed £240,000 aggregate cap/);
  assert.match(replacement,/Separate proposed £240,000 aggregate cap/);
+});
+
+test('native pack source is pinned to manifest and clause titles',()=>{
+ const manifest=JSON.parse(read('./PL-02-V02-INTEGRATION-MANIFEST.json'));
+ const bytes=Buffer.from(agreement,'utf8');
+ const blob=createHash('sha1').update(Buffer.from('blob '+bytes.length+'\0')).update(bytes).digest('hex');
+ assert.equal(blob,manifest.agreement.blob);
+ assert.deepEqual([...agreement.matchAll(/^## (\d{2}) · (.+)$/gm)].map(m=>({id:m[1],title:m[2]})),manifest.agreement.clauses);
+ assert.equal(manifest.candidate.referenceIncluded,false);
+ assert.equal(manifest.release,false);
 });
