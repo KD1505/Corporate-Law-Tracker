@@ -1,9 +1,14 @@
 {
-  "checkedAt": "2026-12-21T00:43:19.833Z",
+  "checkedAt": "2026-12-22T02:52:33.888Z",
   "query": "CMA case pages updated from 2023-01-01; maximum 600 search rows, merger-title filtered",
   "pages": 5,
   "sourceRows": 440,
   "items": [
+    {
+      "path": "/cma-cases/co-operative-group-slash-southern-co-operative-merger-inquiry",
+      "title": "Co-operative Group / Southern Co-operative merger inquiry",
+      "sourceUpdated": "2026-12-21T12:01:36Z"
+    },
     {
       "path": "/cma-cases/macquarie-asset-management-slash-energy-assets-group-merger-inquiry",
       "title": "Macquarie Asset Management / Energy Assets Group merger inquiry",
@@ -43,11 +48,6 @@
       "path": "/cma-cases/akzonobel-slash-axalta-merger-inquiry",
       "title": "AkzoNobel / Axalta merger inquiry",
       "sourceUpdated": "2026-12-14T13:00:20Z"
-    },
-    {
-      "path": "/cma-cases/co-operative-group-slash-southern-co-operative-merger-inquiry",
-      "title": "Co-operative Group / Southern Co-operative merger inquiry",
-      "sourceUpdated": "2026-12-03T13:01:24Z"
     },
     {
       "path": "/cma-cases/vivisol-slash-air-liquide-home-oxygen-services-business-merger-inquiry",

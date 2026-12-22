@@ -1,11 +1,31 @@
 {
-  "attemptedAt": "2026-12-21T00:43:16.735Z",
+  "attemptedAt": "2026-12-22T02:52:30.698Z",
   "sources": [
     {
       "name": "Treasury",
       "status": "ok",
-      "checkedAt": "2026-12-21T00:43:16.166Z",
+      "checkedAt": "2026-12-22T02:52:29.552Z",
       "items": [
+        {
+          "title": "Correspondence Privacy Notice",
+          "url": "https://www.gov.uk/government/publications/correspondence-privacy-notice",
+          "date": "2026-12-21T12:25:59.000Z"
+        },
+        {
+          "title": "Freedom of Information Act and Environmental Information Regulations Requests Privacy Notice",
+          "url": "https://www.gov.uk/government/publications/freedom-of-information-act-and-environmental-information-regulations-requests-privacy-notice",
+          "date": "2026-12-21T12:25:51.000Z"
+        },
+        {
+          "title": "Bloomberg, LSEG and Tradeweb to support trading in UK digital instrument",
+          "url": "https://www.gov.uk/government/news/bloomberg-lseg-and-tradeweb-to-support-trading-in-uk-digital-instrument",
+          "date": "2026-12-21T10:01:00.000Z"
+        },
+        {
+          "title": "Recommendations for the Prudential Regulation Committee: 2026 response",
+          "url": "https://www.gov.uk/government/publications/recommendations-for-the-prudential-regulation-committee-2026-response",
+          "date": "2026-12-21T10:00:00.000Z"
+        },
         {
           "title": "Women in Finance Charter",
           "url": "https://www.gov.uk/government/publications/women-in-finance-charter",
@@ -60,33 +80,13 @@
           "title": "HM Treasury: special advisers’ gifts, hospitality and meetings, July to September 2026",
           "url": "https://www.gov.uk/government/publications/hm-treasury-special-advisers-gifts-hospitality-and-meetings-july-to-september-2026",
           "date": "2026-12-15T17:01:17.000Z"
-        },
-        {
-          "title": "HM Treasury business appointment rules advice, July to September 2026",
-          "url": "https://www.gov.uk/government/publications/hm-treasury-business-appointment-rules-advice-july-to-september-2026",
-          "date": "2026-12-15T17:00:28.000Z"
-        },
-        {
-          "title": "HM Treasury: Senior officials’ business expenses, hospitality, and meetings July to September 2026",
-          "url": "https://www.gov.uk/government/publications/hm-treasury-senior-officials-business-expenses-hospitality-and-meetings-july-to-september-2026",
-          "date": "2026-12-15T17:00:12.000Z"
-        },
-        {
-          "title": "HM Treasury: ministerial overseas travel and meetings, July to September 2026",
-          "url": "https://www.gov.uk/government/publications/hm-treasury-ministerial-overseas-travel-and-meetings-july-to-september-2026",
-          "date": "2026-12-15T17:00:00.000Z"
-        },
-        {
-          "title": "New Chair appointed to the Royal Mint Advisory Committee",
-          "url": "https://www.gov.uk/government/news/new-chair-appointed-to-the-royal-mint-advisory-committee",
-          "date": "2026-12-15T17:00:00.000Z"
         }
       ]
     },
     {
       "name": "Companies House",
       "status": "ok",
-      "checkedAt": "2026-12-21T00:43:15.774Z",
+      "checkedAt": "2026-12-22T02:52:29.959Z",
       "items": [
         {
           "title": "Incorporation and names",
@@ -163,7 +163,7 @@
     {
       "name": "CMA policy",
       "status": "ok",
-      "checkedAt": "2026-12-21T00:43:16.264Z",
+      "checkedAt": "2026-12-22T02:52:29.549Z",
       "items": [
         {
           "title": "BAE Systems merger undertakings release",
@@ -229,19 +229,64 @@
           "title": "CMA launches investigation into Meta preventing rival AI agents being used via WhatsApp",
           "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp",
           "date": "2026-12-09T15:13:07.000Z"
-        },
-        {
-          "title": "Merger investigation outcomes",
-          "url": "https://www.gov.uk/government/publications/merger-investigation-outcomes",
-          "date": "2026-12-09T11:25:21.000Z"
         }
       ]
     },
     {
       "name": "Business department",
       "status": "ok",
-      "checkedAt": "2026-12-21T00:43:16.416Z",
+      "checkedAt": "2026-12-22T02:52:30.185Z",
       "items": [
+        {
+          "title": "UK-Turkey committee decisions",
+          "url": "https://www.gov.uk/government/publications/uk-turkey-committee-decisions",
+          "date": "2026-12-21T16:51:43.000Z"
+        },
+        {
+          "title": "Horizon Shortfall Scheme (HSS): fixed sum offer permission to appeal process",
+          "url": "https://www.gov.uk/government/publications/horizon-shortfall-scheme-hss-fixed-sum-offer-permission-to-appeal-process",
+          "date": "2026-12-21T15:37:39.000Z"
+        },
+        {
+          "title": "HSS fixed sum offer permission to appeal process: tariff of reasonable legal costs",
+          "url": "https://www.gov.uk/government/publications/hss-fixed-sum-offer-permission-to-appeal-process-tariff-of-reasonable-legal-costs",
+          "date": "2026-12-21T15:36:37.000Z"
+        },
+        {
+          "title": "Horizon Shortfall Scheme Appeals (HSSA): tariff of reasonable legal costs",
+          "url": "https://www.gov.uk/government/publications/horizon-shortfall-scheme-appeals-hssa-tariff-of-reasonable-legal-costs",
+          "date": "2026-12-21T15:35:54.000Z"
+        },
+        {
+          "title": "Financial Reporting Council (FRC) framework document 2026",
+          "url": "https://www.gov.uk/government/publications/financial-reporting-council-frc-framework-document-2026",
+          "date": "2026-12-21T15:02:54.000Z"
+        },
+        {
+          "title": "Make Work Pay: duty to inform workers of right to join a union",
+          "url": "https://www.gov.uk/government/consultations/make-work-pay-duty-to-inform-workers-of-right-to-join-a-union",
+          "date": "2026-12-21T14:55:56.000Z"
+        },
+        {
+          "title": "Support for vital auto industry as UK and EU agree electric vehicles will avoid tariffs",
+          "url": "https://www.gov.uk/government/news/support-for-vital-auto-industry-as-uk-and-eu-agree-electric-vehicles-will-avoid-tariffs",
+          "date": "2026-12-21T14:00:00.000Z"
+        },
+        {
+          "title": "Expiry of general licences on third country processed Russian oil products and LNG to go ahead as planned",
+          "url": "https://www.gov.uk/government/news/expiry-of-general-licences-on-third-country-processed-russian-oil-products-and-lng-to-go-ahead-as-planned",
+          "date": "2026-12-21T10:52:15.000Z"
+        },
+        {
+          "title": "Trade and investment factsheets: quality and methodology report",
+          "url": "https://www.gov.uk/government/publications/trade-and-investment-factsheets-quality-and-methodology-report",
+          "date": "2026-12-21T09:30:05.000Z"
+        },
+        {
+          "title": "Regional aspects of firm financing in the UK",
+          "url": "https://www.gov.uk/government/publications/regional-aspects-of-firm-financing-in-the-uk",
+          "date": "2026-12-21T09:30:04.000Z"
+        },
         {
           "title": "UK-Singapore trade agreement documents",
           "url": "https://www.gov.uk/government/publications/uk-singapore-trade-agreement-documents",
@@ -266,64 +311,19 @@
           "title": "Implementing the Plan to Make Work Pay and Employment Rights Act",
           "url": "https://www.gov.uk/government/publications/implementing-the-plan-to-make-work-pay-and-employment-rights-act",
           "date": "2026-12-18T14:00:00.000Z"
-        },
-        {
-          "title": "Lower tariffs for UK following new deal with Morocco",
-          "url": "https://www.gov.uk/government/news/lower-tariffs-for-uk-following-new-deal-with-morocco",
-          "date": "2026-12-18T13:48:36.000Z"
-        },
-        {
-          "title": "Open general licence (global combat air programme)",
-          "url": "https://www.gov.uk/government/publications/open-general-licence-global-combat-air-programme",
-          "date": "2026-12-18T10:52:22.000Z"
-        },
-        {
-          "title": "Open general export licence (exports in support of Turkish Aerospace Industries TF-X programme)",
-          "url": "https://www.gov.uk/government/publications/open-general-export-licence-exports-in-support-of-turkish-aerospace-industries-tf-x-programme",
-          "date": "2026-12-18T10:52:04.000Z"
-        },
-        {
-          "title": "Notice to exporters 2026/28: Updates to 43 open general export licenses (OGELs)",
-          "url": "https://www.gov.uk/government/publications/notice-to-exporters-202628-updates-to-43-open-general-export-licenses-ogels",
-          "date": "2026-12-18T10:30:06.000Z"
-        },
-        {
-          "title": "Horizon redress schemes: progress report for 2026",
-          "url": "https://www.gov.uk/government/publications/horizon-redress-schemes-progress-report-for-2026",
-          "date": "2026-12-18T10:07:17.000Z"
-        },
-        {
-          "title": "Open general export licence (certified companies)",
-          "url": "https://www.gov.uk/government/publications/open-general-export-licence-certified-companies",
-          "date": "2026-12-18T10:00:11.000Z"
-        },
-        {
-          "title": "Open general export licence (export after repair/replacement under warranty: military goods)",
-          "url": "https://www.gov.uk/government/publications/open-general-export-licence-export-after-repair-replacement-under-warranty-military-goods",
-          "date": "2026-12-18T10:00:11.000Z"
-        },
-        {
-          "title": "Open general export licence software and source code for military goods",
-          "url": "https://www.gov.uk/government/publications/open-general-export-licence-software-and-source-code-for-military-goods",
-          "date": "2026-12-18T10:00:11.000Z"
-        },
-        {
-          "title": "Open general export licence: exports under the US-UK defence trade co-operation treaty",
-          "url": "https://www.gov.uk/government/publications/open-general-export-licence-export-under-the-us-uk-defence-trade-co-operation-treaty",
-          "date": "2026-12-18T10:00:11.000Z"
-        },
-        {
-          "title": "Open general export licence (military goods: collaborative project Typhoon)",
-          "url": "https://www.gov.uk/government/publications/open-general-export-licence-military-goods-collaborative-project-typhoon",
-          "date": "2026-12-18T10:00:11.000Z"
         }
       ]
     },
     {
       "name": "Bank of England",
       "status": "ok",
-      "checkedAt": "2026-12-21T00:43:16.531Z",
+      "checkedAt": "2026-12-22T02:52:30.501Z",
       "items": [
+        {
+          "title": "Minutes of the Money Market Committee meeting – December 2026",
+          "url": "https://www.bankofengland.co.uk/minutes/2026/money-markets-committee-minutes-december-2026",
+          "date": "2026-12-21T12:38:39.000Z"
+        },
         {
           "title": "PRA, FCA and Lloyd’s implement coordinated approach to appointments for the Lloyd’s market",
           "url": "https://www.bankofengland.co.uk/news/2026/december/pra-fca-and-lloyds-implement-coordinated-approach-to-appointments-for-the-lloyds-market",
@@ -393,18 +393,13 @@
           "title": "Payments systems Memorandum of Understanding",
           "url": "https://www.bankofengland.co.uk/news/2024/march/payment-systems-memorandum-of-understanding",
           "date": "2026-11-26T15:00:00.000Z"
-        },
-        {
-          "title": "Statistical Notice 2026/09 - Update to the classification of accounts guide",
-          "url": "https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-09",
-          "date": "2026-11-26T12:49:47.000Z"
         }
       ]
     },
     {
       "name": "PRA",
       "status": "ok",
-      "checkedAt": "2026-12-21T00:43:16.661Z",
+      "checkedAt": "2026-12-22T02:52:30.603Z",
       "items": [
         {
           "title": "LIAF03/26 – Low Impact Amendments Finalisation December 2026",
@@ -486,7 +481,7 @@
     {
       "name": "FCA",
       "status": "ok",
-      "checkedAt": "2026-12-21T00:43:16.735Z",
+      "checkedAt": "2026-12-22T02:52:30.698Z",
       "items": [
         {
           "title": "FCA secures court order to shut down Beauforce Corporation Limited",
