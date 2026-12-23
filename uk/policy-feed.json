@@ -1,11 +1,21 @@
 {
-  "attemptedAt": "2026-12-22T02:52:30.698Z",
+  "attemptedAt": "2026-12-23T01:44:18.297Z",
   "sources": [
     {
       "name": "Treasury",
       "status": "ok",
-      "checkedAt": "2026-12-22T02:52:29.552Z",
+      "checkedAt": "2026-12-23T01:44:17.518Z",
       "items": [
+        {
+          "title": "HM Treasury Accounting Officer System Statement 2026",
+          "url": "https://www.gov.uk/government/publications/hm-treasury-accounting-officer-system-statement-2026",
+          "date": "2026-12-22T14:34:45.000Z"
+        },
+        {
+          "title": "OSCAR II – publishing data from the database: December 2026",
+          "url": "https://www.gov.uk/government/publications/oscar-ii-publishing-data-from-the-database-december-2026",
+          "date": "2026-12-22T09:30:06.000Z"
+        },
         {
           "title": "Correspondence Privacy Notice",
           "url": "https://www.gov.uk/government/publications/correspondence-privacy-notice",
@@ -70,23 +80,13 @@
           "title": "Open letters between HM Treasury and Bank of England, December 2026",
           "url": "https://www.gov.uk/government/publications/open-letters-between-hm-treasury-and-bank-of-england-december-2026",
           "date": "2026-12-17T12:13:39.000Z"
-        },
-        {
-          "title": "Millions urged to take steps to receive £100 Household Energy Payment from government they are entitled to this winter",
-          "url": "https://www.gov.uk/government/news/millions-urged-to-take-steps-to-receive-100-household-energy-payment-from-government-they-are-entitled-to-this-winter",
-          "date": "2026-12-16T14:43:09.000Z"
-        },
-        {
-          "title": "HM Treasury: special advisers’ gifts, hospitality and meetings, July to September 2026",
-          "url": "https://www.gov.uk/government/publications/hm-treasury-special-advisers-gifts-hospitality-and-meetings-july-to-september-2026",
-          "date": "2026-12-15T17:01:17.000Z"
         }
       ]
     },
     {
       "name": "Companies House",
       "status": "ok",
-      "checkedAt": "2026-12-22T02:52:29.959Z",
+      "checkedAt": "2026-12-23T01:44:17.516Z",
       "items": [
         {
           "title": "Incorporation and names",
@@ -163,7 +163,7 @@
     {
       "name": "CMA policy",
       "status": "ok",
-      "checkedAt": "2026-12-22T02:52:29.549Z",
+      "checkedAt": "2026-12-23T01:44:17.516Z",
       "items": [
         {
           "title": "BAE Systems merger undertakings release",
@@ -224,19 +224,49 @@
           "title": "Competition Act 1998 cases in the sectors regulated by UKCN members",
           "url": "https://www.gov.uk/government/publications/competition-act-1998-cases-in-the-sectors-regulated-by-ukcn-members",
           "date": "2026-12-10T12:00:15.000Z"
-        },
-        {
-          "title": "CMA launches investigation into Meta preventing rival AI agents being used via WhatsApp",
-          "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp",
-          "date": "2026-12-09T15:13:07.000Z"
         }
       ]
     },
     {
       "name": "Business department",
       "status": "ok",
-      "checkedAt": "2026-12-22T02:52:30.185Z",
+      "checkedAt": "2026-12-23T01:44:17.721Z",
       "items": [
+        {
+          "title": "Capture Redress Scheme: legal costs framework",
+          "url": "https://www.gov.uk/government/publications/capture-redress-scheme-legal-costs-framework",
+          "date": "2026-12-22T15:57:21.000Z"
+        },
+        {
+          "title": "UK subsidy control regime: statutory guidance",
+          "url": "https://www.gov.uk/government/publications/uk-subsidy-control-statutory-guidance",
+          "date": "2026-12-22T15:15:26.000Z"
+        },
+        {
+          "title": "Fair and transparent distribution of tips: revised statutory code of practice",
+          "url": "https://www.gov.uk/government/publications/fair-and-transparent-distribution-of-tips-revised-statutory-code-of-practice",
+          "date": "2026-12-22T14:59:09.000Z"
+        },
+        {
+          "title": "UK-Vietnam FTA Trade Committee – meeting summary, 25 November 2026",
+          "url": "https://www.gov.uk/government/publications/uk-vietnam-fta-trade-committee-meeting-summary-25-november-2026",
+          "date": "2026-12-22T14:58:54.000Z"
+        },
+        {
+          "title": "UK-Vietnam FTA committees on Trade in Goods and Customs – meeting report, 6 November 2025",
+          "url": "https://www.gov.uk/government/publications/uk-vietnam-fta-committees-on-trade-in-goods-and-customs-meeting-report-6-november-2025",
+          "date": "2026-12-22T14:58:53.000Z"
+        },
+        {
+          "title": "Interministerial Group for Trade Communiqué: 16 November 2026",
+          "url": "https://www.gov.uk/government/publications/interministerial-group-for-trade-communique-16-november-2026",
+          "date": "2026-12-22T12:00:00.000Z"
+        },
+        {
+          "title": "Notice to exporters 2026/29: temporary pause of the Control List Classification (CLC) Service",
+          "url": "https://www.gov.uk/government/publications/notice-to-exporters-202622-temporary-pause-of-the-control-list-classification-clc-service",
+          "date": "2026-12-22T10:00:00.000Z"
+        },
         {
           "title": "UK-Turkey committee decisions",
           "url": "https://www.gov.uk/government/publications/uk-turkey-committee-decisions",
@@ -276,49 +306,19 @@
           "title": "Expiry of general licences on third country processed Russian oil products and LNG to go ahead as planned",
           "url": "https://www.gov.uk/government/news/expiry-of-general-licences-on-third-country-processed-russian-oil-products-and-lng-to-go-ahead-as-planned",
           "date": "2026-12-21T10:52:15.000Z"
-        },
-        {
-          "title": "Trade and investment factsheets: quality and methodology report",
-          "url": "https://www.gov.uk/government/publications/trade-and-investment-factsheets-quality-and-methodology-report",
-          "date": "2026-12-21T09:30:05.000Z"
-        },
-        {
-          "title": "Regional aspects of firm financing in the UK",
-          "url": "https://www.gov.uk/government/publications/regional-aspects-of-firm-financing-in-the-uk",
-          "date": "2026-12-21T09:30:04.000Z"
-        },
-        {
-          "title": "UK-Singapore trade agreement documents",
-          "url": "https://www.gov.uk/government/publications/uk-singapore-trade-agreement-documents",
-          "date": "2026-12-18T16:51:32.000Z"
-        },
-        {
-          "title": "British Industrial Competitiveness Scheme: business guidance",
-          "url": "https://www.gov.uk/government/publications/british-industrial-competitiveness-scheme-business-guidance",
-          "date": "2026-12-18T16:18:43.000Z"
-        },
-        {
-          "title": "British Industrial Competitiveness Scheme: appeals guidance",
-          "url": "https://www.gov.uk/government/publications/british-industrial-competitiveness-scheme-appeals-guidance",
-          "date": "2026-12-18T16:18:00.000Z"
-        },
-        {
-          "title": "BAE Systems merger undertakings release",
-          "url": "https://www.gov.uk/government/publications/bae-systems-merger-undertakings-release",
-          "date": "2026-12-18T14:58:42.000Z"
-        },
-        {
-          "title": "Implementing the Plan to Make Work Pay and Employment Rights Act",
-          "url": "https://www.gov.uk/government/publications/implementing-the-plan-to-make-work-pay-and-employment-rights-act",
-          "date": "2026-12-18T14:00:00.000Z"
         }
       ]
     },
     {
       "name": "Bank of England",
       "status": "ok",
-      "checkedAt": "2026-12-22T02:52:30.501Z",
+      "checkedAt": "2026-12-23T01:44:18.181Z",
       "items": [
+        {
+          "title": "Bank of England statement: Persia International Bank Plc",
+          "url": "https://www.bankofengland.co.uk/news/2026/december/bank-of-england-statement-persia-international-bank-plc",
+          "date": "2026-12-22T09:10:00.000Z"
+        },
         {
           "title": "Minutes of the Money Market Committee meeting – December 2026",
           "url": "https://www.bankofengland.co.uk/minutes/2026/money-markets-committee-minutes-december-2026",
@@ -388,18 +388,13 @@
           "title": "Bank of England statement: Bank Sepah International Plc",
           "url": "https://www.bankofengland.co.uk/news/2026/november/boe-statement-bank-sepah-international-plc",
           "date": "2026-11-30T09:30:00.000Z"
-        },
-        {
-          "title": "Payments systems Memorandum of Understanding",
-          "url": "https://www.bankofengland.co.uk/news/2024/march/payment-systems-memorandum-of-understanding",
-          "date": "2026-11-26T15:00:00.000Z"
         }
       ]
     },
     {
       "name": "PRA",
       "status": "ok",
-      "checkedAt": "2026-12-22T02:52:30.603Z",
+      "checkedAt": "2026-12-23T01:44:18.183Z",
       "items": [
         {
           "title": "LIAF03/26 – Low Impact Amendments Finalisation December 2026",
@@ -412,13 +407,13 @@
           "date": "2026-12-16T10:00:00.000Z"
         },
         {
-          "title": "PS23/26 – Funded reinsurance",
-          "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/december/funded-reinsurance-policy-statement",
+          "title": "SS5/24 – Funded reinsurance",
+          "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2024/july/funded-reinsurance-implementation-approach",
           "date": "2026-12-11T10:00:00.000Z"
         },
         {
-          "title": "SS5/24 – Funded reinsurance",
-          "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2024/july/funded-reinsurance-implementation-approach",
+          "title": "PS23/26 – Funded reinsurance",
+          "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/december/funded-reinsurance-policy-statement",
           "date": "2026-12-11T10:00:00.000Z"
         },
         {
@@ -427,13 +422,13 @@
           "date": "2026-12-08T10:00:00.000Z"
         },
         {
-          "title": "PS22/26 – Solvency UK Own Funds: Updates and fixes to rules and expectations",
-          "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/december/solvency-uk-own-funds-updates-and-fixes-policy-statement",
+          "title": "PRA Regulatory Digest – November 2026",
+          "url": "https://www.bankofengland.co.uk/prudential-regulation/regulatory-digest/2026/november",
           "date": "2026-12-01T10:00:00.000Z"
         },
         {
-          "title": "PRA Regulatory Digest – November 2026",
-          "url": "https://www.bankofengland.co.uk/prudential-regulation/regulatory-digest/2026/november",
+          "title": "PS22/26 – Solvency UK Own Funds: Updates and fixes to rules and expectations",
+          "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/december/solvency-uk-own-funds-updates-and-fixes-policy-statement",
           "date": "2026-12-01T10:00:00.000Z"
         },
         {
@@ -481,8 +476,18 @@
     {
       "name": "FCA",
       "status": "ok",
-      "checkedAt": "2026-12-22T02:52:30.698Z",
+      "checkedAt": "2026-12-23T01:44:18.296Z",
       "items": [
+        {
+          "title": "Raymond Fieldhouse pleads guilty to laundering money stolen from over 100 scam victims",
+          "url": "https://www.fca.org.uk/news/press-releases/raymond-fieldhouse-pleads-guilty-laundering-money-stolen-over-100-scam-victims",
+          "date": null
+        },
+        {
+          "title": "Persia International Bank Plc intention to enter administration",
+          "url": "https://www.fca.org.uk/news/statements/persia-international-bank-plc-intention-enter-administration",
+          "date": null
+        },
         {
           "title": "FCA secures court order to shut down Beauforce Corporation Limited",
           "url": "https://www.fca.org.uk/news/news-stories/fca-secures-court-order-shut-down-beauforce-corporation-limited",
@@ -546,16 +551,6 @@
         {
           "title": "Home and travel insurance: update on our commitments",
           "url": "https://www.fca.org.uk/news/statements/home-travel-insurance-update-commitments",
-          "date": null
-        },
-        {
-          "title": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
-          "url": "https://www.fca.org.uk/news/press-releases/fca-bank-england-transform-uk-wholesale-markets-tokenisation",
-          "date": null
-        },
-        {
-          "title": "Globacap Limited enters liquidation",
-          "url": "https://www.fca.org.uk/news/news-stories/globacap-limited-enters-liquidation",
           "date": null
         }
       ]

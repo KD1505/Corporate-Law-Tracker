@@ -1,9 +1,19 @@
 {
-  "checkedAt": "2026-12-22T02:52:33.888Z",
+  "checkedAt": "2026-12-23T01:44:20.855Z",
   "query": "CMA case pages updated from 2023-01-01; maximum 600 search rows, merger-title filtered",
   "pages": 5,
   "sourceRows": 440,
   "items": [
+    {
+      "path": "/cma-cases/vivisol-slash-air-liquide-home-oxygen-services-business-merger-inquiry",
+      "title": "Vivisol / Air Liquide (home oxygen services business) merger inquiry",
+      "sourceUpdated": "2026-12-22T12:00:23Z"
+    },
+    {
+      "path": "/cma-cases/firstcash-slash-ramsdens-merger-inquiry",
+      "title": "FirstCash / Ramsdens merger inquiry",
+      "sourceUpdated": "2026-12-22T09:00:06Z"
+    },
     {
       "path": "/cma-cases/co-operative-group-slash-southern-co-operative-merger-inquiry",
       "title": "Co-operative Group / Southern Co-operative merger inquiry",
@@ -48,11 +58,6 @@
       "path": "/cma-cases/akzonobel-slash-axalta-merger-inquiry",
       "title": "AkzoNobel / Axalta merger inquiry",
       "sourceUpdated": "2026-12-14T13:00:20Z"
-    },
-    {
-      "path": "/cma-cases/vivisol-slash-air-liquide-home-oxygen-services-business-merger-inquiry",
-      "title": "Vivisol / Air Liquide (home oxygen services business) merger inquiry",
-      "sourceUpdated": "2026-12-02T07:00:34Z"
     },
     {
       "path": "/cma-cases/the-brinks-company-slash-ncr-atleos-corporation-merger-inquiry",
@@ -103,11 +108,6 @@
       "path": "/cma-cases/prologis-slash-segro-merger-inquiry",
       "title": "Prologis / SEGRO merger inquiry",
       "sourceUpdated": "2026-10-27T07:00:14Z"
-    },
-    {
-      "path": "/cma-cases/firstcash-slash-ramsdens-merger-inquiry",
-      "title": "FirstCash / Ramsdens merger inquiry",
-      "sourceUpdated": "2026-10-26T11:01:40Z"
     },
     {
       "path": "/cma-cases/daily-mail-and-general-trust-plc-slash-telegraph-media-group-merger-inquiry",
