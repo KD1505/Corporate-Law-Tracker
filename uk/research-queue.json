@@ -1,5 +1,5 @@
 {
-  "attemptedAt": "2026-12-23T01:44:35.587Z",
+  "attemptedAt": "2026-12-24T01:51:25.176Z",
   "notice": "Unreviewed issuer-level filing and global counsel news leads; not verified deals, client attributions or evidence of UK relevance. Related dossier IDs are issuer watch links only. Failure retains last successful metadata.",
   "sources": [
     {
@@ -11,7 +11,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0001045609.json",
       "status": "ok",
-      "checkedAt": "2026-12-23T01:44:21.162Z",
+      "checkedAt": "2026-12-24T01:51:11.255Z",
       "items": [
         {
           "title": "8-K · Prologis, Inc.",
@@ -129,7 +129,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0000063754.json",
       "status": "ok",
-      "checkedAt": "2026-12-23T01:44:22.350Z",
+      "checkedAt": "2026-12-24T01:51:12.469Z",
       "items": [
         {
           "title": "S-4 · MCCORMICK & CO INC",
@@ -247,7 +247,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0000840489.json",
       "status": "ok",
-      "checkedAt": "2026-12-23T01:44:23.523Z",
+      "checkedAt": "2026-12-24T01:51:13.586Z",
       "items": [
         {
           "title": "8-K · FirstCash Holdings, Inc.",
@@ -365,7 +365,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0000839923.json",
       "status": "ok",
-      "checkedAt": "2026-12-23T01:44:24.809Z",
+      "checkedAt": "2026-12-24T01:51:14.704Z",
       "items": [
         {
           "title": "6-K · VODAFONE GROUP PUBLIC LTD CO",
@@ -483,7 +483,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0000051434.json",
       "status": "ok",
-      "checkedAt": "2026-12-23T01:44:26.028Z",
+      "checkedAt": "2026-12-24T01:51:15.820Z",
       "items": [
         {
           "title": "8-K · INTERNATIONAL PAPER CO /NEW/",
@@ -601,7 +601,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0000883241.json",
       "status": "ok",
-      "checkedAt": "2026-12-23T01:44:27.188Z",
+      "checkedAt": "2026-12-24T01:51:16.935Z",
       "items": [
         {
           "title": "10-K · SYNOPSYS INC",
@@ -719,7 +719,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0000789019.json",
       "status": "ok",
-      "checkedAt": "2026-12-23T01:44:28.346Z",
+      "checkedAt": "2026-12-24T01:51:18.054Z",
       "items": [
         {
           "title": "8-K · MICROSOFT CORP",
@@ -837,7 +837,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0001645590.json",
       "status": "ok",
-      "checkedAt": "2026-12-23T01:44:29.509Z",
+      "checkedAt": "2026-12-24T01:51:19.178Z",
       "items": [
         {
           "title": "10-K · Hewlett Packard Enterprise Co",
@@ -955,7 +955,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0000796343.json",
       "status": "ok",
-      "checkedAt": "2026-12-23T01:44:30.671Z",
+      "checkedAt": "2026-12-24T01:51:20.296Z",
       "items": [
         {
           "title": "8-K · ADOBE INC.",
@@ -1073,7 +1073,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0001730168.json",
       "status": "ok",
-      "checkedAt": "2026-12-23T01:44:31.835Z",
+      "checkedAt": "2026-12-24T01:51:21.414Z",
       "items": [
         {
           "title": "10-K · Broadcom Inc.",
@@ -1191,7 +1191,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0001579878.json",
       "status": "ok",
-      "checkedAt": "2026-12-23T01:44:33.040Z",
+      "checkedAt": "2026-12-24T01:51:22.528Z",
       "items": [
         {
           "title": "10-Q · Figma, Inc.",
@@ -1298,12 +1298,27 @@
       "name": "Clifford Chance news",
       "url": "https://www.cliffordchance.com/rss/rss-feed-news.xml",
       "status": "ok",
-      "checkedAt": "2026-12-23T01:44:34.486Z",
+      "checkedAt": "2026-12-24T01:51:24.075Z",
       "items": [
         {
           "title": "Clifford Chance advises Ingevity Corporation on the sale of its advanced polymer technologies business",
           "url": "https://www.cliffordchance.com/news/news/2026/12/clifford-chance-advises-ingevity-corporation-on-the-sale-of-its-advanced-polymer-technologies-business.html",
-          "date": "2026-12-21T20:20:36.000Z"
+          "date": "2026-12-23T12:08:04.000Z"
+        },
+        {
+          "title": "Clifford Chance advises Aldar on AED 60+ billion expansion of Abu Dhabi's Al Maryah Island through a joint venture with Mubadala",
+          "url": "https://www.cliffordchance.com/news/news/2026/12/clifford-chance-advises-aldar-on-aed-60-billion-expansion-of-abu-dhabis-al-maryah-island-through-a-joint-venture-with-mubadala.html",
+          "date": "2026-12-23T10:50:00.000Z"
+        },
+        {
+          "title": "Clifford Chance advises L&G on €145 million secured loan for Citycon",
+          "url": "https://www.cliffordchance.com/news/news/2026/12/clifford-chance-advises-lg-on-145-million-secured-loan-for-citycon.html",
+          "date": "2026-12-22T12:03:00.000Z"
+        },
+        {
+          "title": "Clifford Chance advises Colesco Capital on its debut credit fund as the firm surpasses €1.5 billion in AUM",
+          "url": "https://www.cliffordchance.com/news/news/2026/12/clifford-chance-advises-colesco-capital-on-its-debut-credit-fund-as-the-firm-surpasses-15-billion-in-aum.html",
+          "date": "2026-12-22T10:13:00.000Z"
         },
         {
           "title": "Clifford Chance advises Blue Elephant Energy and TPSolar on BESS Zuidvelde project",
@@ -1319,6 +1334,11 @@
           "title": "Clifford Chance advises IFM Investors on the acquisition of a majority stake in Aqualia",
           "url": "https://www.cliffordchance.com/news/news/2026/12/clifford-chance-advises-ifm-investors-on-the-acquisition-of-a-majority-stake-in-aqualia.html",
           "date": "2026-12-21T10:26:00.000Z"
+        },
+        {
+          "title": "Clifford Chance advises Hong Kong SAR Government on HK$3.3 billion tender for Hong Kong's first smart and green mass transit system",
+          "url": "https://www.cliffordchance.com/news/news/2026/12/clifford-chance-advises-hong-kong-sar-government-on-hk33-billion-tender-for-hong-kongs-first-smart-and-green-mass-transit-system.html",
+          "date": "2026-12-21T09:13:00.000Z"
         },
         {
           "title": "Clifford Chance advises ICG Strategic Equity as it leads Silver Lake's continuation vehicle for Adabas & Natural",
@@ -1341,11 +1361,6 @@
           "date": "2026-12-18T04:25:00.000Z"
         },
         {
-          "title": "Clifford Chance advises ADCB on landmark financings totalling AED 4.9 billion for two Khazna Data Centers projects in the UAE",
-          "url": "https://www.cliffordchance.com/news/news/2026/12/clifford-chance-advises-adcb-on-landmark-financings-totalling-aed-49-billion-for-two-khazna-data-centers-projects-in-the-uae.html",
-          "date": "2026-12-17T12:27:00.000Z"
-        },
-        {
           "title": "Clifford Chance advises BT Group on clearance of TalkTalk acquisition",
           "url": "https://www.cliffordchance.com/news/news/2026/12/clifford-chance-advises-bt-group-on-clearance-of-talktalk-acquisition.html",
           "date": "2026-12-16T13:30:00.000Z"
@@ -1359,21 +1374,6 @@
           "title": "Clifford Chance has advised NTT DATA on the acquisition of the Rhein-Selz-Park for a planned data centre campus in Nierstein",
           "url": "https://www.cliffordchance.com/news/news/2026/12/clifford-chance-has-advised-ntt-data-on-the-acquisition-of-the-rhein-selz-park-for-a-planned-data-centre-campus-in-nierstein.html",
           "date": "2026-12-16T09:56:00.000Z"
-        },
-        {
-          "title": "Clifford Chance advises Caisse des Dépôts on the acquisition of a 30% stake in Storengy France",
-          "url": "https://www.cliffordchance.com/news/news/2026/12/clifford-chance-advises-caisse-des-dpts-on-acquisition-of-30-stake-in-storengy-france.html",
-          "date": "2026-12-15T17:02:00.000Z"
-        },
-        {
-          "title": "Clifford Chance advises Itaú Unibanco on US$150 million notes issuance supporting Brazil’s Eco Invest programme",
-          "url": "https://www.cliffordchance.com/news/news/2026/12/clifford-chance-advises-ita-unibanco-on-us150-million-notes-issuance-supporting-brazils-eco-invest-programme.html",
-          "date": "2026-12-15T16:42:00.000Z"
-        },
-        {
-          "title": "Clifford Chance advises KfW Group, ING and DEG on US$617 million financing of 750 MW wind projects in Türkiye",
-          "url": "https://www.cliffordchance.com/news/news/2026/12/clifford-chance-advises-kfw-group-ing-and-deg-on-us617-million-financing-of-750-mw-wind-projects-in-trkiye.html",
-          "date": "2026-12-14T12:14:00.000Z"
         }
       ]
     }
