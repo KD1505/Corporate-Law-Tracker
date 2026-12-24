@@ -1,7 +1,29 @@
 {
-  "generatedAt": "2026-12-22T22:27:49.557Z",
+  "generatedAt": "2026-12-24T22:15:36.524Z",
   "algorithm": "material-change-only-v1",
   "updates": [
+    {
+      "id": "academy-2026-12-24-0-ic-regfin-legal-tta-aequitas-act-on-hocco-securi",
+      "sourceId": "ic-regfin-legal-tta-aequitas-act-on-hocco-securing-460-crore-from-sofina-group",
+      "date": "24 Dec 2026",
+      "category": "Competition / CCI",
+      "headline": "IC RegFin Legal, TT&A, Aequitas act on Hocco securing ₹460 crore from Sofina Group",
+      "why": "Hocco Foods Pvt Ltd has secured a ₹460 crore investment from Belgium-based Sofina Group, through a combination of a fresh capital infusion of ₹290 crore and a secondary component of ₹170 crore, facilitating exits for some of Hocco’s early…",
+      "interviewPrompt": "Explain the trigger, whether standstill applies, and how the point changes conditions precedent, long-stop date or remedies drafting.",
+      "source": "https://www.barandbench.com/law-firms/dealstreet/ic-regfin-legal-tta-aequitas-act-on-hocco-securing-460-crore-from-sofina-group",
+      "sourceName": "Bar & Bench - Dealstreet"
+    },
+    {
+      "id": "academy-2026-12-24-1-bse-rss-320a8b48488038aca65d1a",
+      "sourceId": "bse-rss-320a8b48488038aca65d1a",
+      "date": "25 Dec 2026",
+      "category": "Companies Act",
+      "headline": "Health X Platform Ltd (533259)",
+      "why": "Health X Platform Ltd (533259) - We are enclosing herewith intimation regarding receipt of Observation Letters from BSE Ltd and NSE in relation to Composite Scheme of Arrangement and Amalgamation.",
+      "interviewPrompt": "Identify the corporate approval/capital step, the document or filing affected, and the consequence of getting it wrong.",
+      "source": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b22dd091-d41b-4791-a501-3c6fda23d919.pdf",
+      "sourceName": "BSE RSS"
+    },
     {
       "id": "academy-2026-12-22-0-kwality-walls-scoops-up-637-majority-stake-in-go",
       "sourceId": "kwality-walls-scoops-up-637-majority-stake-in-go-zero-anagram-partners-sr-associates-advise",
@@ -419,28 +441,6 @@
       "interviewPrompt": "Explain the trigger, whether standstill applies, and how the point changes conditions precedent, long-stop date or remedies drafting.",
       "source": "https://www.barandbench.com/law-firms/dealstreet/rajani-associates-saraf-and-partners-act-on-redbrick-offices-530-crore-fundraise",
       "sourceName": "Bar & Bench - Dealstreet"
-    },
-    {
-      "id": "academy-2026-11-24-0-bse-rss-e728a14e867636d35873f9",
-      "sourceId": "bse-rss-e728a14e867636d35873f9",
-      "date": "24 Nov 2026",
-      "category": "Listed M&A / SEBI",
-      "headline": "Gamco Ltd (540097)",
-      "why": "Gamco Ltd (540097) - The Company has received the disclosure under Regulation 29(2) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulation , 2011 from Mrs. Rashi Goenka.",
-      "interviewPrompt": "Identify the SAST/LODR/PIT trigger, disclosure or open-offer consequence, and the timetable impact.",
-      "source": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e98df868-5eec-431b-8b99-189734d15ebe.pdf",
-      "sourceName": "BSE RSS"
-    },
-    {
-      "id": "academy-2026-11-24-1-bse-rss-63b307875d4757dba4e7ed",
-      "sourceId": "bse-rss-63b307875d4757dba4e7ed",
-      "date": "24 Nov 2026",
-      "category": "Listed M&A / SEBI",
-      "headline": "Gamco Ltd (540097)",
-      "why": "Gamco Ltd (540097) - The Company has received the disclosure under Regulation 29(2) of SEBI (Substantial Acquisition of Sharws & Takeovers) Regulations, 2011 from Mrs. Raj Goenka.",
-      "interviewPrompt": "Identify the SAST/LODR/PIT trigger, disclosure or open-offer consequence, and the timetable impact.",
-      "source": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ba22bea3-a115-4226-8669-df701734a49a.pdf",
-      "sourceName": "BSE RSS"
     }
   ]
 }
