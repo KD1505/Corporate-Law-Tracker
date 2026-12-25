@@ -1,5 +1,5 @@
 {
-  "attemptedAt": "2026-12-24T01:51:25.176Z",
+  "attemptedAt": "2026-12-25T01:46:04.458Z",
   "notice": "Unreviewed issuer-level filing and global counsel news leads; not verified deals, client attributions or evidence of UK relevance. Related dossier IDs are issuer watch links only. Failure retains last successful metadata.",
   "sources": [
     {
@@ -11,7 +11,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0001045609.json",
       "status": "ok",
-      "checkedAt": "2026-12-24T01:51:11.255Z",
+      "checkedAt": "2026-12-25T01:45:50.339Z",
       "items": [
         {
           "title": "8-K · Prologis, Inc.",
@@ -129,7 +129,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0000063754.json",
       "status": "ok",
-      "checkedAt": "2026-12-24T01:51:12.469Z",
+      "checkedAt": "2026-12-25T01:45:51.452Z",
       "items": [
         {
           "title": "S-4 · MCCORMICK & CO INC",
@@ -247,7 +247,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0000840489.json",
       "status": "ok",
-      "checkedAt": "2026-12-24T01:51:13.586Z",
+      "checkedAt": "2026-12-25T01:45:52.618Z",
       "items": [
         {
           "title": "8-K · FirstCash Holdings, Inc.",
@@ -365,7 +365,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0000839923.json",
       "status": "ok",
-      "checkedAt": "2026-12-24T01:51:14.704Z",
+      "checkedAt": "2026-12-25T01:45:53.820Z",
       "items": [
         {
           "title": "6-K · VODAFONE GROUP PUBLIC LTD CO",
@@ -483,7 +483,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0000051434.json",
       "status": "ok",
-      "checkedAt": "2026-12-24T01:51:15.820Z",
+      "checkedAt": "2026-12-25T01:45:55.014Z",
       "items": [
         {
           "title": "8-K · INTERNATIONAL PAPER CO /NEW/",
@@ -601,7 +601,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0000883241.json",
       "status": "ok",
-      "checkedAt": "2026-12-24T01:51:16.935Z",
+      "checkedAt": "2026-12-25T01:45:56.147Z",
       "items": [
         {
           "title": "10-K · SYNOPSYS INC",
@@ -719,7 +719,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0000789019.json",
       "status": "ok",
-      "checkedAt": "2026-12-24T01:51:18.054Z",
+      "checkedAt": "2026-12-25T01:45:57.259Z",
       "items": [
         {
           "title": "8-K · MICROSOFT CORP",
@@ -837,7 +837,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0001645590.json",
       "status": "ok",
-      "checkedAt": "2026-12-24T01:51:19.178Z",
+      "checkedAt": "2026-12-25T01:45:58.393Z",
       "items": [
         {
           "title": "10-K · Hewlett Packard Enterprise Co",
@@ -955,7 +955,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0000796343.json",
       "status": "ok",
-      "checkedAt": "2026-12-24T01:51:20.296Z",
+      "checkedAt": "2026-12-25T01:45:59.512Z",
       "items": [
         {
           "title": "8-K · ADOBE INC.",
@@ -1073,7 +1073,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0001730168.json",
       "status": "ok",
-      "checkedAt": "2026-12-24T01:51:21.414Z",
+      "checkedAt": "2026-12-25T01:46:00.624Z",
       "items": [
         {
           "title": "10-K · Broadcom Inc.",
@@ -1191,7 +1191,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0001579878.json",
       "status": "ok",
-      "checkedAt": "2026-12-24T01:51:22.528Z",
+      "checkedAt": "2026-12-25T01:46:01.761Z",
       "items": [
         {
           "title": "10-Q · Figma, Inc.",
@@ -1298,12 +1298,17 @@
       "name": "Clifford Chance news",
       "url": "https://www.cliffordchance.com/rss/rss-feed-news.xml",
       "status": "ok",
-      "checkedAt": "2026-12-24T01:51:24.075Z",
+      "checkedAt": "2026-12-25T01:46:03.358Z",
       "items": [
         {
           "title": "Clifford Chance advises Ingevity Corporation on the sale of its advanced polymer technologies business",
           "url": "https://www.cliffordchance.com/news/news/2026/12/clifford-chance-advises-ingevity-corporation-on-the-sale-of-its-advanced-polymer-technologies-business.html",
-          "date": "2026-12-23T12:08:04.000Z"
+          "date": "2026-12-24T20:20:34.000Z"
+        },
+        {
+          "title": "Clifford Chance advises Emirates NBD on proposed acquisition of ICD's stake in Dubai Islamic Bank",
+          "url": "https://www.cliffordchance.com/news/news/2026/12/clifford-chance-advises-emirates-nbd-on-proposed-acquisition-of-icds-stake-in-dubai-islamic-bank.html",
+          "date": "2026-12-24T09:11:00.000Z"
         },
         {
           "title": "Clifford Chance advises Aldar on AED 60+ billion expansion of Abu Dhabi's Al Maryah Island through a joint venture with Mubadala",
@@ -1361,19 +1366,14 @@
           "date": "2026-12-18T04:25:00.000Z"
         },
         {
-          "title": "Clifford Chance advises BT Group on clearance of TalkTalk acquisition",
-          "url": "https://www.cliffordchance.com/news/news/2026/12/clifford-chance-advises-bt-group-on-clearance-of-talktalk-acquisition.html",
-          "date": "2026-12-16T13:30:00.000Z"
+          "title": "Clifford Chance advises on Qair Polska's debut PLN 226 million green bond issuance",
+          "url": "https://www.cliffordchance.com/news/news/2026/12/clifford-chance-advises-on-qair-polskas-debut-pln-226-million-green-bond-issuance.html",
+          "date": "2026-12-17T16:23:00.000Z"
         },
         {
-          "title": "Clifford Chance strengthens private capital offering with addition of leading funds partner in Paris",
-          "url": "https://www.cliffordchance.com/news/news/2026/12/clifford-chance-strengthens-private-capital-offering-with-addition-of-leading-funds-partner-in-paris.html",
-          "date": "2026-12-16T11:45:00.000Z"
-        },
-        {
-          "title": "Clifford Chance has advised NTT DATA on the acquisition of the Rhein-Selz-Park for a planned data centre campus in Nierstein",
-          "url": "https://www.cliffordchance.com/news/news/2026/12/clifford-chance-has-advised-ntt-data-on-the-acquisition-of-the-rhein-selz-park-for-a-planned-data-centre-campus-in-nierstein.html",
-          "date": "2026-12-16T09:56:00.000Z"
+          "title": "Clifford Chance advises APAR Industries on proposed acquisition of 50% stake in Lessius NV",
+          "url": "https://www.cliffordchance.com/news/news/2026/12/clifford-chance-advises-apar-industries-on-proposed-acquisition-of-50-stake-in-lessius-nv.html",
+          "date": "2026-12-17T13:35:00.000Z"
         }
       ]
     }
