@@ -1,27 +1,27 @@
 {
-  "asOf": "2026-12-24T22:10:51.238Z",
+  "asOf": "2026-12-25T22:08:02.976Z",
   "monitors": [
     {
       "source": "BSE",
       "kind": "exchange announcement API + bounded official RSS fallback",
-      "status": "RSS fallback returned candidate records",
-      "lastAttempt": "2026-12-24T22:10:51.238Z",
+      "status": "failed",
+      "lastAttempt": "2026-12-25T22:08:02.976Z",
       "lastSuccess": "2026-12-24T22:10:51.238Z",
-      "recentQualifyingRecords": 2,
-      "contentFreshnessProven": true,
+      "recentQualifyingRecords": 0,
+      "contentFreshnessProven": false,
       "error": "BSE page 1 failed: bse 403",
-      "recordsInBatch": 2
+      "recordsInBatch": 0
     },
     {
       "source": "NSE",
       "kind": "exchange announcement API + bounded official RSS fallback",
-      "status": "RSS fallback returned candidate records",
-      "lastAttempt": "2026-12-24T22:10:51.238Z",
+      "status": "failed",
+      "lastAttempt": "2026-12-25T22:08:02.976Z",
       "lastSuccess": "2026-12-24T22:10:51.238Z",
-      "recentQualifyingRecords": 1,
-      "contentFreshnessProven": true,
+      "recentQualifyingRecords": 0,
+      "contentFreshnessProven": false,
       "error": "NSE failed: This operation was aborted",
-      "recordsInBatch": 1
+      "recordsInBatch": 0
     },
     {
       "source": "RBI / PIB",
