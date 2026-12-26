@@ -1,11 +1,11 @@
 {
-  "asOf": "2026-12-25T22:08:02.976Z",
+  "asOf": "2026-12-26T21:04:12.346Z",
   "monitors": [
     {
       "source": "BSE",
       "kind": "exchange announcement API + bounded official RSS fallback",
       "status": "failed",
-      "lastAttempt": "2026-12-25T22:08:02.976Z",
+      "lastAttempt": "2026-12-26T21:04:12.346Z",
       "lastSuccess": "2026-12-24T22:10:51.238Z",
       "recentQualifyingRecords": 0,
       "contentFreshnessProven": false,
@@ -16,7 +16,7 @@
       "source": "NSE",
       "kind": "exchange announcement API + bounded official RSS fallback",
       "status": "failed",
-      "lastAttempt": "2026-12-25T22:08:02.976Z",
+      "lastAttempt": "2026-12-26T21:04:12.346Z",
       "lastSuccess": "2026-12-24T22:10:51.238Z",
       "recentQualifyingRecords": 0,
       "contentFreshnessProven": false,
