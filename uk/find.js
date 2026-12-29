@@ -2,7 +2,12 @@
 /* Header search: suggestions from the published index. Enter still searches the full desk. */
 const input=document.getElementById("site-search")||document.getElementById("query");if(!input)return;
 document.addEventListener("keydown",e=>{if(e.key!=="/"||e.ctrlKey||e.metaKey||e.altKey||e.target.closest("input,textarea,select,[contenteditable]"))return;e.preventDefault();input.focus();input.select()});
-if(input.id!=="site-search"||!window.CLTResearch)return;
+if(!window.CLTResearch)return;
+if(input.id==="query"){/* The desk searches deals, firms and briefings; lessons on real deals have their own pages, so point to them. */
+const panel=document.querySelector(".search-footer"),box=document.createElement("section");let rows=null,wait;box.className="lesson-hits";box.hidden=true;box.setAttribute("aria-label","Matching lessons");(panel.closest("form,section,.controls")||panel.parentElement).after(box);
+const N=window.CLTResearch.normalise,run=async()=>{const q=window.CLTResearch.words(input.value);if(!q.length||N(input.value).length<3){box.hidden=true;return}try{rows||=(await fetch("/uk/search-index.json").then(r=>{if(!r.ok)throw Error();return r.json()})).filter(r=>r[2].startsWith("/uk/academy/"))}catch{return}
+const hits=rows.filter(r=>{const t=N(r.join(" "));return q.every(w=>t.includes(w))}).slice(0,3);box.replaceChildren();box.hidden=!hits.length;if(!hits.length)return;const h=document.createElement("h2"),ul=document.createElement("ul");h.textContent=hits.length===1?"Lesson on this":"Lessons on this";for(const r of hits){const li=document.createElement("li"),a=document.createElement("a");a.href=r[2];a.textContent=r[1];li.append(a);ul.append(li)}box.append(h,ul)};
+const soon=()=>{clearTimeout(wait);wait=setTimeout(run,200)};input.addEventListener("input",soon);window.addEventListener("popstate",soon);document.getElementById("reset")?.addEventListener("click",soon);if(input.value||new URLSearchParams(location.search).get("q"))soon();return}
 const {normalise,words}=window.CLTResearch,list=document.createElement("ul");let index=null,loading=null,active=-1;
 list.id="site-suggestions";list.className="suggestions";list.setAttribute("role","listbox");list.setAttribute("aria-label","Suggestions");list.hidden=true;input.after(list);
 for(const [k,v] of [["role","combobox"],["aria-expanded","false"],["aria-controls",list.id],["aria-autocomplete","list"]])input.setAttribute(k,v);
