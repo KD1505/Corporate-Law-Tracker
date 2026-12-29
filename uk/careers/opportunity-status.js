@@ -3,6 +3,7 @@
 function classify(o,day){
  const valid=x=>typeof x==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(x)&&Number.isFinite(Date.parse(x))&&new Date(x+"T00:00:00Z").toISOString().slice(0,10)===x;
  if(!valid(day))throw Error("Invalid assessment date");
+ if(valid(o.closedObservedOn)&&o.closedObservedOn<=day)return {bucket:"elapsed",label:"Employer says this vacancy has closed"};
  if(o.deadline&&!valid(o.deadline)||o.opensOn&&!valid(o.opensOn))return {bucket:"recheck",label:"Check inconsistent date information"};
  if(valid(o.deadline)&&o.deadline<day)return {bucket:"elapsed",label:"Published deadline passed"};
  if(valid(o.opensOn)&&o.opensOn>day)return {bucket:"future",label:"Future published opening — confirm timing"};

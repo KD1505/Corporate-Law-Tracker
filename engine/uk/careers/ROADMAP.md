@@ -23,3 +23,11 @@ PR #39 is 78 commits behind and two ahead; historical CI 45674466046 passed. Reb
 The six PR #39 adverts were rechecked and none could be confirmed open, so none is published. They are held as leads in `engine/uk/commercial/CAREERS-TRANCHE-11.md`. This supersedes the PR #39 release blocker above.
 
 Duncan Lewis reference 13952 was seen on the employer's page in a copy dated 28 December: posted 16 December 2026, closing 6 January 2027, 12 months' relevant legal experience, sponsorship not mentioned. Application acceptance was not tested and the role is still not promoted to the opportunity arrays.
+
+## Daily run: 2026-12-29
+
+- Closed, in the employer's own words: `wise-legal-counsel-4365`, `cc-legal-tech-jr8002`, `entain-corporate-ma-counsel`. The new `closedObservedOn` field hides a closed vacancy by default without deleting it, so saved applications survive. Set it only when the employer's page says the vacancy has closed.
+- Rechecked, still advertised: three GT Stewart paralegal roles and `burges-company-secretarial`. `gt-prison-paralegal` is no longer on the employer's list but is not stated to be closed, so it stays under recheck.
+- Added from employer pages: `travers-vs-2027`, `travers-tc-2028`, `macfarlanes-insight-2027`, `klgates-placement-2027`, `klgates-tc-2029`, `duncan-lewis-cop-13952`, `gt-child-law-paralegal`.
+- Not readable, unchanged: both Carta roles (one copy read was from October), `octopus-legacy-5018965101`, `gibson-secretary-4469300009`, `ao-corporate-10959`; the copy of `ao-belfast-inhouse-paralegal` was from November.
+- Leads, not published. Legal 500 lists January deadlines for Stephenson Harwood and Morrison Foerster (4), HFW (7), RPC (11), Charles Russell Speechlys (15) and Fladgate (25), but the employer pages read did not state or could not be read for a 2027 date. Liberty's paralegal advert (CharityJob 1094058) gives two different closing dates, 15 and 18 January 2027.
