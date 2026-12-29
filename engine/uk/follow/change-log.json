@@ -1,6 +1,6 @@
 {
  "version": 1,
- "next": 91,
+ "next": 92,
  "entries": [
   {
    "n": 1,
@@ -1894,99 +1894,6 @@
    }
   },
   {
-   "n": 66,
-   "on": "2026-12-29",
-   "id": "leita-mobico",
-   "title": "Leita Mobility / Mobico Group",
-   "category": "Transactions",
-   "url": "/uk/deals/leita-mobico.html",
-   "items": [
-    {
-     "type": "status",
-     "from": "Scheme document published; shareholder meetings scheduled",
-     "text": "Shareholders approved scheme; court sanction pending",
-     "url": ""
-    },
-    {
-     "type": "event",
-     "date": "2026-12-17",
-     "text": "Shareholder approval of the takeover reported",
-     "url": "https://www.thebusinessdesk.com/westmidlands/news/2120694-national-express-owner-mobico-moves-closer-to-308m-spanish-takeover-after-shareholder-vote"
-    },
-    {
-     "type": "date-cleared",
-     "from": "2026-12-17",
-     "text": "Court Meeting and General Meeting scheduled",
-     "url": ""
-    },
-    {
-     "type": "adviser",
-     "firm": "latham",
-     "text": "Latham & Watkins, advising Autobuses de León, CMC Group and Asterion",
-     "url": "https://www.lw.com/en/news/2026/10/latham-advises-cmc-group-and-asterion-industrial-partners-on-recommended-cash-offer-for-mobico-group"
-    }
-   ],
-   "firms": [
-    "clifford-chance",
-    "freshfields",
-    "latham"
-   ],
-   "base": {
-    "title": "Leita Mobility / Mobico Group",
-    "category": "Transactions",
-    "eventDate": "2026-11-25",
-    "status": "Scheme document published; shareholder meetings scheduled",
-    "deadline": [
-     "2026-12-17",
-     "Court Meeting and General Meeting scheduled",
-     "https://www.tradingview.com/news/reuters.com,2026-11-25:newsml_RSY5251Ea:0-reg-mobico-group-plc-publication-of-scheme-document/"
-    ],
-    "advisers": [
-     [
-      "freshfields",
-      "Freshfields",
-      "Mobico",
-      "https://www.freshfields.com/en/our-thinking/news/news-search/2026/10/freshfields-advises-mobico-on-its-recommended-acquisition-by-leita-mobility"
-     ],
-     [
-      "clifford-chance",
-      "Clifford Chance",
-      "Lenders",
-      "https://www.cliffordchance.com/news/news/2026/11/clifford-chance-advises-on-the-financing-of-cmc-group-and-asterion-industrial-partners-recommended-cash-offer-for-mobico-group.html"
-     ]
-    ],
-    "values": [
-     [
-      "Equity value",
-      "Approximately £308m",
-      "https://www.freshfields.com/en/our-thinking/news/news-search/2026/10/freshfields-advises-mobico-on-its-recommended-acquisition-by-leita-mobility"
-     ],
-     [
-      "Enterprise value",
-      "Approximately £2.3bn",
-      "https://www.freshfields.com/en/our-thinking/news/news-search/2026/10/freshfields-advises-mobico-on-its-recommended-acquisition-by-leita-mobility"
-     ],
-     [
-      "Offer per share",
-      "46p",
-      "https://www.freshfields.com/en/our-thinking/news/news-search/2026/10/freshfields-advises-mobico-on-its-recommended-acquisition-by-leita-mobility"
-     ]
-    ],
-    "timeline": [
-     [
-      "2026-10-29",
-      "Recommended cash acquisition agreed (issuer announcement date confirmed in 25 November notice)",
-      "https://www.tradingview.com/news/reuters.com,2026-11-25:newsml_RSY5251Ea:0-reg-mobico-group-plc-publication-of-scheme-document/"
-     ],
-     [
-      "2026-11-25",
-      "Issuer announces scheme publication and 17 December meetings",
-      "https://www.tradingview.com/news/reuters.com,2026-11-25:newsml_RSY5251Ea:0-reg-mobico-group-plc-publication-of-scheme-document/"
-     ]
-    ]
-   }
-  },
-  {
    "n": 67,
    "on": "2026-12-29",
    "id": "lseg-octus",
@@ -3471,6 +3378,111 @@
       "2025-03-25",
       "Listing and trading cancelled",
       "https://www.lse.co.uk/rns/de-listing-and-cancellation-of-trading-2a5rjzmp1h5wajb.html"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 91,
+   "on": "2026-12-29",
+   "id": "leita-mobico",
+   "title": "Leita Mobility / Mobico Group",
+   "category": "Transactions",
+   "url": "/uk/deals/leita-mobico.html",
+   "items": [
+    {
+     "type": "status",
+     "from": "Scheme document published; shareholder meetings scheduled",
+     "text": "Shareholders approved scheme; court sanction pending",
+     "url": ""
+    },
+    {
+     "type": "event",
+     "date": "2026-10-29",
+     "text": "Recommended cash offer announced",
+     "url": "https://kalkinemedia.com/uk/news/announcements/leita-mobility-proposes-ps308-million-cash-buyout-for-mobico-group-mcg-at-46p-per-share"
+    },
+    {
+     "type": "event",
+     "date": "2026-11-25",
+     "text": "Scheme document published; meetings set for 17 December",
+     "url": "https://kalkinemedia.com/uk/news/announcements/mobico-group-plc-releases-scheme-document-for-leita-mobility-limiteds-recommended-cash-takeover"
+    },
+    {
+     "type": "event",
+     "date": "2026-12-17",
+     "text": "Shareholder approval of the takeover reported",
+     "url": "https://www.thebusinessdesk.com/westmidlands/news/2120694-national-express-owner-mobico-moves-closer-to-308m-spanish-takeover-after-shareholder-vote"
+    },
+    {
+     "type": "date-cleared",
+     "from": "2026-12-17",
+     "text": "Court Meeting and General Meeting scheduled",
+     "url": ""
+    },
+    {
+     "type": "adviser",
+     "firm": "latham",
+     "text": "Latham & Watkins, advising Autobuses de León, CMC Group and Asterion",
+     "url": "https://www.lw.com/en/news/2026/10/latham-advises-cmc-group-and-asterion-industrial-partners-on-recommended-cash-offer-for-mobico-group"
+    }
+   ],
+   "firms": [
+    "clifford-chance",
+    "freshfields",
+    "latham"
+   ],
+   "base": {
+    "title": "Leita Mobility / Mobico Group",
+    "category": "Transactions",
+    "eventDate": "2026-11-25",
+    "status": "Scheme document published; shareholder meetings scheduled",
+    "deadline": [
+     "2026-12-17",
+     "Court Meeting and General Meeting scheduled",
+     "https://www.tradingview.com/news/reuters.com,2026-11-25:newsml_RSY5251Ea:0-reg-mobico-group-plc-publication-of-scheme-document/"
+    ],
+    "advisers": [
+     [
+      "freshfields",
+      "Freshfields",
+      "Mobico",
+      "https://www.freshfields.com/en/our-thinking/news/news-search/2026/10/freshfields-advises-mobico-on-its-recommended-acquisition-by-leita-mobility"
+     ],
+     [
+      "clifford-chance",
+      "Clifford Chance",
+      "Lenders",
+      "https://www.cliffordchance.com/news/news/2026/11/clifford-chance-advises-on-the-financing-of-cmc-group-and-asterion-industrial-partners-recommended-cash-offer-for-mobico-group.html"
+     ]
+    ],
+    "values": [
+     [
+      "Equity value",
+      "Approximately £308m",
+      "https://www.freshfields.com/en/our-thinking/news/news-search/2026/10/freshfields-advises-mobico-on-its-recommended-acquisition-by-leita-mobility"
+     ],
+     [
+      "Enterprise value",
+      "Approximately £2.3bn",
+      "https://www.freshfields.com/en/our-thinking/news/news-search/2026/10/freshfields-advises-mobico-on-its-recommended-acquisition-by-leita-mobility"
+     ],
+     [
+      "Offer per share",
+      "46p",
+      "https://www.freshfields.com/en/our-thinking/news/news-search/2026/10/freshfields-advises-mobico-on-its-recommended-acquisition-by-leita-mobility"
+     ]
+    ],
+    "timeline": [
+     [
+      "2026-10-29",
+      "Recommended cash acquisition agreed (issuer announcement date confirmed in 25 November notice)",
+      "https://www.tradingview.com/news/reuters.com,2026-11-25:newsml_RSY5251Ea:0-reg-mobico-group-plc-publication-of-scheme-document/"
+     ],
+     [
+      "2026-11-25",
+      "Issuer announces scheme publication and 17 December meetings",
+      "https://www.tradingview.com/news/reuters.com,2026-11-25:newsml_RSY5251Ea:0-reg-mobico-group-plc-publication-of-scheme-document/"
      ]
     ]
    }
@@ -5316,22 +5328,22 @@
     [
      "Revised fully diluted value including permitted dividends",
      "Up to c.£232m",
-     "https://www.lse.co.uk/rns/final-recommended-cash-offer-evgpeb59alcpxqd.html"
+     "https://www.sec.gov/Archives/edgar/data/0000840489/000110465926084072/tm2620535d1_ex2-1.htm"
     ],
     [
      "Revised cash consideration in aggregate",
      "c.£229m",
-     "https://www.lse.co.uk/rns/final-recommended-cash-offer-evgpeb59alcpxqd.html"
+     "https://www.sec.gov/Archives/edgar/data/0000840489/000110465926084072/tm2620535d1_ex2-1.htm"
     ],
     [
      "Revised bid cash price per share",
      "675p",
-     "https://www.lse.co.uk/rns/final-recommended-cash-offer-evgpeb59alcpxqd.html"
+     "https://www.sec.gov/Archives/edgar/data/0000840489/000110465926084072/tm2620535d1_ex2-1.htm"
     ],
     [
      "Permitted dividend cap per share",
      "9p",
-     "https://www.lse.co.uk/rns/final-recommended-cash-offer-evgpeb59alcpxqd.html"
+     "https://www.sec.gov/Archives/edgar/data/0000840489/000110465926084072/tm2620535d1_ex2-1.htm"
     ],
     [
      "Initial announced fully diluted offer value (superseded)",
@@ -5341,7 +5353,7 @@
     [
      "July amended bridge facility ceiling",
      "Up to £239m",
-     "https://www.lse.co.uk/rns/final-recommended-cash-offer-evgpeb59alcpxqd.html"
+     "https://www.sec.gov/Archives/edgar/data/0000840489/000110465926084072/tm2620535d1_ex2-1.htm"
     ]
    ],
    "timeline": [
@@ -5353,7 +5365,7 @@
     [
      "2026-07-16",
      "Revised final offer announced with stated exceptions",
-     "https://www.lse.co.uk/rns/final-recommended-cash-offer-evgpeb59alcpxqd.html"
+     "https://www.sec.gov/Archives/edgar/data/0000840489/000110465926084072/tm2620535d1_ex2-1.htm"
     ],
     [
      "2026-08-10",
@@ -6428,13 +6440,13 @@
    "timeline": [
     [
      "2026-10-29",
-     "Recommended cash acquisition agreed (issuer announcement date confirmed in 25 November notice)",
-     "https://www.tradingview.com/news/reuters.com,2026-11-25:newsml_RSY5251Ea:0-reg-mobico-group-plc-publication-of-scheme-document/"
+     "Recommended cash offer announced",
+     "https://kalkinemedia.com/uk/news/announcements/leita-mobility-proposes-ps308-million-cash-buyout-for-mobico-group-mcg-at-46p-per-share"
     ],
     [
      "2026-11-25",
-     "Issuer announces scheme publication and 17 December meetings",
-     "https://www.tradingview.com/news/reuters.com,2026-11-25:newsml_RSY5251Ea:0-reg-mobico-group-plc-publication-of-scheme-document/"
+     "Scheme document published; meetings set for 17 December",
+     "https://kalkinemedia.com/uk/news/announcements/mobico-group-plc-releases-scheme-document-for-leita-mobility-limiteds-recommended-cash-takeover"
     ],
     [
      "2026-12-17",

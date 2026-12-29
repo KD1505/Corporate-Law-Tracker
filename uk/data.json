@@ -2496,8 +2496,8 @@
           "url": "https://www.cliffordchance.com/news/news/2026/11/clifford-chance-advises-on-the-financing-of-cmc-group-and-asterion-industrial-partners-recommended-cash-offer-for-mobico-group.html"
         },
         {
-          "name": "Mobico RNS 5251E — scheme publication announcement (syndicated)",
-          "url": "https://www.tradingview.com/news/reuters.com,2026-11-25:newsml_RSY5251Ea:0-reg-mobico-group-plc-publication-of-scheme-document/"
+          "name": "Kalkine Media — report of the scheme document, 25 November 2026 (secondary)",
+          "url": "https://kalkinemedia.com/uk/news/announcements/mobico-group-plc-releases-scheme-document-for-leita-mobility-limiteds-recommended-cash-takeover"
         },
         {
           "name": "Mobico — offer document access and disclaimer",
@@ -2510,6 +2510,10 @@
         {
           "name": "Latham & Watkins bidder mandate, 30 October 2026",
           "url": "https://www.lw.com/en/news/2026/10/latham-advises-cmc-group-and-asterion-industrial-partners-on-recommended-cash-offer-for-mobico-group"
+        },
+        {
+          "name": "Kalkine Media — report of the 29 October offer (secondary)",
+          "url": "https://kalkinemedia.com/uk/news/announcements/leita-mobility-proposes-ps308-million-cash-buyout-for-mobico-group-mcg-at-46p-per-share"
         }
       ],
       "related": [
@@ -2561,13 +2565,13 @@
       "timeline": [
         {
           "date": "2026-10-29",
-          "event": "Recommended cash acquisition agreed (issuer announcement date confirmed in 25 November notice)",
-          "source": "https://www.tradingview.com/news/reuters.com,2026-11-25:newsml_RSY5251Ea:0-reg-mobico-group-plc-publication-of-scheme-document/"
+          "event": "Recommended cash offer announced",
+          "source": "https://kalkinemedia.com/uk/news/announcements/leita-mobility-proposes-ps308-million-cash-buyout-for-mobico-group-mcg-at-46p-per-share"
         },
         {
           "date": "2026-11-25",
-          "event": "Issuer announces scheme publication and 17 December meetings",
-          "source": "https://www.tradingview.com/news/reuters.com,2026-11-25:newsml_RSY5251Ea:0-reg-mobico-group-plc-publication-of-scheme-document/"
+          "event": "Scheme document published; meetings set for 17 December",
+          "source": "https://kalkinemedia.com/uk/news/announcements/mobico-group-plc-releases-scheme-document-for-leita-mobility-limiteds-recommended-cash-takeover"
         },
         {
           "date": "2026-12-17",
@@ -2582,7 +2586,7 @@
         "claims": [
           {
             "heading": "Bidder ownership and target perimeter",
-            "text": "Leita Mobility is an indirect wholly owned subsidiary of Autobuses de León. Freshfields identifies the joint ownership of that entity by the Cosmen family’s investment interests and an Asterion-managed fund; the family was already Mobico’s largest shareholder. Mobico is a diversified international transport operator, so the buyer-side ownership structure matters to the governance analysis.",
+            "text": "Leita Mobility is an indirect wholly owned subsidiary of Autobuses de León. Freshfields identifies the joint ownership of that entity by the Cosmen family’s investment interests and an Asterion-managed fund; the family was already Mobico’s largest shareholder. Mobico is a diversified international transport operator, so the buyer-side ownership structure matters to the governance analysis. A press report of the offer announcement puts the holdings in Autobuses de León at 50.1% for the CMC side and 49.9% for the Asterion fund, and says irrevocable undertakings covered about 26.4% of Mobico's shares, mainly from CMC Group.",
             "evidence": [
               {
                 "url": "https://www.freshfields.com/en/our-thinking/news/news-search/2026/10/freshfields-advises-mobico-on-its-recommended-acquisition-by-leita-mobility",
@@ -2593,13 +2597,18 @@
                 "url": "https://www.cliffordchance.com/news/news/2026/11/clifford-chance-advises-on-the-financing-of-cmc-group-and-asterion-industrial-partners-recommended-cash-offer-for-mobico-group.html",
                 "publisher": "Clifford Chance",
                 "locator": "Buyer consortium and target business"
+              },
+              {
+                "publisher": "Kalkine Media",
+                "url": "https://kalkinemedia.com/uk/news/announcements/leita-mobility-proposes-ps308-million-cash-buyout-for-mobico-group-mcg-at-46p-per-share",
+                "locator": "Bidder ownership and irrevocable undertakings"
               }
             ],
             "qualification": "documented"
           },
           {
             "heading": "Valuation distinction",
-            "text": "Both the target and lenders' counsel state approximately £308m equity value and approximately £2.3bn implied enterprise value. These are not interchangeable. Their difference of about £1.992bn is an arithmetic gap between headline measures, not verified net debt or a financing commitment.",
+            "text": "Both the target and lenders' counsel state approximately £308m equity value and approximately £2.3bn implied enterprise value. These are not interchangeable. Their difference of about £1.992bn is an arithmetic gap between headline measures, not verified net debt or a financing commitment. The 46p price was reported as a 55.1% premium to the 29.7p close on 20 October 2026, the last trading day before the offer period.",
             "evidence": [
               {
                 "url": "https://www.freshfields.com/en/our-thinking/news/news-search/2026/10/freshfields-advises-mobico-on-its-recommended-acquisition-by-leita-mobility",
@@ -2610,6 +2619,11 @@
                 "url": "https://www.cliffordchance.com/news/news/2026/11/clifford-chance-advises-on-the-financing-of-cmc-group-and-asterion-industrial-partners-recommended-cash-offer-for-mobico-group.html",
                 "publisher": "Clifford Chance",
                 "locator": "Equity and enterprise values"
+              },
+              {
+                "publisher": "Kalkine Media",
+                "url": "https://kalkinemedia.com/uk/news/announcements/leita-mobility-proposes-ps308-million-cash-buyout-for-mobico-group-mcg-at-46p-per-share",
+                "locator": "Premium and valuation"
               }
             ],
             "qualification": "documented"
@@ -2638,7 +2652,7 @@
           },
           {
             "heading": "Shareholder and court process",
-            "text": "The 25 November issuer release set the Court Meeting and General Meeting for 17 December. TheBusinessDesk reported that day that shareholders had approved the takeover, with 92.52% of votes cast at the general meeting in favour, and that court approval was still needed. Approval does not make the scheme effective. The separate Court Meeting figures are not recorded here.",
+            "text": "The scheme document published on 25 November set the Court Meeting and General Meeting for 17 December. TheBusinessDesk reported that day that shareholders had approved the takeover, with 92.52% of votes cast at the general meeting in favour, and that court approval was still needed. Approval does not make the scheme effective. The separate Court Meeting figures are not recorded here.",
             "evidence": [
               {
                 "url": "https://www.thebusinessdesk.com/westmidlands/news/2120694-national-express-owner-mobico-moves-closer-to-308m-spanish-takeover-after-shareholder-vote",
@@ -2646,9 +2660,9 @@
                 "locator": "17 December 2026 report"
               },
               {
-                "url": "https://www.tradingview.com/news/reuters.com,2026-11-25:newsml_RSY5251Ea:0-reg-mobico-group-plc-publication-of-scheme-document/",
-                "publisher": "Mobico (RNS 5251E)",
-                "locator": "Notices of the Court Meeting and General Meeting"
+                "url": "https://kalkinemedia.com/uk/news/announcements/mobico-group-plc-releases-scheme-document-for-leita-mobility-limiteds-recommended-cash-takeover",
+                "publisher": "Kalkine Media",
+                "locator": "Report of the meeting dates and expected timing"
               }
             ],
             "qualification": "documented"
@@ -2710,9 +2724,9 @@
             "purpose": "Independent lender-side confirmation of valuations and specialist workstreams"
           },
           {
-            "title": "Mobico RNS 5251E",
-            "url": "https://www.tradingview.com/news/reuters.com,2026-11-25:newsml_RSY5251Ea:0-reg-mobico-group-plc-publication-of-scheme-document/",
-            "purpose": "Issuer publication notice and meeting timetable"
+            "title": "Kalkine Media report on the scheme document",
+            "url": "https://kalkinemedia.com/uk/news/announcements/mobico-group-plc-releases-scheme-document-for-leita-mobility-limiteds-recommended-cash-takeover",
+            "purpose": "Meeting dates and expected timing"
           },
           {
             "title": "Mobico offer hub",
@@ -2737,11 +2751,11 @@
       "factSources": [
         "https://www.freshfields.com/en/our-thinking/news/news-search/2026/10/freshfields-advises-mobico-on-its-recommended-acquisition-by-leita-mobility",
         "https://www.cliffordchance.com/news/news/2026/11/clifford-chance-advises-on-the-financing-of-cmc-group-and-asterion-industrial-partners-recommended-cash-offer-for-mobico-group.html",
-        "https://www.tradingview.com/news/reuters.com,2026-11-25:newsml_RSY5251Ea:0-reg-mobico-group-plc-publication-of-scheme-document/",
+        "https://kalkinemedia.com/uk/news/announcements/mobico-group-plc-releases-scheme-document-for-leita-mobility-limiteds-recommended-cash-takeover",
         "https://www.mobicogroup.com/investors/important-disclaimer-offer",
         "https://www.thebusinessdesk.com/westmidlands/news/2120694-national-express-owner-mobico-moves-closer-to-308m-spanish-takeover-after-shareholder-vote"
       ],
-      "regulatory": "Part 26 scheme. Shareholder approval was reported on 17 December 2026. Court sanction remains outstanding, and the status of the other conditions was not checked against a scheme document. The 25 November issuer announcement anticipated effectiveness in the first half of 2027."
+      "regulatory": "Part 26 scheme. Shareholder approval was reported on 17 December 2026. Court sanction remains outstanding. The offer was also conditional on regulatory and antitrust clearances, whose current status was not found. A press report of the scheme document gave the first half of 2027 as the expected effective date."
     },
     {
       "jurisdiction": "UK",
@@ -5174,7 +5188,7 @@
         {
           "date": "2026-07-16",
           "event": "Revised final offer announced with stated exceptions",
-          "source": "https://www.lse.co.uk/rns/final-recommended-cash-offer-evgpeb59alcpxqd.html"
+          "source": "https://www.sec.gov/Archives/edgar/data/0000840489/000110465926084072/tm2620535d1_ex2-1.htm"
         },
         {
           "date": "2026-08-10",
@@ -5217,12 +5231,12 @@
           "url": "https://www.sec.gov/Archives/edgar/data/840489/000110465926076623/tm2618455d1_ex2-1.htm"
         },
         {
-          "name": "16 July revised offer, issuer announcement via RNS mirror",
-          "url": "https://www.lse.co.uk/rns/final-recommended-cash-offer-evgpeb59alcpxqd.html"
+          "name": "16 July revised final offer, SEC exhibit",
+          "url": "https://www.sec.gov/Archives/edgar/data/0000840489/000110465926084072/tm2620535d1_ex2-1.htm"
         },
         {
-          "name": "Subsequent financing update, issuer announcement via RNS mirror",
-          "url": "https://www.lse.co.uk/rns/RFX/update-on-financing-arrangements-40ieyskxea1gbs2.html"
+          "name": "FirstCash Form 8-K on its credit facility, 31 August 2026",
+          "url": "https://www.sec.gov/Archives/edgar/data/840489/000110465926103556/tm2624268d1_8k.htm"
         },
         {
           "name": "Gowling WLG mandate",
@@ -5259,7 +5273,7 @@
       "factSources": [
         "https://www.gov.uk/cma-cases/firstcash-slash-ramsdens-merger-inquiry",
         "https://assets.publishing.service.gov.uk/media/6b295d25151adcdc01d0cbd7/FirstCash_Ramsdens_-_summary_of_phase_1_decision.pdf",
-        "https://www.lse.co.uk/rns/final-recommended-cash-offer-evgpeb59alcpxqd.html",
+        "https://www.sec.gov/Archives/edgar/data/0000840489/000110465926084072/tm2620535d1_ex2-1.htm",
         "https://www.sec.gov/Archives/edgar/data/840489/000110465926076623/tm2618455d1_ex2-1.htm"
       ],
       "announcedOn": "2026-06-23",
@@ -5270,7 +5284,7 @@
           "numericAmount": 232000000,
           "currency": "GBP",
           "basis": "acquisition-value",
-          "source": "https://www.lse.co.uk/rns/final-recommended-cash-offer-evgpeb59alcpxqd.html",
+          "source": "https://www.sec.gov/Archives/edgar/data/0000840489/000110465926084072/tm2620535d1_ex2-1.htm",
           "unit": "currency",
           "disclosure": "approximate"
         },
@@ -5280,7 +5294,7 @@
           "numericAmount": 229000000,
           "currency": "GBP",
           "basis": "cash-component",
-          "source": "https://www.lse.co.uk/rns/final-recommended-cash-offer-evgpeb59alcpxqd.html",
+          "source": "https://www.sec.gov/Archives/edgar/data/0000840489/000110465926084072/tm2620535d1_ex2-1.htm",
           "unit": "currency",
           "disclosure": "approximate"
         },
@@ -5290,7 +5304,7 @@
           "numericAmount": 6.75,
           "currency": "GBP",
           "basis": "cash-per-share",
-          "source": "https://www.lse.co.uk/rns/final-recommended-cash-offer-evgpeb59alcpxqd.html",
+          "source": "https://www.sec.gov/Archives/edgar/data/0000840489/000110465926084072/tm2620535d1_ex2-1.htm",
           "unit": "currency-per-share",
           "disclosure": "stated"
         },
@@ -5300,7 +5314,7 @@
           "numericAmount": 0.09,
           "currency": "GBP",
           "basis": "dividend-per-share",
-          "source": "https://www.lse.co.uk/rns/final-recommended-cash-offer-evgpeb59alcpxqd.html",
+          "source": "https://www.sec.gov/Archives/edgar/data/0000840489/000110465926084072/tm2620535d1_ex2-1.htm",
           "unit": "currency-per-share",
           "disclosure": "stated"
         },
@@ -5320,7 +5334,7 @@
           "numericAmount": 239000000,
           "currency": "GBP",
           "basis": "financing-commitment",
-          "source": "https://www.lse.co.uk/rns/final-recommended-cash-offer-evgpeb59alcpxqd.html",
+          "source": "https://www.sec.gov/Archives/edgar/data/0000840489/000110465926084072/tm2620535d1_ex2-1.htm",
           "unit": "currency",
           "disclosure": "stated"
         }
@@ -5367,8 +5381,8 @@
                 "locator": "Initial mandate and valuation"
               },
               {
-                "url": "https://www.lse.co.uk/rns/final-recommended-cash-offer-evgpeb59alcpxqd.html",
-                "publisher": "FirstCash / Ramsdens",
+                "url": "https://www.sec.gov/Archives/edgar/data/0000840489/000110465926084072/tm2620535d1_ex2-1.htm",
+                "publisher": "FirstCash, SEC filing",
                 "locator": "Revised offer and Appendix II"
               }
             ],
@@ -5379,8 +5393,8 @@
             "text": "The revised announcement calculates a 49% premium for the 675p cash price to the 453p close on 22 June; including the permitted dividends it reports 51%. Its pre-IFRS 16 enterprise valuation is about £229m, distinct from the coincidentally similar aggregate cash payment. The disclosed net cash adjustment is measured at 31 March.",
             "evidence": [
               {
-                "url": "https://www.lse.co.uk/rns/final-recommended-cash-offer-evgpeb59alcpxqd.html",
-                "publisher": "FirstCash / Ramsdens",
+                "url": "https://www.sec.gov/Archives/edgar/data/0000840489/000110465926084072/tm2620535d1_ex2-1.htm",
+                "publisher": "FirstCash, SEC filing",
                 "locator": "Premiums and Appendix II valuation methodology"
               }
             ],
@@ -5388,17 +5402,17 @@
           },
           {
             "heading": "Financing evolution",
-            "text": "The July announcement describes a bridge credit agreement amended to provide up to £239m. A subsequent announcement envisages funding from FirstCash's unsecured US revolving facility and refers to a tenth amendment announced 31 August. It also anticipates fees and possible repayment of target indebtedness. The final funding mix or amount drawn has not been established.",
+            "text": "The 16 July announcement describes a bridge credit agreement, dated 23 June and amended that day, providing up to £239m. On 27 August FirstCash separately amended its unsecured US revolving credit facility, raising commitments from $700m to $1.055bn, extending maturity to August 2031 and allowing sterling borrowings. The filing on that amendment does not mention Ramsdens, so how the purchase will finally be funded, and any amount drawn, is not established here.",
             "evidence": [
               {
-                "url": "https://www.lse.co.uk/rns/final-recommended-cash-offer-evgpeb59alcpxqd.html",
-                "publisher": "FirstCash / Ramsdens",
+                "url": "https://www.sec.gov/Archives/edgar/data/0000840489/000110465926084072/tm2620535d1_ex2-1.htm",
+                "publisher": "FirstCash, SEC filing",
                 "locator": "Financing of the acquisition"
               },
               {
-                "url": "https://www.lse.co.uk/rns/RFX/update-on-financing-arrangements-40ieyskxea1gbs2.html",
-                "publisher": "FirstCash / Bidco",
-                "locator": "FirstCash RCF Agreement"
+                "url": "https://www.sec.gov/Archives/edgar/data/840489/000110465926103556/tm2624268d1_8k.htm",
+                "publisher": "FirstCash, SEC filing",
+                "locator": "Tenth amendment dated 27 August 2026"
               }
             ],
             "qualification": "documented"
@@ -5440,9 +5454,9 @@
                 "locator": "Client work announcement"
               },
               {
-                "url": "https://www.lse.co.uk/rns/RFX/update-on-financing-arrangements-40ieyskxea1gbs2.html",
-                "publisher": "FirstCash / Bidco",
-                "locator": "Bidder legal advisers"
+                "url": "https://www.sec.gov/Archives/edgar/data/0000840489/000110465926084072/tm2620535d1_ex2-1.htm",
+                "publisher": "FirstCash, SEC filing",
+                "locator": "Legal advisers to FirstCash, Bidco and Ramsdens"
               }
             ],
             "qualification": "documented"
@@ -5498,14 +5512,14 @@
             "purpose": "Initial terms and legal advisers"
           },
           {
-            "title": "16 July revised offer, issuer announcement via RNS mirror",
-            "url": "https://www.lse.co.uk/rns/final-recommended-cash-offer-evgpeb59alcpxqd.html",
+            "title": "16 July revised final offer, SEC exhibit",
+            "url": "https://www.sec.gov/Archives/edgar/data/0000840489/000110465926084072/tm2620535d1_ex2-1.htm",
             "purpose": "Revised price, financing and basis of calculations"
           },
           {
-            "title": "Subsequent financing update, issuer announcement via RNS mirror",
-            "url": "https://www.lse.co.uk/rns/RFX/update-on-financing-arrangements-40ieyskxea1gbs2.html",
-            "purpose": "Later RCF amendment disclosure"
+            "title": "FirstCash Form 8-K, 31 August 2026",
+            "url": "https://www.sec.gov/Archives/edgar/data/840489/000110465926103556/tm2624268d1_8k.htm",
+            "purpose": "Larger and extended revolving credit facility"
           },
           {
             "title": "CMA case",
@@ -9444,10 +9458,6 @@
           "url": "https://www.burges-salmon.com/burges-salmon-advises-itm-power-plc-on-40m-strategic-equity-investment-by-great-british-energy/"
         },
         {
-          "name": "ITM Power RNS preliminary results — Share capital note and grant disclosure",
-          "url": "https://www.lse.co.uk/rns/ITM/preliminary-results-znn5zx1rujjli0z.html"
-        },
-        {
           "name": "ITM Power investor relations — 15 July holdings",
           "url": "https://itm-power.com/investors/shareholders"
         }
@@ -9471,7 +9481,7 @@
         "claims": [
           {
             "heading": "Equity versus grant",
-            "text": "April announced £40m equity and intended £46.5m grant; July confirmed award. Results record 71,994,240 shares issued on 9 April; investor page confirms GBE holding.",
+            "text": "ITM Power announced a £40m equity investment and an intended £46.5m grant on 9 April, and confirmed the grant award on 9 July. Its investor page, giving holdings as at 15 July 2026, shows Great British Energy with 71,994,240 ordinary shares, or 10.41% of the share capital.",
             "evidence": [
               {
                 "publisher": "ITM Power equity and grant announcement",
@@ -9482,11 +9492,6 @@
                 "publisher": "ITM Power grant award",
                 "url": "https://itm-power.com/news/award-of-pound46.5m-desnz-grant",
                 "locator": "9 July grant award"
-              },
-              {
-                "publisher": "ITM Power RNS preliminary results",
-                "url": "https://www.lse.co.uk/rns/ITM/preliminary-results-znn5zx1rujjli0z.html",
-                "locator": "Share capital note and grant disclosure"
               },
               {
                 "publisher": "ITM Power investor relations",
@@ -9498,7 +9503,7 @@
           },
           {
             "heading": "Subscription economics",
-            "text": "£40m divided by 71,994,240 implies about 55.56p per share. Grant funding is distinct from equity proceeds.",
+            "text": "£40m divided by the 71,994,240 shares shown for Great British Energy implies about 55.56p per share. That is this site's arithmetic, not a disclosed price. Grant funding is distinct from equity proceeds.",
             "evidence": [
               {
                 "publisher": "ITM Power equity and grant announcement",
@@ -9506,16 +9511,16 @@
                 "locator": "9 April equity and intended grant"
               },
               {
-                "publisher": "ITM Power RNS preliminary results",
-                "url": "https://www.lse.co.uk/rns/ITM/preliminary-results-znn5zx1rujjli0z.html",
-                "locator": "Share capital note and grant disclosure"
+                "publisher": "ITM Power investor relations",
+                "url": "https://itm-power.com/investors/shareholders",
+                "locator": "Great British Energy holding as at 15 July 2026"
               }
             ],
             "qualification": "documented"
           },
           {
             "heading": "Manufacturing purpose",
-            "text": "Package supports UK Chronos production. Results report grant drawdown as spend is incurred; award is not immediate cash receipt.",
+            "text": "The package supports UK production of the Chronos electrolyser. An award of grant is not the same as receipt of cash, and how much has been drawn was not established.",
             "evidence": [
               {
                 "publisher": "ITM Power equity and grant announcement",
@@ -9526,11 +9531,6 @@
                 "publisher": "ITM Power grant award",
                 "url": "https://itm-power.com/news/award-of-pound46.5m-desnz-grant",
                 "locator": "9 July grant award"
-              },
-              {
-                "publisher": "ITM Power RNS preliminary results",
-                "url": "https://www.lse.co.uk/rns/ITM/preliminary-results-znn5zx1rujjli0z.html",
-                "locator": "Share capital note and grant disclosure"
               }
             ],
             "qualification": "documented"
@@ -9589,11 +9589,6 @@
             "title": "ITM Power grant award",
             "url": "https://itm-power.com/news/award-of-pound46.5m-desnz-grant",
             "purpose": "9 July grant award"
-          },
-          {
-            "title": "ITM Power RNS preliminary results",
-            "url": "https://www.lse.co.uk/rns/ITM/preliminary-results-znn5zx1rujjli0z.html",
-            "purpose": "Share capital note and grant disclosure"
           },
           {
             "title": "ITM Power investor relations",
