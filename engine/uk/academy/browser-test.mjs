@@ -6,10 +6,5 @@ await new Promise(r=>server.listen(0,"127.0.0.1",r));const base="http://127.0.0.
 const browser=await chromium.launch({executablePath:process.env.CHROME_PATH||"/usr/bin/google-chrome",headless:true,args:["--no-sandbox"]});
 try{const context=await browser.newContext({viewport:{width:360,height:740}}),page=await context.newPage(),errors=[];page.on("pageerror",e=>errors.push(e.message));
  for(const p of ["/uk/academy/index.html",...lessons.map(lessonPath)]){await page.goto(base+p);assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),"sideways scroll: "+p);await page.evaluate(()=>document.querySelectorAll("details").forEach(d=>d.open=true));await page.addScriptTag({path:axe});const bad=await page.evaluate(async()=>(await axe.run(document,{runOnly:["wcag2a","wcag2aa","wcag21aa"]})).violations.map(v=>v.id+": "+v.nodes[0].target));assert.deepEqual(bad,[],p)}
- const first=lessonPath(lessons[0]);await page.goto(base+first);await page.fill("#lesson-answer","Both limbs must be met");await page.check(".lesson-marks input >> nth=0");await page.reload();
- assert.equal(await page.inputValue("#lesson-answer"),"Both limbs must be met");assert(await page.isChecked(".lesson-marks input >> nth=0"));
- const quiz=page.locator(".lesson-quiz").first();await quiz.locator("input").nth(lessons[0].quiz[0].a).check();await quiz.locator("button").click();assert.equal(await quiz.locator(".lesson-result").textContent(),"Correct.");
- await page.goto(base+"/uk/academy/index.html");assert.match(await page.locator(".lesson-progress").first().textContent(),/You marked 1 of 6/);
- const blocked=await browser.newContext();await blocked.addInitScript(()=>{Storage.prototype.setItem=()=>{throw Error("blocked")}});const p2=await blocked.newPage();await p2.goto(base+first);await p2.fill("#lesson-answer","x");await p2.waitForFunction(()=>/Not saved/.test(document.getElementById("lesson-status").textContent));
- assert.deepEqual(errors,[]);console.log("Academy lessons pass: "+lessons.length+" pages at 360px, accessibility, saved work, blocked storage")}
+ assert.deepEqual(errors,[]);console.log("Academy lessons pass: "+lessons.length+" pages at 360px and accessibility")}
 finally{await browser.close();server.close()}
