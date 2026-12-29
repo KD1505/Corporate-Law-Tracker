@@ -299,6 +299,176 @@
       "version": "2026-10-05",
       "status": "in force on this version",
       "sha256": "dd6e43572079e6efa950186871a921e74e902e892d631ad104cddd92f6d082ee"
+    },
+    {
+      "path": "uksi/2017/692/regulation/5",
+      "projects": [
+        "PL-05"
+      ],
+      "version": "2026-06-30",
+      "status": "in force on this version",
+      "sha256": "e1d63bef449516d75e0884ba2a51e81aa60fd814f502b83edea261cea8af9c95"
+    },
+    {
+      "path": "uksi/2017/692/regulation/18",
+      "projects": [
+        "PL-05"
+      ],
+      "version": "2026-06-30",
+      "status": "in force on this version",
+      "sha256": "7434b92b361c38ffcadb28ac0bf6a0bde9a2cff90d47d2bcbf6a804b03a42e75"
+    },
+    {
+      "path": "uksi/2017/692/regulation/27",
+      "projects": [
+        "PL-05"
+      ],
+      "version": "2026-06-30",
+      "status": "in force on this version",
+      "sha256": "29f9226ac1ab2f7cce49cb00858eada9949b29a7f9fb84fcca9acf430e2b6e43"
+    },
+    {
+      "path": "uksi/2017/692/regulation/28",
+      "projects": [
+        "PL-05"
+      ],
+      "version": "2026-06-30",
+      "status": "in force on this version",
+      "sha256": "5934a477fcd817bf336411115097e8d42801ef00e2c986a9252667c624b46900"
+    },
+    {
+      "path": "uksi/2017/692/regulation/30",
+      "projects": [
+        "PL-05"
+      ],
+      "version": "2026-06-30",
+      "status": "in force on this version",
+      "sha256": "1eaf05fe17c363ae8314830063c2af371c669b5e2fc9933e77b46cc0f534cc33"
+    },
+    {
+      "path": "uksi/2017/692/regulation/30A",
+      "projects": [
+        "PL-05"
+      ],
+      "version": "2026-06-30",
+      "status": "in force on this version",
+      "sha256": "2e837aaa9eab8d2d2fc623f4a02a9d6a6219c805a11319859e6bd2b7e2e76473"
+    },
+    {
+      "path": "uksi/2017/692/regulation/31",
+      "projects": [
+        "PL-05"
+      ],
+      "version": "2026-06-30",
+      "status": "in force on this version",
+      "sha256": "494a7f2516b4e586e1bfe09c0ce50bb7cf95b6b82c6dceb18b5f6951b4607384"
+    },
+    {
+      "path": "uksi/2017/692/regulation/33",
+      "projects": [
+        "PL-05"
+      ],
+      "version": "2026-06-30",
+      "status": "in force on this version",
+      "sha256": "d06907a1af2a1e9caabea6a0d9922b73586e0c492252b0e23ded10d43d8d048e"
+    },
+    {
+      "path": "uksi/2017/692/regulation/40",
+      "projects": [
+        "PL-05"
+      ],
+      "version": "2026-06-30",
+      "status": "in force on this version",
+      "sha256": "aaedbe1faa08f8862c2cd95a703e0328ac85115747738c3821cf7f3ca85d6e08"
+    },
+    {
+      "path": "ukpga/1982/29/section/12",
+      "projects": [
+        "PL-02"
+      ],
+      "version": "2015-10-01",
+      "status": "in force on this version",
+      "sha256": "5972dabb2747dd82a4bbc2cb2b9f364555eb2f4f43113887ec816faf23fd7b4d"
+    },
+    {
+      "path": "ukpga/1982/29/section/16",
+      "projects": [
+        "PL-02"
+      ],
+      "version": "2015-10-01",
+      "status": "in force on this version",
+      "sha256": "2d45c6581d57f182afa95265c7ee644afb25ce2618f895a35d9c0cf8ae7ac17a"
+    },
+    {
+      "path": "ukpga/2018/12/section/164A",
+      "projects": [
+        "PL-02",
+        "PL-04"
+      ],
+      "version": "2026-09-30",
+      "status": "in force on this version",
+      "sha256": "3ecf39ada5525e5568fc44e218d83a691d7af14290d7434d1c23071372662909"
+    },
+    {
+      "path": "ukpga/2000/7/section/7",
+      "projects": [
+        "PL-09"
+      ],
+      "version": "2016-07-22",
+      "status": "in force on this version",
+      "sha256": "00e9c294ffc8d7f85413c741457b73a75aecb1d6a21f40c610c8d26c4dd17f66"
+    }
+  ],
+  "otherSources": [
+    {
+      "projects": [
+        "PL-06"
+      ],
+      "source": "FCA Handbook PRIN 2A",
+      "url": "https://api-handbook.fca.org.uk/files/sourcebook/PRIN.pdf",
+      "version": "June 2026",
+      "checkedOn": "2026-12-29",
+      "result": "Excerpts read, not the full chapter: cross-cutting rules 2A.2.1R, 2A.2.8R and 2A.2.14R, and monitoring rules 2A.9.8R to 2A.9.12R."
+    },
+    {
+      "projects": [
+        "PL-06"
+      ],
+      "source": "FCA 2026/33",
+      "url": "https://api-handbook.fca.org.uk/files/instrument/GLOSSARY-PRIN-SYSC-COCON-GEN-INSPRU-COBS-MCOB-BCOBS-CMCOB-FPCOB-PDCOB-CASS-PROD-SUP-DISP-ATCS-COLL-CONC-PERG-WDPG-RPPD/FCA%202026/33-2026-06-26.pdf",
+      "version": "In force 26 June 2026, with later dates for some annexes",
+      "checkedOn": "2026-12-29",
+      "result": "The PRIN 2A changes appear to be mainly terminology. The CONC and DISP annexes were not read and still need checking."
+    },
+    {
+      "projects": [
+        "PL-08"
+      ],
+      "source": "England bank holidays",
+      "url": "https://www.gov.uk/bank-holidays.json",
+      "version": "Read 2026-12-29",
+      "checkedOn": "2026-12-29",
+      "result": "25 and 28 December 2026 and 1 January 2027 are bank holidays."
+    },
+    {
+      "projects": [
+        "PL-05"
+      ],
+      "source": "Proceeds of Crime Act 2002, ss 330 and 333A",
+      "url": "https://www.legislation.gov.uk/ukpga/2002/29/part/7",
+      "version": null,
+      "checkedOn": "2026-12-29",
+      "result": "Not retrieved. The service had not generated the text when asked."
+    },
+    {
+      "projects": [
+        "PL-08"
+      ],
+      "source": "Wood v Capita [2017] UKSC 24 and Rock Advertising v MWB [2018] UKSC 24",
+      "url": "https://www.supremecourt.uk/cases/uksc-2016-0152",
+      "version": null,
+      "checkedOn": "2026-12-29",
+      "result": "Official case pages located. The judgments were not read."
     }
   ]
 }

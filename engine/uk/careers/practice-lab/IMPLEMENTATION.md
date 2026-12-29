@@ -60,6 +60,8 @@ Primary source https://www.legislation.gov.uk/eur/2016/679/article/28/2026-09-30
 **Still blocking release for every project:** primary-source verification at the scenario date and independent review by a qualified lawyer. Nothing here is released.
 
 ## Tranche 8 — full statutory text retrieved (29 December 2026)
-`legal-provisions.json` records the version, status and text hash of 33 provisions behind PL-02, PL-03, PL-04, PL-07 and PL-10. `node check-sources.mjs` reports any that change. The direct-retrieval gaps for UK GDPR Article 28, UCTA 1977 ss 2, 3 and 11 and SGSA 1982 s 13 are closed. PL-05 (money laundering), PL-06 (FCA rules), PL-08 and PL-09 are not covered yet.
+`legal-provisions.json` records the version, status and text hash of 46 provisions behind PL-02, PL-03, PL-04, PL-05, PL-07, PL-09 and PL-10, and lists other sources for PL-05, PL-06 and PL-08. `node check-sources.mjs` reports any that change. The direct-retrieval gaps for UK GDPR Article 28, UCTA 1977 ss 2, 3 and 11 and SGSA 1982 s 13 are closed. SGSA ss 12 and 16 are now read as well. Still open: POCA 2002 ss 330 and 333A (PL-05), the CONC and DISP changes in FCA 2026/33 (PL-06), and the two Supreme Court judgments (PL-08).
+
+**PL-05 addition for the private repository.** PL-05 should cover the duty to check and report beneficial-ownership discrepancies (MLR 2017 reg 30A).
 
 **PL-07 correction needed.** Companies Act 2006 ss 162 and 167 were omitted from 18 November 2025, and s 790M is omitted too. Changes of director are now notified under s 167G, within 14 days. The PL-07 reference still cites s 167. Correct it in the private repository, and have the reviewer confirm that E05 still works now that a company keeps no statutory register of directors.
