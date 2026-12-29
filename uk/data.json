@@ -19157,6 +19157,1245 @@
       }
     },
     {
+      "id": "bluefin-irish-continental",
+      "jurisdiction": "UK",
+      "category": "Transactions",
+      "dealType": "Public M&A",
+      "title": "Management buyout / Irish Continental Group",
+      "eventDate": "2026-11-20",
+      "announcedOn": "2026-07-24",
+      "verifiedOn": "2026-12-28",
+      "status": "Completed; scheme became effective 20 November 2026",
+      "sector": "Transport: ferries and shipping",
+      "parties": [
+        [
+          "Buyer",
+          "Bluefin Bidco, controlled by four senior managers"
+        ],
+        [
+          "Funder",
+          "GIP Credit Funds"
+        ],
+        [
+          "Target",
+          "Irish Continental Group plc"
+        ]
+      ],
+      "structure": "Recommended management buyout of an Irish company listed in Dublin and London, through a scheme of arrangement approved by the High Court of Ireland.",
+      "fact": "The management buyout of Irish Continental Group, which runs Irish Ferries, completed on 20 November 2026. Shareholders were offered €8.00 a share in cash, valuing the company at about €1.2bn. The vote was close: 79.2% of voting shareholders backed it on 10 September, against a 75% threshold. Five large investors had opposed the price. The buyer is controlled by the chief executive and three other managers.",
+      "analysis": "In a management buyout, the people who know the company best are on the buying side. They gain from a low price, while the shareholders they work for gain from a high one. That is why an independent board handled the offer, and why management's 23.7% could not count in the main vote. The result was that a fairly small group of outside investors held real power. Early votes pointed to defeat, so the board postponed the meeting by 13 days and pressed its case. It argued that the shares could fall back to €6.24 if the deal failed. Bluefin had already said it would not raise its price, which removed the hope of holding out for more. A lawyer should see how each step was open to challenge, and why the reasons for the delay needed careful recording.",
+      "legalWork": "Lawyers separated the management team from the independent board, settled who could vote, drafted equity and loan papers with several funders, and took the scheme through the Irish High Court.",
+      "watch": "The takeover is finished and both listings were due to end on 23 November 2026. Look for how the new owners pay down the debt used to buy the company.",
+      "interview": "The chief executive wants to buy the company they run. What protections should the other directors put in place on the first day?",
+      "financing": "€455m of preferred equity from GIP Credit Funds and a €798m senior secured facility from BNP Paribas and Banco Santander.",
+      "regulatory": "The scheme took effect after High Court approval. The pages read refer to necessary regulatory approvals without naming each one.",
+      "related": [
+        "corporate-governance",
+        "private-equity",
+        "public-schemes"
+      ],
+      "sources": [
+        {
+          "name": "GlobeNewswire via Manila Times: scheme effective",
+          "url": "https://www.manilatimes.net/2026/11/21/tmt-newswire/globenewswire/scheme-effective-and-completion-of-the-acquisition/2475261"
+        },
+        {
+          "name": "Offer press release via National Law Review, 24 July 2026",
+          "url": "https://natlawreview.com/press-releases/recommended-cash-offer-irish-continental-group-plc"
+        },
+        {
+          "name": "Irish Times: takeover secures narrow approval, 10 September 2026",
+          "url": "https://www.irishtimes.com/business/2026/09/10/icg-bans-media-from-shareholder-meeting-to-decide-12bn-buyout/"
+        },
+        {
+          "name": "Irish Examiner: board warns bid will likely fail, 20 August 2026",
+          "url": "https://www.irishexaminer.com/business/companies/arid-41898823.html"
+        },
+        {
+          "name": "Arthur Cox: advises on offer for Irish Continental Group",
+          "url": "https://www.arthurcox.com/arthur-cox-advises-on-e1-2-billion-recommended-cash-offer-for-irish-continental-group-plc/"
+        }
+      ],
+      "factSources": [
+        "https://www.manilatimes.net/2026/11/21/tmt-newswire/globenewswire/scheme-effective-and-completion-of-the-acquisition/2475261",
+        "https://natlawreview.com/press-releases/recommended-cash-offer-irish-continental-group-plc",
+        "https://www.irishtimes.com/business/2026/09/10/icg-bans-media-from-shareholder-meeting-to-decide-12bn-buyout/"
+      ],
+      "values": [
+        {
+          "label": "Fully diluted equity value",
+          "amount": "About €1.2bn",
+          "basis": "equity-value",
+          "currency": "EUR",
+          "numericAmount": 1200000000,
+          "source": "https://natlawreview.com/press-releases/recommended-cash-offer-irish-continental-group-plc",
+          "unit": "currency",
+          "disclosure": "approximate"
+        },
+        {
+          "label": "Enterprise value",
+          "amount": "About €1.47bn",
+          "basis": "enterprise-value",
+          "currency": "EUR",
+          "numericAmount": 1470000000,
+          "source": "https://natlawreview.com/press-releases/recommended-cash-offer-irish-continental-group-plc",
+          "unit": "currency",
+          "disclosure": "approximate"
+        },
+        {
+          "label": "Cash per share",
+          "amount": "€8.00",
+          "basis": "cash-per-share",
+          "currency": "EUR",
+          "numericAmount": 8.0,
+          "source": "https://natlawreview.com/press-releases/recommended-cash-offer-irish-continental-group-plc",
+          "unit": "currency-per-share",
+          "disclosure": "stated"
+        },
+        {
+          "label": "Senior secured loan facility",
+          "amount": "€798m",
+          "basis": "financing-commitment",
+          "currency": "EUR",
+          "numericAmount": 798000000,
+          "source": "https://natlawreview.com/press-releases/recommended-cash-offer-irish-continental-group-plc",
+          "unit": "currency",
+          "disclosure": "stated"
+        },
+        {
+          "label": "Preferred equity from GIP Credit Funds",
+          "amount": "€455m",
+          "basis": "financing-commitment",
+          "currency": "EUR",
+          "numericAmount": 455000000,
+          "source": "https://natlawreview.com/press-releases/recommended-cash-offer-irish-continental-group-plc",
+          "unit": "currency",
+          "disclosure": "stated"
+        }
+      ],
+      "advisers": [
+        {
+          "firm": "A&L Goodbody",
+          "firmId": "al-goodbody",
+          "client": "Irish Continental Group plc",
+          "scope": "Target counsel",
+          "source": "https://natlawreview.com/press-releases/recommended-cash-offer-irish-continental-group-plc"
+        },
+        {
+          "firm": "Arthur Cox",
+          "firmId": "arthur-cox",
+          "client": "Bluefin Bidco and the management team",
+          "scope": "Counsel to the buyers",
+          "source": "https://www.arthurcox.com/arthur-cox-advises-on-e1-2-billion-recommended-cash-offer-for-irish-continental-group-plc/"
+        },
+        {
+          "firm": "Paul Weiss",
+          "firmId": "paul-weiss",
+          "client": "Bluefin Bidco",
+          "scope": "Financing counsel to the buyer",
+          "source": "https://natlawreview.com/press-releases/recommended-cash-offer-irish-continental-group-plc"
+        },
+        {
+          "firm": "Latham & Watkins",
+          "firmId": "latham",
+          "client": "The lending banks",
+          "scope": "Counsel to the lenders",
+          "source": "https://natlawreview.com/press-releases/recommended-cash-offer-irish-continental-group-plc"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-07-24",
+          "event": "Recommended cash offer announced",
+          "source": "https://natlawreview.com/press-releases/recommended-cash-offer-irish-continental-group-plc"
+        },
+        {
+          "date": "2026-08-20",
+          "event": "Independent board warns that early votes point to the scheme failing",
+          "source": "https://www.irishexaminer.com/business/companies/arid-41898823.html"
+        },
+        {
+          "date": "2026-09-10",
+          "event": "Shareholders approve the deal with 79.2% in favour, after a 13-day delay",
+          "source": "https://www.irishtimes.com/business/2026/09/10/icg-bans-media-from-shareholder-meeting-to-decide-12bn-buyout/"
+        },
+        {
+          "date": "2026-11-20",
+          "event": "Scheme becomes effective",
+          "source": "https://www.manilatimes.net/2026/11/21/tmt-newswire/globenewswire/scheme-effective-and-completion-of-the-acquisition/2475261"
+        }
+      ],
+      "evidenceScope": "We read the offer press release (all but its last pages), the completion release, two Irish press reports and one law firm page; we did not read the scheme document.",
+      "research": {
+        "reviewedOn": "2026-12-28",
+        "claims": [
+          {
+            "heading": "The deal has completed",
+            "text": "The scheme became effective on 20 November 2026. Payment was due by 4 December.",
+            "evidence": [
+              {
+                "url": "https://www.manilatimes.net/2026/11/21/tmt-newswire/globenewswire/scheme-effective-and-completion-of-the-acquisition/2475261",
+                "publisher": "GlobeNewswire via Manila Times",
+                "locator": "Effective date and payment"
+              }
+            ],
+            "qualification": "documented"
+          },
+          {
+            "heading": "The vote was narrow",
+            "text": "79.2% of voting shareholders approved the deal, against a threshold of 75%.",
+            "evidence": [
+              {
+                "url": "https://www.irishtimes.com/business/2026/09/10/icg-bans-media-from-shareholder-meeting-to-decide-12bn-buyout/",
+                "publisher": "Irish Times",
+                "locator": "Voting result"
+              },
+              {
+                "url": "https://natlawreview.com/press-releases/recommended-cash-offer-irish-continental-group-plc",
+                "publisher": "Offer press release via National Law Review, 24 July 2026",
+                "locator": "Approval condition"
+              }
+            ],
+            "qualification": "documented"
+          },
+          {
+            "heading": "Management could not vote its own shares",
+            "text": "The management team held about 23.7% and those shares were excluded.",
+            "evidence": [
+              {
+                "url": "https://www.irishtimes.com/business/2026/09/10/icg-bans-media-from-shareholder-meeting-to-decide-12bn-buyout/",
+                "publisher": "Irish Times",
+                "locator": "Excluded shares"
+              },
+              {
+                "url": "https://natlawreview.com/press-releases/recommended-cash-offer-irish-continental-group-plc",
+                "publisher": "Offer press release via National Law Review, 24 July 2026",
+                "locator": "Management holding"
+              }
+            ],
+            "qualification": "documented"
+          },
+          {
+            "heading": "The board had warned of defeat",
+            "text": "On 20 August the independent board said the scheme would likely fail unless some votes changed.",
+            "evidence": [
+              {
+                "url": "https://www.irishexaminer.com/business/companies/arid-41898823.html",
+                "publisher": "Irish Examiner",
+                "locator": "Board note"
+              }
+            ],
+            "qualification": "party-position"
+          },
+          {
+            "heading": "The funding mixed preferred equity and bank debt",
+            "text": "GIP Credit Funds provided €455m of preferred equity. BNP Paribas and Banco Santander provided a €798m senior secured facility.",
+            "evidence": [
+              {
+                "url": "https://natlawreview.com/press-releases/recommended-cash-offer-irish-continental-group-plc",
+                "publisher": "Offer press release via National Law Review, 24 July 2026",
+                "locator": "Financing section"
+              }
+            ],
+            "qualification": "documented"
+          }
+        ],
+        "workstreams": [
+          {
+            "name": "Conflicts of interest",
+            "question": "How were the four managers kept out of the board's decisions?",
+            "why": "They were buyers and directors or executives at the same time.",
+            "documents": "Independent board terms, conflict register, minutes"
+          },
+          {
+            "name": "Voting classes",
+            "question": "Which shares had to be left out of the vote, and why?",
+            "why": "A mistake could lead the court to refuse approval.",
+            "documents": "Scheme document, share register, voting records"
+          },
+          {
+            "name": "Postponed meeting",
+            "question": "Was the 13-day delay proper and fairly explained?",
+            "why": "It changed the outcome in the eyes of some investors.",
+            "documents": "Adjournment notices, board minutes, chair's report"
+          },
+          {
+            "name": "Layered funding",
+            "question": "What rights do preferred equity investors have if the business underperforms?",
+            "why": "They sit between the lenders and the managers.",
+            "documents": "Preferred equity terms, facility agreement, intercreditor agreement"
+          }
+        ],
+        "documents": [
+          {
+            "title": "Offer press release",
+            "url": "https://natlawreview.com/press-releases/recommended-cash-offer-irish-continental-group-plc",
+            "purpose": "Gives the price, premium, funding and adviser list."
+          },
+          {
+            "title": "Vote report",
+            "url": "https://www.irishtimes.com/business/2026/09/10/icg-bans-media-from-shareholder-meeting-to-decide-12bn-buyout/",
+            "purpose": "Records the result, the threshold and the opposing shareholders."
+          }
+        ],
+        "openQuestions": [
+          "Which regulatory approvals were needed?",
+          "How were ownership and rewards divided between the four managers?"
+        ],
+        "relatedDeals": [
+          "kkr-ecp-dcc-energy"
+        ]
+      }
+    },
+    {
+      "id": "accelkkr-eleco",
+      "jurisdiction": "UK",
+      "category": "Transactions",
+      "dealType": "Public M&A",
+      "title": "Accel-KKR / Eleco",
+      "eventDate": "2026-11-30",
+      "announcedOn": "2026-09-10",
+      "verifiedOn": "2026-12-29",
+      "status": "Completed; scheme became effective 30 November 2026",
+      "sector": "Technology: construction software",
+      "parties": [
+        [
+          "Buyer",
+          "Avocet Bidco, owned by funds managed by Accel-KKR"
+        ],
+        [
+          "Target",
+          "Eleco plc"
+        ]
+      ],
+      "structure": "Recommended cash acquisition of an AIM-listed software company by a private equity vehicle, through a scheme of arrangement.",
+      "fact": "Accel-KKR's takeover of Eleco completed on 30 November 2026, when the court-approved scheme took effect. Shareholders were entitled to 235p a share in cash, which valued Eleco at about £207.6m. That was 74.7% above the closing price before the bid was announced. Eleco makes software for the construction industry.",
+      "analysis": "The premium is the striking number. A buyer rarely offers 74.7% over the market price unless it thinks the market has the value wrong. The offer equalled about 20 times Eleco's yearly earnings before interest, tax, depreciation and amortisation, which is a price for growth and not for a small listed company with thin trading. That is a common argument for leaving AIM: a business can be worth more to a private owner than to public investors who rarely trade it. For the board, the size of the premium made the recommendation easier but did not end its duties. Directors still had to ask whether other buyers would pay more. The enterprise value was below the equity value because Eleco held net cash, so the buyer was partly paying for money already in the company.",
+      "legalWork": "Lawyers drafted the firm offer and scheme document, collected shareholder commitments, arranged certain funds, and took the scheme through the court sanction hearing.",
+      "watch": "The takeover is finished and the AIM listing has been cancelled. Look for further purchases by Eleco under its new owner, a common private equity plan for software companies.",
+      "interview": "A bidder offers a 74.7% premium. What should the target board still check before recommending it?",
+      "regulatory": "The court sanctioned the scheme on 20 November 2026. The pages read do not report any merger control or foreign investment condition.",
+      "related": [
+        "private-equity",
+        "public-schemes",
+        "valuation"
+      ],
+      "sources": [
+        {
+          "name": "Kalkine: how the takeover ended trading in Eleco",
+          "url": "https://kalkine.co.uk/news/technology/how-the-235p-cash-takeover-ended-trading-in-eleco-lseelco"
+        },
+        {
+          "name": "AJ Bell: Eleco accepts takeover offer, 10 September 2026",
+          "url": "https://www.ajbell.co.uk/news/articles/eleco-accepts-gbp200-million-takeover-offer-accel-kkr"
+        },
+        {
+          "name": "BusinessCloud: shareholders approve Eleco takeover, 28 October 2026",
+          "url": "https://businesscloud.co.uk/news/shareholders-approve-207m-private-equity-swoop-for-eleco-plc/"
+        },
+        {
+          "name": "Kirkland & Ellis: advises Accel-KKR on Eleco",
+          "url": "https://www.kirkland.com/news/press-release/2026/09/kirkland-advises-accel-kkr-on-take-private-of-eleco-plc"
+        },
+        {
+          "name": "Ashurst Perkins Coie: role on the Eleco takeover",
+          "url": "https://www.ashurstperkinscoie.com/en/who-we-are/our-news-work-market-recognition/ashurst-perkins-coie-advises-on-207-million-takeover-of-eleco-plc/"
+        }
+      ],
+      "factSources": [
+        "https://kalkine.co.uk/news/technology/how-the-235p-cash-takeover-ended-trading-in-eleco-lseelco",
+        "https://www.ajbell.co.uk/news/articles/eleco-accepts-gbp200-million-takeover-offer-accel-kkr",
+        "https://businesscloud.co.uk/news/shareholders-approve-207m-private-equity-swoop-for-eleco-plc/"
+      ],
+      "values": [
+        {
+          "label": "Equity value",
+          "amount": "About £207.6m",
+          "basis": "equity-value",
+          "currency": "GBP",
+          "numericAmount": 207600000,
+          "source": "https://www.ajbell.co.uk/news/articles/eleco-accepts-gbp200-million-takeover-offer-accel-kkr",
+          "unit": "currency",
+          "disclosure": "approximate"
+        },
+        {
+          "label": "Enterprise value",
+          "amount": "About £192.4m",
+          "basis": "enterprise-value",
+          "currency": "GBP",
+          "numericAmount": 192400000,
+          "source": "https://www.ajbell.co.uk/news/articles/eleco-accepts-gbp200-million-takeover-offer-accel-kkr",
+          "unit": "currency",
+          "disclosure": "approximate"
+        },
+        {
+          "label": "Cash per share",
+          "amount": "235p",
+          "basis": "cash-per-share",
+          "currency": "GBP",
+          "numericAmount": 2.35,
+          "source": "https://www.ajbell.co.uk/news/articles/eleco-accepts-gbp200-million-takeover-offer-accel-kkr",
+          "unit": "currency-per-share",
+          "disclosure": "stated"
+        }
+      ],
+      "advisers": [
+        {
+          "firm": "Kirkland & Ellis",
+          "firmId": "kirkland-ellis",
+          "client": "Avocet Bidco (Accel-KKR)",
+          "scope": "Bidder counsel on the recommended cash acquisition",
+          "source": "https://www.kirkland.com/news/press-release/2026/09/kirkland-advises-accel-kkr-on-take-private-of-eleco-plc"
+        },
+        {
+          "firm": "Ashurst Perkins Coie",
+          "firmId": "ashurst-perkins-coie",
+          "client": "Rothschild & Co",
+          "scope": "Counsel to the bidder's financial adviser",
+          "source": "https://www.ashurstperkinscoie.com/en/who-we-are/our-news-work-market-recognition/ashurst-perkins-coie-advises-on-207-million-takeover-of-eleco-plc/"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-09-10",
+          "event": "Recommended cash offer announced",
+          "source": "https://www.ajbell.co.uk/news/articles/eleco-accepts-gbp200-million-takeover-offer-accel-kkr"
+        },
+        {
+          "date": "2026-10-28",
+          "event": "Press reports that shareholders have approved the deal",
+          "source": "https://businesscloud.co.uk/news/shareholders-approve-207m-private-equity-swoop-for-eleco-plc/"
+        },
+        {
+          "date": "2026-11-20",
+          "event": "Court sanctions the scheme",
+          "source": "https://kalkine.co.uk/news/technology/how-the-235p-cash-takeover-ended-trading-in-eleco-lseelco"
+        },
+        {
+          "date": "2026-11-30",
+          "event": "Scheme becomes effective and trading is suspended",
+          "source": "https://kalkine.co.uk/news/technology/how-the-235p-cash-takeover-ended-trading-in-eleco-lseelco"
+        },
+        {
+          "date": "2026-12-01",
+          "event": "AIM listing cancelled",
+          "source": "https://kalkine.co.uk/news/technology/how-the-235p-cash-takeover-ended-trading-in-eleco-lseelco"
+        }
+      ],
+      "evidenceScope": "We read two law firm pages and three press reports; we did not read the scheme document.",
+      "research": {
+        "reviewedOn": "2026-12-29",
+        "claims": [
+          {
+            "heading": "The scheme has taken effect",
+            "text": "The court sanctioned the scheme on 20 November 2026 and it became effective on 30 November.",
+            "evidence": [
+              {
+                "url": "https://kalkine.co.uk/news/technology/how-the-235p-cash-takeover-ended-trading-in-eleco-lseelco",
+                "publisher": "Kalkine",
+                "locator": "Completion timetable"
+              }
+            ],
+            "qualification": "documented"
+          },
+          {
+            "heading": "The price was 235p in cash",
+            "text": "The offer valued Eleco's shares at about £207.6m.",
+            "evidence": [
+              {
+                "url": "https://www.ajbell.co.uk/news/articles/eleco-accepts-gbp200-million-takeover-offer-accel-kkr",
+                "publisher": "AJ Bell",
+                "locator": "Offer terms"
+              },
+              {
+                "url": "https://www.kirkland.com/news/press-release/2026/09/kirkland-advises-accel-kkr-on-take-private-of-eleco-plc",
+                "publisher": "Kirkland & Ellis",
+                "locator": "Deal value"
+              }
+            ],
+            "qualification": "documented"
+          },
+          {
+            "heading": "The premium was 74.7%",
+            "text": "The comparison is with the closing price on the day before the bid was announced.",
+            "evidence": [
+              {
+                "url": "https://businesscloud.co.uk/news/shareholders-approve-207m-private-equity-swoop-for-eleco-plc/",
+                "publisher": "BusinessCloud",
+                "locator": "Premium"
+              }
+            ],
+            "qualification": "documented"
+          },
+          {
+            "heading": "Large holders supported it early",
+            "text": "Undertakings and letters of intent covered about 43.8% of the shares before the announcement. AJ Bell reported support of 45%.",
+            "evidence": [
+              {
+                "url": "https://kalkine.co.uk/news/technology/how-the-235p-cash-takeover-ended-trading-in-eleco-lseelco",
+                "publisher": "Kalkine",
+                "locator": "Shareholder support"
+              },
+              {
+                "url": "https://www.ajbell.co.uk/news/articles/eleco-accepts-gbp200-million-takeover-offer-accel-kkr",
+                "publisher": "AJ Bell",
+                "locator": "Shareholder support"
+              }
+            ],
+            "qualification": "documented"
+          }
+        ],
+        "workstreams": [
+          {
+            "name": "Shareholder commitments",
+            "question": "Which commitments were binding and which were only letters of intent?",
+            "why": "A letter of intent can be withdrawn.",
+            "documents": "Irrevocable undertakings, letters of intent"
+          },
+          {
+            "name": "Software ownership",
+            "question": "Does Eleco own the code its products depend on?",
+            "why": "The code is the main asset the buyer is paying for.",
+            "documents": "Developer contracts, open-source records, licence register"
+          },
+          {
+            "name": "Customer contracts",
+            "question": "Can construction customers end subscriptions when ownership changes?",
+            "why": "Recurring income supports the high multiple.",
+            "documents": "Standard terms, major customer contracts"
+          },
+          {
+            "name": "Scheme timetable",
+            "question": "Were the court order, suspension and cancellation properly sequenced?",
+            "why": "Shares must stop trading before they change hands.",
+            "documents": "Court order, AIM notices, record time notice"
+          }
+        ],
+        "documents": [
+          {
+            "title": "How the takeover ended trading",
+            "url": "https://kalkine.co.uk/news/technology/how-the-235p-cash-takeover-ended-trading-in-eleco-lseelco",
+            "purpose": "Gives the sanction, record, effective and payment dates."
+          },
+          {
+            "title": "Accel-KKR mandate",
+            "url": "https://www.kirkland.com/news/press-release/2026/09/kirkland-advises-accel-kkr-on-take-private-of-eleco-plc",
+            "purpose": "Confirms the bidder, its counsel and the value."
+          }
+        ],
+        "openQuestions": [
+          "Which firm was counsel to Eleco?",
+          "What percentage of votes supported the scheme?"
+        ],
+        "relatedDeals": [
+          "ridgeview-pinewood"
+        ]
+      }
+    },
+    {
+      "id": "glenstone-alternative-income-reit",
+      "jurisdiction": "UK",
+      "category": "Transactions",
+      "dealType": "Public M&A",
+      "title": "Glenstone / Alternative Income REIT",
+      "eventDate": "2026-11-23",
+      "announcedOn": "2026-06-16",
+      "verifiedOn": "2026-12-28",
+      "status": "Offer unconditional; compulsory purchase of the remaining shares under way",
+      "sector": "Real estate: listed property trusts",
+      "parties": [
+        [
+          "Buyer",
+          "Glenstone REIT"
+        ],
+        [
+          "Target",
+          "Alternative Income REIT plc"
+        ]
+      ],
+      "structure": "Contractual cash offer that began without a board recommendation, followed by compulsory acquisition of the remaining shares.",
+      "fact": "Glenstone has won control of Alternative Income REIT and is buying out the last shareholders. It now owns or has agreed to acquire more than 90% of the shares. The offer is 70p a share in cash. The board first refused to recommend it, then advised investors to accept in September 2026 once Glenstone passed 50%. The offer closes at 1pm on 4 January 2027 and the listing is expected to end by 7 January.",
+      "analysis": "This is a textbook hostile offer carried through in stages. Glenstone used a direct offer to shareholders, because a scheme needs help from the target's board. Passing 50% made the offer unconditional and changed the question for everyone else. The board still thought 70p was too low, at about 17% below net asset value, yet it recommended acceptance. That is not a contradiction. Once a bidder controls a company, those who stay become minority holders and may soon own shares with no public market. At 75% a bidder can usually end the listing, and at 90% of the shares it bid for it can buy the rest by law. Each threshold weakens the position of holders who wait. The case also shows why property trusts attract bids when their shares trade below the value of their buildings.",
+      "legalWork": "Lawyers prepared the offer document and defence circulars, tracked acceptances against the 50%, 75% and 90% levels, and served statutory notices on the remaining shareholders.",
+      "watch": "The offer closes on 4 January 2027. Compulsory acquisition notices are expected to take effect on 5 January and the listing to be cancelled by 8am on 7 January.",
+      "interview": "Why might a board recommend an offer that it still says is too low?",
+      "regulatory": "No merger control condition is reported in the pages read. The process is governed by the Takeover Code and the compulsory acquisition rules in the Companies Act 2006.",
+      "related": [
+        "valuation",
+        "corporate-governance",
+        "public-schemes"
+      ],
+      "deadline": {
+        "date": "2027-01-04",
+        "label": "Glenstone's offer for Alternative Income REIT closes at 1pm",
+        "source": "https://kalkine.co.uk/news/dividend-stocks/what-happens-next-at-alternative-income-reit-lseaire-key-london-dates-as-glenstones-offer-closes"
+      },
+      "sources": [
+        {
+          "name": "Kalkine: key dates as Glenstone's offer closes, 24 December 2026",
+          "url": "https://kalkine.co.uk/news/dividend-stocks/what-happens-next-at-alternative-income-reit-lseaire-key-london-dates-as-glenstones-offer-closes"
+        },
+        {
+          "name": "AJ Bell: Glenstone wins control, 9 September 2026",
+          "url": "https://www.ajbell.co.uk/news/articles/glenstone-wins-control-alternative-income-reit-hostile-bid"
+        },
+        {
+          "name": "AJ Bell: board refuses to recommend offer, 16 June 2026",
+          "url": "https://www.ajbell.co.uk/news/articles/alternative-income-reit-refuses-recommend-glenstone-offer"
+        },
+        {
+          "name": "AJ Bell: delisting due as Glenstone nears 80%, 24 September 2026",
+          "url": "https://www.ajbell.co.uk/news/articles/brief-alternative-income-reit-delisting-due-glenstone-nears-80"
+        }
+      ],
+      "factSources": [
+        "https://kalkine.co.uk/news/dividend-stocks/what-happens-next-at-alternative-income-reit-lseaire-key-london-dates-as-glenstones-offer-closes",
+        "https://www.ajbell.co.uk/news/articles/glenstone-wins-control-alternative-income-reit-hostile-bid",
+        "https://www.ajbell.co.uk/news/articles/alternative-income-reit-refuses-recommend-glenstone-offer"
+      ],
+      "values": [
+        {
+          "label": "Value of the June offer at 70p",
+          "amount": "About £56.4m",
+          "basis": "equity-value",
+          "currency": "GBP",
+          "numericAmount": 56400000,
+          "source": "https://www.ajbell.co.uk/news/articles/alternative-income-reit-refuses-recommend-glenstone-offer",
+          "unit": "currency",
+          "disclosure": "approximate"
+        },
+        {
+          "label": "Final cash price per share",
+          "amount": "70p",
+          "basis": "cash-per-share",
+          "currency": "GBP",
+          "numericAmount": 0.7,
+          "source": "https://www.ajbell.co.uk/news/articles/glenstone-wins-control-alternative-income-reit-hostile-bid",
+          "unit": "currency-per-share",
+          "disclosure": "stated"
+        }
+      ],
+      "advisers": [],
+      "timeline": [
+        {
+          "date": "2026-06-16",
+          "event": "Board declines to recommend Glenstone's firm offer",
+          "source": "https://www.ajbell.co.uk/news/articles/alternative-income-reit-refuses-recommend-glenstone-offer"
+        },
+        {
+          "date": "2026-09-09",
+          "event": "Offer passes 50% and becomes unconditional; board recommends acceptance",
+          "source": "https://www.ajbell.co.uk/news/articles/glenstone-wins-control-alternative-income-reit-hostile-bid"
+        },
+        {
+          "date": "2026-09-24",
+          "event": "Glenstone reports 79%, including its own holding",
+          "source": "https://www.ajbell.co.uk/news/articles/brief-alternative-income-reit-delisting-due-glenstone-nears-80"
+        },
+        {
+          "date": "2026-11-19",
+          "event": "Compulsory acquisition announced",
+          "source": "https://kalkine.co.uk/news/dividend-stocks/what-happens-next-at-alternative-income-reit-lseaire-key-london-dates-as-glenstones-offer-closes"
+        },
+        {
+          "date": "2026-11-23",
+          "event": "Notices posted to shareholders who had not accepted",
+          "source": "https://kalkine.co.uk/news/dividend-stocks/what-happens-next-at-alternative-income-reit-lseaire-key-london-dates-as-glenstones-offer-closes"
+        }
+      ],
+      "evidenceScope": "We read three Alliance News reports and one market news article; we did not read the offer document or the board's circulars.",
+      "research": {
+        "reviewedOn": "2026-12-28",
+        "claims": [
+          {
+            "heading": "Glenstone has passed 90%",
+            "text": "It owns or has agreed to acquire more than 90% of the shares, which allows compulsory acquisition.",
+            "evidence": [
+              {
+                "url": "https://kalkine.co.uk/news/dividend-stocks/what-happens-next-at-alternative-income-reit-lseaire-key-london-dates-as-glenstones-offer-closes",
+                "publisher": "Kalkine",
+                "locator": "Acceptance level"
+              }
+            ],
+            "qualification": "documented"
+          },
+          {
+            "heading": "The board changed its advice, not its view of the price",
+            "text": "It recommended acceptance in September while still saying the offer undervalued the company.",
+            "evidence": [
+              {
+                "url": "https://www.ajbell.co.uk/news/articles/glenstone-wins-control-alternative-income-reit-hostile-bid",
+                "publisher": "AJ Bell",
+                "locator": "Board position"
+              },
+              {
+                "url": "https://www.ajbell.co.uk/news/articles/alternative-income-reit-refuses-recommend-glenstone-offer",
+                "publisher": "AJ Bell",
+                "locator": "Reasons for refusing"
+              },
+              {
+                "url": "https://kalkine.co.uk/news/dividend-stocks/what-happens-next-at-alternative-income-reit-lseaire-key-london-dates-as-glenstones-offer-closes",
+                "publisher": "Kalkine",
+                "locator": "Key dates, 9 September 2026"
+              }
+            ],
+            "qualification": "party-position"
+          },
+          {
+            "heading": "The price is below asset value",
+            "text": "The offer was about 17% below net asset value of 84.4p a share at 31 March 2026.",
+            "evidence": [
+              {
+                "url": "https://www.ajbell.co.uk/news/articles/alternative-income-reit-refuses-recommend-glenstone-offer",
+                "publisher": "AJ Bell",
+                "locator": "Net asset value comparison"
+              },
+              {
+                "url": "https://www.ajbell.co.uk/news/articles/glenstone-wins-control-alternative-income-reit-hostile-bid",
+                "publisher": "AJ Bell",
+                "locator": "Net asset value comparison"
+              }
+            ],
+            "qualification": "documented"
+          },
+          {
+            "heading": "The final price was adjusted for a dividend",
+            "text": "The offer had been raised to 71.4p. It became 70p after a 1.4p dividend.",
+            "evidence": [
+              {
+                "url": "https://www.ajbell.co.uk/news/articles/glenstone-wins-control-alternative-income-reit-hostile-bid",
+                "publisher": "AJ Bell",
+                "locator": "Final offer terms"
+              }
+            ],
+            "qualification": "documented"
+          },
+          {
+            "heading": "The listing is due to end in January",
+            "text": "Cancellation is expected by 8am on 7 January 2027.",
+            "evidence": [
+              {
+                "url": "https://kalkine.co.uk/news/dividend-stocks/what-happens-next-at-alternative-income-reit-lseaire-key-london-dates-as-glenstones-offer-closes",
+                "publisher": "Kalkine",
+                "locator": "Key dates"
+              }
+            ],
+            "qualification": "forecast"
+          }
+        ],
+        "workstreams": [
+          {
+            "name": "Acceptance thresholds",
+            "question": "How were shares already owned by Glenstone treated at each level?",
+            "why": "They count towards control but not towards the statutory buyout test.",
+            "documents": "Acceptance records, share register, statutory notices"
+          },
+          {
+            "name": "Minority protection",
+            "question": "What can a holder do after receiving a compulsory notice?",
+            "why": "There is a limited right to apply to court.",
+            "documents": "Notices, Companies Act 2006 sections 979 to 986"
+          },
+          {
+            "name": "Defence rules",
+            "question": "What could the board say or do to resist the bid?",
+            "why": "The Takeover Code bars steps that would frustrate an offer.",
+            "documents": "Defence circulars, board minutes"
+          },
+          {
+            "name": "Property and tax status",
+            "question": "What happens to the trust's tax status once it leaves the market?",
+            "why": "Listed property trusts have special tax rules.",
+            "documents": "Tax advice, lease schedule, loan agreements"
+          }
+        ],
+        "documents": [
+          {
+            "title": "Key dates to closing",
+            "url": "https://kalkine.co.uk/news/dividend-stocks/what-happens-next-at-alternative-income-reit-lseaire-key-london-dates-as-glenstones-offer-closes",
+            "purpose": "Sets out the closing, notice and delisting timetable."
+          },
+          {
+            "title": "Glenstone wins control",
+            "url": "https://www.ajbell.co.uk/news/articles/glenstone-wins-control-alternative-income-reit-hostile-bid",
+            "purpose": "Explains why the board changed its recommendation."
+          }
+        ],
+        "openQuestions": [
+          "Which law firms were counsel to each side? We found only a press headline and could not read the article.",
+          "Will the compulsory purchase and delisting complete on the expected dates?"
+        ],
+        "relatedDeals": [
+          "peel-harworth",
+          "helios-cab-payments"
+        ]
+      }
+    },
+    {
+      "id": "bentley-park-time-finance",
+      "jurisdiction": "UK",
+      "category": "Transactions",
+      "dealType": "Public M&A",
+      "title": "Bentley Park / Time Finance",
+      "eventDate": "2026-12-16",
+      "announcedOn": "2026-08-17",
+      "verifiedOn": "2026-12-28",
+      "status": "Completed 16 December 2026",
+      "sector": "Financial services: business lending",
+      "parties": [
+        [
+          "Buyer",
+          "Bentley Park (UK), parent of Ultimate Finance"
+        ],
+        [
+          "Target",
+          "Time Finance plc"
+        ]
+      ],
+      "structure": "Recommended cash acquisition of an AIM-listed lender through a court-sanctioned scheme of arrangement.",
+      "fact": "Bentley Park, the parent of Ultimate Finance, completed its takeover of Time Finance on 16 December 2026. Shareholders were offered 59.1p a share in cash, which valued Time Finance at about £55.1m. That was 13% above the previous closing price. The two lenders to small businesses have combined net loans of nearly £700m.",
+      "analysis": "This is a merger of two specialist lenders in the form of a public takeover. A 13% premium is low for a UK bid, but holders of about 47% of the shares supported the offer, which left little room for others to demand more. The reason to combine is scale. A larger lender can often borrow more cheaply, and its cost of money decides its profit. That makes Time Finance's own funding agreements the key documents, because banks that fund a lender usually have a say when its owner changes. The other gate was regulatory. A buyer needs approval from the Financial Conduct Authority before it takes control of a regulated firm, and completing without it is an offence. The parties had to line up that approval, the vote and the court hearing in the right order.",
+      "legalWork": "Lawyers ran the scheme, applied for change of control approval, reviewed the target's funding lines, and prepared the court sanction hearing.",
+      "watch": "The deal has completed. Look for how the two lending businesses are combined, and whether the Time Finance brand is kept.",
+      "interview": "You advise a buyer of a regulated lender. Which approvals and consents must be in place before the court hearing?",
+      "regulatory": "Target counsel said the deal needed customary approvals, including from the Financial Conduct Authority. The pages read confirm completion but do not give the date of that approval.",
+      "related": [
+        "finance",
+        "public-schemes",
+        "due-diligence"
+      ],
+      "sources": [
+        {
+          "name": "ABF Journal: Bentley Park acquires Time Finance, 16 December 2026",
+          "url": "https://www.abfjournal.com/ultimate-finance-parent-company-bentley-park-acquires-time-finance/"
+        },
+        {
+          "name": "Simmons & Simmons: advising Time Finance",
+          "url": "https://www.simmons-simmons.com/en/about-us/news/advising-time-finance-plc-on-its-proposed-acquisition-by-bentley-park"
+        },
+        {
+          "name": "AJ Bell: Time Finance accepts bid, 17 August 2026",
+          "url": "https://www.ajbell.co.uk/news/articles/time-finance-accepts-gbp55-million-takeover-bid-ultimate-finance"
+        },
+        {
+          "name": "AskTraders: court approval for Time Finance takeover, 9 December 2026",
+          "url": "https://www.asktraders.com/analysis/time-finance-wins-court-approval-for-59-1p-bentley-park-takeover/"
+        }
+      ],
+      "factSources": [
+        "https://www.abfjournal.com/ultimate-finance-parent-company-bentley-park-acquires-time-finance/",
+        "https://www.ajbell.co.uk/news/articles/time-finance-accepts-gbp55-million-takeover-bid-ultimate-finance",
+        "https://www.simmons-simmons.com/en/about-us/news/advising-time-finance-plc-on-its-proposed-acquisition-by-bentley-park"
+      ],
+      "values": [
+        {
+          "label": "Offer value",
+          "amount": "About £55.1m",
+          "basis": "equity-value",
+          "currency": "GBP",
+          "numericAmount": 55130000,
+          "source": "https://www.simmons-simmons.com/en/about-us/news/advising-time-finance-plc-on-its-proposed-acquisition-by-bentley-park",
+          "unit": "currency",
+          "disclosure": "approximate"
+        },
+        {
+          "label": "Cash per share",
+          "amount": "59.1p",
+          "basis": "cash-per-share",
+          "currency": "GBP",
+          "numericAmount": 0.591,
+          "source": "https://www.ajbell.co.uk/news/articles/time-finance-accepts-gbp55-million-takeover-bid-ultimate-finance",
+          "unit": "currency-per-share",
+          "disclosure": "stated"
+        }
+      ],
+      "advisers": [
+        {
+          "firm": "Simmons & Simmons",
+          "firmId": "simmons-simmons",
+          "client": "Time Finance plc",
+          "scope": "Target counsel on the recommended cash acquisition",
+          "source": "https://www.simmons-simmons.com/en/about-us/news/advising-time-finance-plc-on-its-proposed-acquisition-by-bentley-park"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-08-17",
+          "event": "Recommended cash offer announced",
+          "source": "https://www.ajbell.co.uk/news/articles/time-finance-accepts-gbp55-million-takeover-bid-ultimate-finance"
+        },
+        {
+          "date": "2026-12-09",
+          "event": "Press reports that the court has sanctioned the scheme",
+          "source": "https://www.asktraders.com/analysis/time-finance-wins-court-approval-for-59-1p-bentley-park-takeover/"
+        },
+        {
+          "date": "2026-12-16",
+          "event": "Bentley Park completes the acquisition",
+          "source": "https://www.abfjournal.com/ultimate-finance-parent-company-bentley-park-acquires-time-finance/"
+        }
+      ],
+      "evidenceScope": "We read target counsel's page, a trade press completion report and two market news reports; we did not read the scheme document.",
+      "research": {
+        "reviewedOn": "2026-12-28",
+        "claims": [
+          {
+            "heading": "Completion",
+            "text": "Bentley Park completed the acquisition on 16 December 2026.",
+            "evidence": [
+              {
+                "url": "https://www.abfjournal.com/ultimate-finance-parent-company-bentley-park-acquires-time-finance/",
+                "publisher": "ABF Journal",
+                "locator": "Opening paragraph"
+              }
+            ],
+            "qualification": "documented"
+          },
+          {
+            "heading": "Offer value",
+            "text": "The offer valued Time Finance at about £55.1m.",
+            "evidence": [
+              {
+                "url": "https://www.simmons-simmons.com/en/about-us/news/advising-time-finance-plc-on-its-proposed-acquisition-by-bentley-park",
+                "publisher": "Simmons & Simmons",
+                "locator": "Terms"
+              },
+              {
+                "url": "https://www.ajbell.co.uk/news/articles/time-finance-accepts-gbp55-million-takeover-bid-ultimate-finance",
+                "publisher": "AJ Bell",
+                "locator": "Offer terms"
+              }
+            ],
+            "qualification": "documented"
+          },
+          {
+            "heading": "A modest premium",
+            "text": "The price was 13% above the 52.50p close on the last trading day before the announcement.",
+            "evidence": [
+              {
+                "url": "https://www.ajbell.co.uk/news/articles/time-finance-accepts-gbp55-million-takeover-bid-ultimate-finance",
+                "publisher": "AJ Bell",
+                "locator": "Premium"
+              }
+            ],
+            "qualification": "documented"
+          },
+          {
+            "heading": "Strong early support",
+            "text": "Holders of about 47% of the shares backed the offer at announcement.",
+            "evidence": [
+              {
+                "url": "https://www.ajbell.co.uk/news/articles/time-finance-accepts-gbp55-million-takeover-bid-ultimate-finance",
+                "publisher": "AJ Bell",
+                "locator": "Shareholder support"
+              }
+            ],
+            "qualification": "documented"
+          },
+          {
+            "heading": "A larger lender",
+            "text": "The combined business has a net loan book of nearly £700m.",
+            "evidence": [
+              {
+                "url": "https://www.abfjournal.com/ultimate-finance-parent-company-bentley-park-acquires-time-finance/",
+                "publisher": "ABF Journal",
+                "locator": "Combined business"
+              }
+            ],
+            "qualification": "documented"
+          }
+        ],
+        "workstreams": [
+          {
+            "name": "Change of control approval",
+            "question": "Who becomes a controller of the regulated firm, and have all of them applied?",
+            "why": "Every new controller needs approval, not only the bid company.",
+            "documents": "Regulatory notices, ownership chart"
+          },
+          {
+            "name": "Funding lines",
+            "question": "Do Time Finance's own lenders have to agree to the new owner?",
+            "why": "Losing a funding line would hurt a lender quickly.",
+            "documents": "Facility agreements, consent letters"
+          },
+          {
+            "name": "Loan book review",
+            "question": "Are the loans accurately described and properly secured?",
+            "why": "The loan book is most of what the buyer is paying for.",
+            "documents": "Sample loan files, arrears report, security registers"
+          },
+          {
+            "name": "Scheme timetable",
+            "question": "Did the regulatory approval come before the sanction hearing?",
+            "why": "The court needs to know the conditions have been met.",
+            "documents": "Scheme document, condition tracker, court papers"
+          }
+        ],
+        "documents": [
+          {
+            "title": "Target counsel page",
+            "url": "https://www.simmons-simmons.com/en/about-us/news/advising-time-finance-plc-on-its-proposed-acquisition-by-bentley-park",
+            "purpose": "Confirms the structure, value and need for regulatory approval."
+          },
+          {
+            "title": "Completion report",
+            "url": "https://www.abfjournal.com/ultimate-finance-parent-company-bentley-park-acquires-time-finance/",
+            "purpose": "Confirms the deal closed and the combined loan book."
+          }
+        ],
+        "openQuestions": [
+          "Which firm was counsel to Bentley Park?",
+          "When did the Financial Conduct Authority approve the change of control?",
+          "What was the shareholder vote?"
+        ],
+        "relatedDeals": [
+          "helios-cab-payments"
+        ]
+      }
+    },
+    {
+      "id": "taboola-dianomi",
+      "jurisdiction": "UK",
+      "category": "Transactions",
+      "dealType": "Public M&A",
+      "title": "Taboola / Dianomi",
+      "eventDate": "2026-11-16",
+      "announcedOn": "2026-09-18",
+      "verifiedOn": "2026-12-29",
+      "status": "Completed 16 November 2026; extra payment still to be decided",
+      "sector": "Technology: digital advertising",
+      "parties": [
+        [
+          "Buyer",
+          "Taboola Europe, a subsidiary of Taboola.com"
+        ],
+        [
+          "Target",
+          "Dianomi plc"
+        ]
+      ],
+      "structure": "Recommended cash acquisition of an AIM-listed company through a scheme of arrangement, with an extra payment that depends on future results.",
+      "fact": "Taboola completed its takeover of Dianomi on 16 November 2026. Shareholders received 64p a share in cash, about £19m in total. They also hold rights that could pay up to 24p more a share, which would take the price to about £27m. Dianomi places financial advertising on publishers' websites, and the extra payment depends on how many of its publishers move to Taboola's terms.",
+      "analysis": "The interesting part is the extra payment. Buyer and seller disagreed about how many publishers would accept Taboola's standard terms, so they agreed to wait and see. The payment starts only above 50% on the agreed measure, reaches 12p at 75% and 24p at 100%. After completion Taboola controls the work that decides the result, which is a clear conflict. The terms deal with that in three ways. Taboola must use commercially reasonable efforts, two representatives chosen by Dianomi can object, and an independent accountant settles disputes. Even so, holders cannot sell the rights and may receive nothing. That is why they should be valued with caution, and why 64p is the safer figure to quote. Such rights are unusual in UK public takeovers, because every shareholder must be treated alike and many are small investors.",
+      "legalWork": "Lawyers drafted the contingent payment terms and the loan notes used to pay it, explained them to shareholders in the scheme document, and managed the court and AIM process.",
+      "watch": "Watch for the outcome of the measurement period, which decides whether holders receive anything between nothing and 24p more a share.",
+      "interview": "A buyer will control the events that decide an extra payment to the sellers. Which clauses would you insist on for the sellers?",
+      "regulatory": "The scheme has taken effect. The pages read do not report any merger control condition.",
+      "related": [
+        "valuation",
+        "public-schemes",
+        "due-diligence"
+      ],
+      "sources": [
+        {
+          "name": "PPC Land: Taboola acquires Dianomi, 16 November 2026",
+          "url": "https://ppc.land/taboola-acquires-dianomi-for-19m-upfront-and-up-to-27m-in-total/"
+        },
+        {
+          "name": "Davis Polk: Taboola offer for Dianomi",
+          "url": "https://www.davispolk.com/experience/taboola-offer-dianomi"
+        },
+        {
+          "name": "AJ Bell: Dianomi accepts Taboola offer, 18 September 2026",
+          "url": "https://www.ajbell.co.uk/news/articles/dianomi-accepts-takeover-offer-taboolacom-gbp27-million"
+        }
+      ],
+      "factSources": [
+        "https://ppc.land/taboola-acquires-dianomi-for-19m-upfront-and-up-to-27m-in-total/",
+        "https://www.davispolk.com/experience/taboola-offer-dianomi",
+        "https://www.ajbell.co.uk/news/articles/dianomi-accepts-takeover-offer-taboolacom-gbp27-million"
+      ],
+      "values": [
+        {
+          "label": "Upfront cash value",
+          "amount": "About £19m",
+          "basis": "equity-value",
+          "currency": "GBP",
+          "numericAmount": 19000000,
+          "source": "https://ppc.land/taboola-acquires-dianomi-for-19m-upfront-and-up-to-27m-in-total/",
+          "unit": "currency",
+          "disclosure": "approximate"
+        },
+        {
+          "label": "Maximum value with the extra payment",
+          "amount": "Up to £27m",
+          "basis": "proposed-deal-value",
+          "currency": "GBP",
+          "numericAmount": 27000000,
+          "source": "https://www.davispolk.com/experience/taboola-offer-dianomi",
+          "unit": "currency",
+          "disclosure": "approximate"
+        },
+        {
+          "label": "Cash per share",
+          "amount": "64p",
+          "basis": "cash-per-share",
+          "currency": "GBP",
+          "numericAmount": 0.64,
+          "source": "https://www.davispolk.com/experience/taboola-offer-dianomi",
+          "unit": "currency-per-share",
+          "disclosure": "stated"
+        },
+        {
+          "label": "Extra payment, maximum per share",
+          "amount": "Up to 24p",
+          "basis": "contingent-consideration",
+          "currency": "GBP",
+          "numericAmount": 0.24,
+          "source": "https://www.davispolk.com/experience/taboola-offer-dianomi",
+          "unit": "currency-per-share",
+          "disclosure": "approximate"
+        }
+      ],
+      "advisers": [
+        {
+          "firm": "Davis Polk",
+          "firmId": "davis-polk",
+          "client": "Taboola",
+          "scope": "Bidder counsel on the recommended offer",
+          "source": "https://www.davispolk.com/experience/taboola-offer-dianomi"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-09-18",
+          "event": "Recommended offer announced",
+          "source": "https://www.davispolk.com/experience/taboola-offer-dianomi"
+        },
+        {
+          "date": "2026-11-13",
+          "event": "Record date for one contingent right per share",
+          "source": "https://ppc.land/taboola-acquires-dianomi-for-19m-upfront-and-up-to-27m-in-total/"
+        },
+        {
+          "date": "2026-11-16",
+          "event": "Taboola completes the acquisition",
+          "source": "https://ppc.land/taboola-acquires-dianomi-for-19m-upfront-and-up-to-27m-in-total/"
+        },
+        {
+          "date": "2026-11-17",
+          "event": "Dianomi shares due to leave AIM",
+          "source": "https://ppc.land/taboola-acquires-dianomi-for-19m-upfront-and-up-to-27m-in-total/"
+        }
+      ],
+      "evidenceScope": "We read bidder counsel's page, a detailed trade press report on completion and one market news report; we did not read the scheme document.",
+      "research": {
+        "reviewedOn": "2026-12-29",
+        "claims": [
+          {
+            "heading": "Completion",
+            "text": "Taboola completed the acquisition on 16 November 2026, 59 days after announcing it.",
+            "evidence": [
+              {
+                "url": "https://ppc.land/taboola-acquires-dianomi-for-19m-upfront-and-up-to-27m-in-total/",
+                "publisher": "PPC Land",
+                "locator": "Completion paragraph"
+              }
+            ],
+            "qualification": "documented"
+          },
+          {
+            "heading": "Fixed and possible payments",
+            "text": "Holders received 64p in cash and one contingent right worth between nothing and 24p for each share.",
+            "evidence": [
+              {
+                "url": "https://www.davispolk.com/experience/taboola-offer-dianomi",
+                "publisher": "Davis Polk",
+                "locator": "Offer terms"
+              },
+              {
+                "url": "https://ppc.land/taboola-acquires-dianomi-for-19m-upfront-and-up-to-27m-in-total/",
+                "publisher": "PPC Land",
+                "locator": "Offer terms"
+              }
+            ],
+            "qualification": "documented"
+          },
+          {
+            "heading": "How the extra payment is measured",
+            "text": "It pays nothing at 50% or less on the agreed measure, 12p at 75% and 24p at 100% or more.",
+            "evidence": [
+              {
+                "url": "https://ppc.land/taboola-acquires-dianomi-for-19m-upfront-and-up-to-27m-in-total/",
+                "publisher": "PPC Land",
+                "locator": "Contingent right terms"
+              }
+            ],
+            "qualification": "documented"
+          },
+          {
+            "heading": "The rights cannot normally be sold",
+            "text": "They are unsecured and cannot be transferred, with limited exceptions.",
+            "evidence": [
+              {
+                "url": "https://ppc.land/taboola-acquires-dianomi-for-19m-upfront-and-up-to-27m-in-total/",
+                "publisher": "PPC Land",
+                "locator": "Contingent right terms"
+              }
+            ],
+            "qualification": "documented"
+          },
+          {
+            "heading": "Early support was high",
+            "text": "Holders of 75.3% had agreed to the offer, including directors with 10.4%.",
+            "evidence": [
+              {
+                "url": "https://www.ajbell.co.uk/news/articles/dianomi-accepts-takeover-offer-taboolacom-gbp27-million",
+                "publisher": "AJ Bell",
+                "locator": "Shareholder support"
+              }
+            ],
+            "qualification": "documented"
+          }
+        ],
+        "workstreams": [
+          {
+            "name": "Contingent payment terms",
+            "question": "Is the measure clear enough that two accountants would reach the same answer?",
+            "why": "Vague terms lead to disputes when money is at stake.",
+            "documents": "Contingent right deed, worked examples, forecast data"
+          },
+          {
+            "name": "Conduct after completion",
+            "question": "What must Taboola do to help publishers move across?",
+            "why": "The buyer controls the result that decides what it pays.",
+            "documents": "Efforts clause, reporting duties, representative rights"
+          },
+          {
+            "name": "Shareholder explanation",
+            "question": "Do small investors understand that the rights may pay nothing?",
+            "why": "They voted on a price that was partly unknown.",
+            "documents": "Scheme document, valuation letter, risk warnings"
+          },
+          {
+            "name": "Publisher contracts",
+            "question": "Can publishers leave when ownership changes?",
+            "why": "The publisher network is the main asset.",
+            "documents": "Publisher agreements, termination rights"
+          }
+        ],
+        "documents": [
+          {
+            "title": "Completion report",
+            "url": "https://ppc.land/taboola-acquires-dianomi-for-19m-upfront-and-up-to-27m-in-total/",
+            "purpose": "Explains the contingent right in detail, including the payment scale."
+          },
+          {
+            "title": "Bidder counsel page",
+            "url": "https://www.davispolk.com/experience/taboola-offer-dianomi",
+            "purpose": "Confirms the terms, structure and counsel."
+          }
+        ],
+        "openQuestions": [
+          "Which firm was counsel to Dianomi?",
+          "When does the measurement period end, and when would any payment be made?"
+        ],
+        "relatedDeals": [
+          "kkr-ecp-dcc-energy"
+        ]
+      }
+    },
+    {
       "id": "fca-penalty-policy-nov26",
       "title": "FCA enforcement: new individual penalty thresholds",
       "eventDate": "2026-11-30",
@@ -20089,6 +21328,13 @@
       "programme": "See the firm's official recruitment pages for current programmes.",
       "url": "https://stikeman.com/en-CA/careers/students/toronto/student-experience",
       "research": "Stikeman Elliott advised Sprott on the possible Yellow Cake combination. Its student programmes are in Canada."
+    },
+    {
+      "id": "al-goodbody",
+      "name": "A&L Goodbody",
+      "programme": "See the firm's official recruitment pages for current programmes.",
+      "url": "https://www.algoodbody.com/careers/trainees-interns/dublin-programmes/trainee-solicitor-programme",
+      "research": "A&L Goodbody advised Irish Continental Group on its management buyout."
     }
   ],
   "registry": [
@@ -20846,33 +22092,8 @@
     },
     "gaps": [
       {
-        "title": "Accel-KKR / Eleco",
-        "note": "takeover offer accepted by the board",
-        "url": "https://www.ajbell.co.uk/news/articles/eleco-accepts-gbp200-million-takeover-offer-accel-kkr"
-      },
-      {
-        "title": "Bluefin / Irish Continental Group",
-        "note": "management-led buyout bid",
-        "url": "https://www.irishtimes.com/business/2026/07/24/icg-chief-eamonn-rothwell-leads-12bn-buyout-bid-almost-two-decades-after-failed-attempt/"
-      },
-      {
-        "title": "Glenstone / Alternative Income REIT",
-        "note": "hostile bid that won control",
-        "url": "https://www.ajbell.co.uk/news/articles/glenstone-wins-control-alternative-income-reit-hostile-bid"
-      },
-      {
-        "title": "Ultimate Finance / Time Finance",
-        "note": "takeover bid accepted by the board",
-        "url": "https://www.ajbell.co.uk/news/articles/time-finance-accepts-gbp55-million-takeover-bid-ultimate-finance"
-      },
-      {
-        "title": "Taboola.com / Dianomi",
-        "note": "takeover offer accepted by the board",
-        "url": "https://www.ajbell.co.uk/news/articles/dianomi-accepts-takeover-offer-taboolacom-gbp27-million"
-      },
-      {
         "title": "Mosaic / Fadel Partners",
-        "note": "improved offer supported by the board",
+        "note": "improved offer supported by the board; only one publisher found so far",
         "url": "https://www.ajbell.co.uk/news/articles/brief-fadel-partners-supports-improved-takeover-offer-mosaic"
       },
       {

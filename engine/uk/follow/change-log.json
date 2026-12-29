@@ -1,6 +1,6 @@
 {
  "version": 1,
- "next": 61,
+ "next": 66,
  "entries": [
   {
    "n": 1,
@@ -1983,6 +1983,103 @@
    ],
    "firms": [],
    "base": null
+  },
+  {
+   "n": 61,
+   "on": "2026-12-29",
+   "id": "bluefin-irish-continental",
+   "title": "Management buyout / Irish Continental Group",
+   "category": "Transactions",
+   "url": "/uk/deals/bluefin-irish-continental.html",
+   "items": [
+    {
+     "type": "new",
+     "text": "Completed; scheme became effective 20 November 2026",
+     "url": ""
+    }
+   ],
+   "firms": [
+    "al-goodbody",
+    "arthur-cox",
+    "latham",
+    "paul-weiss"
+   ],
+   "base": null
+  },
+  {
+   "n": 62,
+   "on": "2026-12-29",
+   "id": "accelkkr-eleco",
+   "title": "Accel-KKR / Eleco",
+   "category": "Transactions",
+   "url": "/uk/deals/accelkkr-eleco.html",
+   "items": [
+    {
+     "type": "new",
+     "text": "Completed; scheme became effective 30 November 2026",
+     "url": ""
+    }
+   ],
+   "firms": [
+    "ashurst-perkins-coie",
+    "kirkland-ellis"
+   ],
+   "base": null
+  },
+  {
+   "n": 63,
+   "on": "2026-12-29",
+   "id": "glenstone-alternative-income-reit",
+   "title": "Glenstone / Alternative Income REIT",
+   "category": "Transactions",
+   "url": "/uk/deals/glenstone-alternative-income-reit.html",
+   "items": [
+    {
+     "type": "new",
+     "text": "Offer unconditional; compulsory purchase of the remaining shares under way",
+     "url": ""
+    }
+   ],
+   "firms": [],
+   "base": null
+  },
+  {
+   "n": 64,
+   "on": "2026-12-29",
+   "id": "bentley-park-time-finance",
+   "title": "Bentley Park / Time Finance",
+   "category": "Transactions",
+   "url": "/uk/deals/bentley-park-time-finance.html",
+   "items": [
+    {
+     "type": "new",
+     "text": "Completed 16 December 2026",
+     "url": ""
+    }
+   ],
+   "firms": [
+    "simmons-simmons"
+   ],
+   "base": null
+  },
+  {
+   "n": 65,
+   "on": "2026-12-29",
+   "id": "taboola-dianomi",
+   "title": "Taboola / Dianomi",
+   "category": "Transactions",
+   "url": "/uk/deals/taboola-dianomi.html",
+   "items": [
+    {
+     "type": "new",
+     "text": "Completed 16 November 2026; extra payment still to be decided",
+     "url": ""
+    }
+   ],
+   "firms": [
+    "davis-polk"
+   ],
+   "base": null
   }
  ],
  "state": {
@@ -2143,6 +2240,71 @@
      "2026-06-08",
      "Borrower counsel disclosed facility",
      "https://www.linklaters.com/en/about-us/news-and-deals/deals/2026/june/linklaters-advices-abp"
+    ]
+   ]
+  },
+  "accelkkr-eleco": {
+   "title": "Accel-KKR / Eleco",
+   "category": "Transactions",
+   "eventDate": "2026-11-30",
+   "status": "Completed; scheme became effective 30 November 2026",
+   "deadline": null,
+   "advisers": [
+    [
+     "kirkland-ellis",
+     "Kirkland & Ellis",
+     "Avocet Bidco (Accel-KKR)",
+     "https://www.kirkland.com/news/press-release/2026/09/kirkland-advises-accel-kkr-on-take-private-of-eleco-plc"
+    ],
+    [
+     "ashurst-perkins-coie",
+     "Ashurst Perkins Coie",
+     "Rothschild & Co",
+     "https://www.ashurstperkinscoie.com/en/who-we-are/our-news-work-market-recognition/ashurst-perkins-coie-advises-on-207-million-takeover-of-eleco-plc/"
+    ]
+   ],
+   "values": [
+    [
+     "Equity value",
+     "About £207.6m",
+     "https://www.ajbell.co.uk/news/articles/eleco-accepts-gbp200-million-takeover-offer-accel-kkr"
+    ],
+    [
+     "Enterprise value",
+     "About £192.4m",
+     "https://www.ajbell.co.uk/news/articles/eleco-accepts-gbp200-million-takeover-offer-accel-kkr"
+    ],
+    [
+     "Cash per share",
+     "235p",
+     "https://www.ajbell.co.uk/news/articles/eleco-accepts-gbp200-million-takeover-offer-accel-kkr"
+    ]
+   ],
+   "timeline": [
+    [
+     "2026-09-10",
+     "Recommended cash offer announced",
+     "https://www.ajbell.co.uk/news/articles/eleco-accepts-gbp200-million-takeover-offer-accel-kkr"
+    ],
+    [
+     "2026-10-28",
+     "Press reports that shareholders have approved the deal",
+     "https://businesscloud.co.uk/news/shareholders-approve-207m-private-equity-swoop-for-eleco-plc/"
+    ],
+    [
+     "2026-11-20",
+     "Court sanctions the scheme",
+     "https://kalkine.co.uk/news/technology/how-the-235p-cash-takeover-ended-trading-in-eleco-lseelco"
+    ],
+    [
+     "2026-11-30",
+     "Scheme becomes effective and trading is suspended",
+     "https://kalkine.co.uk/news/technology/how-the-235p-cash-takeover-ended-trading-in-eleco-lseelco"
+    ],
+    [
+     "2026-12-01",
+     "AIM listing cancelled",
+     "https://kalkine.co.uk/news/technology/how-the-235p-cash-takeover-ended-trading-in-eleco-lseelco"
     ]
    ]
   },
@@ -2593,6 +2755,132 @@
    "advisers": [],
    "values": [],
    "timeline": []
+  },
+  "bentley-park-time-finance": {
+   "title": "Bentley Park / Time Finance",
+   "category": "Transactions",
+   "eventDate": "2026-12-16",
+   "status": "Completed 16 December 2026",
+   "deadline": null,
+   "advisers": [
+    [
+     "simmons-simmons",
+     "Simmons & Simmons",
+     "Time Finance plc",
+     "https://www.simmons-simmons.com/en/about-us/news/advising-time-finance-plc-on-its-proposed-acquisition-by-bentley-park"
+    ]
+   ],
+   "values": [
+    [
+     "Offer value",
+     "About £55.1m",
+     "https://www.simmons-simmons.com/en/about-us/news/advising-time-finance-plc-on-its-proposed-acquisition-by-bentley-park"
+    ],
+    [
+     "Cash per share",
+     "59.1p",
+     "https://www.ajbell.co.uk/news/articles/time-finance-accepts-gbp55-million-takeover-bid-ultimate-finance"
+    ]
+   ],
+   "timeline": [
+    [
+     "2026-08-17",
+     "Recommended cash offer announced",
+     "https://www.ajbell.co.uk/news/articles/time-finance-accepts-gbp55-million-takeover-bid-ultimate-finance"
+    ],
+    [
+     "2026-12-09",
+     "Press reports that the court has sanctioned the scheme",
+     "https://www.asktraders.com/analysis/time-finance-wins-court-approval-for-59-1p-bentley-park-takeover/"
+    ],
+    [
+     "2026-12-16",
+     "Bentley Park completes the acquisition",
+     "https://www.abfjournal.com/ultimate-finance-parent-company-bentley-park-acquires-time-finance/"
+    ]
+   ]
+  },
+  "bluefin-irish-continental": {
+   "title": "Management buyout / Irish Continental Group",
+   "category": "Transactions",
+   "eventDate": "2026-11-20",
+   "status": "Completed; scheme became effective 20 November 2026",
+   "deadline": null,
+   "advisers": [
+    [
+     "al-goodbody",
+     "A&L Goodbody",
+     "Irish Continental Group plc",
+     "https://natlawreview.com/press-releases/recommended-cash-offer-irish-continental-group-plc"
+    ],
+    [
+     "arthur-cox",
+     "Arthur Cox",
+     "Bluefin Bidco and the management team",
+     "https://www.arthurcox.com/arthur-cox-advises-on-e1-2-billion-recommended-cash-offer-for-irish-continental-group-plc/"
+    ],
+    [
+     "paul-weiss",
+     "Paul Weiss",
+     "Bluefin Bidco",
+     "https://natlawreview.com/press-releases/recommended-cash-offer-irish-continental-group-plc"
+    ],
+    [
+     "latham",
+     "Latham & Watkins",
+     "The lending banks",
+     "https://natlawreview.com/press-releases/recommended-cash-offer-irish-continental-group-plc"
+    ]
+   ],
+   "values": [
+    [
+     "Fully diluted equity value",
+     "About €1.2bn",
+     "https://natlawreview.com/press-releases/recommended-cash-offer-irish-continental-group-plc"
+    ],
+    [
+     "Enterprise value",
+     "About €1.47bn",
+     "https://natlawreview.com/press-releases/recommended-cash-offer-irish-continental-group-plc"
+    ],
+    [
+     "Cash per share",
+     "€8.00",
+     "https://natlawreview.com/press-releases/recommended-cash-offer-irish-continental-group-plc"
+    ],
+    [
+     "Senior secured loan facility",
+     "€798m",
+     "https://natlawreview.com/press-releases/recommended-cash-offer-irish-continental-group-plc"
+    ],
+    [
+     "Preferred equity from GIP Credit Funds",
+     "€455m",
+     "https://natlawreview.com/press-releases/recommended-cash-offer-irish-continental-group-plc"
+    ]
+   ],
+   "timeline": [
+    [
+     "2026-07-24",
+     "Recommended cash offer announced",
+     "https://natlawreview.com/press-releases/recommended-cash-offer-irish-continental-group-plc"
+    ],
+    [
+     "2026-08-20",
+     "Independent board warns that early votes point to the scheme failing",
+     "https://www.irishexaminer.com/business/companies/arid-41898823.html"
+    ],
+    [
+     "2026-09-10",
+     "Shareholders approve the deal with 79.2% in favour, after a 13-day delay",
+     "https://www.irishtimes.com/business/2026/09/10/icg-bans-media-from-shareholder-meeting-to-decide-12bn-buyout/"
+    ],
+    [
+     "2026-11-20",
+     "Scheme becomes effective",
+     "https://www.manilatimes.net/2026/11/21/tmt-newswire/globenewswire/scheme-effective-and-completion-of-the-acquisition/2475261"
+    ]
+   ]
   },
   "boralex-wind2": {
    "title": "Boralex / Wind2",
@@ -3632,6 +3920,57 @@
      "2026-12-14",
      "Acquisition completed and Capricorn shares suspended",
      "https://egyptoil-gas.com/news/genel-energy-completes-capricorn-acquisition/"
+    ]
+   ]
+  },
+  "glenstone-alternative-income-reit": {
+   "title": "Glenstone / Alternative Income REIT",
+   "category": "Transactions",
+   "eventDate": "2026-11-23",
+   "status": "Offer unconditional; compulsory purchase of the remaining shares under way",
+   "deadline": [
+    "2027-01-04",
+    "Glenstone's offer for Alternative Income REIT closes at 1pm",
+    "https://kalkine.co.uk/news/dividend-stocks/what-happens-next-at-alternative-income-reit-lseaire-key-london-dates-as-glenstones-offer-closes"
+   ],
+   "advisers": [],
+   "values": [
+    [
+     "Value of the June offer at 70p",
+     "About £56.4m",
+     "https://www.ajbell.co.uk/news/articles/alternative-income-reit-refuses-recommend-glenstone-offer"
+    ],
+    [
+     "Final cash price per share",
+     "70p",
+     "https://www.ajbell.co.uk/news/articles/glenstone-wins-control-alternative-income-reit-hostile-bid"
+    ]
+   ],
+   "timeline": [
+    [
+     "2026-06-16",
+     "Board declines to recommend Glenstone's firm offer",
+     "https://www.ajbell.co.uk/news/articles/alternative-income-reit-refuses-recommend-glenstone-offer"
+    ],
+    [
+     "2026-09-09",
+     "Offer passes 50% and becomes unconditional; board recommends acceptance",
+     "https://www.ajbell.co.uk/news/articles/glenstone-wins-control-alternative-income-reit-hostile-bid"
+    ],
+    [
+     "2026-09-24",
+     "Glenstone reports 79%, including its own holding",
+     "https://www.ajbell.co.uk/news/articles/brief-alternative-income-reit-delisting-due-glenstone-nears-80"
+    ],
+    [
+     "2026-11-19",
+     "Compulsory acquisition announced",
+     "https://kalkine.co.uk/news/dividend-stocks/what-happens-next-at-alternative-income-reit-lseaire-key-london-dates-as-glenstones-offer-closes"
+    ],
+    [
+     "2026-11-23",
+     "Notices posted to shareholders who had not accepted",
+     "https://kalkine.co.uk/news/dividend-stocks/what-happens-next-at-alternative-income-reit-lseaire-key-london-dates-as-glenstones-offer-closes"
     ]
    ]
   },
@@ -5719,6 +6058,65 @@
      "2025-07-17",
      "Buyer confirmed completion",
      "https://news.synopsys.com/2025-07-17-Synopsys-Completes-Acquisition-of-Ansys"
+    ]
+   ]
+  },
+  "taboola-dianomi": {
+   "title": "Taboola / Dianomi",
+   "category": "Transactions",
+   "eventDate": "2026-11-16",
+   "status": "Completed 16 November 2026; extra payment still to be decided",
+   "deadline": null,
+   "advisers": [
+    [
+     "davis-polk",
+     "Davis Polk",
+     "Taboola",
+     "https://www.davispolk.com/experience/taboola-offer-dianomi"
+    ]
+   ],
+   "values": [
+    [
+     "Upfront cash value",
+     "About £19m",
+     "https://ppc.land/taboola-acquires-dianomi-for-19m-upfront-and-up-to-27m-in-total/"
+    ],
+    [
+     "Maximum value with the extra payment",
+     "Up to £27m",
+     "https://www.davispolk.com/experience/taboola-offer-dianomi"
+    ],
+    [
+     "Cash per share",
+     "64p",
+     "https://www.davispolk.com/experience/taboola-offer-dianomi"
+    ],
+    [
+     "Extra payment, maximum per share",
+     "Up to 24p",
+     "https://www.davispolk.com/experience/taboola-offer-dianomi"
+    ]
+   ],
+   "timeline": [
+    [
+     "2026-09-18",
+     "Recommended offer announced",
+     "https://www.davispolk.com/experience/taboola-offer-dianomi"
+    ],
+    [
+     "2026-11-13",
+     "Record date for one contingent right per share",
+     "https://ppc.land/taboola-acquires-dianomi-for-19m-upfront-and-up-to-27m-in-total/"
+    ],
+    [
+     "2026-11-16",
+     "Taboola completes the acquisition",
+     "https://ppc.land/taboola-acquires-dianomi-for-19m-upfront-and-up-to-27m-in-total/"
+    ],
+    [
+     "2026-11-17",
+     "Dianomi shares due to leave AIM",
+     "https://ppc.land/taboola-acquires-dianomi-for-19m-upfront-and-up-to-27m-in-total/"
     ]
    ]
   },
