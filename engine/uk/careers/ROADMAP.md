@@ -17,3 +17,9 @@ Release blocker: PR #39 is open and non-mergeable; its historical workflow run 4
 Pinned main snapshot `bd4ca5c2d21b3b98e4e18d7d1dda9634b038ffaf`: both complete opportunity arrays match (34 records). 10 recorded deadlines precede 22 December; these are elapsed recorded windows, not independently confirmed closures. IDs: `linklaters-tc-2026`, `linklaters-vs-2027`, `latham-vs-2027`, `cc-tc-2029`, `freshfields-tc-2026`, `slaughter-tc-2026`, `ao-gfm-pa-11504`, `farrer-vs-2027`, `akin-spring-2027`, `hlc-vs-2027`. Do not change verifiedOn or infer closure without employer evidence.
 
 PR #39 is 78 commits behind and two ahead; historical CI 45674466046 passed. Rebuild generated opportunity blocks from current main, not stale HTML. Keep the existing PR history and reverify each proposed listing before promotion. Independent candidate for subsequent review: Duncan Lewis Court of Protection paralegals, reference 13952, deadline 6 January 2027, minimum 12 months relevant legal experience; sponsorship unknown. Employer source: https://www.duncanlewis.co.uk/Jobs/Court-of-Protection-Paralegals-x3-%E2%80%93-City-of-London13952.html . Application acceptance not independently tested; not promoted to opportunity arrays.
+
+## Release triage: 2026-12-29
+
+The six PR #39 adverts were rechecked and none could be confirmed open, so none is published. They are held as leads in `engine/uk/commercial/CAREERS-TRANCHE-11.md`. This supersedes the PR #39 release blocker above.
+
+Duncan Lewis reference 13952 was seen on the employer's page in a copy dated 28 December: posted 16 December 2026, closing 6 January 2027, 12 months' relevant legal experience, sponsorship not mentioned. Application acceptance was not tested and the role is still not promoted to the opportunity arrays.
