@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-29T23:23:35.090Z",
-  "sourceCheckAt": "2026-11-29",
-  "flaggedURLs": 223,
-  "queuedURLs": 223,
+  "generatedAt": "2026-12-29T02:12:10.920Z",
+  "sourceCheckAt": "2026-12-29",
+  "flaggedURLs": 219,
+  "queuedURLs": 219,
   "note": "Historical automated 404/410 observations require independent reconfirmation, especially on regulator websites.",
   "items": [
     {
@@ -18,6 +18,14 @@
       "httpStatus": 404,
       "affectedRecords": [
         "nse-BHARATGEAR-04-Jun-2026173124"
+      ],
+      "maxPriority": 61
+    },
+    {
+      "url": "https://www.rcfltd.com/en",
+      "httpStatus": 404,
+      "affectedRecords": [
+        "nse-RCF-28-Feb-2026131917"
       ],
       "maxPriority": 61
     },
@@ -178,6 +186,14 @@
       "maxPriority": 36
     },
     {
+      "url": "https://lemonn.co.in/blog/stocks/indian-hotels-oriental-hotels-merger/",
+      "httpStatus": 404,
+      "affectedRecords": [
+        "oriental-hotels-merges-into-the-indian-hotel-company-cyril-amarchand-mangaldas-advises"
+      ],
+      "maxPriority": 36
+    },
+    {
       "url": "https://inc42.com/buzz/ev-components-manufacturer-matel-raises-%E2%82%B9130-cr-to-accelerate-r-d/",
       "httpStatus": 404,
       "affectedRecords": [
@@ -186,13 +202,12 @@
       "maxPriority": 35
     },
     {
-      "url": "https://www.nseindia.com/regulations/listing-agreement",
+      "url": "https://www.bcapital.com",
       "httpStatus": 404,
       "affectedRecords": [
-        "nse-JSFB-25-Aug-2026151236",
-        "nse-SAMMAANCAP-25-Aug-2026192657"
+        "shardul-amarchand-mangaldas-advises-solarsquare-on-53-million-series-c-fundraise"
       ],
-      "maxPriority": 33
+      "maxPriority": 35
     },
     {
       "url": "https://www.sebi.gov.in/legal/regulations/jan-2018/securities-and-exchange-board-of-india-listing-obligations-and-disclosure-requirements-regulations-2015_40955.html",
@@ -772,14 +787,6 @@
       "maxPriority": 27
     },
     {
-      "url": "https://www.hindustancopper.com/en/investor-relations/",
-      "httpStatus": 404,
-      "affectedRecords": [
-        "nse-HINDCOPPER-24-Aug-2026194953"
-      ],
-      "maxPriority": 26
-    },
-    {
       "url": "https://startuptalky.com/peeko-raises-67-4-crore-series-a-led-by-chiratae-ventures/",
       "httpStatus": 404,
       "affectedRecords": [
@@ -802,6 +809,14 @@
         "nse-STYL-25-Aug-2026225346"
       ],
       "maxPriority": 25
+    },
+    {
+      "url": "https://nsdl.com/web/node/41259",
+      "httpStatus": 404,
+      "affectedRecords": [
+        "kochhar-co-advises-grip-fio-advisors-on-launch-of-grip-primeyield-i"
+      ],
+      "maxPriority": 23
     },
     {
       "url": "https://www.sebi.gov.in/legal/regulations/sep-2015/securities-and-exchange-board-of-india-listing-obligations-and-disclosure-requirements-regulations-2015_38041.html",
@@ -876,30 +891,6 @@
       "maxPriority": 21
     },
     {
-      "url": "https://www.nseindia.com/regulations/listing-regulations.html",
-      "httpStatus": 404,
-      "affectedRecords": [
-        "nse-GATECHDVR-21-Aug-2026144542"
-      ],
-      "maxPriority": 21
-    },
-    {
-      "url": "https://www.nseindia.com/corporate/content/listed_companies.htm",
-      "httpStatus": 404,
-      "affectedRecords": [
-        "nse-ELGIEQUIP-20-Aug-2026185808"
-      ],
-      "maxPriority": 21
-    },
-    {
-      "url": "https://www.nseindia.com/corporates/corporate_filings.html",
-      "httpStatus": 404,
-      "affectedRecords": [
-        "nse-AHLEAST-20-Aug-2026180900"
-      ],
-      "maxPriority": 21
-    },
-    {
       "url": "https://www.sebi.gov.in/legal/regulations/nov-2011/substantial-acquisition-of-shares-and-takeovers-regulations-2011_34969.html",
       "httpStatus": 404,
       "affectedRecords": [
@@ -966,14 +957,6 @@
       "maxPriority": 21
     },
     {
-      "url": "https://www.nseindia.com/resources/rules-regulations",
-      "httpStatus": 404,
-      "affectedRecords": [
-        "nse-VHLTD-14-Aug-2026145105"
-      ],
-      "maxPriority": 21
-    },
-    {
       "url": "https://www.sebi.gov.in/legal/regulations/nov-1994/securities-and-exchange-board-of-india-substantial-acquisition-of-shares-and-takeovers-regulations-2011~p/regulations/",
       "httpStatus": 404,
       "affectedRecords": [
@@ -1031,23 +1014,6 @@
       "maxPriority": 21
     },
     {
-      "url": "https://nsearchives.nseindia.com/corporate/DPSCLTD_12082026172728_IntimationofPostponementofBoardMeeting12082026.pdf",
-      "httpStatus": 404,
-      "affectedRecords": [
-        "nse-DPSCLTD-12-Aug-2026172743",
-        "nse-DPSCLTD-12-Aug-2026172743"
-      ],
-      "maxPriority": 21
-    },
-    {
-      "url": "https://www.nseindia.com/corporates/corporateInformation.jsp",
-      "httpStatus": 404,
-      "affectedRecords": [
-        "nse-DPSCLTD-12-Aug-2026172743"
-      ],
-      "maxPriority": 21
-    },
-    {
       "url": "https://www.sebi.gov.in/legal/regulations/sep-2018/sebi-issue-of-capital-and-disclosure-requirements-regulations-2018_40271.html",
       "httpStatus": 404,
       "affectedRecords": [
@@ -1081,14 +1047,6 @@
     },
     {
       "url": "https://www.nseindia.com/corporate/ADANIENT-QIP-allotment-070726.pdf",
-      "httpStatus": 404,
-      "affectedRecords": [
-        "nse-ADANIENT-07-Jul-2026232629"
-      ],
-      "maxPriority": 21
-    },
-    {
-      "url": "https://www.adanienterprises.com/investor-relations/announcements",
       "httpStatus": 404,
       "affectedRecords": [
         "nse-ADANIENT-07-Jul-2026232629"
@@ -1392,14 +1350,6 @@
       "maxPriority": 21
     },
     {
-      "url": "https://www.nseindia.com/corporates/corporate_tickers.html",
-      "httpStatus": 404,
-      "affectedRecords": [
-        "nse-SKIL-24-Aug-2026165839"
-      ],
-      "maxPriority": 17
-    },
-    {
       "url": "https://www.sebi.gov.in/legal/regulations/nov-1994/securities-and-exchange-board-of-india-substantial-acquisition-of-shares-and-takeovers-regulations-2011_32830.html",
       "httpStatus": 404,
       "affectedRecords": [
@@ -1449,22 +1399,6 @@
       "maxPriority": 17
     },
     {
-      "url": "https://www.nseindia.com/corporate/listing",
-      "httpStatus": 404,
-      "affectedRecords": [
-        "nse-KMSUGAR-20-Aug-2026144238"
-      ],
-      "maxPriority": 17
-    },
-    {
-      "url": "https://www.nseindia.com/corporates/corporate_index.html",
-      "httpStatus": 404,
-      "affectedRecords": [
-        "nse-KSHITIJPOL-20-Aug-2026232210"
-      ],
-      "maxPriority": 17
-    },
-    {
       "url": "https://www.sebi.gov.in/legal/regulations/jun-2011/substantial-acquisition-of-shares-and-takeovers-regulations-2011_34505.html",
       "httpStatus": 404,
       "affectedRecords": [
@@ -1493,15 +1427,6 @@
       "httpStatus": 404,
       "affectedRecords": [
         "nse-RHIM-18-Aug-2026164059"
-      ],
-      "maxPriority": 17
-    },
-    {
-      "url": "https://www.nseindia.com/corporates/listingCompanies.html",
-      "httpStatus": 404,
-      "affectedRecords": [
-        "nse-VALUEIND-18-Aug-2026181451",
-        "nse-VARROC-30-Jun-2026130723"
       ],
       "maxPriority": 17
     },
@@ -1770,6 +1695,46 @@
         "nse-PARSVNATH-16-Jun-2026183343"
       ],
       "maxPriority": 17
+    },
+    {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/546b57ef-22d9-498a-b919-bb73bfc7dc1d.pdf",
+      "httpStatus": 404,
+      "affectedRecords": [
+        "BSE-rss-782fc82fcf4edc4165aecc"
+      ],
+      "maxPriority": 13
+    },
+    {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3cd41eed-1e71-47ff-8ee6-082c9bc3a2b4.pdf",
+      "httpStatus": 404,
+      "affectedRecords": [
+        "BSE-rss-74dee88dfe35217c305af0"
+      ],
+      "maxPriority": 13
+    },
+    {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/485e9c58-abd5-40a5-a7b2-c432811ef8d2.pdf",
+      "httpStatus": 404,
+      "affectedRecords": [
+        "BSE-rss-cda7fe8df15122cdc87252"
+      ],
+      "maxPriority": 13
+    },
+    {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8DE602A8-778B-402F-A293-A0D8C907B2EC-130954.pdf",
+      "httpStatus": 404,
+      "affectedRecords": [
+        "BSE-rss-4268c437dbb6eec3721255"
+      ],
+      "maxPriority": 13
+    },
+    {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a55e9494-6f37-499b-91e8-3d29973bc1ab.pdf",
+      "httpStatus": 404,
+      "affectedRecords": [
+        "BSE-rss-6c377a40ca7dc119f36aa9"
+      ],
+      "maxPriority": 13
     },
     {
       "url": "https://www.sebi.gov.in/legal/regulations/nov-1994/substantial-acquisition-of-shares-and-takeovers--regulations--2011_37863.html",

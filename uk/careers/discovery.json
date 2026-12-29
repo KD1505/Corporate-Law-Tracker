@@ -1,5 +1,5 @@
 {
-  "attemptedAt": "2026-11-30T02:57:21.087Z",
+  "attemptedAt": "2026-12-28T01:40:19.397Z",
   "notice": "Discovery only. Failed retrieval does not establish closure; successful retrieval does not establish availability. No curated job or employer fact automatically changed.",
   "sources": [
     {
@@ -8,9 +8,9 @@
       "kind": "listing",
       "url": "https://www.linklaters.com/careers/early-careers/training-contracts",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "39703c0760abeef2d8180d2730f21d5373ad6ecafe77f98bba2543fd8d013153",
-      "changed": true,
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "d77663a5ff33d0402bb4d04c3ba6660b40c15b76d471188280933ca07defa847",
+      "changed": false,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
     },
@@ -20,9 +20,9 @@
       "kind": "listing",
       "url": "https://www.linklaters.com/careers/early-careers/vacation-schemes",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "f3544e217be97da7e4e54306f7fb021b5c764a412f7efb82a79dc39bc8f66ffc",
-      "changed": true,
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "75eb1a31e39b5940d15c01c7055cb352d24a020c89a844722e5671ac7b56bc71",
+      "changed": false,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
     },
@@ -32,8 +32,8 @@
       "kind": "listing",
       "url": "https://www.lwcareers.com/en/beginning-your-legal-career/united-kingdom/our-programmes",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "d388065a010bb34de08c59e458d8b53f23dccbb2efa432619fd0a86935220ee3",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "6cff284bc45e7c1f0bd7c4250773d1932e62a7fb874c0e47816f3ea8aad40acf",
       "changed": true,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -44,8 +44,8 @@
       "kind": "listing",
       "url": "https://www.burges-salmon.com/jobs/sector-focused-training-contracts-2029-energy-built-environment/",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "23d4c779ab5af27d57d4c05847c97f76de2019dd9c8e026eb062915fd10ddb61",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "d3ebe80eec19dd6f874bf917598e6f0f84170f7266405be350159e9cf34ed079",
       "changed": true,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -56,8 +56,8 @@
       "kind": "listing",
       "url": "https://www.burges-salmon.com/jobs/bristol-direct-training-contract-2029/",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "4778725d386ab3fa102e5d03706961e156a8879da233035a63c93da0ed608800",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "bc661333163fa3489b0b329f13cced3fcb5151d44d2ff42b23341c3f461df703",
       "changed": true,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -68,8 +68,8 @@
       "kind": "listing",
       "url": "https://jobs.cliffordchance.com/training-contract-london",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "cc4ecb48e0b2ee42ea36ad5f8810ed2caf5b06e9b18e062707136b649fc5c1ff",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "d18935e58783da9b121f47b76f41adc8aaaf90fb6b4337f4dabfb40361ec3842",
       "changed": true,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -80,8 +80,8 @@
       "kind": "listing",
       "url": "https://www.freshfields.com/en/your-career/united-kingdom/early-careers/trainee-associate-program",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "def72eb77e1ae43b29dd1016fea387f2e945296675bd1c53de742f8ba5697bd3",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "a357b01cce5940982a0caadd4098f6f144954000ab24c0ce6b29eb1c908e0bcc",
       "changed": true,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -92,8 +92,8 @@
       "kind": "listing",
       "url": "https://www.slaughterandmay.com/careers/early-careers/apply/",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "13aa0165b7bd49b4b09d939719d5f0369604c89f430a6f85d820b08014a1a978",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "66695d467bc1aa8d27de5474143e2d3b828a4055fdd151fac849a6bd1c17a30f",
       "changed": true,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -103,12 +103,12 @@
       "name": "A&O Shearman",
       "kind": "listing",
       "url": "https://careers.aoshearman.com/en/job/london/legal-pa-gfm-12-month-ftc/3392/47088161728",
-      "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "47da490cbc49cde40a917e5190bec6e97abe3cd4ae297552d3efd38c43ae2a49",
-      "changed": true,
-      "leadCount": 0,
-      "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
+      "status": "failed",
+      "checkedAt": "2026-12-04T10:50:03.706Z",
+      "attemptedAt": "2026-12-28T01:40:19.397Z",
+      "error": "HTTP 404",
+      "signature": "06d5eef16c6694cb6c849312b7110909eb800cbcfab2565234ea533f2504291b",
+      "leadCount": 0
     },
     {
       "id": "listing:ao-corporate-10959",
@@ -117,7 +117,7 @@
       "url": "https://careers.aoshearman.com/en-gb/job/belfast/associate-corporate/3392/40135470336",
       "status": "failed",
       "checkedAt": "2026-11-26T03:46:43.497Z",
-      "attemptedAt": "2026-11-30T02:57:21.087Z",
+      "attemptedAt": "2026-12-28T01:40:19.397Z",
       "error": "HTTP 404",
       "signature": "191865c545176c90b266bfacc12e2ac2ac22f340a2309f72cf3f940eed75c03c",
       "leadCount": 0
@@ -128,8 +128,8 @@
       "kind": "listing",
       "url": "https://www.burges-salmon.com/jobs/corporate-governance-paralegal/",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "fff5386d8a58e88f633212d370da6beb5ebe30e96b98f5d026bd453fac86c0c6",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "7aee214148c2dbfec5fa5e436831a5ede5636b9caf651e714fee497b9ba5f53a",
       "changed": true,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -140,8 +140,8 @@
       "kind": "listing",
       "url": "https://jobs.cliffordchance.com/job/legal-technology-advisor-forward-deployed-in-london-jid-3004",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "6c8fc769ceb54366ff99fb7c55570efc727a439004e62aa7d56c73a535315bd7",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "c58358cba2b1f2b8d37bd9bb2227eb98d2584cbcd17594fdf62aa7b3a08661b4",
       "changed": true,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -152,8 +152,8 @@
       "kind": "listing",
       "url": "https://wise.jobs/job/legal-counsel-uk-in-london-jid-4365",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "4cba533ae3d6b6b1a8331412c436a6ad10a7566193728ade6ea10cc25b8a634c",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "e9d026c746e28c3c95b22bc0ca756b074f3195ad5576caa2981eacf0616246e0",
       "changed": true,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -164,8 +164,8 @@
       "kind": "listing",
       "url": "https://jobs.smartrecruiters.com/Entain/744000153712609",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "e35a82f70e5a06ae78b3e00189309432b24a7606fb4e7f2767dc78d35be95e2c",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "b14cb6b7b4b5711c1800918d5c568ec949c77f7672b80922a3fe6d3e90ce38d8",
       "changed": true,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -176,8 +176,8 @@
       "kind": "listing",
       "url": "https://www.dechert.com/careers/london-training-programme/faqs.html",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "73a0695d6dca62bb4e68d70d048e83eadc81a3381065229265a3715a6a7808ba",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "f2a15f889d1223dc80a1e2ed6298eb67e45f1e64ae0cd4dc746f9f9ec8f11187",
       "changed": true,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -189,7 +189,7 @@
       "url": "https://www.farrer.co.uk/careers/early-careers/vacation-scheme/",
       "status": "failed",
       "checkedAt": null,
-      "attemptedAt": "2026-11-30T02:57:21.087Z",
+      "attemptedAt": "2026-12-28T01:40:19.397Z",
       "error": "HTTP 403",
       "signature": null,
       "leadCount": 0
@@ -200,8 +200,8 @@
       "kind": "listing",
       "url": "https://www.cov.com/en/careers/lawyers/london/our-opportunities/vacation-schemes",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "559a6443be1c550f461fce135a5ea1751ebb8b5a0556cc8d3396f7847650ef01",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "f3241887d69e0af5e220974005eb0f7099bfbf96829ad8c0473799e97b02a234",
       "changed": true,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -212,8 +212,8 @@
       "kind": "listing",
       "url": "https://www.trowers.com/careers/trainee-solicitors",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "128a72d999b7af13333529f5302be5c45b3dedc3fe3ae44a5ad27ca00e36a141",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "8f3e7408d9cc2a0b1ecc000871a5fbf5f8ccd4929b4db10a5079c329f2db4e33",
       "changed": true,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -224,8 +224,8 @@
       "kind": "listing",
       "url": "https://www.trowers.com/careers/trainee-solicitors",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "128a72d999b7af13333529f5302be5c45b3dedc3fe3ae44a5ad27ca00e36a141",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "8f3e7408d9cc2a0b1ecc000871a5fbf5f8ccd4929b4db10a5079c329f2db4e33",
       "changed": true,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -236,8 +236,8 @@
       "kind": "listing",
       "url": "https://www.burges-salmon.com/join-us/emerging-talent/vacation-scheme/",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "f56cd9ba0290c3b19c56f96b8478c8e6eb4bd9f33767d02dbe605a5107724697",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "77ca36b9e303ecc185cdc9ad45cf57ebcc3a23f5bbfd800495dc6f5b6d047907",
       "changed": true,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -248,8 +248,8 @@
       "kind": "listing",
       "url": "https://gtstewart.co.uk/vacancies/paralegal-actions-against-the-police-and-public-authorities/",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "d3aaa578f0b295cb3943ab7a74bace1679e22487cafeccb7225a0e775e9b1b44",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "e6d0b2cc66f813e0c02eb9a308367d9f4fdce8852d67da5a0ec436bb193c4002",
       "changed": true,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -260,8 +260,8 @@
       "kind": "listing",
       "url": "https://gtstewart.co.uk/vacancies/housing-paralegal-east-dulwich/",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "20decf091aae11ed45d5039769c5410108229c6d9861c7dec4a9eafbe8aad3e3",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "eecdc7eab67c873e39f6ca7e62cbfb944311dae1e563e7566564666bf2224925",
       "changed": true,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -272,8 +272,8 @@
       "kind": "listing",
       "url": "https://gtstewart.co.uk/vacancies/family-paralegal-hammersmith/",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "12b0d3233057af9c441a517186d9da3ebefb867ee8a8e74ea2071eb238ec83b0",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "863df0b8a196f49dd7ed02aeba0d2d2365eb5444dcfdbfdbc215f9b2de622921",
       "changed": true,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -283,24 +283,24 @@
       "name": "GT Stewart",
       "kind": "listing",
       "url": "https://gtstewart.co.uk/vacancies/prison-law-paralegal-dartford/",
-      "status": "ok",
+      "status": "failed",
       "checkedAt": "2026-11-30T02:57:21.087Z",
+      "attemptedAt": "2026-12-28T01:40:19.397Z",
+      "error": "HTTP 404",
       "signature": "335562ef9dc53e4cdef7678768f0b0a22da489f4ca6e89b2e7470060f8507389",
-      "changed": true,
-      "leadCount": 0,
-      "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
+      "leadCount": 0
     },
     {
       "id": "listing:carta-compliance-7980732003",
       "name": "Carta",
       "kind": "listing",
       "url": "https://job-boards.greenhouse.io/carta/jobs/7980732003",
-      "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "ebf0599eea77b3059f00493cf18cac730d519c1127fd61629bdae28500e62faa",
-      "changed": false,
-      "leadCount": 0,
-      "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
+      "status": "failed",
+      "checkedAt": "2026-12-09T06:06:59.759Z",
+      "attemptedAt": "2026-12-28T01:40:19.397Z",
+      "error": "HTTP 302 redirect requires source review",
+      "signature": "ab5751b7eb1c461a36f6966030b8f207d07fe674882834a42656e7a042faf40f",
+      "leadCount": 0
     },
     {
       "id": "listing:carta-7798948003",
@@ -308,8 +308,8 @@
       "kind": "listing",
       "url": "https://job-boards.greenhouse.io/carta/jobs/7798948003",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "58bec14097a616f8d811b98a428c228653791dcf04ad9a9f4a21d9426e729c1d",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "4dfa1cee284b47f31b127b92658f4b1d95fa9816714511019830517f5925c7c4",
       "changed": false,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -320,8 +320,8 @@
       "kind": "listing",
       "url": "https://job-boards.greenhouse.io/octopuslegacy/jobs/5018965101",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "d35a0fb0dec1ec14be55afd8b13ae18b9d107dd869caa5ea4e9157eaad093820",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "c651a45576d755628b25875e476f5d735822c3d5da834956809d725d60d57ec2",
       "changed": false,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -331,12 +331,12 @@
       "name": "Gibson Dunn",
       "kind": "listing",
       "url": "https://job-boards.greenhouse.io/gibsondunn/jobs/4469300009",
-      "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "f00d47a47f0a2df553653bb36b37ab76bacb794cee1c8e176de8f3928a259171",
-      "changed": false,
-      "leadCount": 0,
-      "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
+      "status": "failed",
+      "checkedAt": "2026-12-07T02:53:26.605Z",
+      "attemptedAt": "2026-12-28T01:40:19.397Z",
+      "error": "HTTP 302 redirect requires source review",
+      "signature": "e6ca685726abb289847ab59e65b67698faa21c56e79cbf63a32b6b446b12c25f",
+      "leadCount": 0
     },
     {
       "id": "employer:linklaters",
@@ -344,9 +344,9 @@
       "kind": "employer",
       "url": "https://www.linklaters.com/careers/early-careers/training-contracts",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "39703c0760abeef2d8180d2730f21d5373ad6ecafe77f98bba2543fd8d013153",
-      "changed": true,
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "d77663a5ff33d0402bb4d04c3ba6660b40c15b76d471188280933ca07defa847",
+      "changed": false,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
     },
@@ -356,8 +356,8 @@
       "kind": "employer",
       "url": "https://jobs.cliffordchance.com/training-contract-london",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "cc4ecb48e0b2ee42ea36ad5f8810ed2caf5b06e9b18e062707136b649fc5c1ff",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "d18935e58783da9b121f47b76f41adc8aaaf90fb6b4337f4dabfb40361ec3842",
       "changed": true,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -368,8 +368,8 @@
       "kind": "employer",
       "url": "https://www.freshfields.com/en/your-career/united-kingdom/early-careers",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "3eb0374893552bbfe8e3e37657d5db0aad0fca0bdae9d5256e88e72bbefeced5",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "4bdc512271a431dcc02f42f9960427de07cc9e9d3b84cb8f56ed03960dd9e81d",
       "changed": true,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -380,8 +380,8 @@
       "kind": "employer",
       "url": "https://www.lwcareers.com/en/beginning-your-legal-career/united-kingdom/London-Graduate-Recruitment-FAQs",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "207949d34ccb1f11ba090f061bf91bf0b68647a7fa2ae6a1f426df376c6ab56a",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "69f12c133aac9ae938c5be82a95d74c9b79d8038539f8890641f4a5b4880163d",
       "changed": true,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -391,12 +391,12 @@
       "name": "Addleshaw Goddard",
       "kind": "employer",
       "url": "https://earlycareers.addleshawgoddard.com/careers/training-contracts/",
-      "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "51345c5a6695e8f8b9d89d091297e84cadd3df8aabc4fa0221ea4bb65d8f6e83",
-      "changed": false,
-      "leadCount": 0,
-      "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
+      "status": "failed",
+      "checkedAt": "2026-12-27T01:02:12.344Z",
+      "attemptedAt": "2026-12-28T01:40:19.397Z",
+      "error": "The operation was aborted due to timeout",
+      "signature": "118e6a4c0cad29bf406efc0293248d43f4cfbeb8e675541adf36b53d5901a043",
+      "leadCount": 0
     },
     {
       "id": "employer:burges",
@@ -404,8 +404,8 @@
       "kind": "employer",
       "url": "https://www.burges-salmon.com/join-us/emerging-talent/trainees/",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "96b8cae02011c6762f44d6d3eb274e9faa32ec72ff0446f9876aaaeac906a1bd",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "3918b0280ea0c5b74e42bff10c7b837fb9a9fa4b46abe9569ec31b4d97382ec4",
       "changed": true,
       "leadCount": 2,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -416,8 +416,8 @@
       "kind": "employer",
       "url": "https://careers.aoshearman.com/en-gb/london-training-contract",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "a60a52a1db53c653753fab478e5147b3ae89641be35c0f2f0042eb98350035f9",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "f298600104def0dd8c03b20fdafd3bec9c8a2fb07e5845abbc25498caf84e6ea",
       "changed": true,
       "leadCount": 2,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -428,8 +428,8 @@
       "kind": "employer",
       "url": "https://www.slaughterandmay.com/careers/early-careers/apply/",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "13aa0165b7bd49b4b09d939719d5f0369604c89f430a6f85d820b08014a1a978",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "66695d467bc1aa8d27de5474143e2d3b828a4055fdd151fac849a6bd1c17a30f",
       "changed": true,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -440,8 +440,8 @@
       "kind": "employer",
       "url": "https://www.sidley.com/en/careers",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "95779aab97a9f2bf8a4aac110d3362e9543d577e8c2ae1d380ee45e48674fe7a",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "d701c47647eb3e0a3b85c14254cdbc92253270fc8a8392f623f5c5082d4e536a",
       "changed": true,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -451,12 +451,12 @@
       "name": "Baker McKenzie",
       "kind": "employer",
       "url": "https://www.bakermckenzie.com/en/careers",
-      "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "aab728c5701e6ab5e9b3cce347200371838dc9685a7e1c5d24ca5d1997c77761",
-      "changed": true,
-      "leadCount": 0,
-      "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
+      "status": "failed",
+      "checkedAt": "2026-12-09T06:06:59.759Z",
+      "attemptedAt": "2026-12-28T01:40:19.397Z",
+      "error": "HTTP 429",
+      "signature": "3f9d2521f3a647c51d41271b77bf2b7bd16f3d3852b2437e268dd09db04a2e0a",
+      "leadCount": 0
     },
     {
       "id": "employer:proskauer",
@@ -464,7 +464,7 @@
       "kind": "employer",
       "url": "https://www.proskauer.com/careers",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
       "signature": "f9071df4f19d57bc49eed155e9e9066229cf918472ed109bae448bd86b6cfe0e",
       "changed": false,
       "leadCount": 0,
@@ -477,7 +477,7 @@
       "url": "https://www.hoganlovells.com/en/careers",
       "status": "failed",
       "checkedAt": null,
-      "attemptedAt": "2026-11-30T02:57:21.087Z",
+      "attemptedAt": "2026-12-28T01:40:19.397Z",
       "error": "HTTP 301 redirect requires source review",
       "signature": null,
       "leadCount": 0
@@ -489,7 +489,7 @@
       "url": "https://www.clearygottlieb.com/careers",
       "status": "failed",
       "checkedAt": null,
-      "attemptedAt": "2026-11-30T02:57:21.087Z",
+      "attemptedAt": "2026-12-28T01:40:19.397Z",
       "error": "HTTP 301 redirect requires source review",
       "signature": null,
       "leadCount": 0
@@ -500,8 +500,8 @@
       "kind": "employer",
       "url": "https://gowlingwlg.com/en/careers",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "ea026511fa82bfed3ca512f58e4e98dc36cff84d682f409d545639682003eb70",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "e8a8d5cadbe4b2db4628f26df3eb2e05d8c0393815934126a34e9687ab0f5172",
       "changed": true,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -512,7 +512,7 @@
       "kind": "employer",
       "url": "https://www.alston.com/en/careers",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
       "signature": "8fc45dd88b74ae59d1b74d4e4ec0f29a6b18fc927caee77cc6a5e0b6c7c6f414",
       "changed": false,
       "leadCount": 0,
@@ -524,7 +524,7 @@
       "kind": "employer",
       "url": "https://www.kirkland.com/careers",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
       "signature": "a0cd410883d66fac9ebf8dbcb2179e828470e580c533ed0556dbd92b5e4b4192",
       "changed": false,
       "leadCount": 0,
@@ -536,8 +536,8 @@
       "kind": "employer",
       "url": "https://www.mcdermottlaw.com/careers/",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "60f445b60d22fbefaf4d925f0ac456a34792a58e2fbc40c8974114d1200e2413",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "9719e9e24695033cf2c202a217ddac1e1e484f111e75d7278b0ea3369e7cb154",
       "changed": true,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -548,8 +548,8 @@
       "kind": "employer",
       "url": "https://www.stblaw.com/your-career/london-office-careers/",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "2e1c1d73fbab2e5cbd24a80db26dfc37fb1b7f3ce2cac18537999ba5a8829465",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "8a2d1b1497b99aea0a21b92aaf70985b95e9087ddbb5804ede9664f3987090ce",
       "changed": true,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -560,8 +560,8 @@
       "kind": "employer",
       "url": "https://www.skadden.com/careers/attorneys/law-students-and-graduates/united-kingdom",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "c60db9af15f2e7480ae759f2a7db0a5eb0110a5e15f88012db5f26a7289e000e",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "137da27f2e77854da42e33bc8524deb339b8985dca37537228bd8b577f27ac42",
       "changed": false,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -573,7 +573,7 @@
       "url": "https://www.fenwick.com/careers/experienced-lawyers",
       "status": "failed",
       "checkedAt": null,
-      "attemptedAt": "2026-11-30T02:57:21.087Z",
+      "attemptedAt": "2026-12-28T01:40:19.397Z",
       "error": "HTTP 403",
       "signature": null,
       "leadCount": 0
@@ -585,7 +585,7 @@
       "url": "https://www.akingump.com/en/careers/uk-students",
       "status": "failed",
       "checkedAt": null,
-      "attemptedAt": "2026-11-30T02:57:21.087Z",
+      "attemptedAt": "2026-12-28T01:40:19.397Z",
       "error": "HTTP 403",
       "signature": null,
       "leadCount": 0
@@ -597,7 +597,7 @@
       "url": "https://www.goodwinlaw.com/en/careers",
       "status": "failed",
       "checkedAt": null,
-      "attemptedAt": "2026-11-30T02:57:21.087Z",
+      "attemptedAt": "2026-12-28T01:40:19.397Z",
       "error": "HTTP 301 redirect requires source review",
       "signature": null,
       "leadCount": 0
@@ -608,8 +608,8 @@
       "kind": "employer",
       "url": "https://www.nortonrosefulbright.com/en-gb/careers",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "e38f548ce1350e194f14b7ee48c9c9a257241a03b4316f4eb9b71c96dfca8896",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "7772a2e761afae5885fbad63fa46260fbf7cf86d92765dca02d3a20fbc2d8fa4",
       "changed": false,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -621,7 +621,7 @@
       "url": "https://www.wlrk.com/",
       "status": "failed",
       "checkedAt": null,
-      "attemptedAt": "2026-11-30T02:57:21.087Z",
+      "attemptedAt": "2026-12-28T01:40:19.397Z",
       "error": "HTTP 403",
       "signature": null,
       "leadCount": 0
@@ -632,8 +632,8 @@
       "kind": "employer",
       "url": "https://www.cov.com/en/careers",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "88a3f7f1753edf7451c1476ded27e3c85954b227ee8ac426c3c2dccec4ad0e90",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "27fdb6c5d9d15df0eac8a1b046ae9204f5224bbfdbef266790cbe2b70f50a59b",
       "changed": true,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -644,8 +644,8 @@
       "kind": "resource",
       "url": "https://www.sra.org.uk/pathways",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "00c8fa451046bf53c292302dc7df860896e285eac500883508365408e9b67049",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "d4658ccb1675e5e9d87d0e6a148cd60d9367efaa100dcab049496a4fe16eb32e",
       "changed": true,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -656,8 +656,8 @@
       "kind": "resource",
       "url": "https://sqe.sra.org.uk/about/what-is-sqe/what-sqe-involves",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "7e2ac6e90eac3b8a7d7e871fc49ab879b989eb0e7c91396290ca6451af149066",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "f063208cd7c74a3ca8318f84b5210ae3ff43815d0d0fa7515994784ca9f1b09d",
       "changed": true,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -668,8 +668,8 @@
       "kind": "resource",
       "url": "https://www.sra.org.uk/qwe",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "3a2c9f100a12348324cda5a3ad2cec563027df9df4192d504db3bc85f09ae846",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "f6057c6c4c096cfe75c544fb1566cffc6fe48bbff7f5052ec942c59d51223aeb",
       "changed": true,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -680,8 +680,8 @@
       "kind": "resource",
       "url": "https://www.sra.org.uk/become-solicitor/admission/pathways-qualification/qualified-lawyers/",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "17c084a8f5200ce9e4da6a966e599d0913f23a79580ce62a8771d184790eec0e",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "fe6bc0672706fe22e0e7fd20063fddea0e9e1b4cbcd95735aa1575c87942abcd",
       "changed": true,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -692,8 +692,8 @@
       "kind": "resource",
       "url": "https://www.gov.uk/graduate-visa",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "c219e50f8299addb84e4349e9ca7f58c3718f3e757efda3d991437e52c888ea0",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "709093dba889acdb5824c84500b56735a985eee0ad3fe70574cf20c58df5afc6",
       "changed": true,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -704,8 +704,8 @@
       "kind": "resource",
       "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-graduate",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "4d1ef19030cf69333dfa3e2e83cee59c7902f039329629f85073305706fcfc4a",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "703cc432d4ed0de827127503f8448ccd9d12dc90470dfb77132f14055c4068a9",
       "changed": true,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -716,8 +716,8 @@
       "kind": "resource",
       "url": "https://www.gov.uk/skilled-worker-visa",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "2405601defc6c35030b3f4b8d41503968d9b619043bf3b89245380702fb92fdc",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "3ceabafa1ec0330b40ba071fb11e01097755b51b614d2eba30a78ea374533299",
       "changed": true,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -728,8 +728,8 @@
       "kind": "resource",
       "url": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "afd976f0dbfdf07164c2c4cbb62d4a50b3fe8223c734190ce8c82ba16412d09e",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "54798d3233a86b3dc77f634ade9ee78c9650cb3ab8c81b8a0e0cf775cb342c42",
       "changed": true,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -740,9 +740,9 @@
       "kind": "resource",
       "url": "https://www.lawworks.org.uk/",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "7d67ce1412f6e69d4e5122840ac73cdff39926489b74383a492765d07df2ea46",
-      "changed": false,
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "bec3edf836bd30efbef18835bab149f27ddc6ee14fc5c72086dad439855725b6",
+      "changed": true,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
     },
@@ -753,7 +753,7 @@
       "url": "https://www.aspiringsolicitors.co.uk/",
       "status": "failed",
       "checkedAt": null,
-      "attemptedAt": "2026-11-30T02:57:21.087Z",
+      "attemptedAt": "2026-12-28T01:40:19.397Z",
       "error": "HTTP 403",
       "signature": null,
       "leadCount": 0
@@ -764,9 +764,9 @@
       "kind": "resource",
       "url": "https://www.growmentoring.org/",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "a08ce9e067ec4189278268582801b6b6f0502e1cb2197c10019b94ebdc61d5c6",
-      "changed": true,
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "6f7fcc859b5bea7b27e48df401bb2e02335678ea757c32a8f7ea6dbb61655af7",
+      "changed": false,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
     },
@@ -776,9 +776,9 @@
       "kind": "resource",
       "url": "https://www.theforage.com/",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "b4b4d097de2b8e8cc332407ad8cc98ffea95ea018ea5566988074928299a64b5",
-      "changed": true,
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "97c67c757319f788d405b08e7bdbdd9c4932fefb91a74efca7a61f1a88e3f3e1",
+      "changed": false,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
     },
@@ -789,7 +789,7 @@
       "url": "https://www.gov.uk/government/organisations/government-legal-profession",
       "status": "failed",
       "checkedAt": null,
-      "attemptedAt": "2026-11-30T02:57:21.087Z",
+      "attemptedAt": "2026-12-28T01:40:19.397Z",
       "error": "HTTP 404",
       "signature": null,
       "leadCount": 0
@@ -801,8 +801,8 @@
       "url": "https://www.civilservicejobs.service.gov.uk/",
       "status": "failed",
       "checkedAt": null,
-      "attemptedAt": "2026-11-30T02:57:21.087Z",
-      "error": "HTTP 301 redirect requires source review",
+      "attemptedAt": "2026-12-28T01:40:19.397Z",
+      "error": "HTTP 403",
       "signature": null,
       "leadCount": 0
     },
@@ -812,8 +812,8 @@
       "kind": "resource",
       "url": "https://www.gov.uk/apply-apprenticeship",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "79b49d00a5df02db8ccb896aa4e86a77d6404f7896b512a8eae346c0e74285a0",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "fba74ea0ebd9f80b4547825dc56a80e4915d0a1a8a91eb544679190bbd819d7f",
       "changed": true,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -824,8 +824,8 @@
       "kind": "resource",
       "url": "https://www.taylorroot.com/",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "112524a5f4fb63ec44a777ad34788ee780dd8d9ed510bcb17652419ebce638f1",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "eb62b52bafb754c72876f9bd8b9bad1b3870d0f72daaf3138494398f1ac30bdb",
       "changed": true,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -836,8 +836,8 @@
       "kind": "resource",
       "url": "https://flex.legal/",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "a13262596ae53b2953ba315591ea707880bdc86e56c271615f71fab9c3d75330",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "7c306f688548aa796cd2b0c9c901808ac92096395f3e6581ddbdd2cee89125f2",
       "changed": true,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -848,8 +848,8 @@
       "kind": "resource",
       "url": "https://www.ryderreid.com/",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "ffc91e6768e02168cb7b3ddf7ee107e047d0228afb69a849a9a8f453dbd0be99",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "0f2cafa42aa13afa3e841a435b2276957eaf74ffc8031d0d9d26308c99c57134",
       "changed": true,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -859,12 +859,12 @@
       "name": "Jameson Legal",
       "kind": "resource",
       "url": "https://www.jamesonlegal.com/",
-      "status": "failed",
-      "checkedAt": null,
-      "attemptedAt": "2026-11-30T02:57:21.087Z",
-      "error": "HTTP 403",
-      "signature": null,
-      "leadCount": 0
+      "status": "ok",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "2d010533080cb7e27065fe2644dc441a1659ea33fa894cc16bdab429cf12dc66",
+      "changed": true,
+      "leadCount": 0,
+      "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
     },
     {
       "id": "resource-19",
@@ -872,8 +872,8 @@
       "kind": "resource",
       "url": "https://www.bcllegal.com/",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "c49dfb75a58f6339b951e97a1fb19f46009d43cba0a1dd55ab311da97169a93a",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "c9345620aada94129dca766656675296075dc6364d6a93acb3d32644dc360535",
       "changed": true,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -884,9 +884,9 @@
       "kind": "resource",
       "url": "https://www.chadwicknott.co.uk/",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
       "signature": "9b70ff1fbff0c1fdae704bcf662998270d7447b11ec24ac3e477b75b3f13da60",
-      "changed": true,
+      "changed": false,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
     },
@@ -896,8 +896,8 @@
       "kind": "employer",
       "url": "https://gtstewart.co.uk/careers-with-us/",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "3fb4a8f43c56ba1276f006135d1c7d9083948afe081a99037b337a4297942f15",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "06a59d62c1cd56ea3f61772388f3b9c0c33123e2dfe8affd83a46383ccc41b45",
       "changed": true,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -908,10 +908,10 @@
       "kind": "greenhouse",
       "url": "https://boards-api.greenhouse.io/v1/boards/carta/jobs?content=false",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "f3ce5ad276da43b40700b155dcf6408346ab92a61561880689205efc0b4cc1fd",
-      "changed": true,
-      "leadCount": 12,
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "63c2c1bb800723eea4725f1dc59390c97634f3a7007560330b53cc2d0f60bd40",
+      "changed": false,
+      "leadCount": 9,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
     },
     {
@@ -920,9 +920,9 @@
       "kind": "greenhouse",
       "url": "https://boards-api.greenhouse.io/v1/boards/octopuslegacy/jobs?content=false",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "eaa12d10cd8ef0f6bbc805e0025109c77731d26610f3d41aea9c455804710833",
-      "changed": true,
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "f027f13e9d8562801a041b3131f2f8712eec86f4f61eda36be70d13f591dee37",
+      "changed": false,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
     },
@@ -932,10 +932,10 @@
       "kind": "greenhouse",
       "url": "https://boards-api.greenhouse.io/v1/boards/gibsondunn/jobs?content=false",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "acf0d93ed2e28eaeb4ae488a1f2ba58881bef8fbc4b912337e209e91c93baa2c",
-      "changed": true,
-      "leadCount": 3,
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "f4e8f419976c622ec2917c362151538ec55f2cc4a18cb5dfdfa79d847a9136cd",
+      "changed": false,
+      "leadCount": 4,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
     },
     {
@@ -944,9 +944,9 @@
       "kind": "employer",
       "url": "https://www.linklaters.com/careers/early-careers/training-contracts",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "39703c0760abeef2d8180d2730f21d5373ad6ecafe77f98bba2543fd8d013153",
-      "changed": true,
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "d77663a5ff33d0402bb4d04c3ba6660b40c15b76d471188280933ca07defa847",
+      "changed": false,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
     },
@@ -956,9 +956,9 @@
       "kind": "employer",
       "url": "https://www.linklaters.com/careers/early-careers/training-contracts",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "39703c0760abeef2d8180d2730f21d5373ad6ecafe77f98bba2543fd8d013153",
-      "changed": true,
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "d77663a5ff33d0402bb4d04c3ba6660b40c15b76d471188280933ca07defa847",
+      "changed": false,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
     },
@@ -968,9 +968,9 @@
       "kind": "employer",
       "url": "https://www.linklaters.com/careers/early-careers/vacation-schemes",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "f3544e217be97da7e4e54306f7fb021b5c764a412f7efb82a79dc39bc8f66ffc",
-      "changed": true,
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "75eb1a31e39b5940d15c01c7055cb352d24a020c89a844722e5671ac7b56bc71",
+      "changed": false,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
     },
@@ -980,9 +980,9 @@
       "kind": "employer",
       "url": "https://www.linklaters.com/careers/early-careers/vacation-schemes",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "f3544e217be97da7e4e54306f7fb021b5c764a412f7efb82a79dc39bc8f66ffc",
-      "changed": true,
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "75eb1a31e39b5940d15c01c7055cb352d24a020c89a844722e5671ac7b56bc71",
+      "changed": false,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
     },
@@ -992,8 +992,8 @@
       "kind": "employer",
       "url": "https://jobs.cliffordchance.com/job/trainee-solicitor-in-london-jid-3554",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "21d6fa6d383aae5c946bf7516bd3aceb653d5cfeee82d6d8d15ee6f47a88f904",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "be3b8367afb1541800e6db2bd19fc1077ff1bca2130dd0b281238df2e19ba91d",
       "changed": true,
       "leadCount": 1,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -1004,8 +1004,8 @@
       "kind": "employer",
       "url": "https://jobs.cliffordchance.com/job/trainee-solicitor-in-london-jid-3554",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "21d6fa6d383aae5c946bf7516bd3aceb653d5cfeee82d6d8d15ee6f47a88f904",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "be3b8367afb1541800e6db2bd19fc1077ff1bca2130dd0b281238df2e19ba91d",
       "changed": true,
       "leadCount": 1,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -1016,8 +1016,8 @@
       "kind": "employer",
       "url": "https://jobs.cliffordchance.com/faq-london",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "05f3f0b8d98afea671b714221d68c7a4b6e97543121eb6b02f76d1ebb7d5917f",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "d1a0a198b80694e0982e61956af26e4ef793b4f43ac6f79b3852a8de4c359702",
       "changed": true,
       "leadCount": 1,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -1028,8 +1028,8 @@
       "kind": "employer",
       "url": "https://www.lwcareers.com/en/beginning-your-legal-career/united-kingdom/London-Graduate-Recruitment-FAQs",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "207949d34ccb1f11ba090f061bf91bf0b68647a7fa2ae6a1f426df376c6ab56a",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "69f12c133aac9ae938c5be82a95d74c9b79d8038539f8890641f4a5b4880163d",
       "changed": true,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -1040,8 +1040,8 @@
       "kind": "employer",
       "url": "https://www.freshfields.com/en/your-career/united-kingdom/early-careers/trainee-associate-program",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "def72eb77e1ae43b29dd1016fea387f2e945296675bd1c53de742f8ba5697bd3",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "a357b01cce5940982a0caadd4098f6f144954000ab24c0ce6b29eb1c908e0bcc",
       "changed": true,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -1052,8 +1052,8 @@
       "kind": "employer",
       "url": "https://www.freshfields.com/en/your-career/united-kingdom/early-careers/virtual-learning-experiences",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "17af474281a58cd7c5facdb840bd667f86066c8292f72f9098d643412d5f2623",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "967ac5ddd254f1c7891ee2521006eb6d8852354ce1aa8a2e5ad5309eccad53d8",
       "changed": true,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -1064,8 +1064,8 @@
       "kind": "employer",
       "url": "https://www.burges-salmon.com/join-us/emerging-talent/trainee-application-and-faqs/",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "e70b90a0f513e5973433cfd5ab966143d68fe5f1af8af510cb7d6c788cc56860",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "f3930ba4220caa95c3a976a3690ef538a0540227fbcf27ffa5aefa72c2b96fef",
       "changed": true,
       "leadCount": 2,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -1076,8 +1076,8 @@
       "kind": "employer",
       "url": "https://www.burges-salmon.com/join-us/emerging-talent/trainee-application-and-faqs/",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "e70b90a0f513e5973433cfd5ab966143d68fe5f1af8af510cb7d6c788cc56860",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "f3930ba4220caa95c3a976a3690ef538a0540227fbcf27ffa5aefa72c2b96fef",
       "changed": true,
       "leadCount": 2,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -1088,8 +1088,8 @@
       "kind": "employer",
       "url": "https://www.burges-salmon.com/join-us/emerging-talent/trainee-application-and-faqs/",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "e70b90a0f513e5973433cfd5ab966143d68fe5f1af8af510cb7d6c788cc56860",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "f3930ba4220caa95c3a976a3690ef538a0540227fbcf27ffa5aefa72c2b96fef",
       "changed": true,
       "leadCount": 2,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -1100,8 +1100,8 @@
       "kind": "employer",
       "url": "https://www.slaughterandmay.com/careers/early-careers/apply/",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "13aa0165b7bd49b4b09d939719d5f0369604c89f430a6f85d820b08014a1a978",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "66695d467bc1aa8d27de5474143e2d3b828a4055fdd151fac849a6bd1c17a30f",
       "changed": true,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -1112,8 +1112,8 @@
       "kind": "employer",
       "url": "https://www.slaughterandmay.com/careers/early-careers/apply/the-interview/",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "5f71788e56f82cb5f1365525eff266cbc22406bf4108ddafb5ebca7b6a02dc58",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "8996583c494a6ac321b029bd0ed8466a62ba679b8c95804721365b806f3eb704",
       "changed": true,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -1124,8 +1124,8 @@
       "kind": "employer",
       "url": "https://careers.aoshearman.com/en-gb/london-training-contract",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "a60a52a1db53c653753fab478e5147b3ae89641be35c0f2f0042eb98350035f9",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "f298600104def0dd8c03b20fdafd3bec9c8a2fb07e5845abbc25498caf84e6ea",
       "changed": true,
       "leadCount": 2,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -1136,8 +1136,8 @@
       "kind": "employer",
       "url": "https://careers.aoshearman.com/en-gb/london-vacation-schemes",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "b13154ba57099f5a7b26cb041464d44f6dc16d0e9af824b28a334003d1e16ca1",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "87d7da4b818945d42d4b4a3b68128b8c644f6a5fa0480b4453ad1cb2f954113e",
       "changed": true,
       "leadCount": 3,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -1148,8 +1148,8 @@
       "kind": "listing",
       "url": "https://www.forsters.co.uk/early-careers/vacation-schemes",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "8efcf538b067087df8b9beae4a4eab4f5e0f0f6290c96fbcf7a3170d509f7963",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "4500bff33378c023633d91de2cc6b437cb9f10975294f8aa5ae607998c4e75de",
       "changed": true,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -1160,8 +1160,8 @@
       "kind": "listing",
       "url": "https://www.forsters.co.uk/early-careers/vacation-schemes",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "8efcf538b067087df8b9beae4a4eab4f5e0f0f6290c96fbcf7a3170d509f7963",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "4500bff33378c023633d91de2cc6b437cb9f10975294f8aa5ae607998c4e75de",
       "changed": true,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -1173,7 +1173,7 @@
       "url": "https://www.akingump.com/en/careers/uk-students",
       "status": "failed",
       "checkedAt": null,
-      "attemptedAt": "2026-11-30T02:57:21.087Z",
+      "attemptedAt": "2026-12-28T01:40:19.397Z",
       "error": "HTTP 403",
       "signature": null,
       "leadCount": 0
@@ -1184,8 +1184,8 @@
       "kind": "listing",
       "url": "https://earlycareers.wfw.com/what-we-offer/vacation-schemes/",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "42b8604c6eea2111e8acb3ee1c31ed641f20e7f7f2e8ec907d79b830fe8e5759",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "637f4b45d6e43cb6c4c5443e04f4dda7d6de82bb4d074da756e7902c692a3cb7",
       "changed": true,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -1196,8 +1196,8 @@
       "kind": "listing",
       "url": "https://ukearlycareers.hlc.com/what-we-offer/vacation-scheme",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "35baff8f700749d634aa5dd099aeb476062a9933f6aac56f11853f23b4c0402f",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "394db68c24a37d02341bfded4eb4bbe85cd7f24479a0858735b31dd9fac37215",
       "changed": true,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -1209,7 +1209,7 @@
       "url": "https://careers.aoshearman.com/en/job/belfast/paralegal/3392/46389448320",
       "status": "failed",
       "checkedAt": "2026-11-26T03:46:43.497Z",
-      "attemptedAt": "2026-11-30T02:57:21.087Z",
+      "attemptedAt": "2026-12-28T01:40:19.397Z",
       "error": "HTTP 404",
       "signature": "d3621eef91f1ef43bfbadec7e0a8a6ea5d846f0648db9cc62af38f81de9445d6",
       "leadCount": 0
@@ -1220,8 +1220,8 @@
       "kind": "employer",
       "url": "https://careers.aoshearman.com/en-gb/search_jobs",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "2b46a80a39ef198df144fadca644e11a61ed176558f6b1d665e164055fca763e",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "888f3ddb70537179331758cbf085f693fc2917592d0ad095a803427e1cb449f9",
       "changed": true,
       "leadCount": 0,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
@@ -1232,11 +1232,35 @@
       "kind": "employer",
       "url": "https://jobs.cliffordchance.com/",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:21.087Z",
-      "signature": "2ff84e4659ae0a768e36109f1bae6c90b91336d4866a679b0e13672f68f5f0fc",
+      "checkedAt": "2026-12-28T01:40:19.397Z",
+      "signature": "6df21b8c8d1db0012839bc3a8ad79fbb6aac850bcbde55666613b473716555f6",
       "changed": true,
       "leadCount": 1,
       "notice": "HTTP retrieval only, not proof of current availability or content accuracy"
+    },
+    {
+      "id": "employer:white-case",
+      "name": "White & Case",
+      "kind": "employer",
+      "url": "https://www.whitecase.com/careers/locations/uk/early-careers/our-offer/training-contracts",
+      "status": "failed",
+      "checkedAt": null,
+      "attemptedAt": "2026-12-28T01:40:19.397Z",
+      "error": "HTTP 403",
+      "signature": null,
+      "leadCount": 0
+    },
+    {
+      "id": "employer:dentons",
+      "name": "Dentons",
+      "kind": "employer",
+      "url": "https://www.dentons.com/en/careers/careers-in-the-united-kingdom",
+      "status": "failed",
+      "checkedAt": null,
+      "attemptedAt": "2026-12-28T01:40:19.397Z",
+      "error": "HTTP 403",
+      "signature": null,
+      "leadCount": 0
     }
   ],
   "leads": [
@@ -1248,7 +1272,7 @@
       "kind": "unreviewed employer page link",
       "reviewState": "pending",
       "firstSeen": "2026-11-25T04:34:36.456Z",
-      "lastSeen": "2026-11-30T02:57:21.087Z"
+      "lastSeen": "2026-12-28T01:40:19.397Z"
     },
     {
       "id": "html:https://www.burges-salmon.com/burges-salmon-puts-sector-expertise-at-the-heart-of-innovative-new-training-contract/",
@@ -1258,7 +1282,7 @@
       "kind": "unreviewed employer page link",
       "reviewState": "pending",
       "firstSeen": "2026-11-25T04:34:36.456Z",
-      "lastSeen": "2026-11-30T02:57:21.087Z"
+      "lastSeen": "2026-12-28T01:40:19.397Z"
     },
     {
       "id": "html:https://careers.aoshearman.com/en-gb/job/london/march-2028-training-contract/3392/43859038208",
@@ -1268,7 +1292,7 @@
       "kind": "unreviewed employer page link",
       "reviewState": "pending",
       "firstSeen": "2026-11-25T04:34:36.456Z",
-      "lastSeen": "2026-11-30T02:57:21.087Z"
+      "lastSeen": "2026-12-28T01:40:19.397Z"
     },
     {
       "id": "html:https://careers.aoshearman.com/en-gb/belfast-summer-vacation-scheme",
@@ -1278,7 +1302,7 @@
       "kind": "unreviewed employer page link",
       "reviewState": "pending",
       "firstSeen": "2026-11-25T04:34:36.456Z",
-      "lastSeen": "2026-11-30T02:57:21.087Z"
+      "lastSeen": "2026-12-28T01:40:19.397Z"
     },
     {
       "id": "greenhouse:carta:7822002003",
@@ -1287,22 +1311,10 @@
       "location": "London",
       "url": "https://job-boards.greenhouse.io/carta/jobs/7822002003",
       "kind": "unreviewed direct ATS lead",
-      "updated": "2026-11-23T14:05:32-05:00",
+      "updated": "2026-12-17T15:08:44-05:00",
       "reviewState": "pending",
       "firstSeen": "2026-11-25T04:34:36.456Z",
-      "lastSeen": "2026-11-30T02:57:21.087Z"
-    },
-    {
-      "id": "greenhouse:carta:7980732003",
-      "title": "Compliance Paralegal",
-      "employer": "Carta",
-      "location": "London",
-      "url": "https://job-boards.greenhouse.io/carta/jobs/7980732003",
-      "kind": "unreviewed direct ATS lead",
-      "updated": "2026-11-23T14:05:32-05:00",
-      "reviewState": "pending",
-      "firstSeen": "2026-11-25T04:34:36.456Z",
-      "lastSeen": "2026-11-30T02:57:21.087Z"
+      "lastSeen": "2026-12-28T01:40:19.397Z"
     },
     {
       "id": "greenhouse:carta:7805107003",
@@ -1311,22 +1323,10 @@
       "location": "London, England, United Kingdom",
       "url": "https://job-boards.greenhouse.io/carta/jobs/7805107003",
       "kind": "unreviewed direct ATS lead",
-      "updated": "2026-11-23T14:05:32-05:00",
+      "updated": "2026-12-17T15:08:44-05:00",
       "reviewState": "pending",
       "firstSeen": "2026-11-25T04:34:36.456Z",
-      "lastSeen": "2026-11-30T02:57:21.087Z"
-    },
-    {
-      "id": "greenhouse:carta:8210452003",
-      "title": "Contract Solutions Legal Director",
-      "employer": "Carta",
-      "location": "London",
-      "url": "https://job-boards.greenhouse.io/carta/jobs/8210452003",
-      "kind": "unreviewed direct ATS lead",
-      "updated": "2026-11-23T14:05:32-05:00",
-      "reviewState": "pending",
-      "firstSeen": "2026-11-25T04:34:36.456Z",
-      "lastSeen": "2026-11-30T02:57:21.087Z"
+      "lastSeen": "2026-12-28T01:40:19.397Z"
     },
     {
       "id": "greenhouse:carta:8035094003",
@@ -1335,22 +1335,10 @@
       "location": "London, England, United Kingdom",
       "url": "https://job-boards.greenhouse.io/carta/jobs/8035094003",
       "kind": "unreviewed direct ATS lead",
-      "updated": "2026-11-23T14:05:32-05:00",
+      "updated": "2026-12-17T15:08:44-05:00",
       "reviewState": "pending",
       "firstSeen": "2026-11-25T04:34:36.456Z",
-      "lastSeen": "2026-11-30T02:57:21.087Z"
-    },
-    {
-      "id": "greenhouse:carta:7805125003",
-      "title": "Funds Lawyer",
-      "employer": "Carta",
-      "location": "London, United Kingdom",
-      "url": "https://job-boards.greenhouse.io/carta/jobs/7805125003",
-      "kind": "unreviewed direct ATS lead",
-      "updated": "2026-11-23T14:05:32-05:00",
-      "reviewState": "pending",
-      "firstSeen": "2026-11-25T04:34:36.456Z",
-      "lastSeen": "2026-11-30T02:57:21.087Z"
+      "lastSeen": "2026-12-28T01:40:19.397Z"
     },
     {
       "id": "greenhouse:carta:7805411003",
@@ -1359,10 +1347,10 @@
       "location": "London, UK;",
       "url": "https://job-boards.greenhouse.io/carta/jobs/7805411003",
       "kind": "unreviewed direct ATS lead",
-      "updated": "2026-11-23T14:05:32-05:00",
+      "updated": "2026-12-24T04:31:27-05:00",
       "reviewState": "pending",
       "firstSeen": "2026-11-25T04:34:36.456Z",
-      "lastSeen": "2026-11-30T02:57:21.087Z"
+      "lastSeen": "2026-12-28T01:40:19.397Z"
     },
     {
       "id": "greenhouse:carta:7798948003",
@@ -1371,10 +1359,10 @@
       "location": "London, United Kingdom",
       "url": "https://job-boards.greenhouse.io/carta/jobs/7798948003",
       "kind": "unreviewed direct ATS lead",
-      "updated": "2026-11-23T14:05:32-05:00",
+      "updated": "2026-12-17T15:08:44-05:00",
       "reviewState": "pending",
       "firstSeen": "2026-11-25T04:34:36.456Z",
-      "lastSeen": "2026-11-30T02:57:21.087Z"
+      "lastSeen": "2026-12-28T01:40:19.397Z"
     },
     {
       "id": "greenhouse:carta:7805109003",
@@ -1383,10 +1371,10 @@
       "location": "London, United Kingdom",
       "url": "https://job-boards.greenhouse.io/carta/jobs/7805109003",
       "kind": "unreviewed direct ATS lead",
-      "updated": "2026-11-23T14:05:32-05:00",
+      "updated": "2026-12-17T15:08:44-05:00",
       "reviewState": "pending",
       "firstSeen": "2026-11-25T04:34:36.456Z",
-      "lastSeen": "2026-11-30T02:57:21.087Z"
+      "lastSeen": "2026-12-28T01:40:19.397Z"
     },
     {
       "id": "greenhouse:carta:7991968003",
@@ -1395,46 +1383,10 @@
       "location": "Hong Kong, Central and Western, Hong Kong S.A.R., Singapore, Sydney, New South Wales, Australia",
       "url": "https://job-boards.greenhouse.io/carta/jobs/7991968003",
       "kind": "unreviewed direct ATS lead",
-      "updated": "2026-11-23T14:05:32-05:00",
+      "updated": "2026-12-17T15:08:44-05:00",
       "reviewState": "pending",
       "firstSeen": "2026-11-25T04:34:36.456Z",
-      "lastSeen": "2026-11-30T02:57:21.087Z"
-    },
-    {
-      "id": "greenhouse:carta:7994782003",
-      "title": "Senior Paralegal, Contracts",
-      "employer": "Carta",
-      "location": "Sydney, New South Wales, Australia, Hong Kong, Central and Western, Hong Kong S.A.R., Singapore",
-      "url": "https://job-boards.greenhouse.io/carta/jobs/7994782003",
-      "kind": "unreviewed direct ATS lead",
-      "updated": "2026-11-23T14:05:32-05:00",
-      "reviewState": "pending",
-      "firstSeen": "2026-11-25T04:34:36.456Z",
-      "lastSeen": "2026-11-30T02:57:21.087Z"
-    },
-    {
-      "id": "greenhouse:carta:7805133003",
-      "title": "Senior Transactional Lawyer",
-      "employer": "Carta",
-      "location": "London, United Kingdom",
-      "url": "https://job-boards.greenhouse.io/carta/jobs/7805133003",
-      "kind": "unreviewed direct ATS lead",
-      "updated": "2026-11-23T14:05:32-05:00",
-      "reviewState": "pending",
-      "firstSeen": "2026-11-25T04:34:36.456Z",
-      "lastSeen": "2026-11-30T02:57:21.087Z"
-    },
-    {
-      "id": "greenhouse:gibsondunn:4469300009",
-      "title": "Float Legal Secretary",
-      "employer": "Gibson Dunn",
-      "location": "London",
-      "url": "https://job-boards.greenhouse.io/gibsondunn/jobs/4469300009",
-      "kind": "unreviewed direct ATS lead",
-      "updated": "2026-10-27T13:22:41-04:00",
-      "reviewState": "pending",
-      "firstSeen": "2026-11-25T04:34:36.456Z",
-      "lastSeen": "2026-11-30T02:57:21.087Z"
+      "lastSeen": "2026-12-28T01:40:19.397Z"
     },
     {
       "id": "greenhouse:gibsondunn:4375775009",
@@ -1446,7 +1398,7 @@
       "updated": "2026-08-20T12:31:23-04:00",
       "reviewState": "pending",
       "firstSeen": "2026-11-25T04:34:36.456Z",
-      "lastSeen": "2026-11-30T02:57:21.087Z"
+      "lastSeen": "2026-12-28T01:40:19.397Z"
     },
     {
       "id": "greenhouse:gibsondunn:4519442009",
@@ -1458,7 +1410,7 @@
       "updated": "2026-11-23T19:43:09-05:00",
       "reviewState": "pending",
       "firstSeen": "2026-11-25T04:34:36.456Z",
-      "lastSeen": "2026-11-30T02:57:21.087Z"
+      "lastSeen": "2026-12-28T01:40:19.397Z"
     },
     {
       "id": "html:https://jobs.cliffordchance.com/jobs?options=241&page=1",
@@ -1468,7 +1420,7 @@
       "kind": "unreviewed employer page link",
       "reviewState": "pending",
       "firstSeen": "2026-11-25T04:34:36.456Z",
-      "lastSeen": "2026-11-30T02:57:21.087Z"
+      "lastSeen": "2026-12-28T01:40:19.397Z"
     },
     {
       "id": "html:https://careers.aoshearman.com/en-gb/job/london/summer-vacation-scheme-2027/3392/44630125376",
@@ -1478,7 +1430,7 @@
       "kind": "unreviewed employer page link",
       "reviewState": "pending",
       "firstSeen": "2026-11-25T04:34:36.456Z",
-      "lastSeen": "2026-11-30T02:57:21.087Z"
+      "lastSeen": "2026-12-28T01:40:19.397Z"
     },
     {
       "id": "html:https://careers.aoshearman.com/en-gb/london-training-contract",
@@ -1488,7 +1440,177 @@
       "kind": "unreviewed employer page link",
       "reviewState": "pending",
       "firstSeen": "2026-11-25T04:34:36.456Z",
-      "lastSeen": "2026-11-30T02:57:21.087Z"
+      "lastSeen": "2026-12-28T01:40:19.397Z"
+    },
+    {
+      "id": "greenhouse:carta:8231398003",
+      "title": "Transactional KYC Lawyer (Compliance Lead)",
+      "employer": "Carta",
+      "location": "London, United Kingdom",
+      "url": "https://job-boards.greenhouse.io/carta/jobs/8231398003",
+      "kind": "unreviewed direct ATS lead",
+      "updated": "2026-12-17T15:08:44-05:00",
+      "reviewState": "pending",
+      "firstSeen": "2026-12-10T09:58:02.916Z",
+      "lastSeen": "2026-12-28T01:40:19.397Z"
+    },
+    {
+      "id": "greenhouse:gibsondunn:4485965009",
+      "title": "Float Legal Secretary",
+      "employer": "Gibson Dunn",
+      "location": "London",
+      "url": "https://job-boards.greenhouse.io/gibsondunn/jobs/4485965009",
+      "kind": "unreviewed direct ATS lead",
+      "updated": "2026-12-10T10:47:53-05:00",
+      "reviewState": "pending",
+      "firstSeen": "2026-12-11T11:09:03.088Z",
+      "lastSeen": "2026-12-28T01:40:19.397Z"
+    },
+    {
+      "id": "greenhouse:carta:8230254003",
+      "title": "Compliance Lead (Account Lead)",
+      "employer": "Carta",
+      "location": "London, England, United Kingdom",
+      "url": "https://job-boards.greenhouse.io/carta/jobs/8230254003",
+      "kind": "unreviewed direct ATS lead",
+      "updated": "2026-12-17T15:08:44-05:00",
+      "reviewState": "pending",
+      "firstSeen": "2026-12-12T11:30:33.764Z",
+      "lastSeen": "2026-12-28T01:40:19.397Z"
+    },
+    {
+      "id": "greenhouse:gibsondunn:4563433009",
+      "title": "Knowledge Lawyer",
+      "employer": "Gibson Dunn",
+      "location": "London",
+      "url": "https://job-boards.greenhouse.io/gibsondunn/jobs/4563433009",
+      "kind": "unreviewed direct ATS lead",
+      "updated": "2026-12-22T18:10:07-05:00",
+      "reviewState": "pending",
+      "firstSeen": "2026-12-23T01:44:35.635Z",
+      "lastSeen": "2026-12-28T01:40:19.397Z"
+    },
+    {
+      "id": "greenhouse:carta:8210452003",
+      "title": "Contract Solutions Legal Director",
+      "employer": "Carta",
+      "location": "London",
+      "url": "https://job-boards.greenhouse.io/carta/jobs/8210452003",
+      "kind": "unreviewed direct ATS lead",
+      "updated": "2026-12-17T15:08:44-05:00",
+      "reviewState": "pending",
+      "firstSeen": "2026-11-25T04:34:36.456Z",
+      "lastSeen": "2026-12-21T00:43:33.995Z"
+    },
+    {
+      "id": "greenhouse:carta:7994782003",
+      "title": "Senior Paralegal, Contracts",
+      "employer": "Carta",
+      "location": "Sydney, New South Wales, Australia, Hong Kong, Central and Western, Hong Kong S.A.R., Singapore",
+      "url": "https://job-boards.greenhouse.io/carta/jobs/7994782003",
+      "kind": "unreviewed direct ATS lead",
+      "updated": "2026-12-17T15:08:44-05:00",
+      "reviewState": "pending",
+      "firstSeen": "2026-11-25T04:34:36.456Z",
+      "lastSeen": "2026-12-19T00:53:50.555Z"
+    },
+    {
+      "id": "html:https://jobs.cliffordchance.com/job/senior-paralegal-remote-in-newcastle-jid-3722",
+      "title": "Senior Paralegal – Remote",
+      "employer": "Clifford Chance",
+      "url": "https://jobs.cliffordchance.com/job/senior-paralegal-remote-in-newcastle-jid-3722",
+      "kind": "unreviewed employer page link",
+      "reviewState": "pending",
+      "firstSeen": "2026-12-14T09:42:39.460Z",
+      "lastSeen": "2026-12-16T09:39:03.664Z"
+    },
+    {
+      "id": "html:https://careers.aoshearman.com/en-gb/job/london/paralegal-restructuring/3392/47661489984",
+      "title": "Paralegal - Restructuring",
+      "employer": "A&O Shearman",
+      "url": "https://careers.aoshearman.com/en-gb/job/london/paralegal-restructuring/3392/47661489984",
+      "kind": "unreviewed employer page link",
+      "reviewState": "pending",
+      "firstSeen": "2026-12-11T11:09:03.088Z",
+      "lastSeen": "2026-12-14T09:42:39.460Z"
+    },
+    {
+      "id": "html:https://jobs.cliffordchance.com/job/senior-paralegal-remote-in-newcastle-jid-3714",
+      "title": "Senior Paralegal – Remote",
+      "employer": "Clifford Chance",
+      "url": "https://jobs.cliffordchance.com/job/senior-paralegal-remote-in-newcastle-jid-3714",
+      "kind": "unreviewed employer page link",
+      "reviewState": "pending",
+      "firstSeen": "2026-12-10T09:58:02.916Z",
+      "lastSeen": "2026-12-10T09:58:02.916Z"
+    },
+    {
+      "id": "greenhouse:carta:7980732003",
+      "title": "Compliance Paralegal",
+      "employer": "Carta",
+      "location": "London",
+      "url": "https://job-boards.greenhouse.io/carta/jobs/7980732003",
+      "kind": "unreviewed direct ATS lead",
+      "updated": "2026-12-04T10:43:08-05:00",
+      "reviewState": "pending",
+      "firstSeen": "2026-11-25T04:34:36.456Z",
+      "lastSeen": "2026-12-09T06:06:59.759Z"
+    },
+    {
+      "id": "greenhouse:carta:7805125003",
+      "title": "Funds Lawyer",
+      "employer": "Carta",
+      "location": "London, United Kingdom",
+      "url": "https://job-boards.greenhouse.io/carta/jobs/7805125003",
+      "kind": "unreviewed direct ATS lead",
+      "updated": "2026-11-23T14:05:32-05:00",
+      "reviewState": "pending",
+      "firstSeen": "2026-11-25T04:34:36.456Z",
+      "lastSeen": "2026-12-09T06:06:59.759Z"
+    },
+    {
+      "id": "greenhouse:carta:7805133003",
+      "title": "Senior Transactional Lawyer",
+      "employer": "Carta",
+      "location": "London, United Kingdom",
+      "url": "https://job-boards.greenhouse.io/carta/jobs/7805133003",
+      "kind": "unreviewed direct ATS lead",
+      "updated": "2026-11-23T14:05:32-05:00",
+      "reviewState": "pending",
+      "firstSeen": "2026-11-25T04:34:36.456Z",
+      "lastSeen": "2026-12-09T06:06:59.759Z"
+    },
+    {
+      "id": "html:https://jobs.cliffordchance.com/job/paralegal-remote-in-newcastle-jid-3705",
+      "title": "Paralegal - Remote",
+      "employer": "Clifford Chance",
+      "url": "https://jobs.cliffordchance.com/job/paralegal-remote-in-newcastle-jid-3705",
+      "kind": "unreviewed employer page link",
+      "reviewState": "pending",
+      "firstSeen": "2026-12-03T21:11:52.060Z",
+      "lastSeen": "2026-12-09T06:06:59.759Z"
+    },
+    {
+      "id": "html:https://jobs.cliffordchance.com/job/apprentice-paralegal-in-newcastle-jid-3710",
+      "title": "Apprentice Paralegal",
+      "employer": "Clifford Chance",
+      "url": "https://jobs.cliffordchance.com/job/apprentice-paralegal-in-newcastle-jid-3710",
+      "kind": "unreviewed employer page link",
+      "reviewState": "pending",
+      "firstSeen": "2026-12-08T07:18:13.059Z",
+      "lastSeen": "2026-12-09T06:06:59.759Z"
+    },
+    {
+      "id": "greenhouse:gibsondunn:4469300009",
+      "title": "Float Legal Secretary",
+      "employer": "Gibson Dunn",
+      "location": "London",
+      "url": "https://job-boards.greenhouse.io/gibsondunn/jobs/4469300009",
+      "kind": "unreviewed direct ATS lead",
+      "updated": "2026-10-27T13:22:41-04:00",
+      "reviewState": "pending",
+      "firstSeen": "2026-11-25T04:34:36.456Z",
+      "lastSeen": "2026-12-07T02:53:26.605Z"
     },
     {
       "id": "html:https://jobs.cliffordchance.com/job/legal-analyst-beijing-office-in-beijing-jid-3040",
@@ -1513,23 +1635,43 @@
   ],
   "reviewTasks": [
     {
-      "id": "linklaters-tc-2026",
+      "id": "dechert-spring-2027",
       "priority": 100,
+      "task": "Verify current listing status, explicit eligibility and role-specific sponsorship; never infer vacancy from HTTP success."
+    },
+    {
+      "id": "trowers-vs-2027",
+      "priority": 100,
+      "task": "Verify current listing status, explicit eligibility and role-specific sponsorship; never infer vacancy from HTTP success."
+    },
+    {
+      "id": "trowers-tc-2029",
+      "priority": 100,
+      "task": "Verify current listing status, explicit eligibility and role-specific sponsorship; never infer vacancy from HTTP success."
+    },
+    {
+      "id": "forsters-vs-2027",
+      "priority": 100,
+      "task": "Verify current listing status, explicit eligibility and role-specific sponsorship; never infer vacancy from HTTP success."
+    },
+    {
+      "id": "forsters-tc-2029",
+      "priority": 100,
+      "task": "Verify current listing status, explicit eligibility and role-specific sponsorship; never infer vacancy from HTTP success."
+    },
+    {
+      "id": "linklaters-tc-2026",
+      "priority": 70,
       "task": "Verify current listing status, explicit eligibility and role-specific sponsorship; never infer vacancy from HTTP success."
     },
     {
       "id": "linklaters-vs-2027",
-      "priority": 100,
+      "priority": 70,
       "task": "Verify current listing status, explicit eligibility and role-specific sponsorship; never infer vacancy from HTTP success."
     },
     {
       "id": "latham-vs-2027",
-      "priority": 100,
-      "task": "Verify current listing status, explicit eligibility and role-specific sponsorship; never infer vacancy from HTTP success."
-    },
-    {
-      "id": "ao-gfm-pa-11504",
-      "priority": 100,
+      "priority": 70,
       "task": "Verify current listing status, explicit eligibility and role-specific sponsorship; never infer vacancy from HTTP success."
     },
     {
@@ -1554,6 +1696,11 @@
     },
     {
       "id": "slaughter-tc-2026",
+      "priority": 70,
+      "task": "Verify current listing status, explicit eligibility and role-specific sponsorship; never infer vacancy from HTTP success."
+    },
+    {
+      "id": "ao-gfm-pa-11504",
       "priority": 70,
       "task": "Verify current listing status, explicit eligibility and role-specific sponsorship; never infer vacancy from HTTP success."
     },
@@ -1583,27 +1730,12 @@
       "task": "Verify current listing status, explicit eligibility and role-specific sponsorship; never infer vacancy from HTTP success."
     },
     {
-      "id": "dechert-spring-2027",
-      "priority": 70,
-      "task": "Verify current listing status, explicit eligibility and role-specific sponsorship; never infer vacancy from HTTP success."
-    },
-    {
       "id": "farrer-vs-2027",
       "priority": 70,
       "task": "Verify current listing status, explicit eligibility and role-specific sponsorship; never infer vacancy from HTTP success."
     },
     {
       "id": "covington-summer-2027",
-      "priority": 70,
-      "task": "Verify current listing status, explicit eligibility and role-specific sponsorship; never infer vacancy from HTTP success."
-    },
-    {
-      "id": "trowers-vs-2027",
-      "priority": 70,
-      "task": "Verify current listing status, explicit eligibility and role-specific sponsorship; never infer vacancy from HTTP success."
-    },
-    {
-      "id": "trowers-tc-2029",
       "priority": 70,
       "task": "Verify current listing status, explicit eligibility and role-specific sponsorship; never infer vacancy from HTTP success."
     },
@@ -1649,16 +1781,6 @@
     },
     {
       "id": "gibson-secretary-4469300009",
-      "priority": 70,
-      "task": "Verify current listing status, explicit eligibility and role-specific sponsorship; never infer vacancy from HTTP success."
-    },
-    {
-      "id": "forsters-vs-2027",
-      "priority": 70,
-      "task": "Verify current listing status, explicit eligibility and role-specific sponsorship; never infer vacancy from HTTP success."
-    },
-    {
-      "id": "forsters-tc-2029",
       "priority": 70,
       "task": "Verify current listing status, explicit eligibility and role-specific sponsorship; never infer vacancy from HTTP success."
     },

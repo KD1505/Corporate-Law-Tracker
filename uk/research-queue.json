@@ -1,5 +1,5 @@
 {
-  "attemptedAt": "2026-11-30T02:57:21.032Z",
+  "attemptedAt": "2026-12-28T01:40:19.350Z",
   "notice": "Unreviewed issuer-level filing and global counsel news leads; not verified deals, client attributions or evidence of UK relevance. Related dossier IDs are issuer watch links only. Failure retains last successful metadata.",
   "sources": [
     {
@@ -11,7 +11,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0001045609.json",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:06.987Z",
+      "checkedAt": "2026-12-28T01:40:05.348Z",
       "items": [
         {
           "title": "8-K · Prologis, Inc.",
@@ -129,8 +129,29 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0000063754.json",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:08.127Z",
+      "checkedAt": "2026-12-28T01:40:06.574Z",
       "items": [
+        {
+          "title": "S-4 · MCCORMICK & CO INC",
+          "date": "2026-12-17",
+          "url": "https://www.sec.gov/Archives/edgar/data/63754/000162828026080064/mccormick-sx4.htm",
+          "accession": "0001628280-26-080064",
+          "items": ""
+        },
+        {
+          "title": "8-K/A · MCCORMICK & CO INC",
+          "date": "2026-12-16",
+          "url": "https://www.sec.gov/Archives/edgar/data/63754/000006375426000360/mkc-20261210.htm",
+          "accession": "0000063754-26-000360",
+          "items": "5.04,9.01"
+        },
+        {
+          "title": "8-K · MCCORMICK & CO INC",
+          "date": "2026-12-10",
+          "url": "https://www.sec.gov/Archives/edgar/data/63754/000006375426000355/mkc-20261210.htm",
+          "accession": "0000063754-26-000355",
+          "items": "5.04,9.01"
+        },
         {
           "title": "10-Q · MCCORMICK & CO INC",
           "date": "2026-10-01",
@@ -214,27 +235,6 @@
           "url": "https://www.sec.gov/Archives/edgar/data/63754/000199937126011912/mkcv-425_060226.htm",
           "accession": "0001999371-26-011912",
           "items": ""
-        },
-        {
-          "title": "8-K · MCCORMICK & CO INC",
-          "date": "2026-05-26",
-          "url": "https://www.sec.gov/Archives/edgar/data/63754/000006375426000232/mkc-20260519.htm",
-          "accession": "0000063754-26-000232",
-          "items": "5.02,9.01"
-        },
-        {
-          "title": "425 · MCCORMICK & CO INC",
-          "date": "2026-05-01",
-          "url": "https://www.sec.gov/Archives/edgar/data/63754/000199937126009634/apollo-425_043026.htm",
-          "accession": "0001999371-26-009634",
-          "items": ""
-        },
-        {
-          "title": "8-K · MCCORMICK & CO INC",
-          "date": "2026-05-01",
-          "url": "https://www.sec.gov/Archives/edgar/data/63754/000199937126009633/apollo-8k_043026.htm",
-          "accession": "0001999371-26-009633",
-          "items": "1.01,2.03,8.01,9.01"
         }
       ]
     },
@@ -247,8 +247,15 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0000840489.json",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:09.336Z",
+      "checkedAt": "2026-12-28T01:40:07.865Z",
       "items": [
+        {
+          "title": "8-K · FirstCash Holdings, Inc.",
+          "date": "2026-12-08",
+          "url": "https://www.sec.gov/Archives/edgar/data/840489/000084048926000108/fcfs-20261208.htm",
+          "accession": "0000840489-26-000108",
+          "items": "8.01,9.01"
+        },
         {
           "title": "8-K · FirstCash Holdings, Inc.",
           "date": "2026-11-16",
@@ -346,13 +353,6 @@
           "url": "https://www.sec.gov/Archives/edgar/data/840489/000084048926000073/fcfs-20260609.htm",
           "accession": "0000840489-26-000073",
           "items": "5.07"
-        },
-        {
-          "title": "8-K · FirstCash Holdings, Inc.",
-          "date": "2026-05-12",
-          "url": "https://www.sec.gov/Archives/edgar/data/840489/000084048926000061/fcfs-20260511.htm",
-          "accession": "0000840489-26-000061",
-          "items": "7.01,9.01"
         }
       ]
     },
@@ -365,8 +365,71 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0000839923.json",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:10.488Z",
+      "checkedAt": "2026-12-28T01:40:08.990Z",
       "items": [
+        {
+          "title": "6-K · VODAFONE GROUP PUBLIC LTD CO",
+          "date": "2026-12-22",
+          "url": "https://www.sec.gov/Archives/edgar/data/839923/000165495426010737/a3516i.htm",
+          "accession": "0001654954-26-010737",
+          "items": ""
+        },
+        {
+          "title": "6-K · VODAFONE GROUP PUBLIC LTD CO",
+          "date": "2026-12-18",
+          "url": "https://www.sec.gov/Archives/edgar/data/839923/000165495426010644/a9480h.htm",
+          "accession": "0001654954-26-010644",
+          "items": ""
+        },
+        {
+          "title": "6-K · VODAFONE GROUP PUBLIC LTD CO",
+          "date": "2026-12-11",
+          "url": "https://www.sec.gov/Archives/edgar/data/839923/000165495426010497/a9862g.htm",
+          "accession": "0001654954-26-010497",
+          "items": ""
+        },
+        {
+          "title": "6-K · VODAFONE GROUP PUBLIC LTD CO",
+          "date": "2026-12-09",
+          "url": "https://www.sec.gov/Archives/edgar/data/839923/000165495426010455/a5584g.htm",
+          "accession": "0001654954-26-010455",
+          "items": ""
+        },
+        {
+          "title": "6-K · VODAFONE GROUP PUBLIC LTD CO",
+          "date": "2026-12-07",
+          "url": "https://www.sec.gov/Archives/edgar/data/839923/000165495426010399/a2443g.htm",
+          "accession": "0001654954-26-010399",
+          "items": ""
+        },
+        {
+          "title": "6-K · VODAFONE GROUP PUBLIC LTD CO",
+          "date": "2026-12-03",
+          "url": "https://www.sec.gov/Archives/edgar/data/839923/000165495426010329/a7850f.htm",
+          "accession": "0001654954-26-010329",
+          "items": ""
+        },
+        {
+          "title": "6-K · VODAFONE GROUP PUBLIC LTD CO",
+          "date": "2026-12-03",
+          "url": "https://www.sec.gov/Archives/edgar/data/839923/000165495426010319/a7847f.htm",
+          "accession": "0001654954-26-010319",
+          "items": ""
+        },
+        {
+          "title": "6-K · VODAFONE GROUP PUBLIC LTD CO",
+          "date": "2026-12-03",
+          "url": "https://www.sec.gov/Archives/edgar/data/839923/000165495426010316/a6807f.htm",
+          "accession": "0001654954-26-010316",
+          "items": ""
+        },
+        {
+          "title": "6-K · VODAFONE GROUP PUBLIC LTD CO",
+          "date": "2026-12-01",
+          "url": "https://www.sec.gov/Archives/edgar/data/839923/000165495426010259/a3891f.htm",
+          "accession": "0001654954-26-010259",
+          "items": ""
+        },
         {
           "title": "6-K · VODAFONE GROUP PUBLIC LTD CO",
           "date": "2026-11-18",
@@ -408,69 +471,6 @@
           "url": "https://www.sec.gov/Archives/edgar/data/839923/000165495426009252/a0228b.htm",
           "accession": "0001654954-26-009252",
           "items": ""
-        },
-        {
-          "title": "6-K · VODAFONE GROUP PUBLIC LTD CO",
-          "date": "2026-10-29",
-          "url": "https://www.sec.gov/Archives/edgar/data/839923/000165495426009220/a0585b.htm",
-          "accession": "0001654954-26-009220",
-          "items": ""
-        },
-        {
-          "title": "6-K · VODAFONE GROUP PUBLIC LTD CO",
-          "date": "2026-10-28",
-          "url": "https://www.sec.gov/Archives/edgar/data/839923/000165495426009171/a6970a.htm",
-          "accession": "0001654954-26-009171",
-          "items": ""
-        },
-        {
-          "title": "6-K · VODAFONE GROUP PUBLIC LTD CO",
-          "date": "2026-10-27",
-          "url": "https://www.sec.gov/Archives/edgar/data/839923/000165495426009158/a6741a.htm",
-          "accession": "0001654954-26-009158",
-          "items": ""
-        },
-        {
-          "title": "6-K · VODAFONE GROUP PUBLIC LTD CO",
-          "date": "2026-10-22",
-          "url": "https://www.sec.gov/Archives/edgar/data/839923/000165495426009110/a1139a.htm",
-          "accession": "0001654954-26-009110",
-          "items": ""
-        },
-        {
-          "title": "6-K · VODAFONE GROUP PUBLIC LTD CO",
-          "date": "2026-10-21",
-          "url": "https://www.sec.gov/Archives/edgar/data/839923/000165495426009067/a9356z.htm",
-          "accession": "0001654954-26-009067",
-          "items": ""
-        },
-        {
-          "title": "6-K · VODAFONE GROUP PUBLIC LTD CO",
-          "date": "2026-10-08",
-          "url": "https://www.sec.gov/Archives/edgar/data/839923/000165495426008837/a0757y.htm",
-          "accession": "0001654954-26-008837",
-          "items": ""
-        },
-        {
-          "title": "6-K · VODAFONE GROUP PUBLIC LTD CO",
-          "date": "2026-10-07",
-          "url": "https://www.sec.gov/Archives/edgar/data/839923/000165495426008829/a0191y.htm",
-          "accession": "0001654954-26-008829",
-          "items": ""
-        },
-        {
-          "title": "6-K · VODAFONE GROUP PUBLIC LTD CO",
-          "date": "2026-10-06",
-          "url": "https://www.sec.gov/Archives/edgar/data/839923/000165495426008808/a8146x.htm",
-          "accession": "0001654954-26-008808",
-          "items": ""
-        },
-        {
-          "title": "6-K · VODAFONE GROUP PUBLIC LTD CO",
-          "date": "2026-10-02",
-          "url": "https://www.sec.gov/Archives/edgar/data/839923/000165495426008766/a4337x.htm",
-          "accession": "0001654954-26-008766",
-          "items": ""
         }
       ]
     },
@@ -483,8 +483,43 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0000051434.json",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:11.650Z",
+      "checkedAt": "2026-12-28T01:40:10.271Z",
       "items": [
+        {
+          "title": "8-K · INTERNATIONAL PAPER CO /NEW/",
+          "date": "2026-12-22",
+          "url": "https://www.sec.gov/Archives/edgar/data/51434/000162828026080768/ip-20261222.htm",
+          "accession": "0001628280-26-080768",
+          "items": "8.01,9.01"
+        },
+        {
+          "title": "8-K · INTERNATIONAL PAPER CO /NEW/",
+          "date": "2026-12-11",
+          "url": "https://www.sec.gov/Archives/edgar/data/51434/000162828026078656/ip-20261210.htm",
+          "accession": "0001628280-26-078656",
+          "items": "1.01,2.03,9.01"
+        },
+        {
+          "title": "8-K · INTERNATIONAL PAPER CO /NEW/",
+          "date": "2026-12-11",
+          "url": "https://www.sec.gov/Archives/edgar/data/51434/000162828026078650/ip-20261207.htm",
+          "accession": "0001628280-26-078650",
+          "items": "2.01,2.06,5.02,7.01,9.01"
+        },
+        {
+          "title": "8-K · INTERNATIONAL PAPER CO /NEW/",
+          "date": "2026-12-02",
+          "url": "https://www.sec.gov/Archives/edgar/data/51434/000162828026076794/ip-20261128.htm",
+          "accession": "0001628280-26-076794",
+          "items": "1.01,9.01"
+        },
+        {
+          "title": "8-K · INTERNATIONAL PAPER CO /NEW/",
+          "date": "2026-11-30",
+          "url": "https://www.sec.gov/Archives/edgar/data/51434/000162828026076117/ip-20261130.htm",
+          "accession": "0001628280-26-076117",
+          "items": "1.01,2.03,9.01"
+        },
         {
           "title": "8-K · INTERNATIONAL PAPER CO /NEW/",
           "date": "2026-11-25",
@@ -554,41 +589,6 @@
           "url": "https://www.sec.gov/Archives/edgar/data/51434/000005143426000075/ip-20260511.htm",
           "accession": "0000051434-26-000075",
           "items": "5.07"
-        },
-        {
-          "title": "10-Q · INTERNATIONAL PAPER CO /NEW/",
-          "date": "2026-05-05",
-          "url": "https://www.sec.gov/Archives/edgar/data/51434/000005143426000074/ip-20260331.htm",
-          "accession": "0000051434-26-000074",
-          "items": ""
-        },
-        {
-          "title": "8-K · INTERNATIONAL PAPER CO /NEW/",
-          "date": "2026-04-30",
-          "url": "https://www.sec.gov/Archives/edgar/data/51434/000005143426000067/ip-20260430.htm",
-          "accession": "0000051434-26-000067",
-          "items": "2.02,9.01"
-        },
-        {
-          "title": "10-K · INTERNATIONAL PAPER CO /NEW/",
-          "date": "2026-02-27",
-          "url": "https://www.sec.gov/Archives/edgar/data/51434/000005143426000055/ip-20251231.htm",
-          "accession": "0000051434-26-000055",
-          "items": ""
-        },
-        {
-          "title": "8-K · INTERNATIONAL PAPER CO /NEW/",
-          "date": "2026-02-26",
-          "url": "https://www.sec.gov/Archives/edgar/data/51434/000162828026011950/ip-20260226.htm",
-          "accession": "0001628280-26-011950",
-          "items": "7.01"
-        },
-        {
-          "title": "8-K · INTERNATIONAL PAPER CO /NEW/",
-          "date": "2026-01-29",
-          "url": "https://www.sec.gov/Archives/edgar/data/51434/000005143426000016/ip-20260129.htm",
-          "accession": "0000051434-26-000016",
-          "items": "2.02,9.01"
         }
       ]
     },
@@ -601,8 +601,36 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0000883241.json",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:12.810Z",
+      "checkedAt": "2026-12-28T01:40:11.406Z",
       "items": [
+        {
+          "title": "10-K · SYNOPSYS INC",
+          "date": "2026-12-17",
+          "url": "https://www.sec.gov/Archives/edgar/data/883241/000088324126000027/snps-20261031.htm",
+          "accession": "0000883241-26-000027",
+          "items": ""
+        },
+        {
+          "title": "8-K · SYNOPSYS INC",
+          "date": "2026-12-17",
+          "url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526500401/d14631d8k.htm",
+          "accession": "0001193125-26-500401",
+          "items": "8.01"
+        },
+        {
+          "title": "8-K · SYNOPSYS INC",
+          "date": "2026-12-14",
+          "url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526496038/d240584d8k.htm",
+          "accession": "0001193125-26-496038",
+          "items": "5.02"
+        },
+        {
+          "title": "8-K · SYNOPSYS INC",
+          "date": "2026-12-08",
+          "url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526491035/d165275d8k.htm",
+          "accession": "0001193125-26-491035",
+          "items": "2.02,9.01"
+        },
         {
           "title": "8-K · SYNOPSYS INC",
           "date": "2026-10-05",
@@ -679,34 +707,6 @@
           "url": "https://www.sec.gov/Archives/edgar/data/883241/000088324126000014/snps-20260131.htm",
           "accession": "0000883241-26-000014",
           "items": ""
-        },
-        {
-          "title": "8-K · SYNOPSYS INC",
-          "date": "2026-02-25",
-          "url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526071601/d921168d8k.htm",
-          "accession": "0001193125-26-071601",
-          "items": "2.02,8.01,9.01"
-        },
-        {
-          "title": "8-K · SYNOPSYS INC",
-          "date": "2026-02-19",
-          "url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526059438/d78071d8k.htm",
-          "accession": "0001193125-26-059438",
-          "items": "5.02,7.01"
-        },
-        {
-          "title": "10-K · SYNOPSYS INC",
-          "date": "2025-12-22",
-          "url": "https://www.sec.gov/Archives/edgar/data/883241/000088324125000028/snps-20251031.htm",
-          "accession": "0000883241-25-000028",
-          "items": ""
-        },
-        {
-          "title": "8-K · SYNOPSYS INC",
-          "date": "2025-12-10",
-          "url": "https://www.sec.gov/Archives/edgar/data/883241/000119312525314200/d29055d8k.htm",
-          "accession": "0001193125-25-314200",
-          "items": "2.02,9.01"
         }
       ]
     },
@@ -719,8 +719,15 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0000789019.json",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:13.950Z",
+      "checkedAt": "2026-12-28T01:40:12.525Z",
       "items": [
+        {
+          "title": "8-K · MICROSOFT CORP",
+          "date": "2026-12-09",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526492053/d189247d8k.htm",
+          "accession": "0001193125-26-492053",
+          "items": "5.07"
+        },
         {
           "title": "8-K · MICROSOFT CORP",
           "date": "2026-11-05",
@@ -818,13 +825,6 @@
           "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526027198/msft-20260128.htm",
           "accession": "0001193125-26-027198",
           "items": "2.02,9.01"
-        },
-        {
-          "title": "8-K · MICROSOFT CORP",
-          "date": "2025-12-08",
-          "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312525311196/d34077d8k.htm",
-          "accession": "0001193125-25-311196",
-          "items": "5.02,5.07"
         }
       ]
     },
@@ -837,8 +837,15 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0001645590.json",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:15.089Z",
+      "checkedAt": "2026-12-28T01:40:13.637Z",
       "items": [
+        {
+          "title": "10-K · Hewlett Packard Enterprise Co",
+          "date": "2026-12-14",
+          "url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000100/hpe-20261031.htm",
+          "accession": "0001645590-26-000100",
+          "items": ""
+        },
         {
           "title": "8-K · Hewlett Packard Enterprise Co",
           "date": "2026-11-23",
@@ -936,13 +943,6 @@
           "url": "https://www.sec.gov/Archives/edgar/data/1645590/000114036126010765/ef20068405_8k.htm",
           "accession": "0001140361-26-010765",
           "items": "8.01,9.01"
-        },
-        {
-          "title": "8-K · Hewlett Packard Enterprise Co",
-          "date": "2026-03-18",
-          "url": "https://www.sec.gov/Archives/edgar/data/1645590/000114036126010222/ef20068126_8k.htm",
-          "accession": "0001140361-26-010222",
-          "items": "8.01,9.01"
         }
       ]
     },
@@ -955,8 +955,22 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0000796343.json",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:16.230Z",
+      "checkedAt": "2026-12-28T01:40:14.751Z",
       "items": [
+        {
+          "title": "8-K · ADOBE INC.",
+          "date": "2026-12-09",
+          "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbe-20261209.htm",
+          "accession": "0000796343-26-000177",
+          "items": "2.02,9.01"
+        },
+        {
+          "title": "8-K/A · ADOBE INC.",
+          "date": "2026-12-01",
+          "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000175/adbe-20260902.htm",
+          "accession": "0000796343-26-000175",
+          "items": "5.02"
+        },
         {
           "title": "10-Q · ADOBE INC.",
           "date": "2026-09-22",
@@ -1047,20 +1061,6 @@
           "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634325000107/adbe-20250829.htm",
           "accession": "0000796343-25-000107",
           "items": ""
-        },
-        {
-          "title": "8-K · ADOBE INC.",
-          "date": "2025-09-11",
-          "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634325000102/adbe-20250911.htm",
-          "accession": "0000796343-25-000102",
-          "items": "2.02,9.01"
-        },
-        {
-          "title": "10-Q · ADOBE INC.",
-          "date": "2025-06-25",
-          "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634325000073/adbe-20250530.htm",
-          "accession": "0000796343-25-000073",
-          "items": ""
         }
       ]
     },
@@ -1073,8 +1073,22 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0001730168.json",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:17.372Z",
+      "checkedAt": "2026-12-28T01:40:15.865Z",
       "items": [
+        {
+          "title": "10-K · Broadcom Inc.",
+          "date": "2026-12-16",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+          "accession": "0001730168-26-000094",
+          "items": ""
+        },
+        {
+          "title": "8-K · Broadcom Inc.",
+          "date": "2026-12-09",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm",
+          "accession": "0001730168-26-000089",
+          "items": "2.02,8.01,9.01"
+        },
         {
           "title": "8-K · Broadcom Inc.",
           "date": "2026-10-27",
@@ -1165,20 +1179,6 @@
           "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526144028/d87999d8k.htm",
           "accession": "0001193125-26-144028",
           "items": "8.01"
-        },
-        {
-          "title": "8-K · Broadcom Inc.",
-          "date": "2026-04-02",
-          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526140574/d109450d8k.htm",
-          "accession": "0001193125-26-140574",
-          "items": "5.02"
-        },
-        {
-          "title": "10-Q · Broadcom Inc.",
-          "date": "2026-03-11",
-          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000016/avgo-20260201.htm",
-          "accession": "0001730168-26-000016",
-          "items": ""
         }
       ]
     },
@@ -1191,7 +1191,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0001579878.json",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:18.507Z",
+      "checkedAt": "2026-12-28T01:40:16.978Z",
       "items": [
         {
           "title": "10-Q · Figma, Inc.",
@@ -1298,77 +1298,82 @@
       "name": "Clifford Chance news",
       "url": "https://www.cliffordchance.com/rss/rss-feed-news.xml",
       "status": "ok",
-      "checkedAt": "2026-11-30T02:57:19.931Z",
+      "checkedAt": "2026-12-28T01:40:18.250Z",
       "items": [
         {
-          "title": "Clifford Chance advises on financing of 2.6GW Taweelah C Power Plant in Abu Dhabi",
-          "url": "https://www.cliffordchance.com/news/news/2026/11/clifford-chance-advises-on-financing-of-26gw-taweelah-c-power-plant-in-abu-dhabi.html",
-          "date": "2026-11-24T14:33:00.000Z"
+          "title": "Clifford Chance advises Ingevity Corporation on the sale of its advanced polymer technologies business",
+          "url": "https://www.cliffordchance.com/news/news/2026/12/clifford-chance-advises-ingevity-corporation-on-the-sale-of-its-advanced-polymer-technologies-business.html",
+          "date": "2026-12-24T13:08:51.000Z"
         },
         {
-          "title": "Clifford Chance advises EQT on acquisition of Pickles Auctions",
-          "url": "https://www.cliffordchance.com/news/news/2026/11/clifford-chance-advises-eqt-on-acquisition-of-pickles-auctions0.html",
-          "date": "2026-11-24T07:22:00.000Z"
+          "title": "Clifford Chance advises Emirates NBD on proposed acquisition of ICD's stake in Dubai Islamic Bank",
+          "url": "https://www.cliffordchance.com/news/news/2026/12/clifford-chance-advises-emirates-nbd-on-proposed-acquisition-of-icds-stake-in-dubai-islamic-bank.html",
+          "date": "2026-12-24T09:11:00.000Z"
         },
         {
-          "title": "Energy transition: Clifford Chance advises Voltwise on the financing of a 56 MW battery storage project in Germany",
-          "url": "https://www.cliffordchance.com/news/news/2026/11/energy-transition-clifford-chance-advises-voltwise-on-the-financing-of-a-56-mw-battery-storage-project-in-germany.html",
-          "date": "2026-11-20T12:24:00.000Z"
+          "title": "Clifford Chance advises Aldar on AED 60+ billion expansion of Abu Dhabi's Al Maryah Island through a joint venture with Mubadala",
+          "url": "https://www.cliffordchance.com/news/news/2026/12/clifford-chance-advises-aldar-on-aed-60-billion-expansion-of-abu-dhabis-al-maryah-island-through-a-joint-venture-with-mubadala.html",
+          "date": "2026-12-23T10:50:00.000Z"
         },
         {
-          "title": "Clifford Chance acts as legal adviser to Macquarie Capital on its investment in AGP-backed hyperscale data centre platform Zerra",
-          "url": "https://www.cliffordchance.com/news/news/2026/11/clifford-chance-acts-as-legal-adviser-to-macquarie-capital-on-its-investment-in-agp-backed-hyperscale-data-centre-platform-zerra.html",
-          "date": "2026-11-19T05:15:00.000Z"
+          "title": "Clifford Chance advises L&G on €145 million secured loan for Citycon",
+          "url": "https://www.cliffordchance.com/news/news/2026/12/clifford-chance-advises-lg-on-145-million-secured-loan-for-citycon.html",
+          "date": "2026-12-22T12:03:00.000Z"
         },
         {
-          "title": "Clifford Chance has advised NLB on its €350 million AT1 bond issuance",
-          "url": "https://www.cliffordchance.com/news/news/2026/11/clifford-chance-has-advised-nlb-on-its-350-million-at1-bond-issuance.html",
-          "date": "2026-11-18T11:24:00.000Z"
+          "title": "Clifford Chance advises Colesco Capital on its debut credit fund as the firm surpasses €1.5 billion in AUM",
+          "url": "https://www.cliffordchance.com/news/news/2026/12/clifford-chance-advises-colesco-capital-on-its-debut-credit-fund-as-the-firm-surpasses-15-billion-in-aum.html",
+          "date": "2026-12-22T10:13:00.000Z"
         },
         {
-          "title": "Clifford Chance strengthens global Private Capital offering with hire of Viktor Leisnert and Milad Kamali",
-          "url": "https://www.cliffordchance.com/news/news/2026/11/clifford-chance-strengthens-global-private-capital-offering-with-hire-of-viktor-leisnert-and-milad-kamali.html",
-          "date": "2026-11-18T10:56:00.000Z"
+          "title": "Clifford Chance advises Blue Elephant Energy and TPSolar on BESS Zuidvelde project",
+          "url": "https://www.cliffordchance.com/news/news/2026/12/clifford-chance-advises-blue-elephant-energy-and-tpsolar-on-bess-zuidvelde-project.html",
+          "date": "2026-12-21T15:43:00.000Z"
         },
         {
-          "title": "Clifford Chance advises Joint Global Coordinators on Avantium’s €55 million equity raise",
-          "url": "https://www.cliffordchance.com/news/news/2026/11/clifford-chance-advises-joint-global-coordinators-on-avantiums-55-million-equity-raise.html",
-          "date": "2026-11-17T12:08:00.000Z"
+          "title": "Clifford Chance advises Rabobank on increasing its stake in Kepler Cheuvreux to 9.9%",
+          "url": "https://www.cliffordchance.com/news/news/2026/12/clifford-chance-advises-rabobank-on-increasing-its-stake-in-kepler-cheuvreux-to-99.html",
+          "date": "2026-12-21T14:11:00.000Z"
         },
         {
-          "title": "Clifford Chance advises SF REIT on proposed disposal of logistics property portfolio and delisting",
-          "url": "https://www.cliffordchance.com/news/news/2026/11/clifford-chance-advises-sf-reit-on-proposed-disposal-of-logistics-property-portfolio-and-delisting.html",
-          "date": "2026-11-17T10:32:00.000Z"
+          "title": "Clifford Chance advises IFM Investors on the acquisition of a majority stake in Aqualia",
+          "url": "https://www.cliffordchance.com/news/news/2026/12/clifford-chance-advises-ifm-investors-on-the-acquisition-of-a-majority-stake-in-aqualia.html",
+          "date": "2026-12-21T10:26:00.000Z"
         },
         {
-          "title": "Clifford Chance advises Sunco Capital on NAV financing to strengthen renewables platform",
-          "url": "https://www.cliffordchance.com/news/news/2026/11/clifford-chance-advises-sunco-capital-on-nav-financing-to-strengthen-renewables-platform.html",
-          "date": "2026-11-16T16:21:00.000Z"
+          "title": "Clifford Chance advises Hong Kong SAR Government on HK$3.3 billion tender for Hong Kong's first smart and green mass transit system",
+          "url": "https://www.cliffordchance.com/news/news/2026/12/clifford-chance-advises-hong-kong-sar-government-on-hk33-billion-tender-for-hong-kongs-first-smart-and-green-mass-transit-system.html",
+          "date": "2026-12-21T09:13:00.000Z"
         },
         {
-          "title": "Clifford Chance advises Adaspace Technology on its Hong Kong IPO and listing",
-          "url": "https://www.cliffordchance.com/news/news/2026/11/clifford-chance-advises-adaspace-technology-on-its-hong-kong-ipo-and-listing.html",
-          "date": "2026-11-13T08:26:00.000Z"
+          "title": "Clifford Chance advises ICG Strategic Equity as it leads Silver Lake's continuation vehicle for Adabas & Natural",
+          "url": "https://www.cliffordchance.com/news/news/2026/12/clifford-chance-advises-icg-strategic-equity-as-it-leads-silver-lakes-continuation-vehicle-for-adabas-natural.html",
+          "date": "2026-12-21T06:58:00.000Z"
         },
         {
-          "title": "Clifford Chance advises Eurazeo on Verto's investment in Horus Software",
-          "url": "https://www.cliffordchance.com/news/news/2026/11/clifford-chance-advises-eurazeo-on-vertos-investment-in-horus-software.html",
-          "date": "2026-11-12T15:39:00.000Z"
+          "title": "Clifford Chance advises on senior secured A/B bond refinancing for the Ferrocarril Central railway in Uruguay",
+          "url": "https://www.cliffordchance.com/news/news/2026/12/clifford-chance-advises-on-senior-secured-ab-bond-refinancing-for-the-ferrocarril-central-railway-in-uruguay.html",
+          "date": "2026-12-18T21:39:00.000Z"
         },
         {
-          "title": "Clifford Chance has successfully advised Volkswagen Group on its €1.95 billion dual-tranche green hybrid bond issuance",
-          "url": "https://www.cliffordchance.com/news/news/2026/11/clifford-chance-has-successfully-advised-volkswagen-group-on-its-195-billion-dual-tranche-green-hybrid-bond-issuance.html",
-          "date": "2026-11-12T12:18:00.000Z"
+          "title": "Clifford Chance advises on €200 million ICIEC-covered financing for the Mersin–Adana–Gaziantep high-speed railway project in Türkiye",
+          "url": "https://www.cliffordchance.com/news/news/2026/12/clifford-chance-advises-on-200-million-iciec-covered-financing-for-the-mersinadanagaziantep-high-speed-railway-project-in-trkiye.html",
+          "date": "2026-12-18T14:03:00.000Z"
         },
         {
-          "title": "Clifford Chance advises managers on Ahold Delhaize’s €1.1 billion dual-tranche notes issuance",
-          "url": "https://www.cliffordchance.com/news/news/2026/11/clifford-chance-advises-managers-on-ahold-delhaizes-11-billion-dual-tranche-notes-issuance.html",
-          "date": "2026-11-12T09:44:23.000Z"
+          "title": "Clifford Chance advises CITIC Securities on PAG's pre-conditional voluntary conditional general cash offer for A-Living Smart City Services",
+          "url": "https://www.cliffordchance.com/news/news/2026/12/clifford-chance-advises-citic-securities-on-pags-pre-conditional-voluntary-conditional-general-cash-offer-for-a-living-smart-city-services.html",
+          "date": "2026-12-18T04:25:00.000Z"
         },
         {
-          "title": "Clifford Chance advises Airbus on the establishment of Alpha Component Solutions, joint venture with Air France dedicated to Airbus A350 component support",
-          "url": "https://www.cliffordchance.com/news/news/2026/11/clifford-chance-advises-airbus-on-the-establishment-of-alpha-component-solutions-joint-venture-with-air-france-dedicated-to-airbus-a350-component-support.html",
-          "date": "2026-11-12T09:22:00.000Z"
+          "title": "Clifford Chance advises on Qair Polska's debut PLN 226 million green bond issuance",
+          "url": "https://www.cliffordchance.com/news/news/2026/12/clifford-chance-advises-on-qair-polskas-debut-pln-226-million-green-bond-issuance.html",
+          "date": "2026-12-17T16:23:00.000Z"
+        },
+        {
+          "title": "Clifford Chance advises APAR Industries on proposed acquisition of 50% stake in Lessius NV",
+          "url": "https://www.cliffordchance.com/news/news/2026/12/clifford-chance-advises-apar-industries-on-proposed-acquisition-of-50-stake-in-lessius-nv.html",
+          "date": "2026-12-17T13:35:00.000Z"
         }
       ]
     }
@@ -1402,6 +1407,21 @@
         "Check bidder, seller, financing and regulatory counsel disclosures",
         "Establish value basis or explicit non-disclosure",
         "Purchase price, funding, transaction announcement date, named buyer/seller counsel and exact contractual consent terms not established. Company material corroborates buyer identity/business context only; trade reporting relies on CMA for the regulatory finding. Monitor 26 November undertakings and subsequent decision."
+      ]
+    },
+    {
+      "id": "akzonobel-axalta",
+      "title": "AkzoNobel / Axalta",
+      "reviewedOn": "2026-11-25",
+      "sourceLinks": 4,
+      "findings": 4,
+      "adviserAssociations": 0,
+      "priority": 2,
+      "tasks": [
+        "Check bidder, seller, financing and regulatory counsel disclosures",
+        "Latest amended agreement and current shareholder approvals require inspection.",
+        "Independent corroboration of advisers and firm registry associations outstanding.",
+        "Final purchaser, binding remedies, other jurisdictional outcomes and closing remain unconfirmed."
       ]
     },
     {
@@ -1441,6 +1461,21 @@
       "tasks": [
         "Establish value basis or explicit non-disclosure",
         "Price, funding and project-level ownership and consent status remain unverified."
+      ]
+    },
+    {
+      "id": "bridgepoint-complii",
+      "title": "Bridgepoint / Complii",
+      "reviewedOn": "2026-11-25",
+      "sourceLinks": 3,
+      "findings": 4,
+      "adviserAssociations": 1,
+      "priority": 1,
+      "tasks": [
+        "Establish value basis or explicit non-disclosure",
+        "Price, enterprise value, consideration, exact ownership and financing terms not established in reviewed primary extracts.",
+        "Completion conditions, approvals and completion date not established.",
+        "Seller counsel, management equity terms and underlying agreements require further review."
       ]
     },
     {
@@ -1497,6 +1532,21 @@
         "Price, financing and full adviser list",
         "Formal Phase 1 start and final competition decision",
         "Definitive structure and conditions beyond announcement"
+      ]
+    },
+    {
+      "id": "orbenovo-stellex-score",
+      "title": "OrbeNovo Capital / Stellex Capital Management — Score Group",
+      "reviewedOn": "2026-11-25",
+      "sourceLinks": 3,
+      "findings": 4,
+      "adviserAssociations": 1,
+      "priority": 1,
+      "tasks": [
+        "Establish value basis or explicit non-disclosure",
+        "Price, enterprise value, consideration, financing and stake percentages not established.",
+        "Exact seller entity chain, closing conditions and completion date require verification.",
+        "Buyer counsel and specialist adviser roles not established."
       ]
     },
     {
@@ -1724,13 +1774,13 @@
     {
       "id": "leita-mobico",
       "title": "Leita Mobility / Mobico Group",
-      "reviewedOn": "2026-11-24",
-      "sourceLinks": 2,
-      "findings": 3,
+      "reviewedOn": "2026-11-25",
+      "sourceLinks": 4,
+      "findings": 4,
       "adviserAssociations": 2,
       "priority": 0,
       "tasks": [
-        "Obtain the issuer’s Rule 2.7 announcement, scheme, cash confirmation and conditions; neither law firm disclosure substitutes for these.",
+        "The issuer publication notice has been inspected; the full scheme, detailed financing conditions and cash confirmation still require review.",
         "Completion, regulatory approvals and detailed debt amounts remain unestablished in this review."
       ]
     },
@@ -1751,15 +1801,16 @@
     {
       "id": "mccormick-unilever",
       "title": "McCormick / Unilever Foods",
-      "reviewedOn": "2026-11-24",
-      "sourceLinks": 7,
-      "findings": 6,
+      "reviewedOn": "2026-11-25",
+      "sourceLinks": 8,
+      "findings": 7,
       "adviserAssociations": 3,
       "priority": 0,
       "tasks": [
-        "Full Phase 1 reasons and any remedy package require further review.",
+        "Review final undertakings, remedy perimeter, approved purchaser and any subsequent CMA decision; indexed 25 November source extract reviewed, full live page retrieval incomplete.",
         "Actual debt issuance, final closing adjustment and completed separation remain unknown.",
-        "The underlying executed agreement and tax opinions have not been independently inspected in this dossier."
+        "The underlying executed agreement and tax opinions have not been independently inspected in this dossier.",
+        "Final remedy perimeter, purchaser, binding terms and implementation timetable are unconfirmed."
       ]
     },
     {

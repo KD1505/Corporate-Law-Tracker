@@ -1,6 +1,6 @@
 {
   "schemaVersion": 5,
-  "editorialAsOf": "2026-11-24",
+  "editorialAsOf": "2026-11-30",
   "records": [
     {
       "id": "ocs-mitie",
@@ -43,7 +43,7 @@
         "merger-control",
         "public-schemes"
       ],
-      "verifiedOn": "2026-11-24",
+      "verifiedOn": "2026-12-28",
       "dealType": "Public M&A",
       "parties": [
         [
@@ -276,12 +276,12 @@
       "jurisdiction": "UK",
       "category": "Transactions",
       "title": "McCormick / Unilever Foods",
-      "eventDate": "2026-11-11",
-      "status": "Phase 1 concerns",
+      "eventDate": "2026-12-15",
+      "status": "Phase 1 — proposed undertakings under consideration",
       "sector": "Consumer goods",
-      "fact": "Unilever announced the Foods combination on 31 March. Its October update said the transaction remained on track; on 11 November the CMA found potential competition concerns requiring an acceptable remedy to avoid a Phase 2 referral.",
+      "fact": "The CMA has until 27 January 2027 to decide whether to accept McCormick's proposed sale of the Colman's brand in place of a Phase 2 investigation. It can extend that to 25 March for special reasons. Its decision, published on 15 December, requires a buyer to be signed and found suitable before the undertakings are accepted. Clearance has not been established. The Foods combination was announced on 31 March.",
       "analysis": "The case illustrates how anticipated competition remedies can change the economic perimeter of a deal. A buyer must test whether any divestment would undermine the investment thesis or financing model.",
-      "watch": "Check subsequent decisions and any published commitments; this is not a live status guarantee.",
+      "watch": "Named buyer for Colman’s, the CMA consultation on that buyer and the undertakings, then the 27 January 2027 decision date.",
       "sources": [
         {
           "name": "CMA case",
@@ -310,13 +310,21 @@
         {
           "name": "Cleary Gottlieb mandate",
           "url": "https://www.clearygottlieb.com/news-and-insights/news-listing/mccormick-in-44-8-billion-merger-with-unilevers-foods-business"
+        },
+        {
+          "name": "CMA remedy announcement — 25 November",
+          "url": "https://www.gov.uk/government/news/mccormick-offers-remedies-to-resolve-competition-concerns-in-unilever-foods-deal"
+        },
+        {
+          "name": "CMA decision that undertakings might be accepted, published 15 December 2026",
+          "url": "https://assets.publishing.service.gov.uk/media/6b2010adb13e8be19e32d1ae/McCormick-Unilever_full_text_decision.pdf"
         }
       ],
       "related": [
         "merger-control",
         "valuation"
       ],
-      "verifiedOn": "2026-11-24",
+      "verifiedOn": "2026-12-27",
       "dealType": "Cross-border M&A",
       "parties": [
         [
@@ -387,7 +395,7 @@
         }
       ],
       "financing": "The announcement identifies Citi, Goldman Sachs Bank USA and Morgan Stanley Senior Funding as bridge financing providers; the intended permanent funding includes new debt and cash.",
-      "regulatory": "CMA Phase 1 concerns are not a prohibition. Shareholder approval, regulatory clearances and separation conditions remain relevant.",
+      "regulatory": "The CMA's concerns relate to dry ingredient mixes and dry sauces sold to UK retailers. It considers proposed undertakings potentially acceptable, subject to an upfront buyer and public consultation; it has until 27 January 2027, extendable to 25 March, to accept them or refer to Phase 2. Other regulatory and transaction conditions remain relevant.",
       "timeline": [
         {
           "date": "2026-03-31",
@@ -403,11 +411,23 @@
           "date": "2026-11-11",
           "event": "CMA announced competition concerns",
           "source": "https://www.gov.uk/cma-cases/mccormick-slash-unilever-merger-inquiry"
+        },
+        {
+          "date": "2026-11-25",
+          "event": "CMA said the proposed undertakings may address competition concerns; no final acceptance established",
+          "source": "https://www.gov.uk/government/news/mccormick-offers-remedies-to-resolve-competition-concerns-in-unilever-foods-deal"
+        },
+        {
+          "date": "2026-12-15",
+          "event": "CMA published its decision that the undertakings might be accepted",
+          "source": "https://assets.publishing.service.gov.uk/media/6b2010adb13e8be19e32d1ae/McCormick-Unilever_full_text_decision.pdf"
         }
       ],
       "legalWork": "Carve-out perimeter, transition services, tax structuring, financing commitments and remedy allocation should be negotiated together. Assess whether a required divestment would undermine the economics of the combined foods business.",
       "interview": "How does a carve-out differ from a simple share acquisition, and what happens to the financing case if competition remedies remove profitable brands?",
       "factSources": [
+        "https://assets.publishing.service.gov.uk/media/6b2010adb13e8be19e32d1ae/McCormick-Unilever_full_text_decision.pdf",
+        "https://www.gov.uk/government/news/mccormick-offers-remedies-to-resolve-competition-concerns-in-unilever-foods-deal",
         "https://www.gov.uk/cma-cases/mccormick-slash-unilever-merger-inquiry",
         "https://www.unilever.com/news/press-and-media/press-releases/2026/unilever-announces-the-combination-of-unilever-foods-with-mccormick/",
         "https://www.unilever.com/news/press-and-media/press-releases/2026/continued-strong-performance-in-the-third-quarter/",
@@ -437,7 +457,7 @@
         }
       ],
       "research": {
-        "reviewedOn": "2026-11-24",
+        "reviewedOn": "2026-12-27",
         "claims": [
           {
             "heading": "Perimeter and consideration",
@@ -514,17 +534,17 @@
           },
           {
             "heading": "Current competition procedure",
-            "text": "CMA opened formal Phase 1 on 16 September and on 11 November identified potential substantial lessening of competition. An in-depth referral can be avoided if acceptable undertakings are offered. The published case has not established clearance. The parties' mid-2027 closing expectation remains conditional.",
+            "text": "After identifying concerns on 11 November, the CMA stated on 25 November that the offered undertakings, potentially with modifications, might be acceptable. Final acceptance is not established. The proposed sale of the Colman's brand to an approved purchaser is a remedy proposal, not an agreed disposal or completed merger.",
             "evidence": [
+              {
+                "url": "https://www.gov.uk/government/news/mccormick-offers-remedies-to-resolve-competition-concerns-in-unilever-foods-deal",
+                "publisher": "CMA",
+                "locator": "25 November announcement — proposed divestment and conditional clearance"
+              },
               {
                 "url": "https://www.gov.uk/cma-cases/mccormick-slash-unilever-merger-inquiry",
                 "publisher": "CMA",
-                "locator": "Phase 1 / decision and timetable"
-              },
-              {
-                "url": "https://www.clearygottlieb.com/news-and-insights/news-listing/mccormick-in-44-8-billion-merger-with-unilevers-foods-business",
-                "publisher": "Cleary Gottlieb",
-                "locator": "Expected closing subject to approvals"
+                "locator": "25 November case update (indexed official extract; direct open returned older snapshot)"
               }
             ],
             "qualification": "documented"
@@ -547,6 +567,35 @@
                 "url": "https://www.clearygottlieb.com/news-and-insights/news-listing/mccormick-in-44-8-billion-merger-with-unilevers-foods-business",
                 "publisher": "Cleary Gottlieb",
                 "locator": "Client and specialist teams"
+              }
+            ],
+            "qualification": "documented"
+          },
+          {
+            "heading": "Proposed UK divestment",
+            "text": "McCormick has proposed disposing of the Colman's brand to a purchaser approved by the regulator. The CMA considers the proposal potentially sufficient, but must evaluate it before accepting binding undertakings.",
+            "evidence": [
+              {
+                "url": "https://www.gov.uk/government/news/mccormick-offers-remedies-to-resolve-competition-concerns-in-unilever-foods-deal",
+                "publisher": "CMA",
+                "locator": "25 November press release: proposed remedy and next steps"
+              },
+              {
+                "url": "https://www.gov.uk/cma-cases/mccormick-slash-unilever-merger-inquiry",
+                "publisher": "CMA",
+                "locator": "Phase 1: 25 November update"
+              }
+            ],
+            "qualification": "documented"
+          },
+          {
+            "heading": "Remedy timetable and buyer condition",
+            "text": "The proposed package would divest the entire Colman's brand globally with recipes, know-how and dedicated production assets. The CMA would accept it only after McCormick has signed with a buyer the CMA considers suitable. No upfront buyer had been identified in the 25 November decision, which describes a sales process that had attracted interest.",
+            "evidence": [
+              {
+                "url": "https://assets.publishing.service.gov.uk/media/6b2010adb13e8be19e32d1ae/McCormick-Unilever_full_text_decision.pdf",
+                "publisher": "CMA",
+                "locator": "Paragraphs 8, 15–18 and 25"
               }
             ],
             "qualification": "documented"
@@ -608,17 +657,34 @@
             "title": "Cleary Gottlieb mandate",
             "url": "https://www.clearygottlieb.com/news-and-insights/news-listing/mccormick-in-44-8-billion-merger-with-unilevers-foods-business",
             "purpose": "McCormick mandate and specialist workstreams"
+          },
+          {
+            "title": "CMA remedy announcement",
+            "url": "https://www.gov.uk/government/news/mccormick-offers-remedies-to-resolve-competition-concerns-in-unilever-foods-deal",
+            "purpose": "Proposed Colman's disposal and next procedural stage"
+          },
+          {
+            "title": "CMA decision that undertakings might be accepted, published 15 December 2026",
+            "url": "https://assets.publishing.service.gov.uk/media/6b2010adb13e8be19e32d1ae/McCormick-Unilever_full_text_decision.pdf",
+            "purpose": "Colman’s divestment package, upfront buyer condition and decision timetable"
           }
         ],
         "openQuestions": [
-          "Full Phase 1 reasons and any remedy package require further review.",
+          "Review final undertakings, remedy perimeter, approved purchaser and any subsequent CMA decision; indexed 25 November source extract reviewed, full live page retrieval incomplete.",
           "Actual debt issuance, final closing adjustment and completed separation remain unknown.",
-          "The underlying executed agreement and tax opinions have not been independently inspected in this dossier."
+          "The underlying executed agreement and tax opinions have not been independently inspected in this dossier.",
+          "Final remedy perimeter, purchaser, binding terms and implementation timetable are unconfirmed."
         ],
         "relatedDeals": [
           "carlsberg-britvic",
           "greencore-bakkavor"
         ]
+      },
+      "evidenceScope": "25 November lifecycle update based on dated official indexed extracts; direct case-page retrieval returned an older snapshot. Prior dossier evidence retained; this is not independent certification.",
+      "deadline": {
+        "date": "2027-01-27",
+        "label": "CMA decision on whether to accept undertakings (extendable)",
+        "source": "https://assets.publishing.service.gov.uk/media/6b2010adb13e8be19e32d1ae/McCormick-Unilever_full_text_decision.pdf"
       }
     },
     {
@@ -661,7 +727,7 @@
       "related": [
         "merger-control"
       ],
-      "verifiedOn": "2026-11-24",
+      "verifiedOn": "2026-12-26",
       "dealType": "Public-interest M&A",
       "parties": [
         [
@@ -2232,15 +2298,15 @@
     },
     {
       "jurisdiction": "UK",
-      "verifiedOn": "2026-11-24",
+      "verifiedOn": "2026-12-29",
       "id": "leita-mobico",
       "category": "Transactions",
       "title": "Leita Mobility / Mobico Group",
-      "eventDate": "2026-10-30",
-      "announcedOn": "2026-10-30",
-      "status": "Recommended cash offer announced",
+      "eventDate": "2026-12-17",
+      "announcedOn": "2026-10-29",
+      "status": "Shareholders approved scheme; court sanction pending",
       "sector": "Transport",
-      "fact": "The recommended cash acquisition of UK-listed Mobico was announced at 46p per share, with an intended scheme of arrangement. The disclosed equity valuation was approximately £308m and enterprise valuation approximately £2.3bn.",
+      "fact": "Mobico shareholders approved Leita Mobility's recommended 46p per share cash acquisition on 17 December 2026. TheBusinessDesk reports 92.52% of votes cast at the general meeting were in favour. The scheme still requires court sanction before it can take effect.",
       "values": [
         {
           "label": "Equity value",
@@ -2273,8 +2339,8 @@
           "disclosure": "stated"
         }
       ],
-      "analysis": "The gap between equity and enterprise valuation makes the capital structure central to the investment thesis. Do not infer net debt from the gap without checking the valuation definitions. A scheme requires its own shareholder and court process; lenders also need certainty on funding and closing.",
-      "watch": "Scheme timetable, applicable approvals and completion announcements.",
+      "analysis": "The gap between equity and enterprise valuation makes the capital structure central to the investment thesis. Do not infer net debt from the gap without checking the valuation definitions. A scheme requires its own shareholder and court process; lenders also need certainty on funding and closing. The key practical distinction is between the value shareholders receive and the enterprise-wide capital commitments that the new owners must manage. Transport operators can have significant financing and operating obligations relating to fleets, depots, concessions and long-term service contracts. It would be premature to allocate the entire disclosed valuation gap to conventional borrowings without a definition-level reconciliation. A buyer's diligence should connect operating cash generation to the cost of maintaining and replacing assets, contractual payment terms and potential refinancing requirements. A public scheme also separates the date shareholders vote from the date the transfer becomes effective. Shareholder support is now established, but court sanction and the other closing conditions have distinct evidential requirements. The presence of an existing shareholder in the acquiring ownership chain makes it especially important to inspect the scheme's actual recommendation and voting arrangements, rather than assume that a particular conflict protocol applies. The lender counsel disclosure identifies specialist workstreams but not the final economic terms of debt.",
+      "watch": "Court sanction hearing, then scheme effectiveness. The full scheme document was not inspected in this update.",
       "sources": [
         {
           "name": "Freshfields target mandate",
@@ -2283,6 +2349,18 @@
         {
           "name": "Clifford Chance financing mandate",
           "url": "https://www.cliffordchance.com/news/news/2026/11/clifford-chance-advises-on-the-financing-of-cmc-group-and-asterion-industrial-partners-recommended-cash-offer-for-mobico-group.html"
+        },
+        {
+          "name": "Mobico RNS 5251E — scheme publication announcement (syndicated)",
+          "url": "https://www.tradingview.com/news/reuters.com,2026-11-25:newsml_RSY5251Ea:0-reg-mobico-group-plc-publication-of-scheme-document/"
+        },
+        {
+          "name": "Mobico — offer document access and disclaimer",
+          "url": "https://www.mobicogroup.com/investors/important-disclaimer-offer"
+        },
+        {
+          "name": "TheBusinessDesk — shareholder vote report, 17 December 2026",
+          "url": "https://www.thebusinessdesk.com/westmidlands/news/2120694-national-express-owner-mobico-moves-closer-to-308m-spanish-takeover-after-shareholder-vote"
         }
       ],
       "related": [
@@ -2326,15 +2404,25 @@
       "financing": "Clifford Chance disclosed financing work; detailed debt terms not verified. Equity and enterprise valuations are separately disclosed.",
       "timeline": [
         {
-          "date": "2026-10-30",
-          "event": "Recommended acquisition announced",
-          "source": "https://www.freshfields.com/en/our-thinking/news/news-search/2026/10/freshfields-advises-mobico-on-its-recommended-acquisition-by-leita-mobility"
+          "date": "2026-10-29",
+          "event": "Recommended cash acquisition agreed (issuer announcement date confirmed in 25 November notice)",
+          "source": "https://www.tradingview.com/news/reuters.com,2026-11-25:newsml_RSY5251Ea:0-reg-mobico-group-plc-publication-of-scheme-document/"
+        },
+        {
+          "date": "2026-11-25",
+          "event": "Issuer announces scheme publication and 17 December meetings",
+          "source": "https://www.tradingview.com/news/reuters.com,2026-11-25:newsml_RSY5251Ea:0-reg-mobico-group-plc-publication-of-scheme-document/"
+        },
+        {
+          "date": "2026-12-17",
+          "event": "Shareholder approval of the takeover reported",
+          "source": "https://www.thebusinessdesk.com/westmidlands/news/2120694-national-express-owner-mobico-moves-closer-to-308m-spanish-takeover-after-shareholder-vote"
         }
       ],
       "legalWork": "Model equity bridge and existing debt treatment, test cash confirmation and financing conditions, prepare scheme timetable and coordinate regulatory work. Review change-of-control clauses in transport concessions.",
       "interview": "Why can a £308m equity offer imply a £2.3bn enterprise valuation? Which debt and cash definitions must be checked?",
       "research": {
-        "reviewedOn": "2026-11-24",
+        "reviewedOn": "2026-12-29",
         "claims": [
           {
             "heading": "Bidder ownership and target perimeter",
@@ -2386,6 +2474,23 @@
               }
             ],
             "qualification": "documented"
+          },
+          {
+            "heading": "Shareholder and court process",
+            "text": "The 25 November issuer release set the Court Meeting and General Meeting for 17 December. TheBusinessDesk reported that day that shareholders had approved the takeover, with 92.52% of votes cast at the general meeting in favour, and that court approval was still needed. Approval does not make the scheme effective. The separate Court Meeting figures are not recorded here.",
+            "evidence": [
+              {
+                "url": "https://www.thebusinessdesk.com/westmidlands/news/2120694-national-express-owner-mobico-moves-closer-to-308m-spanish-takeover-after-shareholder-vote",
+                "publisher": "TheBusinessDesk",
+                "locator": "17 December 2026 report"
+              },
+              {
+                "url": "https://www.tradingview.com/news/reuters.com,2026-11-25:newsml_RSY5251Ea:0-reg-mobico-group-plc-publication-of-scheme-document/",
+                "publisher": "Mobico (RNS 5251E)",
+                "locator": "Notices of the Court Meeting and General Meeting"
+              }
+            ],
+            "qualification": "documented"
           }
         ],
         "workstreams": [
@@ -2412,6 +2517,24 @@
             "question": "Which public contracts and licences could have change-of-control constraints?",
             "why": "Review concessions, regulated operating licences, public procurement contracts and vehicle fleet financing across relevant countries.",
             "documents": "Operating contracts; consent register; local law diligence."
+          },
+          {
+            "name": "Completion timetable",
+            "question": "What could still prevent completion after the shareholder votes?",
+            "why": "Build separate lines for shareholder approvals, sanction hearing, satisfaction or waiver of other conditions, funding availability and effectiveness. Assign each an evidence source and distinguish planned dates from confirmed events.",
+            "documents": "Issuer scheme timetable; court notices; conditions and funding documents."
+          },
+          {
+            "name": "Fleet and concessions",
+            "question": "How do operating obligations affect financing capacity?",
+            "why": "Identify the actual ownership or lease structure of fleets and depots, renewal capital expenditure, concession duration and cash-flow restrictions. Review change-of-control consent and termination terms rather than assuming all public contracts are affected.",
+            "documents": "Fleet and lease schedules; concessions; operating cash-flow forecast."
+          },
+          {
+            "name": "Stakeholder and funding risk",
+            "question": "How should legal and finance teams reconcile the equity purchase with the wider balance sheet?",
+            "why": "Map existing debt maturity, guarantees, security, potential repayment triggers and available facilities. Reconcile defined enterprise value adjustments and assess which obligations survive closing. Do not infer a financing quantum from headline valuation.",
+            "documents": "Current debt disclosures; offer definitions; cash confirmation; financing commitments."
           }
         ],
         "documents": [
@@ -2424,11 +2547,26 @@
             "title": "Clifford Chance mandate",
             "url": "https://www.cliffordchance.com/news/news/2026/11/clifford-chance-advises-on-the-financing-of-cmc-group-and-asterion-industrial-partners-recommended-cash-offer-for-mobico-group.html",
             "purpose": "Independent lender-side confirmation of valuations and specialist workstreams"
+          },
+          {
+            "title": "Mobico RNS 5251E",
+            "url": "https://www.tradingview.com/news/reuters.com,2026-11-25:newsml_RSY5251Ea:0-reg-mobico-group-plc-publication-of-scheme-document/",
+            "purpose": "Issuer publication notice and meeting timetable"
+          },
+          {
+            "title": "Mobico offer hub",
+            "url": "https://www.mobicogroup.com/investors/important-disclaimer-offer",
+            "purpose": "Access notice for operative documents; jurisdictional restrictions apply"
+          },
+          {
+            "title": "TheBusinessDesk report",
+            "url": "https://www.thebusinessdesk.com/westmidlands/news/2120694-national-express-owner-mobico-moves-closer-to-308m-spanish-takeover-after-shareholder-vote",
+            "purpose": "Press report of the shareholder vote and outstanding court approval"
           }
         ],
         "openQuestions": [
-          "Obtain the issuer’s Rule 2.7 announcement, scheme, cash confirmation and conditions; neither law firm disclosure substitutes for these.",
-          "Completion, regulatory approvals and detailed debt amounts remain unestablished in this review."
+          "The vote result rests on a press report; the full scheme, detailed financing conditions and cash confirmation still require review.",
+          "Court sanction, remaining regulatory approvals, completion and detailed debt amounts are not established."
         ],
         "relatedDeals": [
           "ocs-mitie",
@@ -2437,8 +2575,12 @@
       },
       "factSources": [
         "https://www.freshfields.com/en/our-thinking/news/news-search/2026/10/freshfields-advises-mobico-on-its-recommended-acquisition-by-leita-mobility",
-        "https://www.cliffordchance.com/news/news/2026/11/clifford-chance-advises-on-the-financing-of-cmc-group-and-asterion-industrial-partners-recommended-cash-offer-for-mobico-group.html"
-      ]
+        "https://www.cliffordchance.com/news/news/2026/11/clifford-chance-advises-on-the-financing-of-cmc-group-and-asterion-industrial-partners-recommended-cash-offer-for-mobico-group.html",
+        "https://www.tradingview.com/news/reuters.com,2026-11-25:newsml_RSY5251Ea:0-reg-mobico-group-plc-publication-of-scheme-document/",
+        "https://www.mobicogroup.com/investors/important-disclaimer-offer",
+        "https://www.thebusinessdesk.com/westmidlands/news/2120694-national-express-owner-mobico-moves-closer-to-308m-spanish-takeover-after-shareholder-vote"
+      ],
+      "regulatory": "Part 26 scheme. Shareholder approval was reported on 17 December 2026. Court sanction remains outstanding, and the status of the other conditions was not checked against a scheme document. The 25 November issuer announcement anticipated effectiveness in the first half of 2027."
     },
     {
       "jurisdiction": "UK",
@@ -4538,11 +4680,11 @@
     {
       "jurisdiction": "UK",
       "category": "Transactions",
-      "verifiedOn": "2026-11-24",
+      "verifiedOn": "2026-12-23",
       "id": "vivisol-airliquide",
       "title": "Vivisol / Air Liquide UK home oxygen business",
-      "eventDate": "2026-11-19",
-      "status": "Phase 1 concerns",
+      "eventDate": "2026-12-02",
+      "status": "Abandoned after CMA Phase 1 concerns",
       "sector": "Healthcare",
       "dealType": "M&A / regulatory review",
       "parties": [
@@ -4560,11 +4702,11 @@
         ]
       ],
       "structure": "Business asset acquisition pursuant to a Business Purchase Agreement; price not established.",
-      "fact": "The CMA found a realistic prospect of substantial lessening of competition in UK home oxygen services. Its Phase 1 summary identifies four existing suppliers and two alternatives after the merger, one a relatively weak constraint. Undertakings are due by 26 November 2026.",
-      "regulatory": "Phase 1 concerns, not prohibition: CMA applied the share of supply test and assessed prevailing competition as the counterfactual. If no sufficient undertaking is offered, an in-depth reference follows under Enterprise Act 2002 sections 33(1) and 34ZA(2).",
-      "analysis": "The transferred assets serve one region, but the CMA assessed competition nationally. A remedy must address viable competitive alternatives and patient-service continuity rather than simply transfer nominal assets. The CMA found entry or expansion difficult; this is the regulator's assessment, not a prediction of a final decision.",
-      "legalWork": "Assess regional supply and tender alternatives, continuity of patient services and viability of possible remedies; do not assume divestment terms.",
-      "watch": "Check undertakings deadline and subsequent CMA decision. Price, seller and buyer counsel remain unverified.",
+      "fact": "Vivisol abandoned its proposed purchase of Air Liquide's UK home oxygen services business. The CMA recorded the abandonment on 2 December 2026, after receiving assurances from Vivisol on 1 December, and did not refer the merger to Phase 2. On 19 November it had found a realistic prospect of a substantial lessening of competition in UK home oxygen services.",
+      "regulatory": "Case closed at Phase 1 following abandonment; there was no Phase 2 reference and no prohibition decision. The CMA had applied the share of supply test, assessed prevailing competition as the counterfactual and set 26 November 2026 for offers of undertakings in lieu. The full Phase 1 decision was published on 22 December 2026.",
+      "analysis": "The transferred assets served one region, but the CMA assessed competition nationally. A remedy would have needed to address viable competitive alternatives and patient-service continuity rather than simply transfer nominal assets. The CMA found entry or expansion difficult. The parties abandoned before any Phase 2 reference; the reviewed CMA page does not explain why, so the abandonment should not be read as a concession of the CMA's findings.",
+      "legalWork": "Review termination and cost-allocation provisions, unwind transition planning, and confirm continuity of patient services and staff arrangements with the seller; the actual agreement terms are not established.",
+      "watch": "CMA case closed. Any future sale of the business would be a new transaction. Price, termination terms, and seller and buyer counsel remain unverified.",
       "interview": "Why is continuity of supply important when considering remedies in healthcare?",
       "timeline": [
         {
@@ -4581,6 +4723,16 @@
           "date": "2026-11-19",
           "event": "Phase 1 concerns",
           "source": "https://www.gov.uk/cma-cases/vivisol-slash-air-liquide-home-oxygen-services-business-merger-inquiry"
+        },
+        {
+          "date": "2026-12-02",
+          "event": "Merger abandoned; CMA case closed without a Phase 2 reference",
+          "source": "https://www.gov.uk/cma-cases/vivisol-slash-air-liquide-home-oxygen-services-business-merger-inquiry"
+        },
+        {
+          "date": "2026-12-22",
+          "event": "Full text of the Phase 1 decision published",
+          "source": "https://assets.publishing.service.gov.uk/media/6b2a4b4bf215a409f68a5270/Vivisol_Air_Liquide_Full_text_decision_.pdf"
         }
       ],
       "sources": [
@@ -4599,21 +4751,21 @@
         {
           "name": "gasworld — 19 November report, business perimeter; relies on CMA for regulatory finding",
           "url": "https://www.gasworld.com/story/vivisols-air-liquide-home-oxygen-deal-faces-deeper-probe-by-uk-regulator/2264415.article/"
+        },
+        {
+          "name": "CMA full text Phase 1 decision (published 22 December 2026)",
+          "url": "https://assets.publishing.service.gov.uk/media/6b2a4b4bf215a409f68a5270/Vivisol_Air_Liquide_Full_text_decision_.pdf"
         }
       ],
       "related": [
         "merger-control"
       ],
       "factSources": [
+        "https://www.gov.uk/cma-cases/vivisol-slash-air-liquide-home-oxygen-services-business-merger-inquiry",
         "https://assets.publishing.service.gov.uk/media/6afe99192ee8ec8187b570fa/Summary_of_phase_1_decision.pdf"
       ],
-      "deadline": {
-        "date": "2026-11-26",
-        "label": "Deadline for undertakings in lieu",
-        "source": "https://assets.publishing.service.gov.uk/media/6afe99192ee8ec8187b570fa/Summary_of_phase_1_decision.pdf"
-      },
       "research": {
-        "reviewedOn": "2026-11-24",
+        "reviewedOn": "2026-12-23",
         "claims": [
           {
             "heading": "Buyer identity and service context",
@@ -4650,18 +4802,18 @@
             "qualification": "documented"
           },
           {
-            "heading": "Phase 1 and remedy deadline",
-            "text": "The case opened 11 August and formal inquiry launched 24 September. The 19 November Phase 1 finding requires acceptable undertakings to avoid Phase 2; the summary states 26 November for offers. This is not a final prohibition.",
+            "heading": "Phase 1 outcome and abandonment",
+            "text": "The case opened on 11 August and the formal inquiry launched on 24 September. The 19 November Phase 1 decision gave the parties until 26 November to offer undertakings. The CMA page then records assurances from Vivisol on 1 December that the merger had been abandoned, and closes the case on 2 December. This is an abandonment, not a prohibition.",
             "evidence": [
               {
-                "publisher": "CMA",
                 "url": "https://www.gov.uk/cma-cases/vivisol-slash-air-liquide-home-oxygen-services-business-merger-inquiry",
-                "locator": "Statutory timetable and 19 November Phase 1 announcement"
+                "publisher": "CMA",
+                "locator": "Statutory timetable and 2 December abandonment notice"
               },
               {
+                "url": "https://assets.publishing.service.gov.uk/media/6b2a4b4bf215a409f68a5270/Vivisol_Air_Liquide_Full_text_decision_.pdf",
                 "publisher": "CMA",
-                "url": "https://assets.publishing.service.gov.uk/media/6afe99192ee8ec8187b570fa/Summary_of_phase_1_decision.pdf",
-                "locator": "Phase 1 summary, transaction and competition assessment"
+                "locator": "Full text decision, paragraph 182"
               }
             ],
             "qualification": "documented"
@@ -4730,10 +4882,16 @@
             "title": "gasworld",
             "url": "https://www.gasworld.com/story/vivisols-air-liquide-home-oxygen-deal-faces-deeper-probe-by-uk-regulator/2264415.article/",
             "purpose": "19 November report, business perimeter; relies on CMA for regulatory finding"
+          },
+          {
+            "title": "CMA full text decision",
+            "url": "https://assets.publishing.service.gov.uk/media/6b2a4b4bf215a409f68a5270/Vivisol_Air_Liquide_Full_text_decision_.pdf",
+            "purpose": "Full Phase 1 reasoning, paragraph 182 on undertakings timetable"
           }
         ],
         "openQuestions": [
-          "Purchase price, funding, transaction announcement date, named buyer/seller counsel and exact contractual consent terms not established. Company material corroborates buyer identity/business context only; trade reporting relies on CMA for the regulatory finding. Monitor 26 November undertakings and subsequent decision."
+          "Purchase price, funding, transaction announcement date, named buyer and seller counsel and exact contractual consent terms are not established. Company material corroborates buyer identity and business context only; trade reporting relies on the CMA for the regulatory finding.",
+          "The reviewed CMA page does not give commercial reasons for the abandonment or say whether undertakings were offered."
         ],
         "relatedDeals": [
           "coop-southern",
@@ -4745,11 +4903,11 @@
     {
       "jurisdiction": "UK",
       "category": "Transactions",
-      "verifiedOn": "2026-11-24",
+      "verifiedOn": "2026-12-28",
       "id": "firstcash-ramsdens",
       "title": "FirstCash / Ramsdens",
-      "eventDate": "2026-10-26",
-      "status": "Phase 1 inquiry",
+      "eventDate": "2026-12-22",
+      "status": "Phase 1 concerns; undertakings due 31 December",
       "sector": "Financial services",
       "dealType": "Public M&A",
       "parties": [
@@ -4763,11 +4921,11 @@
         ]
       ],
       "structure": "Recommended cash acquisition through a scheme of arrangement by Chess Bidco, an indirect FirstCash subsidiary; revised terms announced 16 July.",
-      "fact": "FirstCash's Chess Bidco agreed an initial offer on 23 June and increased it on 16 July to 675p cash per share plus up to 9p permitted dividends. The revised fully diluted value is approximately £232m including dividends. CMA launched Phase 1 on 26 October.",
-      "regulatory": "CMA launched its formal inquiry into the anticipated acquisition on 26 October.",
-      "analysis": "The published procedural milestone identifies regulatory risk, not a completed or prohibited transaction. Transaction economics require separate issuer or party evidence.",
-      "legalWork": "Assess market overlap in relevant consumer financial services, local competition and any separate regulatory requirements; map completion conditions.",
-      "watch": "2026-12-22 — subject to extensions",
+      "fact": "On 22 December 2026 the CMA found that FirstCash's proposed acquisition of Ramsdens raises competition concerns in pawnbroking loans in local areas centred on 90 stores. It will refer the deal to Phase 2 unless acceptable undertakings are offered by 31 December. The revised July offer is 675p cash per share plus up to 9p permitted dividends, valuing Ramsdens at approximately £232m fully diluted.",
+      "regulatory": "Phase 1 decision of 22 December 2026: realistic prospect of a substantial lessening of competition in pawnbroking loans. The parties have until 31 December 2026 to offer undertakings in lieu; otherwise the CMA will refer the merger for a Phase 2 investigation. This is not a prohibition.",
+      "analysis": "The concern is local, not national: the CMA applied a four-to-three fascia threshold and identified areas centred on 90 stores. That makes store divestment an obvious remedy to analyse, though no proposed remedy has been published in the sources reviewed. The extended long-stop date gives the bidder time for a remedies process; it does not signal clearance.",
+      "legalWork": "Prepare and test undertakings in lieu against the 90 local areas, assess purchaser suitability for any store divestments, and map the CMA condition, court sanction and extended long-stop date.",
+      "watch": "31 December 2026: undertakings offer deadline. Then watch whether the CMA considers the offer or refers the merger to Phase 2.",
       "interview": "How can local market competition affect a national acquisition?",
       "timeline": [
         {
@@ -4784,12 +4942,27 @@
           "date": "2026-10-26",
           "event": "Phase 1 inquiry",
           "source": "https://www.gov.uk/cma-cases/firstcash-slash-ramsdens-merger-inquiry"
+        },
+        {
+          "date": "2026-12-08",
+          "event": "Parties agreed to extend the long-stop date to 31 May 2027, subject to court approval",
+          "source": "https://www.sec.gov/Archives/edgar/data/0000840489/000084048926000108/fcfs-20261208.htm"
+        },
+        {
+          "date": "2026-12-14",
+          "event": "Court approval of the long-stop extension reported",
+          "source": "https://www.tipranks.com/news/company-announcements/court-approves-extension-of-ramsdens-acquisition-long-stop-date"
+        },
+        {
+          "date": "2026-12-22",
+          "event": "CMA Phase 1 decision: competition concerns in local pawnbroking markets",
+          "source": "https://assets.publishing.service.gov.uk/media/6b295d25151adcdc01d0cbd7/FirstCash_Ramsdens_-_summary_of_phase_1_decision.pdf"
         }
       ],
       "deadline": {
-        "date": "2026-12-22",
-        "label": "CMA Phase 1 decision deadline",
-        "source": "https://www.gov.uk/cma-cases/firstcash-slash-ramsdens-merger-inquiry"
+        "date": "2026-12-31",
+        "label": "Last day to offer undertakings in lieu of Phase 2",
+        "source": "https://assets.publishing.service.gov.uk/media/6b295d25151adcdc01d0cbd7/FirstCash_Ramsdens_-_summary_of_phase_1_decision.pdf"
       },
       "sources": [
         {
@@ -4811,6 +4984,22 @@
         {
           "name": "Gowling WLG mandate",
           "url": "https://gowlingwlg.com/en/insights-resources/client-work/2026/capital-markets-team-advises-chess-bidco-limited"
+        },
+        {
+          "name": "CMA summary of Phase 1 decision, 22 December 2026",
+          "url": "https://assets.publishing.service.gov.uk/media/6b295d25151adcdc01d0cbd7/FirstCash_Ramsdens_-_summary_of_phase_1_decision.pdf"
+        },
+        {
+          "name": "FirstCash Form 8-K on the long-stop date, 8 December 2026",
+          "url": "https://www.sec.gov/Archives/edgar/data/0000840489/000084048926000108/fcfs-20261208.htm"
+        },
+        {
+          "name": "TipRanks — report of court approval, 14 December 2026 (secondary)",
+          "url": "https://www.tipranks.com/news/company-announcements/court-approves-extension-of-ramsdens-acquisition-long-stop-date"
+        },
+        {
+          "name": "AJ Bell — Ramsdens response to the CMA decision, 22 December 2026",
+          "url": "https://www.ajbell.co.uk/news/articles/ramsdens-says-remedies-eyed-takeover-faces-uk-competition-concerns"
         }
       ],
       "related": [
@@ -4818,6 +5007,7 @@
       ],
       "factSources": [
         "https://www.gov.uk/cma-cases/firstcash-slash-ramsdens-merger-inquiry",
+        "https://assets.publishing.service.gov.uk/media/6b295d25151adcdc01d0cbd7/FirstCash_Ramsdens_-_summary_of_phase_1_decision.pdf",
         "https://www.lse.co.uk/rns/final-recommended-cash-offer-evgpeb59alcpxqd.html",
         "https://www.sec.gov/Archives/edgar/data/840489/000110465926076623/tm2618455d1_ex2-1.htm"
       ],
@@ -4909,7 +5099,7 @@
         }
       ],
       "research": {
-        "reviewedOn": "2026-11-24",
+        "reviewedOn": "2026-12-28",
         "claims": [
           {
             "heading": "Original offer versus revised price",
@@ -4964,12 +5154,22 @@
           },
           {
             "heading": "Regulatory status",
-            "text": "The CMA opened the formal inquiry on 26 October; its published Phase 1 deadline is 22 December subject to any extension. A scheme recommendation is not evidence that competition conditions have been satisfied.",
+            "text": "The CMA opened its formal inquiry on 26 October and announced its Phase 1 decision on 22 December. It found a realistic prospect of a substantial lessening of competition in areas centred on 90 stores and gave the parties until 31 December to offer undertakings. Ramsdens said the bidder was engaging with the CMA on remedies and that it expected the acquisition to become effective in spring 2027; that is the target’s expectation, not a regulatory outcome.",
             "evidence": [
+              {
+                "url": "https://assets.publishing.service.gov.uk/media/6b295d25151adcdc01d0cbd7/FirstCash_Ramsdens_-_summary_of_phase_1_decision.pdf",
+                "publisher": "CMA",
+                "locator": "Summary of Phase 1 decision, paragraphs 2–3, 24–25 and 28"
+              },
               {
                 "url": "https://www.gov.uk/cma-cases/firstcash-slash-ramsdens-merger-inquiry",
                 "publisher": "CMA",
-                "locator": "Statutory timetable and Phase 1"
+                "locator": "Statutory timetable and 22 December update"
+              },
+              {
+                "url": "https://www.ajbell.co.uk/news/articles/ramsdens-says-remedies-eyed-takeover-faces-uk-competition-concerns",
+                "publisher": "AJ Bell",
+                "locator": "Report of Ramsdens statement, 22 December 2026"
               }
             ],
             "qualification": "documented"
@@ -5048,12 +5248,22 @@
             "title": "Gowling WLG mandate",
             "url": "https://gowlingwlg.com/en/insights-resources/client-work/2026/capital-markets-team-advises-chess-bidco-limited",
             "purpose": "Separate English counsel mandate confirmation"
+          },
+          {
+            "title": "CMA summary of Phase 1 decision",
+            "url": "https://assets.publishing.service.gov.uk/media/6b295d25151adcdc01d0cbd7/FirstCash_Ramsdens_-_summary_of_phase_1_decision.pdf",
+            "purpose": "Competition findings, local-area threshold and undertakings deadline"
+          },
+          {
+            "title": "FirstCash Form 8-K, 8 December 2026",
+            "url": "https://www.sec.gov/Archives/edgar/data/0000840489/000084048926000108/fcfs-20261208.htm",
+            "purpose": "Extension to 31 May 2027, subject to court approval at that date"
           }
         ],
         "openQuestions": [
-          "Current operative scheme conditions, shareholder votes and closing status need further verification.",
-          "The executed credit documentation and final funding draw have not been inspected.",
-          "CMA decision and any remedies remain outstanding at review date."
+          "Whether undertakings are offered by 31 December and accepted, or the merger is referred to Phase 2.",
+          "Current operative scheme conditions, shareholder votes and court sanction need further verification.",
+          "The executed credit documentation and final funding draw have not been inspected."
         ],
         "relatedDeals": [
           "ocs-mitie",
@@ -5064,7 +5274,7 @@
     {
       "jurisdiction": "UK",
       "category": "Transactions",
-      "verifiedOn": "2026-11-24",
+      "verifiedOn": "2026-12-27",
       "id": "prologis-segro",
       "title": "Prologis / SEGRO",
       "eventDate": "2026-10-27",
@@ -5082,8 +5292,8 @@
         ]
       ],
       "structure": "Recommended share offer with partial cash alternative, proposed Part 26 scheme.",
-      "fact": "Prologis announced a recommended offer for SEGRO in August 2026; SEGRO reports shareholder approval on 28 September. The CMA invited comments on 27 October. Completion is not established.",
-      "regulatory": "CMA invitation to comment recorded 27 October; the target reported shareholder approval and expected H1 2027 closing subject to remaining conditions.",
+      "fact": "Prologis announced a recommended offer for SEGRO in August 2026; SEGRO reports shareholder approval on 28 September. The CMA comment period ran from 27 October to 10 November; its formal inquiry had not launched at the recorded review. Completion is not established.",
+      "regulatory": "The CMA comment period closed on 10 November 2026. Its timetable lists the formal launch and Phase 1 deadline as to be confirmed. The target reported shareholder approval and expected H1 2027 closing subject to remaining conditions.",
       "analysis": "The published procedural milestone identifies regulatory risk, not a completed or prohibited transaction. Transaction economics require separate issuer or party evidence.",
       "legalWork": "Assess logistics property market definition, customer alternatives and geographic overlap; avoid equating pre-notification with formal inquiry.",
       "watch": "Subsequent CMA decision or formal start.",
@@ -5332,8 +5542,8 @@
       "sector": "Insurance",
       "status": "Published supervisory exercise",
       "fact": "The PRA published results of its 2026 dynamic general insurance stress test on 23 November. The exercise examined how participating insurers respond to severe shocks; it was designed to examine crisis management as well as financial resilience.",
-      "analysis": "Insurance clients face interconnected exposures across underwriting, reinsurance, liquidity and counterparty risk. Legal teams can use stress scenarios to test recovery governance, reinsurance contract terms and operational escalation, not treat the exercise as a guarantee of solvency.",
-      "watch": "PRA follow-up and firm-level risk management responses. No individual insurer capital conclusion is inferred.",
+      "analysis": "Editorial analysis — A stress test is a rehearsal, not a prediction or a certificate of solvency. For a general insurer, the commercial transmission mechanism starts with claims experience, the availability and cost of reinsurance, investment portfolio movements and the need to pay claims promptly. A large event may simultaneously increase expected claims and disrupt access to liquid assets. Management's response can matter as much as the starting balance sheet. For a legal and risk team, the exercise is an opportunity to map decision rights in a crisis: who can draw facilities, alter underwriting limits, instruct claims teams, approve emergency outsourcing arrangements and communicate with regulators? A practical contract review would examine reinsurance attachment points, exclusions, notification conditions, collateral arrangements, counterparty obligations and any contractual restrictions on commutation or termination. These are analytical questions rather than statements about any particular participant's contracts. For the board, distinguish a liquidity problem (cash needed sooner than expected) from a capital problem (losses eroding resources available to absorb risk). A solvent business can encounter liquidity stress; the existence of a liquidity facility does not by itself resolve losses. Compare the institution's own assumptions with its recovery plan and ask which management actions are executable within the required time. In a transaction involving an insurer, diligence should consider the target's risk appetite, historical claims development, reinsurance dependencies and the operational capacity of its recovery arrangements. An acquirer should not treat sector-wide stress test results as a substitute for target-specific diligence. Commercial opportunity may arise where stronger risk management supports confidence among brokers, reinsurers and customers, but remediation costs and additional risk controls can also affect returns. The current source record describes the supervisory exercise; participant-specific capital conclusions and unpublished results are not established.",
+      "watch": "Watch for PRA follow-up, changes to recovery arrangements and disclosed firm-level responses. For interview preparation: explain how a severe claims scenario could simultaneously create liquidity, counterparty and governance risks, then identify the evidence needed before recommending action.",
       "sources": [
         {
           "name": "PRA results",
@@ -5374,21 +5584,16 @@
     },
     {
       "jurisdiction": "UK",
-      "verifiedOn": "2026-11-24",
+      "verifiedOn": "2026-12-20",
       "id": "corporate-reporting-consultation",
       "category": "Regulation",
       "title": "Modernising corporate reporting: consultation",
       "eventDate": "2026-09-07",
       "sector": "Corporate governance",
-      "status": "Consultation; not law",
-      "fact": "The government opened a consultation on modernising the corporate reporting framework on 7 September. Its proposals include reconsidering the existing distributable-profits and capital-maintenance regime.",
+      "status": "Consultation closed; response awaited; not law",
+      "fact": "The government's consultation on modernising the corporate reporting framework ran from 7 September to 30 November 2026 and is now closed. The government says it is analysing feedback; no response had been published at the recorded review. Proposals include reconsidering the existing distributable-profits and capital-maintenance regime.",
       "analysis": "If adopted, a solvency-oriented approach could change how boards evaluate distributions and capital transactions. Existing law remains applicable until changes are enacted and in force. Companies should review reporting and governance processes without assuming that proposals are binding.",
-      "watch": "Consultation closes 30 November 2026; monitor response, legislation and commencement.",
-      "deadline": {
-        "date": "2026-11-30",
-        "label": "Corporate reporting consultation closes",
-        "source": "https://www.gov.uk/government/consultations/modernising-corporate-reporting"
-      },
+      "watch": "Government response to the consultation, then any legislation and commencement.",
       "sources": [
         {
           "name": "Consultation",
@@ -5411,21 +5616,16 @@
     },
     {
       "jurisdiction": "UK",
-      "verifiedOn": "2026-11-24",
+      "verifiedOn": "2026-12-28",
       "id": "primary-market-bulletin-67",
       "category": "Regulation",
       "title": "FCA Primary Market Bulletin 67: proposed technical-note changes",
       "eventDate": "2026-11-04",
       "sector": "Capital markets",
-      "status": "Guidance consultation",
-      "fact": "GC26/8 proposes updates to technical notes on prospectus exemptions and supplements, and revocation of other guidance following rule changes. The consultation is not itself a final amendment to binding rules.",
+      "status": "Guidance consultation closed; final guidance awaited",
+      "fact": "GC26/8 proposed updates to technical notes on prospectus exemptions and supplements, and revocation of other guidance following rule changes. Comments closed on 9 December 2026. The FCA consultation page showed no finalised guidance at the recorded review; the proposals do not amend binding rules.",
       "analysis": "Issuer counsel should check the operative PRM rules and current guidance when assessing the need for a prospectus or supplement. Updating drafting precedents based solely on proposed notes risks prematurely applying a change.",
-      "watch": "Comments due 9 December 2026; monitor finalised guidance.",
-      "deadline": {
-        "date": "2026-12-09",
-        "label": "FCA GC26/8 consultation closes",
-        "source": "https://www.fca.org.uk/publications/guidance-consultations/gc26-8-primary-market-bulletin-no-67"
-      },
+      "watch": "Finalised technical notes or a further FCA statement on GC26/8.",
       "sources": [
         {
           "name": "FCA guidance consultation",
@@ -5444,7 +5644,7 @@
     },
     {
       "jurisdiction": "UK",
-      "verifiedOn": "2026-11-24",
+      "verifiedOn": "2026-12-28",
       "id": "ifpr-review",
       "category": "Regulation",
       "title": "FCA review of investment firms prudential regime",
@@ -6023,11 +6223,11 @@
     {
       "jurisdiction": "UK",
       "category": "Transactions",
-      "verifiedOn": "2026-11-24",
+      "verifiedOn": "2026-12-25",
       "id": "mari-atg",
       "title": "MARI / ATG Entertainment",
       "eventDate": "2026-11-16",
-      "status": "Pre-notification / invitation to comment",
+      "status": "CMA pre-notification; comment period closed",
       "sector": "Entertainment",
       "dealType": "M&A / regulatory review",
       "parties": [
@@ -6045,8 +6245,8 @@
         ]
       ],
       "structure": "Definitive acquisition agreement; CMA identifies buyer and target holding vehicles. Consideration and financing not established.",
-      "fact": "MARI announced a definitive agreement to acquire ATG Entertainment from Providence Equity Partners on 11 August 2026; financial terms were not disclosed in the announcement. The CMA opened an invitation to comment on 16 November; formal Phase 1 had not yet begun as of the recorded review.",
-      "regulatory": "Pre-notification is not the statutory Phase 1 investigation. Comments are requested by 1 December 2026.",
+      "fact": "MARI announced a definitive agreement to acquire ATG Entertainment from Providence Equity Partners on 11 August 2026; financial terms were not disclosed. The CMA invitation to comment ran from 16 November to 1 December. The case remains open, and its timetable lists both the formal inquiry launch and the Phase 1 deadline as to be confirmed.",
+      "regulatory": "Pre-notification is not the statutory Phase 1 investigation. The comment period closed on 1 December 2026; the CMA has not published a formal launch date or Phase 1 deadline.",
       "timeline": [
         {
           "date": "2026-08-11",
@@ -6057,17 +6257,17 @@
           "date": "2026-11-16",
           "event": "Invitation to comment opened",
           "source": "https://www.gov.uk/cma-cases/mari-slash-atg-entertainment-merger-inquiry"
+        },
+        {
+          "date": "2026-12-01",
+          "event": "Invitation to comment closed",
+          "source": "https://www.gov.uk/cma-cases/mari-slash-atg-entertainment-merger-inquiry"
         }
       ],
-      "deadline": {
-        "date": "2026-12-01",
-        "label": "CMA invitation to comment closes",
-        "source": "https://www.gov.uk/cma-cases/mari-slash-atg-entertainment-merger-inquiry"
-      },
       "analysis": "ATG's venue operations provide the buyer with access to live-entertainment infrastructure. Venue management, production and ticketing may involve separate markets and contractual rights; this is a diligence hypothesis, not a finding of competitive harm. The commercial logic should be assessed against the buyer's existing operations and actual contract perimeter.",
       "legalWork": "Map relevant commercial relationships, venue rights, ticketing arrangements and the regulatory timetable; review conditions and remedy allocation.",
       "interview": "What distinguishes early market testing from a formal merger investigation?",
-      "watch": "Formal inquiry announcement or revised timetable.",
+      "watch": "Launch of the formal merger inquiry, which will set the Phase 1 decision deadline.",
       "sources": [
         {
           "name": "CMA — Invitation to comment and legal entity names",
@@ -6108,7 +6308,7 @@
         }
       ],
       "research": {
-        "reviewedOn": "2026-11-24",
+        "reviewedOn": "2026-12-25",
         "claims": [
           {
             "heading": "Business and deal perimeter",
@@ -6163,13 +6363,13 @@
           },
           {
             "heading": "Regulatory sequence",
-            "text": "The invitation to comment closes on 1 December 2026; no formal Phase 1 start date is recorded on the case timetable.",
+            "text": "The invitation to comment closed on 1 December 2026. The CMA timetable still shows the inquiry launch and Phase 1 deadline as to be confirmed.",
             "qualification": "documented",
             "evidence": [
               {
-                "publisher": "CMA",
                 "url": "https://www.gov.uk/cma-cases/mari-slash-atg-entertainment-merger-inquiry",
-                "locator": "Invitation to comment and legal entity names"
+                "publisher": "CMA",
+                "locator": "Statutory timetable"
               }
             ]
           }
@@ -6230,11 +6430,11 @@
     {
       "jurisdiction": "UK",
       "category": "Transactions",
-      "verifiedOn": "2026-11-24",
+      "verifiedOn": "2026-12-28",
       "id": "nexfibre-substantial",
       "title": "nexfibre / Substantial",
-      "eventDate": "2026-11-18",
-      "status": "Phase 2; provisional concerns",
+      "eventDate": "2026-12-14",
+      "status": "Blocked by CMA at Phase 2",
       "sector": "Telecommunications",
       "dealType": "Cross-border M&A",
       "parties": [
@@ -6247,9 +6447,9 @@
           "Substantial group (Netomnia, Brsk, Brsk ISP and YouFibre)"
         ]
       ],
-      "structure": "Proposed acquisition of Substantial by nexfibre, with a separate onward acquisition of retail operations by Virgin Media O2; subject to approvals.",
-      "fact": "The parties announced the proposed £2bn enterprise-value acquisition on 18 February 2026. The CMA fast-tracked the case to Phase 2 on 1 July; provisional wholesale broadband concerns were published on 2 October. The deal remains under review.",
-      "regulatory": "Provisional findings are not final. Published statutory deadline is 15 December 2026, subject to change.",
+      "structure": "Proposed acquisition of Substantial by nexfibre, with a separate onward acquisition of retail operations by Virgin Media O2; prohibited by the CMA before completion.",
+      "fact": "The CMA prohibited nexfibre's proposed £2bn enterprise-value acquisition of Substantial on 14 December 2026. Its final report concluded that the deal may be expected to result in a substantial lessening of competition in the wholesale supply of fixed broadband services where the parties' full-fibre networks overlap. The parties announced the deal on 18 February 2026.",
+      "regulatory": "Prohibited at Phase 2 by final report of 14 December 2026. The parties submitted no remedy proposals, so the CMA consulted only on prohibition and found it effective and proportionate. Press reports say nexfibre intends to seek judicial review; no filing was confirmed in the sources reviewed.",
       "timeline": [
         {
           "date": "2026-02-18",
@@ -6275,17 +6475,17 @@
           "date": "2026-11-18",
           "event": "Further case documents published",
           "source": "https://www.gov.uk/cma-cases/nexfibre-slash-substantial-merger-inquiry"
+        },
+        {
+          "date": "2026-12-14",
+          "event": "CMA final report: acquisition prohibited",
+          "source": "https://assets.publishing.service.gov.uk/media/6b1f8b0432c9f5eec411eefd/final_report_summary.pdf"
         }
       ],
-      "deadline": {
-        "date": "2026-12-15",
-        "label": "CMA Phase 2 statutory deadline",
-        "source": "https://www.gov.uk/cma-cases/nexfibre-slash-substantial-merger-inquiry"
-      },
-      "analysis": "Wholesale network ownership and the separate retail transfer create different commercial and regulatory workstreams. The parties' claimed scale and investment benefits must be tested against the CMA's provisional concerns about independent wholesale alternatives; funding commitments are not the purchase price.",
-      "legalWork": "Review evidence supporting efficiencies and market definition; assess remedy feasibility, financing dependencies, interim undertakings and permitted integration activities.",
+      "analysis": "Wholesale network ownership and the separate retail transfer created different commercial and regulatory workstreams. The CMA tested the parties' claimed scale and investment benefits and found them limited and time-limited, partly because it concluded that CityFibre would otherwise have acquired Substantial. That counterfactual was central to the outcome. The report says its findings concern this transaction's network overlap and express no view on wider consolidation among alternative network operators.",
+      "legalWork": "Assess judicial review grounds and time limits, long-stop and termination provisions, financing commitments tied to completion, interim undertakings and the position of the separate retail transfer.",
       "interview": "How do competition authorities assess investment efficiencies against reduced wholesale competition?",
-      "watch": "Final Phase 2 decision and possible remedies.",
+      "watch": "Watch for a judicial review application to the Competition Appeal Tribunal. ISPreview, citing Sky News, reports a filing window to 11 January 2027; that date has not been confirmed against a tribunal or CMA source.",
       "sources": [
         {
           "name": "CMA — Phase 2 case chronology and provisional findings",
@@ -6306,6 +6506,18 @@
         {
           "name": "Proskauer — Lender mandate announcement",
           "url": "https://www.proskauer.com/release/proskauer-advises-the-lenders-of-nexfibre-the-infravia-liberty-global-and-telefnica-joint-venture-in-respect-of-the-2-billion-acquisition-of-substantial-group"
+        },
+        {
+          "name": "CMA summary of final report, 14 December 2026",
+          "url": "https://assets.publishing.service.gov.uk/media/6b1f8b0432c9f5eec411eefd/final_report_summary.pdf"
+        },
+        {
+          "name": "CMA press release, 14 December 2026",
+          "url": "https://www.gov.uk/government/news/nexfibre-substantial-merger-blocked-over-broadband-price-rise-concerns"
+        },
+        {
+          "name": "ISPreview — reported judicial review plans (secondary)",
+          "url": "https://www.ispreview.co.uk/index.php/2026/12/nexfibre-launch-legal-uk-fight-over-rejection-of-2bn-netomnia-broadband-deal.html"
         }
       ],
       "related": [
@@ -6315,7 +6527,9 @@
       "announcedOn": "2026-02-18",
       "factSources": [
         "https://www.libertyglobal.com/liberty-global-substantial-group-nexfibre/",
-        "https://www.gov.uk/cma-cases/nexfibre-slash-substantial-merger-inquiry"
+        "https://www.gov.uk/cma-cases/nexfibre-slash-substantial-merger-inquiry",
+        "https://assets.publishing.service.gov.uk/media/6b1f8b0432c9f5eec411eefd/final_report_summary.pdf",
+        "https://www.gov.uk/government/news/nexfibre-substantial-merger-blocked-over-broadband-price-rise-concerns"
       ],
       "values": [
         {
@@ -6373,7 +6587,7 @@
         }
       ],
       "research": {
-        "reviewedOn": "2026-11-24",
+        "reviewedOn": "2026-12-28",
         "claims": [
           {
             "heading": "Economics",
@@ -6405,14 +6619,19 @@
             ]
           },
           {
-            "heading": "Regulatory",
-            "text": "The CMA's Phase 2 provisional wholesale competition concerns are not a final prohibition; the published deadline is 15 December 2026.",
+            "heading": "Final decision",
+            "text": "The CMA's final report of 14 December 2026 found a substantial lessening of competition in wholesale fixed broadband and decided to prohibit the transaction. The parties put forward no remedy proposals.",
             "qualification": "documented",
             "evidence": [
               {
+                "url": "https://assets.publishing.service.gov.uk/media/6b1f8b0432c9f5eec411eefd/final_report_summary.pdf",
                 "publisher": "CMA",
-                "url": "https://www.gov.uk/cma-cases/nexfibre-slash-substantial-merger-inquiry",
-                "locator": "Phase 2 case chronology and provisional findings"
+                "locator": "Summary of final report, paragraphs 4–6, 55 and 58–64"
+              },
+              {
+                "url": "https://www.gov.uk/government/news/nexfibre-substantial-merger-blocked-over-broadband-price-rise-concerns",
+                "publisher": "CMA",
+                "locator": "14 December 2026 announcement"
               }
             ]
           },
@@ -6435,6 +6654,18 @@
                 "publisher": "Proskauer",
                 "url": "https://www.proskauer.com/release/proskauer-advises-the-lenders-of-nexfibre-the-infravia-liberty-global-and-telefnica-joint-venture-in-respect-of-the-2-billion-acquisition-of-substantial-group",
                 "locator": "Lender mandate announcement"
+              }
+            ]
+          },
+          {
+            "heading": "Possible legal challenge",
+            "text": "ISPreview, citing Sky News, reported on 23 December that nexfibre had decided to seek judicial review and that the company had not officially confirmed it. This is press reporting of an intention, not evidence that an application has been filed.",
+            "qualification": "party-position",
+            "evidence": [
+              {
+                "url": "https://www.ispreview.co.uk/index.php/2026/12/nexfibre-launch-legal-uk-fight-over-rejection-of-2bn-netomnia-broadband-deal.html",
+                "publisher": "ISPreview",
+                "locator": "23 December 2026 report"
               }
             ]
           }
@@ -6490,12 +6721,22 @@
             "title": "Proskauer — Lender mandate announcement",
             "url": "https://www.proskauer.com/release/proskauer-advises-the-lenders-of-nexfibre-the-infravia-liberty-global-and-telefnica-joint-venture-in-respect-of-the-2-billion-acquisition-of-substantial-group",
             "purpose": "Lender mandate announcement"
+          },
+          {
+            "title": "CMA summary of final report",
+            "url": "https://assets.publishing.service.gov.uk/media/6b1f8b0432c9f5eec411eefd/final_report_summary.pdf",
+            "purpose": "Findings, counterfactual, efficiencies and prohibition remedy"
+          },
+          {
+            "title": "ISPreview report",
+            "url": "https://www.ispreview.co.uk/index.php/2026/12/nexfibre-launch-legal-uk-fight-over-rejection-of-2bn-netomnia-broadband-deal.html",
+            "purpose": "Press report of intended legal challenge; not confirmation of filing"
           }
         ],
         "openQuestions": [
-          "Actual final clearance or remedy outcome",
+          "Whether nexfibre files for judicial review, and the applicable filing deadline",
           "Definitive financing terms and seller-side counsel",
-          "Completion dates and final consideration"
+          "Whether the parties have terminated the agreement, and any termination consequences"
         ],
         "relatedDeals": [
           "mari-atg"
@@ -7506,8 +7747,8 @@
       "sector": "Market statistics",
       "status": "Published statistical bulletin",
       "fact": "The ONS published its April–June 2026 UK M&A bulletin on 1 September. Provisional completed-control transaction values were £25.4bn inward, £2.7bn outward and £4.2bn domestic. The official series covers qualifying changes of ultimate control of £1m or more, not every financing, minority investment or announced offer.",
-      "analysis": "A database of announced transactions and financing mandates cannot be compared directly with a completed-control acquisition series. Deal value trends can be dominated by a few unusually large transactions; check counts, direction of investment and revision notes separately.",
-      "watch": "Next ONS quarterly release scheduled 1 December 2026; check publication calendar.",
+      "analysis": "Editorial analysis — The official completed-M&A series is useful as a measure of qualifying changes in control, not as a comprehensive ranking of the UK advisory market. The three directional categories describe inward, outward and domestic transactions; their reported aggregate values are affected by large individual deals and by which transactions happen to complete during the quarter. Announcement dates may precede completion by months where court processes, shareholder votes, merger review or other conditions must be satisfied. A quarter with a small number of very large completed transactions can therefore have a high aggregate value without a corresponding increase in transaction count or legal workload. Conversely, an increase in deal announcements may precede any rise in completed value. The source's minimum value and control criteria mean that many minority investments, loan refinancings, debt capital markets issuances and smaller transactions sit outside the series. A legal researcher should not combine such records into the ONS measure without a clearly defined separate denominator. An analyst comparing sectors or law firms should maintain distinct metrics: deal count, disclosed consideration, currency, transaction stage, announcement date, completion date and attribution of advisers to their actual clients. Where terms are confidential, missing consideration must not be treated as zero. Enterprise value and equity consideration are not interchangeable, and the reported value of a combined company is not necessarily the price paid for the target. Provisional official data may later be revised, so retain the publication date and the relevant table version when comparing quarters. For commercial awareness interviews, a stronger answer connects the observed data to a question about pipeline, financing conditions or regulatory delay, while acknowledging that the aggregate alone cannot establish a cause. The cited bulletin supports the reported totals and scope; the interpretation above is original editorial analysis, not an ONS conclusion about the prospects of particular firms.",
+      "watch": "Check the next quarterly ONS release and revisions to earlier estimates. Compare announced and completed transactions as separate series; investigate concentration in individual large transactions before attributing movements to market-wide demand.",
       "sources": [
         {
           "name": "ONS quarterly bulletin",
@@ -11073,6 +11314,816 @@
         ]
       },
       "financialAdvisers": "J.P. Morgan for Bidco; Barclays, BofA Securities and Goldman Sachs providing Rule 3 advice to IDS directors."
+    },
+    {
+      "id": "bridgepoint-complii",
+      "jurisdiction": "UK",
+      "category": "Transactions",
+      "title": "Bridgepoint / Complii",
+      "eventDate": "2026-11-24",
+      "announcedOn": "2026-11-24",
+      "verifiedOn": "2026-11-25",
+      "status": "Majority acquisition agreed",
+      "sector": "Testing, inspection and compliance",
+      "dealType": "Private equity M&A",
+      "fact": "Bridgepoint agreed to acquire majority control of Complii, a UK building safety and compliance services business. Seller Ansor announced that it would exit its entire shareholding. White & Case disclosed its buyer-side mandate.",
+      "analysis": "This is a sponsor-backed control acquisition in a compliance-driven services sector. Recurring demand is an investment hypothesis, not established profitability. Test revenue quality, accreditation, liability exposures and integration capability before assessing the valuation. The central commercial question is whether a portfolio of compliance services can sustain cash generation through repeat inspections and maintenance without depending disproportionately on one-off remediation work. A buyer should distinguish contractually committed revenue, work ordered periodically by customers and pipeline that has not yet been converted into orders. Even where regulation creates demand, it does not ensure that a particular supplier wins a contract or preserves its margin. Pricing power, staff utilisation, certification renewal and the cost of rectifying defective work all matter. The majority-control structure also makes governance important: identify the shares actually transferred, the rights retained by any continuing investors and the mechanism for later exits. A majority investment does not, by itself, establish that management has rolled over equity or that minority holders will receive particular protections. Neither purchase price nor acquisition debt has been established. These are diligence hypotheses, not findings about Complii's financial performance or actual contract terms.",
+      "watch": "Completion and any disclosures on price, funding, minority interests and approvals.",
+      "sources": [
+        {
+          "name": "Complii announcement",
+          "url": "https://www.complii.com/news-and-insights/bridgepoint-backs-complii-mission-to-keep-britains-buildings-safe"
+        },
+        {
+          "name": "Ansor announcement",
+          "url": "https://ansor.com/news-insights/portfolio-news-ansor-agrees-sale-of-complii-the-uk-building-safety-platform-to-bridgepoint/"
+        },
+        {
+          "name": "White & Case mandate",
+          "url": "https://www.whitecase.com/news/press-release/white-case-advises-bridgepoint-acquisition-complii"
+        }
+      ],
+      "factSources": [
+        "https://www.complii.com/news-and-insights/bridgepoint-backs-complii-mission-to-keep-britains-buildings-safe",
+        "https://ansor.com/news-insights/portfolio-news-ansor-agrees-sale-of-complii-the-uk-building-safety-platform-to-bridgepoint/",
+        "https://www.whitecase.com/news/press-release/white-case-advises-bridgepoint-acquisition-complii"
+      ],
+      "related": [
+        "private-equity",
+        "due-diligence",
+        "valuation"
+      ],
+      "parties": [
+        [
+          "Buyer",
+          "Bridgepoint"
+        ],
+        [
+          "Seller",
+          "Ansor"
+        ],
+        [
+          "Target",
+          "Complii"
+        ]
+      ],
+      "structure": "Agreed majority stake acquisition; Ansor to dispose of its entire shareholding. Precise percentage and remaining ownership not established.",
+      "values": [],
+      "advisers": [
+        {
+          "firmId": "white-case",
+          "firm": "White & Case",
+          "client": "Bridgepoint",
+          "scope": "Buyer-side acquisition advice",
+          "source": "https://www.whitecase.com/news/press-release/white-case-advises-bridgepoint-acquisition-complii"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-24",
+          "event": "Target and seller announced agreed majority investment",
+          "source": "https://www.complii.com/news-and-insights/bridgepoint-backs-complii-mission-to-keep-britains-buildings-safe"
+        },
+        {
+          "date": "2026-11-24",
+          "event": "White & Case disclosed buyer mandate",
+          "source": "https://www.whitecase.com/news/press-release/white-case-advises-bridgepoint-acquisition-complii"
+        }
+      ],
+      "legalWork": "Review sale and investment documentation, continuing ownership rights, quality of earnings, compliance credentials, historical claims, financing conditions and required consents.",
+      "interview": "Why is a building-safety compliance platform attractive to private equity, and which diligence findings could change the price or contractual protection?",
+      "evidenceScope": "Dated target, seller and counsel indexed extracts; full underlying pages or agreements not independently inspected. No independent certification.",
+      "research": {
+        "reviewedOn": "2026-11-25",
+        "claims": [
+          {
+            "heading": "Majority acquisition",
+            "text": "The target announcement identifies Bridgepoint's agreed majority investment; this is not evidence of completion.",
+            "evidence": [
+              {
+                "url": "https://www.complii.com/news-and-insights/bridgepoint-backs-complii-mission-to-keep-britains-buildings-safe",
+                "publisher": "Complii",
+                "locator": "24 November announcement — majority stake"
+              },
+              {
+                "url": "https://www.whitecase.com/news/press-release/white-case-advises-bridgepoint-acquisition-complii",
+                "publisher": "White & Case",
+                "locator": "24 November mandate — agreement"
+              }
+            ],
+            "qualification": "documented"
+          },
+          {
+            "heading": "Seller exit",
+            "text": "Ansor states that it intends to dispose of its entire holding. The exact percentage of target shares owned by Ansor is not established.",
+            "evidence": [
+              {
+                "url": "https://ansor.com/news-insights/portfolio-news-ansor-agrees-sale-of-complii-the-uk-building-safety-platform-to-bridgepoint/",
+                "publisher": "Ansor",
+                "locator": "24 November announcement — transaction terms"
+              }
+            ],
+            "qualification": "documented"
+          },
+          {
+            "heading": "Business perimeter",
+            "text": "The target provides building safety and regulatory compliance services in the UK; specific contracts, earnings and operating subsidiaries remain unverified.",
+            "evidence": [
+              {
+                "url": "https://www.complii.com/news-and-insights/bridgepoint-backs-complii-mission-to-keep-britains-buildings-safe",
+                "publisher": "Complii",
+                "locator": "24 November announcement — target description"
+              }
+            ],
+            "qualification": "documented"
+          },
+          {
+            "heading": "Buyer counsel",
+            "text": "White & Case identifies Bridgepoint as the client on the agreed acquisition. Other legal advisers and specialist allocations are not established.",
+            "evidence": [
+              {
+                "url": "https://www.whitecase.com/news/press-release/white-case-advises-bridgepoint-acquisition-complii",
+                "publisher": "White & Case",
+                "locator": "24 November mandate — client and transaction"
+              }
+            ],
+            "qualification": "documented"
+          }
+        ],
+        "workstreams": [
+          {
+            "name": "Corporate structure",
+            "question": "Which entities and equity interests transfer?",
+            "why": "Clarify seller title, control rights and minority arrangements.",
+            "documents": "SPA; cap table; shareholder agreements"
+          },
+          {
+            "name": "Operational diligence",
+            "question": "Which certifications and customer contracts are material?",
+            "why": "Verify accreditation, renewal conditions, change-of-control provisions and historic liabilities.",
+            "documents": "Accreditation register; contracts; insurance"
+          },
+          {
+            "name": "Financing and valuation",
+            "question": "How resilient are earnings and cash conversion?",
+            "why": "Assess recurring versus project revenue and downside funding rather than assuming a disclosed leverage level.",
+            "documents": "Financial diligence report; financing commitments"
+          },
+          {
+            "name": "Risk allocation",
+            "question": "Which issues require specific protection or conditions?",
+            "why": "Evaluate warranties, indemnities, disclosures and approval dependencies.",
+            "documents": "SPA; disclosure letter; conditions checklist"
+          },
+          {
+            "name": "Revenue and working capital",
+            "question": "How much income is genuinely recurring and converted to cash?",
+            "why": "Reconcile signed customer contracts to invoices, cash receipts and renewal rates. Examine contract minimums, cancellation rights, performance-related deductions, seasonality and aged receivables. Model a downside where inspection volumes remain stable but wage and subcontracting costs rise.",
+            "documents": "Revenue cohort analysis; aged debtors; payroll and customer-contract schedules."
+          },
+          {
+            "name": "Governance after closing",
+            "question": "Which rights follow majority ownership and which require agreement?",
+            "why": "Map board appointment rights, reserved matters, information rights, funding commitments, transfers and exits. The seller's announced full exit concerns its own stake, not necessarily every other shareholder.",
+            "documents": "Share register; articles; proposed shareholders' agreement; management investment terms, if any."
+          },
+          {
+            "name": "Accreditation and liability",
+            "question": "Which activities require credentials or create potential professional exposure?",
+            "why": "Establish the precise services and entities before mapping applicable regimes. Test certificate validity, change notification, historic claims, insurance exclusions and remediation liabilities. A contractual warranty is not a substitute for continuing operational compliance.",
+            "documents": "Accreditation evidence; claims history; policy wording; disclosure schedules."
+          }
+        ],
+        "documents": [
+          {
+            "title": "Complii announcement",
+            "url": "https://www.complii.com/news-and-insights/bridgepoint-backs-complii-mission-to-keep-britains-buildings-safe",
+            "purpose": "Agreement and UK business description"
+          },
+          {
+            "title": "Ansor announcement",
+            "url": "https://ansor.com/news-insights/portfolio-news-ansor-agrees-sale-of-complii-the-uk-building-safety-platform-to-bridgepoint/",
+            "purpose": "Seller's proposed exit"
+          },
+          {
+            "title": "White & Case mandate",
+            "url": "https://www.whitecase.com/news/press-release/white-case-advises-bridgepoint-acquisition-complii",
+            "purpose": "Buyer adviser attribution"
+          }
+        ],
+        "openQuestions": [
+          "Price, enterprise value, consideration, exact ownership and financing terms not established in reviewed primary extracts.",
+          "Completion conditions, approvals and completion date not established.",
+          "Seller counsel, management equity terms and underlying agreements require further review."
+        ],
+        "relatedDeals": [
+          "goldman-celnor",
+          "cary-consortium"
+        ]
+      }
+    },
+    {
+      "id": "orbenovo-stellex-score",
+      "jurisdiction": "UK",
+      "category": "Transactions",
+      "title": "OrbeNovo Capital / Stellex Capital Management — Score Group",
+      "eventDate": "2026-11-23",
+      "announcedOn": "2026-11-20",
+      "verifiedOn": "2026-11-25",
+      "status": "Sale agreement announced",
+      "sector": "Industrial services",
+      "dealType": "Private equity M&A",
+      "fact": "On 20 November Score Group announced SCF Partners' agreed sale to OrbeNovo Capital and Stellex. A 23 November investment disclosure identifies SCF-backed D2Zero as the selling business owner; Dentons disclosed its advice to SCF.",
+      "analysis": "Critical infrastructure engineering services may generate repeat work, but asset exposure, safety compliance, customer concentration and cyclicality matter. Sponsor alignment and seller perimeter require document-level diligence. The investment rationale must be tested against the economics of engineering services for critical assets. Customer demand may be driven by maintenance cycles, downtime costs and asset reliability, but a contract can still be exposed to tender competition, project delays, commodity-linked investment cycles or customer concentration. The buyer should examine whether reported profit depends on unusually favourable projects, and whether working capital requirements increase as the business expands. Where the seller operates through a larger platform, the perimeter of assets and liabilities is as important as the headline agreement: shared systems, intercompany balances, insurance and intellectual property may need separate treatment. Multiple investing parties make the governance and funding arrangements commercially relevant, but their actual voting rights and ownership percentages are not public in the evidence reviewed. The investment vehicle referred to in the announcement must not be confused with the ultimate beneficial ownership of every group entity. No disclosed price or completion confirmation has been established.",
+      "watch": "Confirm closing, acquisition vehicle, approvals, adviser allocation and any disclosed consideration.",
+      "sources": [
+        {
+          "name": "Score Group announcement",
+          "url": "https://score-group.com/news-media/scf-agrees-sale-of-score-group/"
+        },
+        {
+          "name": "Headway investment disclosure",
+          "url": "https://www.headwaycap.com/headway-backs-orbenovo-capital-to-acquire-score-group/"
+        },
+        {
+          "name": "Dentons mandate",
+          "url": "https://www.dentons.com/en/about-dentons/news-events-and-awards/news/2026/november/dentons-advises-scf-partners-on-the-sale-of-score-group"
+        }
+      ],
+      "factSources": [
+        "https://score-group.com/news-media/scf-agrees-sale-of-score-group/",
+        "https://www.headwaycap.com/headway-backs-orbenovo-capital-to-acquire-score-group/",
+        "https://www.dentons.com/en/about-dentons/news-events-and-awards/news/2026/november/dentons-advises-scf-partners-on-the-sale-of-score-group"
+      ],
+      "related": [
+        "private-equity",
+        "due-diligence"
+      ],
+      "parties": [
+        [
+          "Buyers",
+          "OrbeNovo Capital and Stellex Capital Management"
+        ],
+        [
+          "Seller platform",
+          "D2Zero Limited (SCF-backed)"
+        ],
+        [
+          "Target",
+          "Score Group Limited"
+        ],
+        [
+          "Exiting sponsor",
+          "SCF Partners"
+        ]
+      ],
+      "structure": "Definitive agreement for investment/acquisition of Score from the SCF-backed D2Zero platform; exact ownership and acquisition vehicle not established.",
+      "values": [],
+      "advisers": [
+        {
+          "firmId": "dentons",
+          "firm": "Dentons",
+          "client": "SCF Partners",
+          "scope": "Advice on sale of Score Group",
+          "source": "https://www.dentons.com/en/about-dentons/news-events-and-awards/news/2026/november/dentons-advises-scf-partners-on-the-sale-of-score-group"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-20",
+          "event": "Score published agreed sale announcement",
+          "source": "https://score-group.com/news-media/scf-agrees-sale-of-score-group/"
+        },
+        {
+          "date": "2026-11-23",
+          "event": "Headway disclosed investment via OrbeNovo-managed vehicle",
+          "source": "https://www.headwaycap.com/headway-backs-orbenovo-capital-to-acquire-score-group/"
+        },
+        {
+          "date": "2026-11-23",
+          "event": "Dentons disclosed SCF sale mandate",
+          "source": "https://www.dentons.com/en/about-dentons/news-events-and-awards/news/2026/november/dentons-advises-scf-partners-on-the-sale-of-score-group"
+        }
+      ],
+      "legalWork": "Map seller and target entity perimeter, investigate contracts and safety claims, assess sponsor governance and acquisition finance, and check consents and closing conditions.",
+      "interview": "How would you distinguish the exiting sponsor, selling legal entity and buyer consortium, and what risks arise when engineering services support critical assets?",
+      "evidenceScope": "Dated target, investor and law-firm indexed extracts; Headway repeats a buyer announcement and is not independent corroboration of its underlying terms. Full transaction agreements not inspected.",
+      "research": {
+        "reviewedOn": "2026-11-25",
+        "claims": [
+          {
+            "heading": "Agreement date",
+            "text": "The target published the agreed sale on 20 November. The later counsel disclosure is not the original announcement date.",
+            "evidence": [
+              {
+                "url": "https://score-group.com/news-media/scf-agrees-sale-of-score-group/",
+                "publisher": "Score Group",
+                "locator": "20 November release — agreed sale"
+              },
+              {
+                "url": "https://www.dentons.com/en/about-dentons/news-events-and-awards/news/2026/november/dentons-advises-scf-partners-on-the-sale-of-score-group",
+                "publisher": "Dentons",
+                "locator": "23 November release — sale mandate"
+              }
+            ],
+            "qualification": "documented"
+          },
+          {
+            "heading": "Seller perimeter",
+            "text": "The buyer announcement reproduced by Headway identifies D2Zero as the entity from which Score is being acquired and describes D2Zero as SCF-backed.",
+            "evidence": [
+              {
+                "url": "https://www.headwaycap.com/headway-backs-orbenovo-capital-to-acquire-score-group/",
+                "publisher": "Headway Capital Partners / buyer release",
+                "locator": "23 November investment disclosure — first paragraph"
+              }
+            ],
+            "qualification": "documented"
+          },
+          {
+            "heading": "Investment vehicle and activity",
+            "text": "Headway describes investing through an OrbeNovo-managed vehicle. The company supplies engineering technology services for critical infrastructure assets; exact ownership proportions not established.",
+            "evidence": [
+              {
+                "url": "https://www.headwaycap.com/headway-backs-orbenovo-capital-to-acquire-score-group/",
+                "publisher": "Headway Capital Partners",
+                "locator": "23 November introduction and buyer release"
+              }
+            ],
+            "qualification": "documented"
+          },
+          {
+            "heading": "Disclosed legal mandate",
+            "text": "Dentons names SCF Partners as the client on the sale to OrbeNovo and Stellex. Buyer-side counsel and the precise specialist workstreams remain unknown.",
+            "evidence": [
+              {
+                "url": "https://www.dentons.com/en/about-dentons/news-events-and-awards/news/2026/november/dentons-advises-scf-partners-on-the-sale-of-score-group",
+                "publisher": "Dentons",
+                "locator": "23 November mandate title and announcement"
+              }
+            ],
+            "qualification": "documented"
+          }
+        ],
+        "workstreams": [
+          {
+            "name": "Transaction perimeter",
+            "question": "What is included in Score and what remains with D2Zero?",
+            "why": "Map group boundaries, shared contracts and any transition services.",
+            "documents": "Group chart; SPA; separation schedules"
+          },
+          {
+            "name": "Operational risk",
+            "question": "Which engineering contracts create material liabilities?",
+            "why": "Review performance guarantees, warranty claims, safety and insurance.",
+            "documents": "Material contracts; HSE records; claims register"
+          },
+          {
+            "name": "Investor governance",
+            "question": "How do multiple sponsors allocate decisions?",
+            "why": "Assess board rights, reserved matters, funding and exits.",
+            "documents": "Shareholders’ agreement; equity commitment letters"
+          },
+          {
+            "name": "Finance and execution",
+            "question": "Can the deal close on the disclosed agreement?",
+            "why": "Identify approvals, financing conditions, change-of-control notices and timetable.",
+            "documents": "SPA conditions; financing documents; consent checklist"
+          },
+          {
+            "name": "Separation planning",
+            "question": "Can the target operate independently immediately after closing?",
+            "why": "Inventory shared IT, finance, procurement, intellectual property and employees. Establish which services need a transition agreement, who pays for migration and how failures are escalated. This is an illustrative diligence workstream, not evidence of a signed transition services agreement.",
+            "documents": "Separation plan; shared-service inventory; asset and contract transfer schedules."
+          },
+          {
+            "name": "Contract economics",
+            "question": "Which terms could turn a profitable service contract into a loss?",
+            "why": "Compare fixed-price and time-based contracts, acceptance conditions, liquidated damages, liability caps, indemnities and payment milestones. Relate disputed receivables and warranty claims to cash conversion rather than treating revenue as cash.",
+            "documents": "Contract samples; project margins; claims ledger; receivables ageing."
+          },
+          {
+            "name": "Sponsor alignment",
+            "question": "What happens if investors disagree about additional funding or exit?",
+            "why": "Review voting thresholds, board representation, capital-call mechanisms, dilution, transfer restrictions and deadlock provisions. Distinguish economic ownership from control; do not infer joint control from the number of named investors alone.",
+            "documents": "Investment agreement; shareholder arrangements; funding commitments."
+          }
+        ],
+        "documents": [
+          {
+            "title": "Score announcement",
+            "url": "https://score-group.com/news-media/scf-agrees-sale-of-score-group/",
+            "purpose": "Original announcement date and transaction"
+          },
+          {
+            "title": "Headway disclosure",
+            "url": "https://www.headwaycap.com/headway-backs-orbenovo-capital-to-acquire-score-group/",
+            "purpose": "Investment vehicle and buyer disclosure"
+          },
+          {
+            "title": "Dentons mandate",
+            "url": "https://www.dentons.com/en/about-dentons/news-events-and-awards/news/2026/november/dentons-advises-scf-partners-on-the-sale-of-score-group",
+            "purpose": "Seller sponsor legal adviser"
+          }
+        ],
+        "openQuestions": [
+          "Price, enterprise value, consideration, financing and stake percentages not established.",
+          "Exact seller entity chain, closing conditions and completion date require verification.",
+          "Buyer counsel and specialist adviser roles not established."
+        ],
+        "relatedDeals": [
+          "cary-consortium",
+          "goldman-celnor"
+        ]
+      }
+    },
+    {
+      "id": "akzonobel-axalta",
+      "jurisdiction": "UK",
+      "category": "Transactions",
+      "title": "AkzoNobel / Axalta",
+      "eventDate": "2026-12-14",
+      "announcedOn": "2025-11-18",
+      "status": "Phase 1; undertakings under consideration",
+      "sector": "Chemicals and coatings",
+      "dealType": "Cross-border M&A",
+      "parties": [
+        [
+          "Merger party",
+          "Akzo Nobel N.V."
+        ],
+        [
+          "Merger party",
+          "Axalta Coating Systems Ltd."
+        ]
+      ],
+      "fact": "The CMA has until 27 January 2027 to decide whether to accept a proposed sale of AkzoNobel's vehicle refinish coatings business across the EEA, UK and Switzerland in place of a Phase 2 investigation. It can extend that to 25 March for special reasons. The proposal is not an approval. The parties originally agreed an all-share combination in November 2025.",
+      "analysis": "A multinational remedy must preserve the divested business as a viable competitive constraint. The commercial diligence question is whether separation of intellectual property, supply contracts and personnel alters the original synergy case. The proposed remedy creates a transaction-design problem beyond the initial competition analysis. The relevant divestment perimeter must be capable of maintaining effective competition after separation, not simply transferring a collection of assets. Brands, formulation rights, manufacturing access, technical support, distribution arrangements and customer relationships may be commercially interdependent. The parties may therefore need to identify transitional dependencies and test the prospective purchaser's ability to operate the business. The geographic scope of the proposed disposal is wider than the UK competition concern; that does not establish clearance in another jurisdiction. The original all-share structure also requires a distinct valuation analysis. Exchange ratios determine relative equity ownership under the announced assumptions; enterprise value includes a capital-structure dimension and cannot be used as the cash consideration paid to either set of shareholders. Share price changes can alter the economic value of the exchanged equity even where the ratio is fixed. Any later amendment, dividend adjustment or change to the regulatory remedy may affect shareholder economics and the synergy case. No assertion is made here that such changes have occurred beyond the documented proposal.",
+      "watch": "CMA consultation and purchaser assessment, then the 27 January 2027 decision date and completion conditions.",
+      "structure": "All-stock merger of equals under the announced Dutch holding company structure; exchange terms stated at signing.",
+      "financing": "The original announcement described share consideration and a conditional special cash dividend; current funding, adjustments and actual leverage have not been reconciled.",
+      "regulatory": "CMA Phase 1 concerns relate to vehicle refinish coatings in the UK. The regulator has until 27 January 2027, extendable to 25 March, to accept the offered divestment or refer to Phase 2. An upfront buyer condition applies; binding acceptance and UK clearance remain outstanding.",
+      "values": [
+        {
+          "label": "Combined company enterprise value at announcement (not target price)",
+          "amount": "Approximately US$25bn",
+          "numericAmount": 25000000000,
+          "basis": "enterprise-value",
+          "currency": "USD",
+          "unit": "currency",
+          "disclosure": "approximate",
+          "source": "https://newsroom.axalta.com/posts/pressreleases/akzonobel-and-axalta-to-combine-in-all-stock"
+        }
+      ],
+      "sources": [
+        {
+          "name": "CMA — case chronology",
+          "url": "https://www.gov.uk/cma-cases/akzonobel-slash-axalta-merger-inquiry"
+        },
+        {
+          "name": "CMA — 25 November remedy proposal",
+          "url": "https://www.gov.uk/government/news/cma-considers-remedies-to-resolve-coatings-merger-concerns"
+        },
+        {
+          "name": "AkzoNobel and Axalta — joint announcement, 18 November 2025",
+          "url": "https://newsroom.axalta.com/posts/pressreleases/akzonobel-and-axalta-to-combine-in-all-stock"
+        },
+        {
+          "name": "SEC — merger agreement summary",
+          "url": "https://www.sec.gov/Archives/edgar/data/1616862/000119312525285356/d45746d425.htm"
+        },
+        {
+          "name": "CMA decision that undertakings might be accepted, published 14 December 2026",
+          "url": "https://assets.publishing.service.gov.uk/media/6b1fd34db13e8be19e32d14c/Full_text_decision_AkzoNobelAxalta.pdf"
+        }
+      ],
+      "factSources": [
+        "https://assets.publishing.service.gov.uk/media/6b1fd34db13e8be19e32d14c/Full_text_decision_AkzoNobelAxalta.pdf",
+        "https://www.gov.uk/cma-cases/akzonobel-slash-axalta-merger-inquiry",
+        "https://www.gov.uk/government/news/cma-considers-remedies-to-resolve-coatings-merger-concerns",
+        "https://newsroom.axalta.com/posts/pressreleases/akzonobel-and-axalta-to-combine-in-all-stock",
+        "https://www.sec.gov/Archives/edgar/data/1616862/000119312525285356/d45746d425.htm"
+      ],
+      "related": [
+        "merger-control",
+        "valuation"
+      ],
+      "advisers": [],
+      "timeline": [
+        {
+          "date": "2025-11-18",
+          "event": "Merger agreement announced",
+          "source": "https://newsroom.axalta.com/posts/pressreleases/akzonobel-and-axalta-to-combine-in-all-stock"
+        },
+        {
+          "date": "2026-09-16",
+          "event": "CMA formal Phase 1 begins",
+          "source": "https://www.gov.uk/cma-cases/akzonobel-slash-axalta-merger-inquiry"
+        },
+        {
+          "date": "2026-11-11",
+          "event": "CMA identifies competition concerns",
+          "source": "https://www.gov.uk/cma-cases/akzonobel-slash-axalta-merger-inquiry"
+        },
+        {
+          "date": "2026-11-25",
+          "event": "CMA to consider undertakings offered",
+          "source": "https://www.gov.uk/government/news/cma-considers-remedies-to-resolve-coatings-merger-concerns"
+        },
+        {
+          "date": "2026-12-14",
+          "event": "CMA published its decision that the undertakings might be accepted",
+          "source": "https://assets.publishing.service.gov.uk/media/6b1fd34db13e8be19e32d14c/Full_text_decision_AkzoNobelAxalta.pdf"
+        }
+      ],
+      "legalWork": "Map regulatory remedies, standalone viability, asset separation and approval conditions; check the latest amended transaction documents and share exchange terms.",
+      "interview": "Why can divestment of a viable business be more effective than a promise not to raise prices?",
+      "verifiedOn": "2026-12-28",
+      "research": {
+        "reviewedOn": "2026-12-28",
+        "claims": [
+          {
+            "heading": "Transaction perimeter and initial valuation",
+            "text": "The November 2025 joint release put the enterprise value of the combined business at around US$25bn. This is a valuation of the combination, not a cash price paid for Axalta.",
+            "evidence": [
+              {
+                "url": "https://newsroom.axalta.com/posts/pressreleases/akzonobel-and-axalta-to-combine-in-all-stock",
+                "publisher": "AkzoNobel and Axalta",
+                "locator": "Opening announcement and transaction details"
+              },
+              {
+                "url": "https://www.sec.gov/Archives/edgar/data/1616862/000119312525285356/d45746d425.htm",
+                "publisher": "SEC filing by Axalta",
+                "locator": "Merger agreement summary"
+              }
+            ],
+            "qualification": "documented"
+          },
+          {
+            "heading": "Initial exchange mechanics",
+            "text": "At signing, the parties disclosed 0.6539 AkzoNobel shares for each Axalta share and anticipated 55%/45% ownership for AkzoNobel/Axalta holders. These are original announcement terms, not a verification of subsequent amendments.",
+            "evidence": [
+              {
+                "url": "https://newsroom.axalta.com/posts/pressreleases/akzonobel-and-axalta-to-combine-in-all-stock",
+                "publisher": "AkzoNobel and Axalta",
+                "locator": "Transaction Details"
+              }
+            ],
+            "qualification": "documented"
+          },
+          {
+            "heading": "UK remedy proposal",
+            "text": "The CMA identified concerns in UK vehicle refinish coatings and is assessing a proposed sale of the relevant AkzoNobel business across the EEA, UK and Switzerland. A suitable purchaser and final acceptance remain outstanding.",
+            "evidence": [
+              {
+                "url": "https://www.gov.uk/government/news/cma-considers-remedies-to-resolve-coatings-merger-concerns",
+                "publisher": "CMA",
+                "locator": "25 November press release: remedy scope and procedure"
+              },
+              {
+                "url": "https://www.gov.uk/cma-cases/akzonobel-slash-axalta-merger-inquiry",
+                "publisher": "CMA",
+                "locator": "Phase 1 chronology"
+              }
+            ],
+            "qualification": "documented"
+          },
+          {
+            "heading": "Disclosed legal advisers at signing",
+            "text": "The joint announcement names De Brauw and Davis Polk for AkzoNobel; Cravath and NautaDutilh for Axalta; and Wakkie+Perrick for the AkzoNobel supervisory board. These are participant-disclosed mandates; firm-level registry links and independent confirmation are outstanding.",
+            "evidence": [
+              {
+                "url": "https://newsroom.axalta.com/posts/pressreleases/akzonobel-and-axalta-to-combine-in-all-stock",
+                "publisher": "AkzoNobel and Axalta",
+                "locator": "Advisors"
+              }
+            ],
+            "qualification": "documented"
+          },
+          {
+            "heading": "Remedy timetable",
+            "text": "The CMA decision sets 27 January 2027 as the date by which it must decide whether to accept undertakings, with a possible extension to 25 March 2027. The offer includes an upfront buyer condition.",
+            "evidence": [
+              {
+                "url": "https://assets.publishing.service.gov.uk/media/6b1fd34db13e8be19e32d14c/Full_text_decision_AkzoNobelAxalta.pdf",
+                "publisher": "CMA",
+                "locator": "Upfront Buyer Condition and paragraph 33"
+              }
+            ],
+            "qualification": "documented"
+          }
+        ],
+        "workstreams": [
+          {
+            "name": "Competition remedies",
+            "question": "Can the divested business compete independently?",
+            "why": "Test brands, contracts, staff, manufacturing and access to shared infrastructure.",
+            "documents": "Proposed undertakings and purchaser assessment."
+          },
+          {
+            "name": "Corporate and financing",
+            "question": "How do amended exchange terms, dividend adjustments and closing conditions interact?",
+            "why": "Model shareholder consideration, funding and changes to the combined balance sheet; do not equate combined EV with purchase price.",
+            "documents": "Latest merger agreement, proxy/prospectus and financing disclosures."
+          },
+          {
+            "name": "Cross-border approvals",
+            "question": "Which separate competition, corporate and listing approvals are still required?",
+            "why": "Maintain jurisdiction-specific conditions and distinguish an offer of undertakings from acceptance or clearance.",
+            "documents": "Regulator decisions, updated merger agreement and approval tracker."
+          },
+          {
+            "name": "Governance and integration",
+            "question": "How should board composition, works council consultation and integration planning be coordinated?",
+            "why": "Check actual governance documents and consultation conditions; assess whether divestment changes the original operating model.",
+            "documents": "Proxy/prospectus, governance documents and integration plan."
+          },
+          {
+            "name": "Remedy execution and separation",
+            "question": "What would a credible standalone business need on day one?",
+            "why": "Construct an asset and dependency matrix covering brand rights, inventory, production, employees, technical data, distribution and customer support. Assess whether proposed transitional agreements preserve continuity without undermining independence; verify the actual undertakings before drawing conclusions.",
+            "documents": "Draft undertakings; asset schedule; purchaser proposal; separation and transition plans."
+          },
+          {
+            "name": "Remedy economics",
+            "question": "How might disposal change the original investment case?",
+            "why": "Compare the original integration assumptions with a scenario excluding the divested activities. Separate sale proceeds, recurring lost earnings, one-off separation costs and ongoing stranded overheads. Use sensitivity analysis rather than unverified numerical assumptions.",
+            "documents": "Updated investor disclosures; segment data; integration model; actual remedy scope."
+          },
+          {
+            "name": "Closing coordination",
+            "question": "How should multiple regulatory procedures and corporate steps be sequenced?",
+            "why": "Maintain an approval matrix by jurisdiction, with source, status, timing, dependencies and relevant agreement clauses. Check whether the purchaser approval or divestment timing is a closing condition under operative terms, rather than assuming it is.",
+            "documents": "Current merger agreement; jurisdiction-specific regulatory decisions; condition tracker."
+          }
+        ],
+        "documents": [
+          {
+            "title": "Joint announcement",
+            "url": "https://newsroom.axalta.com/posts/pressreleases/akzonobel-and-axalta-to-combine-in-all-stock",
+            "purpose": "Signing terms and adviser disclosures"
+          },
+          {
+            "title": "SEC merger agreement summary",
+            "url": "https://www.sec.gov/Archives/edgar/data/1616862/000119312525285356/d45746d425.htm",
+            "purpose": "Initial agreement mechanics"
+          },
+          {
+            "title": "CMA case",
+            "url": "https://www.gov.uk/cma-cases/akzonobel-slash-axalta-merger-inquiry",
+            "purpose": "Statutory chronology"
+          },
+          {
+            "title": "CMA remedy announcement",
+            "url": "https://www.gov.uk/government/news/cma-considers-remedies-to-resolve-coatings-merger-concerns",
+            "purpose": "Proposed divestment and next steps"
+          },
+          {
+            "title": "CMA decision that undertakings might be accepted, published 14 December 2026",
+            "url": "https://assets.publishing.service.gov.uk/media/6b1fd34db13e8be19e32d14c/Full_text_decision_AkzoNobelAxalta.pdf",
+            "purpose": "Divestment package, upfront buyer condition and decision timetable"
+          }
+        ],
+        "openQuestions": [
+          "Latest amended agreement and current shareholder approvals require inspection.",
+          "Independent corroboration of advisers and firm registry associations outstanding.",
+          "Final purchaser, binding remedies, other jurisdictional outcomes and closing remain unconfirmed."
+        ],
+        "relatedDeals": [
+          "mccormick-unilever",
+          "carlsberg-britvic"
+        ]
+      },
+      "deadline": {
+        "date": "2027-01-27",
+        "label": "CMA decision on whether to accept undertakings (extendable)",
+        "source": "https://assets.publishing.service.gov.uk/media/6b1fd34db13e8be19e32d14c/Full_text_decision_AkzoNobelAxalta.pdf"
+      }
+    },
+    {
+      "id": "fca-penalty-policy-nov26",
+      "title": "FCA enforcement: new individual penalty thresholds",
+      "eventDate": "2026-11-30",
+      "sector": "Financial regulation",
+      "status": "Policy changes effective 30 November",
+      "fact": "The FCA published PS26/26 on 30 November, revising its penalty and decision-making policies. Its accompanying threshold table sets the initial minimum for serious individual market abuse at £150,000 where the conduct predominantly occurs from 30 November 2026 to 31 March 2027, compared with £100,000 for earlier conduct. The hardship assessment starting figures are now £22,000 net annual income and £25,000 capital for decisions notified in the new period. The FCA also addresses deferred remuneration, deterrence for wealthier individuals and flexibility in certain settlement decisions.",
+      "analysis": "The increase in the stated starting figure is 50%, not a forecast of a 50% increase in actual fines. Distinguish the initial figure from the final outcome after the applicable calculation steps and individual circumstances. A firm should not design its conduct controls on the assumption that paying a predictable amount is an acceptable cost of business. Individual accountability may affect how boards communicate escalation expectations and how compliance teams maintain decision records. For legal teams, first establish the alleged conduct, relevant dates and scope of the applicable Handbook provisions. Preserve relevant communications and trading records; consider privilege and potential conflicts between employer and employee before arranging interviews. A remuneration adviser may need to assess how deferred awards, vesting and available assets interact with the relevant-income analysis. Timing matters: the FCA's published table ties the market abuse threshold to when conduct predominantly occurred, whereas the hardship thresholds refer to the date of the decision notice. Do not apply today's number retrospectively simply because an investigation remains open. An internal investigation should examine controls and individual accountability separately, without prejudging culpability. Settlement strategy should reflect the facts and regulator procedure rather than an assumed discount. In an interview, explain how deterrence, proportionality and procedural fairness can coexist; distinguish this policy from a change in the substantive market abuse prohibition.",
+      "watch": "Check operative DEPP provisions and transition details before applying the policy to an individual case. Monitor the FCA's next annual update on 1 April. Direct page retrieval failed; this briefing is based on dated official indexed policy and threshold-table text, not inspection of the full legal instrument.",
+      "sources": [
+        {
+          "name": "FCA PS26/26 — policy statement",
+          "url": "https://www.fca.org.uk/publications/policy-statements/ps26-26-changes-penalty-decision-making-policies"
+        },
+        {
+          "name": "FCA threshold table",
+          "url": "https://www.fca.org.uk/firms/enforcement/minimum-penalty-market-abuse-hardship-thresholds"
+        }
+      ],
+      "related": [
+        "corporate-governance",
+        "capital-markets"
+      ],
+      "jurisdiction": "UK",
+      "category": "Briefing",
+      "verifiedOn": "2026-11-30",
+      "factSources": [
+        "https://www.fca.org.uk/publications/policy-statements/ps26-26-changes-penalty-decision-making-policies",
+        "https://www.fca.org.uk/firms/enforcement/minimum-penalty-market-abuse-hardship-thresholds"
+      ],
+      "evidenceScope": "Dated official indexed text; full source retrieval limitations disclosed in watchpoints. Editorial analysis is illustrative, not legal advice."
+    },
+    {
+      "id": "fragrance-competition-enforcement-nov26",
+      "title": "CMA fragrance cartel decision: pricing and recruitment coordination",
+      "eventDate": "2026-11-25",
+      "sector": "Competition",
+      "status": "Infringement decision and settlement",
+      "fact": "On 25 November the CMA announced an infringement decision under the Competition Act 1998 involving Firmenich, Givaudan and International Flavors & Fragrances. The regulator describes coordination concerning a shared customer, a reciprocal restriction on recruiting certain account staff, and additional pricing coordination between two suppliers. The CMA reports aggregate penalties of roughly £85m and confirms that the companies obtained leniency and settled. According to the CMA, a parallel European Commission decision was also announced.",
+      "analysis": "The commercial lesson extends beyond direct price fixing. Suppliers negotiating with a common customer may have a legitimate interest in understanding the market, but exchanging forward-looking commercial intentions with competitors can undermine independent decision-making. The findings also illustrate why employment-related restrictions may belong within a competition compliance programme, not only an HR review. In concentrated supply chains, procurement and sales teams should distinguish independent benchmarking from communications exposing strategic intentions. In a hypothetical transaction in this sector, buyer counsel would request competition compliance policies, relevant regulator correspondence, information-exchange protocols and details of unresolved claims. Diligence should consider whether a disclosed enforcement matter could affect contracts, insurance, indemnity coverage, management continuity, financing conditions or valuation; none of these effects can be assumed for a particular company from the announcement alone. During an investigation, counsel should coordinate document preservation, employee interviews and decisions about engagement with authorities, while protecting privileged material and observing procedure. HR and commercial teams should review recruitment restrictions and information-sharing arrangements on their own facts. The decision is not evidence that all supplier collaboration or every employment restriction is unlawful; the context, parties and applicable law require assessment. Nor is the UK decision a substitute for the separate EU process. A useful interview exercise is to explain the different functions of leniency, settlement, sanctions and prevention without conflating them.",
+      "watch": "Read the full infringement decision when available for scope, duration and methodology. Direct news-page retrieval failed; the findings and figures are attributed to the official indexed announcement and case page. Do not infer subsequent litigation or actual customer loss.",
+      "sources": [
+        {
+          "name": "CMA — decision announcement",
+          "url": "https://www.gov.uk/government/news/major-fragrance-suppliers-fined-85-million-by-the-cma-for-illegal-collusion"
+        },
+        {
+          "name": "CMA — case chronology",
+          "url": "https://www.gov.uk/cma-cases/suspected-anti-competitive-conduct-in-relation-to-fragrances-and-fragrance-ingredients-51257"
+        }
+      ],
+      "related": [
+        "merger-control",
+        "due-diligence",
+        "employment-diligence"
+      ],
+      "jurisdiction": "UK",
+      "category": "Briefing",
+      "verifiedOn": "2026-11-30",
+      "factSources": [
+        "https://www.gov.uk/government/news/major-fragrance-suppliers-fined-85-million-by-the-cma-for-illegal-collusion",
+        "https://www.gov.uk/cma-cases/suspected-anti-competitive-conduct-in-relation-to-fragrances-and-fragrance-ingredients-51257"
+      ],
+      "evidenceScope": "Dated official indexed text; full source retrieval limitations disclosed in watchpoints. Editorial analysis is illustrative, not legal advice."
+    },
+    {
+      "id": "financial-stability-nov26",
+      "title": "Bank of England: financial stability, funding and operational risk",
+      "eventDate": "2026-11-26",
+      "sector": "Financial markets",
+      "status": "Financial Stability Report published",
+      "fact": "The Bank of England's November Financial Stability Report identifies energy and supply disruptions, sovereign debt concerns, volatile expectations around AI earnings and increasingly complex financing links as sources of potential stress. Its summary describes the UK financial system as resilient so far, while warning that multiple vulnerabilities may interact. This is a financial stability risk assessment, not a prediction of a specific default or crisis.",
+      "analysis": "For corporate finance, the practical question is how funding costs transmit through individual balance sheets. Consider a purely illustrative company with £100m of unhedged floating-rate borrowing: a rise of one percentage point in the applicable rate would add £1m to annual interest, assuming unchanged principal and margin. That is not an estimate of the Bank's forecast or any company's exposure. Lenders should distinguish refinancing risk from immediate cash-flow pressure and examine the maturity profile, liquidity headroom, hedges and covenant definitions. A sponsor considering an acquisition should stress-test debt service and downside exit valuations rather than assume refinancing will remain cheap. Legal work may include checking availability conditions, representations, financial covenant testing dates, information undertakings, permitted indebtedness, security and enforcement mechanics. The report's discussion of technology-related interconnections raises a separate operational issue: if several firms rely on common infrastructure or service providers, disruption may affect otherwise unrelated businesses. For procurement and outsourcing counsel, map material dependencies, incident reporting, audit rights, continuity tests and exit assistance before proposing solutions. Contractual protections alone cannot eliminate operational concentration risk. Distinguish policy observations from binding rules; the report does not itself create a new legal duty. For interview preparation, explain how rising yields could affect acquisition financing, credit risk and deal economics without claiming a particular company is distressed. Identify a mitigation and the evidence needed to assess its feasibility, including whether a hedge exists and which liabilities it covers.",
+      "watch": "Follow subsequent FPC communications, market conditions and applicable regulator publications. The direct report URL returned a stale prepublication snapshot; the dated official indexed summary was reviewed, but the full report was not inspected. Recheck the full text before relying on detailed conclusions.",
+      "sources": [
+        {
+          "name": "Bank of England — November 2026 Financial Stability Report",
+          "url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026"
+        },
+        {
+          "name": "Bank of England — FPC record",
+          "url": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026"
+        }
+      ],
+      "related": [
+        "finance",
+        "private-equity",
+        "project-finance",
+        "data-ip"
+      ],
+      "jurisdiction": "UK",
+      "category": "Briefing",
+      "verifiedOn": "2026-11-30",
+      "factSources": [
+        "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
+        "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026"
+      ],
+      "evidenceScope": "Dated official indexed text; full source retrieval limitations disclosed in watchpoints. Editorial analysis is illustrative, not legal advice."
+    },
+    {
+      "id": "short-selling-bulk-reporting",
+      "jurisdiction": "UK",
+      "category": "Briefing",
+      "title": "UK short selling: second-phase reporting change",
+      "eventDate": "2026-11-30",
+      "verifiedOn": "2026-11-30",
+      "status": "Scheduled operational change",
+      "sector": "Capital markets",
+      "fact": "FCA policy statement PS26/5 sets 30 November 2026 as the second implementation phase, providing a facility for submitting multiple short-position reports together. The substantive new regime commenced in July; this is a reporting-system change rather than a second general commencement. Actual service availability has not been independently tested.",
+      "analysis": "Editorial analysis — This change matters to firms that report short positions because it changes the practical mechanism for sending several notifications, rather than abolishing the underlying obligation to report applicable positions. An investment manager operating multiple portfolios may need to reconcile its positions across systems, determine the applicable reporting perimeter and verify that each submission is accurate and timely. The operational design should therefore distinguish three stages: position calculation, applicability and threshold assessment, and transmission to the regulator. A bulk file can reduce repetitive data entry, but also creates a concentration of operational risk if an entire file is rejected or incorrect positions are repeated across records. A useful implementation exercise is to reconcile the internal position ledger with the uploaded records, test duplicates, validate field formats, retain confirmation and rejection messages, and define a fallback if the reporting interface is unavailable. Compliance should determine responsibility for corrections and exceptions; technology and operations teams should test the data pipeline; legal should confirm the relevant rules and instrument scope, using the current Handbook and operational guide. For listed companies, short-position data may be relevant to market monitoring, but aggregate reporting does not reveal every individual investor's position or establish improper conduct. For securities lenders and market makers, separate the rules that apply to their activities from the mechanics of submission. This is a practical example of regulatory change management: identify the exact change, the affected population, the control owner, the implementation date and the evidence of successful testing. Do not infer that a more efficient submission process reduces the substantive accuracy standard. The main policy statement also describes changes outside this operational phase, which should not be confused with the specific November milestone.",
+      "watch": "Verify FCA system availability and the latest operational guide; test multi-position submissions, error handling and reconciliation. Check current Handbook rules and any further operational notices before advising on a live reporting obligation.",
+      "sources": [
+        {
+          "name": "FCA PS26/5 — next steps and operational documentation",
+          "url": "https://www.fca.org.uk/publications/policy-statements/ps26-5-changes-uk-short-selling-regime"
+        }
+      ],
+      "factSources": [
+        "https://www.fca.org.uk/publications/policy-statements/ps26-5-changes-uk-short-selling-regime"
+      ],
+      "related": [
+        "capital-markets",
+        "finance"
+      ]
     }
   ],
   "lessons": [
@@ -11651,6 +12702,20 @@
       "url": "https://www.cov.com/en/careers",
       "research": "Cross-border technology and regulatory matters.",
       "programme": "Consult official careers information; no current vacancy is asserted."
+    },
+    {
+      "id": "white-case",
+      "name": "White & Case",
+      "url": "https://www.whitecase.com/careers/locations/uk/early-careers/our-offer/training-contracts",
+      "programme": "London training contract; official programme page describes graduate eligibility and SQE/QWE route. Check current intake.",
+      "research": "Use the Complii mandate to explain majority investments and compliance-sector diligence."
+    },
+    {
+      "id": "dentons",
+      "name": "Dentons",
+      "url": "https://www.dentons.com/en/careers/careers-in-the-united-kingdom",
+      "programme": "UK and Ireland careers directory includes graduate and business services recruitment; check current vacancies.",
+      "research": "Use the Score Group mandate to discuss seller-side diligence, transaction perimeter and sponsor exits."
     }
   ],
   "registry": [
@@ -11815,18 +12880,20 @@
       "id": "burges-sector-2029",
       "firmId": "burges",
       "title": "Sector-focused training contracts 2029",
-      "location": "UK — check office",
+      "location": "Bristol",
       "deadline": "2027-01-05",
-      "eligibility": "Candidates should demonstrate interest in energy or the built environment; check route and degree criteria.",
+      "eligibility": "Second year of a qualifying law degree, final year of a non-law degree, graduates and career changers. Interest in energy or the built environment expected. Assessment centres in Bristol on 1, 2 or 4 February 2027.",
       "url": "https://www.burges-salmon.com/jobs/sector-focused-training-contracts-2029-energy-built-environment/",
-      "verifiedOn": "2026-11-24",
+      "verifiedOn": "2026-12-28",
       "sponsorship": "Not verified for this specific programme",
       "type": "Training contract",
       "employer": "Burges Salmon",
       "sponsorshipState": "unknown",
       "experience": "Student / graduate",
       "kind": "Programme",
-      "evidence": "Existing curated employer listing; reconfirm original source."
+      "evidence": "Employer page text dated 28 December 2026 states this deadline; application form not tested. Confirm before applying.",
+      "deadlineTime": "before midnight",
+      "listingState": "published-window"
     },
     {
       "id": "burges-bristol-2029",
@@ -11836,7 +12903,7 @@
       "deadline": "2027-06-21",
       "eligibility": "Eligible law students from the relevant year, final-year non-law students and graduates; one training-contract process at a time.",
       "url": "https://www.burges-salmon.com/jobs/bristol-direct-training-contract-2029/",
-      "verifiedOn": "2026-11-24",
+      "verifiedOn": "2026-12-28",
       "sponsorship": "Not verified for this specific programme",
       "type": "Training contract",
       "deadlineTime": "18:00 BST",
@@ -11844,7 +12911,8 @@
       "sponsorshipState": "unknown",
       "experience": "Student / graduate",
       "kind": "Programme",
-      "evidence": "Existing curated employer listing; reconfirm original source."
+      "evidence": "Employer page text dated 28 December 2026 states this deadline; application form not tested. Confirm before applying.",
+      "listingState": "published-window"
     },
     {
       "id": "cc-tc-2029",
@@ -12018,15 +13086,15 @@
       "type": "Vacation scheme",
       "location": "London",
       "deadline": "2026-12-31",
-      "eligibility": "Penultimate-year law students, final-year law/non-law students, graduates, postgraduates and career changers.",
+      "eligibility": "Penultimate-year law students, final-year law/non-law students, graduates, postgraduates and career changers. Scheme runs 30 March to 9 April 2027. No direct training contract route; late applications not accepted.",
       "url": "https://www.dechert.com/careers/london-training-programme/faqs.html",
       "experience": "Student / graduate",
       "kind": "Programme",
       "sponsorshipState": "unknown",
       "sponsorship": "Role-specific sponsorship not established",
-      "verifiedOn": "2026-11-24",
+      "verifiedOn": "2026-12-28",
       "listingState": "published-window",
-      "evidence": "Employer-published recruitment information inspected 24 November 2026; confirm before applying."
+      "evidence": "Employer page text dated 28 December 2026 states this deadline; application form not tested. Confirm before applying."
     },
     {
       "id": "farrer-vs-2027",
@@ -12053,15 +13121,15 @@
       "type": "Vacation scheme",
       "location": "London",
       "deadline": "2027-01-15",
-      "eligibility": "From penultimate law year or final non-law year; participants assessed for training contract/QWE.",
+      "eligibility": "From penultimate law year or final non-law year; participants assessed for training contract/QWE. Scheme runs 28 June to 9 July 2027.",
       "url": "https://www.cov.com/en/careers/lawyers/london/our-opportunities/vacation-schemes",
       "experience": "Student / graduate",
       "kind": "Programme",
       "sponsorshipState": "unknown",
       "sponsorship": "Role-specific sponsorship not established",
-      "verifiedOn": "2026-11-24",
+      "verifiedOn": "2026-12-29",
       "listingState": "published-window",
-      "evidence": "Employer-published recruitment information inspected 24 November 2026; confirm before applying.",
+      "evidence": "Employer page text dated 29 December 2026 states this deadline; application form not tested. Confirm before applying.",
       "firmId": "covington"
     },
     {
@@ -12069,17 +13137,17 @@
       "employer": "Trowers & Hamlins",
       "title": "Summer vacation scheme",
       "type": "Vacation scheme",
-      "location": "UK offices",
+      "location": "Birmingham, Exeter, London and Manchester",
       "deadline": "2027-01-04",
-      "eligibility": "Check office and degree-stage requirements on official programme page.",
+      "eligibility": "Penultimate or final-year law students, final-year non-law students, graduates and career changers. Minimum 128 UCAS points (ABB) and a strong 2:1, with mitigating circumstances considered. Applications are not reviewed on a rolling basis. Schemes run 7–18 June and 21 June–2 July 2027.",
       "url": "https://www.trowers.com/careers/trainee-solicitors",
       "experience": "Student / graduate",
       "kind": "Programme",
       "sponsorshipState": "unknown",
       "sponsorship": "Role-specific sponsorship not established",
-      "verifiedOn": "2026-11-24",
+      "verifiedOn": "2026-12-28",
       "listingState": "published-window",
-      "evidence": "Employer-published recruitment information inspected 24 November 2026; confirm before applying.",
+      "evidence": "Employer page text dated 28 December 2026 states this deadline; application form not tested. Confirm before applying.",
       "deadlineTime": "23:59 UK"
     },
     {
@@ -12087,17 +13155,17 @@
       "employer": "Trowers & Hamlins",
       "title": "Training contract recruitment",
       "type": "Training contract",
-      "location": "UK offices",
+      "location": "Birmingham, Exeter, London and Manchester",
       "deadline": "2027-01-04",
-      "eligibility": "Check degree-stage and office criteria before applying.",
+      "eligibility": "Penultimate or final-year law students, final-year non-law students, graduates and career changers. Minimum 128 UCAS points (ABB) and a strong 2:1, with mitigating circumstances considered. Applications are not reviewed on a rolling basis. The page does not state an intake year.",
       "url": "https://www.trowers.com/careers/trainee-solicitors",
       "experience": "Student / graduate",
       "kind": "Programme",
       "sponsorshipState": "unknown",
       "sponsorship": "Role-specific sponsorship not established",
-      "verifiedOn": "2026-11-24",
+      "verifiedOn": "2026-12-28",
       "listingState": "published-window",
-      "evidence": "Employer-published recruitment information inspected 24 November 2026; confirm before applying.",
+      "evidence": "Employer page text dated 28 December 2026 states this deadline; application form not tested. Confirm before applying.",
       "deadlineTime": "23:59 UK"
     },
     {
@@ -12105,17 +13173,17 @@
       "employer": "Burges Salmon",
       "title": "2027 vacation schemes",
       "type": "Vacation scheme",
-      "location": "UK — check scheme",
+      "location": "Bristol and Edinburgh",
       "deadline": "2027-01-05",
-      "eligibility": "Eligible to start a training contract in 2029 or earlier; check individual scheme criteria.",
+      "eligibility": "Eligible to start a training contract in 2029 or earlier: penultimate and final-year law students, final-year non-law students, graduates and career changers. Spring schemes in Bristol and Edinburgh; summer schemes in Bristol.",
       "url": "https://www.burges-salmon.com/join-us/emerging-talent/vacation-scheme/",
       "experience": "Student / graduate",
       "kind": "Programme",
       "sponsorshipState": "unknown",
       "sponsorship": "Role-specific sponsorship not established",
-      "verifiedOn": "2026-11-24",
+      "verifiedOn": "2026-12-28",
       "listingState": "published-window",
-      "evidence": "Employer-published recruitment information inspected 24 November 2026; confirm before applying.",
+      "evidence": "Employer page text dated 28 December 2026 states this deadline; application form not tested. Confirm before applying.",
       "firmId": "burges"
     },
     {
@@ -12271,15 +13339,15 @@
       "type": "Vacation scheme",
       "location": "London",
       "deadline": "2027-01-04",
-      "eligibility": "Check programme degree stage; visa must permit work for scheme dates. One week, gross pay £547.",
+      "eligibility": "Law students from penultimate year, non-law students from final year, and career changers; ABB and a 2:1, with mitigating circumstances considered. Visa must permit work for scheme dates. One-week schemes on 12–16 April, 7–11 June and 14–18 June 2027; gross pay £547.",
       "url": "https://www.forsters.co.uk/early-careers/vacation-schemes",
       "experience": "Student / graduate",
       "kind": "Programme",
       "sponsorshipState": "not-offered",
       "sponsorship": "Employer explicitly does not sponsor vacation scheme visas.",
-      "verifiedOn": "2026-11-24",
+      "verifiedOn": "2026-12-28",
       "listingState": "published-window",
-      "evidence": "Employer-published recruitment information inspected 24 November 2026; confirm before applying.",
+      "evidence": "Employer page text dated 28 December 2026 states this deadline; application form not tested. Confirm before applying.",
       "sponsorshipSource": "https://www.forsters.co.uk/early-careers/vacation-schemes"
     },
     {
@@ -12289,15 +13357,15 @@
       "type": "Training contract",
       "location": "London",
       "deadline": "2027-01-04",
-      "eligibility": "Direct route available; check academic and individual programme criteria.",
+      "eligibility": "September 2029 intake. ABB and a 2:1, with mitigating circumstances considered. Apply either directly or through a vacation scheme; only one application is accepted.",
       "url": "https://www.forsters.co.uk/early-careers/vacation-schemes",
       "experience": "Student / graduate",
       "kind": "Programme",
-      "sponsorshipState": "unknown",
-      "sponsorship": "Employer says eligible trainees may have access to sponsorship; case-specific confirmation required.",
-      "verifiedOn": "2026-11-24",
+      "sponsorshipState": "confirmed",
+      "sponsorship": "Employer says it can offer visa sponsorship for training contracts, subject to individual eligibility and Home Office requirements.",
+      "verifiedOn": "2026-12-28",
       "listingState": "published-window",
-      "evidence": "Employer-published recruitment information inspected 24 November 2026; confirm before applying.",
+      "evidence": "Employer page text dated 28 December 2026 states this deadline; application form not tested. Confirm before applying.",
       "sponsorshipSource": "https://www.forsters.co.uk/early-careers/vacation-schemes"
     },
     {
@@ -12327,15 +13395,15 @@
       "type": "Vacation scheme",
       "location": "London",
       "deadline": "2027-01-06",
-      "eligibility": "At least penultimate-year law or final-year non-law degree; check published criteria.",
+      "eligibility": "At least penultimate-year law or final-year non-law degree, and graduates; 2:1 and ABB (or 34 IB points) expected. Two weeks in London with a £450 weekly allowance.",
       "url": "https://earlycareers.wfw.com/what-we-offer/vacation-schemes/",
       "experience": "Student / graduate",
       "kind": "Programme",
       "sponsorshipState": "unknown",
       "sponsorship": "Role-specific sponsorship not established",
-      "verifiedOn": "2026-11-24",
+      "verifiedOn": "2026-12-28",
       "listingState": "published-window",
-      "evidence": "Employer-published recruitment information inspected 24 November 2026; confirm before applying."
+      "evidence": "Employer page text dated 28 December 2026 states this deadline; application form not tested. Confirm before applying."
     },
     {
       "id": "hlc-vs-2027",

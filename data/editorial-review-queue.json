@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T23:23:35.068Z",
-  "totalExceptions": 1446,
+  "generatedAt": "2026-12-29T02:12:10.880Z",
+  "totalExceptions": 1567,
   "queued": 500,
   "note": "A bounded editor review queue, not a claim that all flagged entries have been manually checked.",
   "items": [
@@ -137,6 +137,36 @@
       ]
     },
     {
+      "id": "jsa-advises-idfc-first-bank-on-7500-crore-fundraise",
+      "headline": "JSA advises IDFC FIRST Bank on ₹7,500 crore fundraise",
+      "kind": "deal",
+      "importance": "hi",
+      "score": 60,
+      "reasons": [
+        "High-impact record without a matched specific official filing"
+      ]
+    },
+    {
+      "id": "cam-advises-pv-krishna-reddy-on-raising-6700-crore-through-structured-ncd-financing-to-consolidate-his-ownership-in-meil",
+      "headline": "CAM advises PV Krishna Reddy on raising ₹6,700 crore through structured NCD financing to consolidate his ownership in MEIL",
+      "kind": "deal",
+      "importance": "hi",
+      "score": 60,
+      "reasons": [
+        "High-impact record without a matched specific official filing"
+      ]
+    },
+    {
+      "id": "anagram-partners-khaitan-co-act-on-brookfields-17-billion-acquisition-of-pgp-glass-from-blackstone",
+      "headline": "Anagram Partners, Khaitan & Co act on Brookfield's $1.7 billion acquisition of PGP Glass from Blackstone",
+      "kind": "deal",
+      "importance": "hi",
+      "score": 60,
+      "reasons": [
+        "High-impact record without a matched specific official filing"
+      ]
+    },
+    {
       "id": "khaitan-co-advises-persistent-systems-on-7600-crore-acquisition-financing",
       "headline": "Khaitan & Co advises Persistent Systems on ₹7,600 crore acquisition financing",
       "kind": "deal",
@@ -222,6 +252,36 @@
       "kind": "deal",
       "importance": "hi",
       "score": 60,
+      "reasons": [
+        "High-impact record without a matched specific official filing"
+      ]
+    },
+    {
+      "id": "cyril-amarchand-mangaldas-sr-associates-linklaters-act-on-integris-medtech-1112-crore-ipo",
+      "headline": "Cyril Amarchand Mangaldas, S&R Associates, Linklaters act on Integris Medtech ₹1,112 crore IPO",
+      "kind": "deal",
+      "importance": "hi",
+      "score": 58,
+      "reasons": [
+        "High-impact record without a matched specific official filing"
+      ]
+    },
+    {
+      "id": "azb-shardul-amarchand-mangaldas-sidley-austin-act-on-au-small-finance-bank-6000-crore-qip",
+      "headline": "AZB, Shardul Amarchand Mangaldas, Sidley Austin act on AU Small Finance Bank ₹6,000 crore QIP",
+      "kind": "deal",
+      "importance": "hi",
+      "score": 58,
+      "reasons": [
+        "High-impact record without a matched specific official filing"
+      ]
+    },
+    {
+      "id": "cyril-amarchand-mangaldas-trilegal-act-on-encube-2830-crore-ipo",
+      "headline": "Cyril Amarchand Mangaldas, Trilegal, A&O Shearman act on Encube ₹2,830 crore IPO",
+      "kind": "deal",
+      "importance": "hi",
+      "score": 58,
       "reasons": [
         "High-impact record without a matched specific official filing"
       ]
@@ -3007,6 +3067,16 @@
       ]
     },
     {
+      "id": "nse-KWIL-11-Dec-2026162634",
+      "headline": "Kwality Wall's (India) Limited: News Verification",
+      "kind": "deal",
+      "importance": "lo",
+      "score": 3,
+      "reasons": [
+        "No published source attached"
+      ]
+    },
+    {
       "id": "nse-TALWALKARS-22-Oct-2026200107",
       "headline": "Talwalkars Better Value Fitness Limited: Suspension of Trading",
       "kind": "deal",
@@ -3314,6 +3384,16 @@
       "score": 45,
       "reasons": [
         "Broad exchange update lacks a specific evidenced economic transaction or closing"
+      ]
+    },
+    {
+      "id": "jsa-trilegal-elp-hogan-lovells-cadwalader-act-on-travelplus-662-crore-ipo",
+      "headline": "JSA, Trilegal, ELP, Hogan Lovells Cadwalader act on TravelPlus ₹662 crore IPO",
+      "kind": "needs-research",
+      "importance": "md",
+      "score": 35,
+      "reasons": [
+        "Scraped player metadata; editorial review required"
       ]
     },
     {
@@ -3767,6 +3847,16 @@
       ]
     },
     {
+      "id": "cyril-amarchand-mangaldas-argus-partners-act-on-finnable-405-crore-series-c-fundraise",
+      "headline": "Cyril Amarchand Mangaldas, Argus Partners act on Finnable ₹405 crore Series C fundraise",
+      "kind": "needs-research",
+      "importance": "lo",
+      "score": 27,
+      "reasons": [
+        "Scraped player metadata; editorial review required"
+      ]
+    },
+    {
       "id": "jsa-advises-henfruit-on-its-15-million-series-a-fundraise",
       "headline": "JSA advises Henfruit on its $15 million Series A fundraise",
       "kind": "needs-research",
@@ -3774,6 +3864,16 @@
       "score": 27,
       "reasons": [
         "Scraped player metadata; editorial review required"
+      ]
+    },
+    {
+      "id": "hsf-kramer-schellenberg-wittmer-niederer-kraft-frey-act-on-zydus-pharmas-acquisition-of-sintetica",
+      "headline": "HSF Kramer, Schellenberg Wittmer, Niederer Kraft Frey act on Zydus Pharma's acquisition of Sintetica",
+      "kind": "needs-research",
+      "importance": "lo",
+      "score": 25,
+      "reasons": [
+        "Global transaction lacks a documented Indian market, client or legal-adviser connection"
       ]
     },
     {
@@ -4902,106 +5002,6 @@
       "kind": "disclosure",
       "importance": "lo",
       "score": 21,
-      "reasons": [
-        "Unverified purported legal adviser: —"
-      ]
-    },
-    {
-      "id": "nse-MHRIL-18-Jun-2026102815",
-      "headline": "M&M files SEBI Regulation 31(4) disclosure regarding substantial acquisition in MHRIL",
-      "kind": "disclosure",
-      "importance": "lo",
-      "score": 21,
-      "reasons": [
-        "Unverified purported legal adviser: —"
-      ]
-    },
-    {
-      "id": "nse-NHPC-14-Aug-2026164842",
-      "headline": "NHPC announces newspaper publication of JPCL amalgamation scheme hearing notice",
-      "kind": "disclosure",
-      "importance": "lo",
-      "score": 17,
-      "reasons": [
-        "Unverified purported legal adviser: —"
-      ]
-    },
-    {
-      "id": "nse-SWARAJ-22-Jun-2026143918",
-      "headline": "Mohammed Sabir Khan Triggers Substantial Acquisition Disclosure in Swaraj Suiting Limited",
-      "kind": "disclosure",
-      "importance": "lo",
-      "score": 17,
-      "reasons": [
-        "Unverified purported legal adviser: —, —"
-      ]
-    },
-    {
-      "id": "nse-NUCLEUS-16-Jun-2026192453",
-      "headline": "Vishnu R Dusad files Regulation 31(4) disclosure under SEBI Takeover Regulations for Nucleus Software",
-      "kind": "disclosure",
-      "importance": "lo",
-      "score": 17,
-      "reasons": [
-        "Unverified purported legal adviser: —"
-      ]
-    },
-    {
-      "id": "nse-GILLETTE-16-Jun-2026192150",
-      "headline": "P&G files substantial acquisition disclosure for Gillette India under SEBI Takeover Code",
-      "kind": "disclosure",
-      "importance": "lo",
-      "score": 17,
-      "reasons": [
-        "Unverified purported legal adviser: —, —"
-      ]
-    },
-    {
-      "id": "nse-OMFREIGHT-16-Jun-2026192040",
-      "headline": "Harmesh Rahul Joshi files substantial acquisition disclosure in Om Freight Forwarders",
-      "kind": "disclosure",
-      "importance": "lo",
-      "score": 17,
-      "reasons": [
-        "Unverified purported legal adviser: —, —"
-      ]
-    },
-    {
-      "id": "nse-PFOCUS-16-Jun-2026191904",
-      "headline": "A2R Holdings Discloses Substantial Acquisition in Prime Focus Limited Under SEBI Takeover Code",
-      "kind": "disclosure",
-      "importance": "lo",
-      "score": 17,
-      "reasons": [
-        "Unverified purported legal adviser: —, —"
-      ]
-    },
-    {
-      "id": "nse-DYNAMATECH-16-Jun-2026184913",
-      "headline": "Consortium led by Udayant Malhoutra files substantial acquisition disclosure for Dynamatic Technologies",
-      "kind": "disclosure",
-      "importance": "lo",
-      "score": 17,
-      "reasons": [
-        "Unverified purported legal adviser: —, —"
-      ]
-    },
-    {
-      "id": "nse-DEN-16-Jun-2026152359",
-      "headline": "Jio Financial Services files SEBI Reg 31(4) substantial acquisition disclosure for Den Networks",
-      "kind": "disclosure",
-      "importance": "lo",
-      "score": 17,
-      "reasons": [
-        "Unverified purported legal adviser: —"
-      ]
-    },
-    {
-      "id": "nse-SHRADHA-16-Jun-2026130552",
-      "headline": "Shradha Realty Limited: Substantial Acquisition Disclosure under SEBI Takeover Regulations",
-      "kind": "disclosure",
-      "importance": "lo",
-      "score": 17,
       "reasons": [
         "Unverified purported legal adviser: —"
       ]
