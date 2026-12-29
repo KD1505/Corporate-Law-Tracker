@@ -1,0 +1,244 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CorpLawTracker//Dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CorpLawTracker: legal application deadlines
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:application-freshfields-tc-2026@corplawtracker.com
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261114
+SUMMARY:Freshfields: UK trainee associate programme application window clos
+ es
+DESCRIPTION:Published deadline. Check the employer's page before applying: 
+ https://www.freshfields.com/en/your-career/united-kingdom/early-careers/tr
+ ainee-associate-program
+URL:https://www.freshfields.com/en/your-career/united-kingdom/early-careers
+ /trainee-associate-program
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:application-slaughter-tc-2026@corplawtracker.com
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261114
+SUMMARY:Slaughter and May: September 2029 / March 2030 training contract 
+ — finalists and graduates closes
+DESCRIPTION:Published deadline. Check the employer's page before applying: 
+ https://www.slaughterandmay.com/careers/early-careers/apply/
+URL:https://www.slaughterandmay.com/careers/early-careers/apply/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:application-cc-tc-2029@corplawtracker.com
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:Clifford Chance: London training contract 2029/2030 closes
+DESCRIPTION:Published deadline. Check the employer's page before applying: 
+ https://jobs.cliffordchance.com/training-contract-london
+URL:https://jobs.cliffordchance.com/training-contract-london
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:application-linklaters-tc-2026@corplawtracker.com
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Linklaters: London training contract closes
+DESCRIPTION:Published deadline. Check the employer's page before applying: 
+ https://www.linklaters.com/careers/early-careers/training-contracts
+URL:https://www.linklaters.com/careers/early-careers/training-contracts
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:application-linklaters-vs-2027@corplawtracker.com
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Linklaters: Spring and summer vacation schemes 2027 closes
+DESCRIPTION:Published deadline. Check the employer's page before applying: 
+ https://www.linklaters.com/careers/early-careers/vacation-schemes
+URL:https://www.linklaters.com/careers/early-careers/vacation-schemes
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:application-ao-gfm-pa-11504@corplawtracker.com
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:A&O Shearman: Legal PA – Global Financial Markets (12-month FTC) 
+ closes
+DESCRIPTION:Published deadline. Check the employer's page before applying: 
+ https://careers.aoshearman.com/en/job/london/legal-pa-gfm-12-month-ftc/339
+ 2/47088161728
+URL:https://careers.aoshearman.com/en/job/london/legal-pa-gfm-12-month-ftc/
+ 3392/47088161728
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:application-latham-vs-2027@corplawtracker.com
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Latham & Watkins: Spring and summer vacation schemes 2027 closes
+DESCRIPTION:Published deadline. Check the employer's page before applying: 
+ https://www.lwcareers.com/en/beginning-your-legal-career/united-kingdom/ou
+ r-programmes
+URL:https://www.lwcareers.com/en/beginning-your-legal-career/united-kingdom
+ /our-programmes
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:application-hlc-vs-2027@corplawtracker.com
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Hogan Lovells Cadwalader: Spring and summer vacation schemes closes
+DESCRIPTION:Published deadline. Check the employer's page before applying: 
+ https://ukearlycareers.hlc.com/what-we-offer/vacation-scheme
+URL:https://ukearlycareers.hlc.com/what-we-offer/vacation-scheme
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:application-akin-spring-2027@corplawtracker.com
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Akin: Spring vacation scheme — April 2027 closes
+DESCRIPTION:Published deadline. Check the employer's page before applying: 
+ https://www.akingump.com/en/careers/uk-students
+URL:https://www.akingump.com/en/careers/uk-students
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:application-farrer-vs-2027@corplawtracker.com
+DTSTAMP:20261124T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Farrer & Co: Vacation scheme 2027 closes
+DESCRIPTION:Published deadline 23:59 UK. Check the employer's page before a
+ pplying: https://www.farrer.co.uk/careers/early-careers/vacation-scheme/
+URL:https://www.farrer.co.uk/careers/early-careers/vacation-scheme/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:application-dechert-spring-2027@corplawtracker.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Dechert: Spring vacation scheme 2027 closes
+DESCRIPTION:Published deadline. Check the employer's page before applying: 
+ https://www.dechert.com/careers/london-training-programme/faqs.html
+URL:https://www.dechert.com/careers/london-training-programme/faqs.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:application-forsters-tc-2029@corplawtracker.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Forsters: Direct training contract — 2029 intake closes
+DESCRIPTION:Published deadline. Check the employer's page before applying: 
+ https://www.forsters.co.uk/early-careers/vacation-schemes
+URL:https://www.forsters.co.uk/early-careers/vacation-schemes
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:application-forsters-vs-2027@corplawtracker.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Forsters: Spring and summer vacation schemes closes
+DESCRIPTION:Published deadline. Check the employer's page before applying: 
+ https://www.forsters.co.uk/early-careers/vacation-schemes
+URL:https://www.forsters.co.uk/early-careers/vacation-schemes
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:application-trowers-tc-2029@corplawtracker.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Trowers & Hamlins: Training contract recruitment closes
+DESCRIPTION:Published deadline 23:59 UK. Check the employer's page before a
+ pplying: https://www.trowers.com/careers/trainee-solicitors
+URL:https://www.trowers.com/careers/trainee-solicitors
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:application-trowers-vs-2027@corplawtracker.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Trowers & Hamlins: Summer vacation scheme closes
+DESCRIPTION:Published deadline 23:59 UK. Check the employer's page before a
+ pplying: https://www.trowers.com/careers/trainee-solicitors
+URL:https://www.trowers.com/careers/trainee-solicitors
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:application-burges-sector-2029@corplawtracker.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Burges Salmon: Sector-focused training contracts 2029 closes
+DESCRIPTION:Published deadline before midnight. Check the employer's page b
+ efore applying: https://www.burges-salmon.com/jobs/sector-focused-training
+ -contracts-2029-energy-built-environment/
+URL:https://www.burges-salmon.com/jobs/sector-focused-training-contracts-20
+ 29-energy-built-environment/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:application-burges-vs-2027@corplawtracker.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Burges Salmon: 2027 vacation schemes closes
+DESCRIPTION:Published deadline. Check the employer's page before applying: 
+ https://www.burges-salmon.com/join-us/emerging-talent/vacation-scheme/
+URL:https://www.burges-salmon.com/join-us/emerging-talent/vacation-scheme/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:application-wfw-vs-2027@corplawtracker.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Watson Farley & Williams: 2027 vacation schemes closes
+DESCRIPTION:Published deadline. Check the employer's page before applying: 
+ https://earlycareers.wfw.com/what-we-offer/vacation-schemes/
+URL:https://earlycareers.wfw.com/what-we-offer/vacation-schemes/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:application-covington-summer-2027@corplawtracker.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Covington & Burling: Summer vacation scheme 2027 closes
+DESCRIPTION:Published deadline. Check the employer's page before applying: 
+ https://www.cov.com/en/careers/lawyers/london/our-opportunities/vacation-s
+ chemes
+URL:https://www.cov.com/en/careers/lawyers/london/our-opportunities/vacatio
+ n-schemes
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:application-burges-bristol-2029@corplawtracker.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:Burges Salmon: Bristol direct training contract 2029 closes
+DESCRIPTION:Published deadline 18:00 BST. Check the employer's page before 
+ applying: https://www.burges-salmon.com/jobs/bristol-direct-training-contr
+ act-2029/
+URL:https://www.burges-salmon.com/jobs/bristol-direct-training-contract-202
+ 9/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

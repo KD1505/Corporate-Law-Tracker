@@ -19,7 +19,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const DATA = path.join(__dirname, "..", "data.js");
 const REPORT = path.join(__dirname, "link-report.json");
 
-const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36";
+const UA = "IndiaFilingsLinkChecker/1.0 (automated link checker)";
 const FRESH_DAYS = Number(process.env.CLT_LC_FRESH || 7);     // reuse a result if checked within this window
 const MAX = Number(process.env.CLT_LC_MAX || 400);            // max (re)checks per run — keeps runtime bounded
 const TIMEOUT = Number(process.env.CLT_LC_TIMEOUT || 9000);
@@ -45,6 +45,7 @@ async function ping(url) {
   const t = setTimeout(() => ctrl.abort(), TIMEOUT);
   try {
     const r = await fetch(url, { method: "GET", redirect: "follow", headers: { "User-Agent": UA, "Accept": "*/*", "Accept-Language": "en-US,en;q=0.9" }, signal: ctrl.signal });
+    r.body?.cancel().catch(() => {}); // the status is all we need; do not download the document
     const finalUrl = r.url || url;
     const redirected = r.redirected || norm(finalUrl) !== norm(url);
     if (r.status === 404 || r.status === 410) return { status: "dead", code: r.status, finalUrl };

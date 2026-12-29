@@ -1,10 +1,10 @@
 name: UK intelligence checks and discovery
 on:
   pull_request:
-    paths: ['uk.html','uk/**','shared/**','engine/uk/**','.github/workflows/uk.yml','index.html','india.html','vercel.json']
+    paths: ['uk.html','uk/**','shared/**','engine/uk/**','api/**','.github/workflows/uk.yml','index.html','india.html','vercel.json']
   push:
     branches: [uk-intelligence-foundation, uk-portal-v2, uk-daily-desk, uk-research-careers-v3, uk-archive-seo-v4, uk-ui-polish-v5, main]
-    paths: ['uk.html','uk/**','shared/**','engine/uk/**','.github/workflows/uk.yml']
+    paths: ['uk.html','uk/**','shared/**','engine/uk/**','api/**','.github/workflows/uk.yml']
   schedule:
     - cron: '40 21 * * *'
   workflow_dispatch:
@@ -33,9 +33,11 @@ jobs:
         env:
           REQUIRE_NATIVE_PACK: '1'
         run: node engine/uk/careers/practice-lab/build-lab.mjs --check && node --test engine/uk/careers/practice-lab/*.test.mjs
+      - run: node --check uk/follow.js && node --test engine/uk/follow/follow.test.mjs
       - run: npm install --no-save --package-lock=false playwright-core@1.51.1 axe-core@4.10.3
       - run: node engine/uk/browser-test.mjs
       - run: node engine/uk/quality-browser.mjs
+      - run: node engine/uk/follow/browser-test.mjs
       - run: node engine/uk/careers/browser-test.mjs
       - run: node engine/uk/careers/practice-lab/browser-lab.mjs
       - run: node --test engine/uk/commercial/health.test.mjs engine/uk/commercial/publication-observer.test.mjs && node engine/uk/commercial/health-browser.mjs

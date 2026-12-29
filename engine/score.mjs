@@ -2,8 +2,9 @@
 // Used by both the free extractor and the AI enricher so importance is consistent and explainable.
 
 // Domains we treat as OFFICIAL / primary (government, regulator, exchange, court).
+import { magnitudeCr } from "./filing-facts.mjs";
 export const OFFICIAL_RE =
-  /(\.gov\.in|\.nic\.in|sebi\.gov\.in|rbi\.org\.in|cci\.gov\.in|ibbi\.gov\.in|mca\.gov\.in|dipam\.gov\.in|pib\.gov\.in|meity\.gov\.in|dpiit|egazette|bseindia\.com|nseindia\.com|nclt\.gov\.in|nclat\.gov\.in|sci\.gov\.in|trai\.gov\.in|irdai\.gov\.in)/i;
+  /(\.gov\.in|\.nic\.in|sebi\.gov\.in|rbi\.org\.in|cci\.gov\.in|ibbi\.gov\.in|mca\.gov\.in|dipam\.gov\.in|pib\.gov\.in|meity\.gov\.in|dpiit|egazette|bseindia\.com|nseindia\.(?:com|in)|nclt\.gov\.in|nclat\.gov\.in|sci\.gov\.in|trai\.gov\.in|irdai\.gov\.in)/i;
 
 // A company's own press-release / investor-relations page also counts as primary;
 // the AI enricher tags those, and we honour an explicit {official:true} flag on a source.
@@ -21,25 +22,6 @@ const TIER1 = [
   "Khaitan & Co", "Trilegal", "JSA", "Linklaters", "Hogan Lovells",
   "Latham & Watkins", "Sidley Austin", "Cravath", "A&O Shearman",
 ];
-
-// crude rupee/dollar magnitude in ₹ crore
-function magnitudeCr(value = "") {
-  const v = value.replace(/,/g, "");
-  let m = v.match(/₹\s?([\d.]+)\s?(cr|crore|bn|billion|lakh)?/i);
-  if (m) {
-    let n = parseFloat(m[1]); const u = (m[2] || "cr").toLowerCase();
-    if (/bn|billion/.test(u)) n *= 100; // ₹1bn = 100 cr
-    if (/lakh/.test(u)) n /= 100;
-    return n;
-  }
-  m = v.match(/\$\s?([\d.]+)\s?(mn|million|bn|billion)?/i);
-  if (m) {
-    let n = parseFloat(m[1]); const u = (m[2] || "mn").toLowerCase();
-    const usdToCr = /bn|billion/.test(u) ? 8300 : 8.3; // ~₹83/$, $1mn≈₹8.3cr
-    return n * usdToCr;
-  }
-  return 0;
-}
 
 /**
  * Returns { score (0-100), imp ('hi'|'md'|'lo'), reasons[] }.

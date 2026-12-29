@@ -21,7 +21,7 @@ function ST(s){return (typeof STAGES!=="undefined"&&STAGES[s])||{l:String(s||"�
 function CL(g){return (typeof CITYLABEL!=="undefined"&&CITYLABEL[g])||String(g||"India");}
 const SECTORS=["All Sectors","Technology","BFSI","Pharma & Healthcare","Energy & Renewables","Infrastructure","Real Estate","Consumer & Retail","Telecom","FMCG","Metals & Mining","Financial Services","Industrials"];
 // official / primary-source detection (the moat signal)
-const OFFICIAL_RE=/(^|\.)(sebi\.gov\.in|rbi\.org\.in|cci\.gov\.in|ibbi\.gov\.in|mca\.gov\.in|bseindia\.com|nseindia\.com|nclt\.gov\.in|nclat\.gov\.in|sci\.gov\.in|pib\.gov\.in|gov\.in|nic\.in)$/i;
+const OFFICIAL_RE=/(^|\.)(sebi\.gov\.in|rbi\.org\.in|cci\.gov\.in|ibbi\.gov\.in|mca\.gov\.in|bseindia\.com|nseindia\.(?:com|in)|nclt\.gov\.in|nclat\.gov\.in|sci\.gov\.in|pib\.gov\.in|gov\.in|nic\.in)$/i;
 function srcOfficial(s){try{const u=new URL(s?.url||"");return /^https?:$/.test(u.protocol)&&OFFICIAL_RE.test(u.hostname.replace(/^www\./,""));}catch{return false;}}
 // official / primary verification points by deal type - collated for EVERY deal (the moat)
 function officialPointers(type){
@@ -55,17 +55,17 @@ function srcsWithOfficial(d){
 
 /* ============================ FIRMS ============================ */
 const FIRMS={
- "Cyril Amarchand Mangaldas":{city:"Mumbai",type:"Indian",focus:"India's largest full-service law firm; market leader in M&A, capital markets, banking and disputes.",web:"https://www.cyrilshroff.com"},
- "Shardul Amarchand Mangaldas":{city:"New Delhi",type:"Indian",focus:"Top-tier full-service firm; powerhouse in capital markets, M&A, competition and insolvency.",web:"https://www.amsshardul.com"},
- "Khaitan & Co":{city:"Mumbai",type:"Indian",focus:"Full-service firm strong in M&A, capital markets, PE, banking & finance and competition.",web:"https://www.khaitanco.com"},
+ "Cyril Amarchand Mangaldas":{city:"Mumbai",type:"Indian",focus:"Full-service firm: M&A, capital markets, banking and disputes.",web:"https://www.cyrilshroff.com"},
+ "Shardul Amarchand Mangaldas":{city:"New Delhi",type:"Indian",focus:"Full-service firm: capital markets, M&A, competition and insolvency.",web:"https://www.amsshardul.com"},
+ "Khaitan & Co":{city:"Mumbai",type:"Indian",focus:"Full-service firm: M&A, capital markets, private equity, banking, finance and competition.",web:"https://www.khaitanco.com"},
  "JSA":{city:"Gurugram",type:"Indian",focus:"J Sagar Associates - M&A, banking & finance, projects/infrastructure and disputes.",web:"https://www.jsalaw.com"},
  "TT&A":{city:"Mumbai",type:"Indian",focus:"Talwar Thakore & Associates - banking, M&A and capital markets.",web:""},
  "S&R Associates":{city:"Mumbai / Delhi",type:"Indian",focus:"Corporate, capital markets, private equity and disputes.",web:""},
  "CMS INDUSLAW":{city:"Bengaluru",type:"Indian",focus:"Venture capital, technology, PE and corporate (CMS–IndusLaw).",web:"https://induslaw.com"},
  "Hogan Lovells":{city:"London / Global",type:"International",focus:"Global firm; international counsel on India-linked capital markets and cross-border M&A.",web:"https://www.hoganlovells.com"},
- "Linklaters":{city:"London / Global",type:"International",focus:"Magic Circle firm; international counsel on India capital-markets transactions.",web:"https://www.linklaters.com"},
+ "Linklaters":{city:"London / Global",type:"International",focus:"International counsel on India capital-markets transactions.",web:"https://www.linklaters.com"},
  "DMD Advocates":{city:"New Delhi / Mumbai",type:"Indian",focus:"Disputes-led firm; telecom, regulatory and commercial litigation.",web:"https://www.dmdadvocates.com"},
- "Bharucha & Partners":{city:"Mumbai",type:"Indian",focus:"Disputes and corporate firm with a strong Supreme Court and Bombay HC practice.",web:"https://www.bharucha.in"},
+ "Bharucha & Partners":{city:"Mumbai",type:"Indian",focus:"Disputes and corporate firm.",web:"https://www.bharucha.in"},
  "Agram Legal Consultants":{city:"Bengaluru",type:"Indian",focus:"Corporate and M&A advisory boutique.",web:""},
  "Vidhiśāstras":{city:"India",type:"Indian",focus:"Corporate, funds and cross-border advisory firm.",web:""}
 };

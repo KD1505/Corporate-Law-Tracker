@@ -48,7 +48,7 @@ async function fetchText(url){
 }
 function sourceUrls(d){
  const urls=[...(d.sources||[]).map(s=>s.url),...(d.docs||[]).map(s=>s.url)].filter(safeUrl);
- const score=u=> (/sebi\.gov\.in|bseindia\.com|nseindia\.com|cci\.gov\.in|rbi\.org\.in|nclt\.gov\.in/i.test(u)?4:0)
+ const score=u=> (/sebi\.gov\.in|bseindia\.com|nseindia\.(?:com|in)|cci\.gov\.in|rbi\.org\.in|nclt\.gov\.in/i.test(u)?4:0)
  +(/\.pdf(?:[?#]|$)/i.test(u)?2:0);
  return [...new Set(urls.map(x=>x.split("#")[0]))].sort((a,b)=>score(b)-score(a)).slice(0,3);
 }

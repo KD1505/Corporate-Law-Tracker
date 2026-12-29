@@ -1,77 +1,95 @@
 # Corporate Law Tracker - Daily Brief
-_24 December 2026_
+_29 December 2026_
 
-8 new development(s).
+10 new development(s).
 
-### Shardul Amarchand Mangaldas, Khaitan & Co, S&R Associates act on Oravel Stays ₹3,350 crore IPO
-**IPO** · ₹3,350 cr · India · Reported
+### TT&A, A&O Shearman advise Asian Development Bank on sanctioning $200 million to Power Grid Corporation of India
+**BANK** · $200 mn · India · Reported
 
-Oravel Stays Limited has raised ₹3,350 crore from an initial public offering of equity shares comprising entirely of a fresh issue. Shardul Amarchand Mangaldas & Co advised Oravel Stays on this IPO.
+Asian Development Bank has sanctioned unsecured loan facilities (by way of external commercial borrowings) amounting to $200 million to Power Grid Corporation of India Limited. TT&A advised Asian Development Bank on this financing…
 
-[Open source ↗](https://www.barandbench.com/law-firms/dealstreet/shardul-amarchand-mangaldas-khaitan-co-sr-associates-act-on-oravel-stays-3350-crore-ipo)
-
----
-
-### Saraf and Partners advises Brookfield Business Corporation on the India carve-out and restructuring of Multiplex Group
-**MA** · $650 mn · Cross-border · Reported
-
-Saraf and Partners advised Brookfield Business Corporation on the India leg of the cross-border restructuring of Multiplex Group, undertaken ahead of Brookfield’s $650 million divestment of the business to Obayashi Corporation. The…
-
-[Open source ↗](https://www.barandbench.com/law-firms/dealstreet/saraf-and-partners-advises-brookfield-business-corporation-on-the-india-carve-out-and-restructuring-of-multiplex-group)
+[Open source ↗](https://www.barandbench.com/law-firms/dealstreet/tta-ao-shearman-advise-asian-development-bank-on-sanctioning-200-million-to-power-grid-corporation-of-india)
 
 ---
 
-### Bharucha, Kanga & Co act on Swaraj Green Power and Fuel ₹1,100 crore proposed IPO
-**IPO** · ₹1,100 cr · India · Reported
+### Khaitan & Co advises Navi on $200 million equity fundraise
+**PE** · $200 mn · India · Reported
 
-Swaraj Green Power and Fuel Limited has filed for an initial public offering of equity shares comprising a fresh issue aggregating up to ₹800 crore and an offer for sale of up to ₹300 crore. Bharucha & Partners is advising Swaraj on this…
+","playBackSpeedTitle":"Playback…
 
-[Open source ↗](https://www.barandbench.com/law-firms/dealstreet/bharucha-kanga-co-act-on-swaraj-green-power-and-fuel-1100-crore-proposed-ipo)
-
----
-
-### Cyril Amarchand Mangaldas, DSK Legal act on SKF Engineering's acquisition of Luberr
-**MA** · India · Reported
-
-SKF Engineering and Lubrication India Private Limited has made an acquisition of 100% of the share capital of Luberr Private Limited from its promoter shareholders. Cyril Amarchand Mangaldas advised SKF Engineering on this acquisition.
-
-[Open source ↗](https://www.barandbench.com/law-firms/dealstreet/cyril-amarchand-mangaldas-dsk-legal-act-on-skf-engineerings-acquisition-of-luberr)
+[Open source ↗](https://www.barandbench.com/law-firms/dealstreet/khaitan-co-advises-navi-on-200-million-equity-fundraise)
 
 ---
 
-### Health X Platform Ltd (533259)
+### DCM Shriram Limited: Acquisition
 **MA** · India · ✓ Verified
 
-Health X Platform Ltd (533259) - We are enclosing herewith intimation regarding receipt of Observation Letters from BSE Ltd and NSE in relation to Composite Scheme of Arrangement and Amalgamation.
+DCM Shriram Limited has informed the Exchange about Acquisition
 
-[Open source ↗](https://www.bseindia.com/xml-data/corpfiling/AttachLive/b22dd091-d41b-4791-a501-3c6fda23d919.pdf)
-
----
-
-### IC RegFin Legal, TT&A, Aequitas act on Hocco securing ₹460 crore from Sofina Group
-**PE** · ₹460 cr · India · Reported
-
-Hocco Foods Pvt Ltd has secured a ₹460 crore investment from Belgium-based Sofina Group, through a combination of a fresh capital infusion of ₹290 crore and a secondary component of ₹170 crore, facilitating exits for some of Hocco’s early…
-
-[Open source ↗](https://www.barandbench.com/law-firms/dealstreet/ic-regfin-legal-tta-aequitas-act-on-hocco-securing-460-crore-from-sofina-group)
+[Open source ↗](https://nsearchives.nseindia.in/corporate/DCMSHRIRAM_29122026112109_DCMACQUISITIONSALTEXTENSION29DEC2026SIGNED.pdf)
 
 ---
 
-### Touchstone Partners advises NEC India on acquisition of A5E Consulting
-**MA** · India · Reported
+### DCM Shriram Limited: Acquisition (including agreement to acquire)
+**MA** · India · ✓ Verified
 
-NEC Software Solutions India Private Limited has acquired A5E Consulting Private Limited. Touchstone Partners advised NEC India on this acquisition.
+DCM SHRIRAM LIMITED has informed the Exchange regarding Update-Acquisition/Scheme/Sale/Disposal-XBRL
 
-[Open source ↗](https://www.barandbench.com/law-firms/dealstreet/touchstone-partners-advises-nec-india-on-acquisition-of-a5e-consulting)
+[Open source ↗](https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_785_WebXMLFile_20261229_111833209.xml)
 
 ---
 
-### Health X Platform Limited
-**MA** · India · Reported
+### DCM Shriram Ltd: Acquisition
+**MA** · India · ✓ Verified
 
-Health X Platform Limited - Health X Platform Limited has informed the Exchange about Disclosure under Regulation 30 read with Schedule III of SEBI LODR Regulations Intimation regarding receipt of Observation Letters from BSE Limited and…
+Update on Acquisition is attached herewith pursuant to the earlier intimations dated 28th October 2025 and 30th June 2026
 
-[Open source ↗](https://nsearchives.nseindia.in/corporate/SASTASUNDR_25122026015240_Reg30IntimationStockExchangeNOC_Signed.pdf)
+[Open source ↗](https://www.bseindia.com/xml-data/corpfiling/AttachLive/f2728ca1-50ca-4acd-a3db-57bf2e99542c.pdf)
+
+---
+
+### Epigral Limited: Acquisition (including agreement to acquire)
+**MA** · India · ✓ Verified
+
+EPIGRAL LIMITED has informed the Exchange regarding Acquisition (including agreement to acquire)
+
+[Open source ↗](https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_19866_WebXMLFile_20261229_104126861.xml)
+
+---
+
+### Bharat Forge Limited: Acquisition (including agreement to acquire)
+**MA** · India · ✓ Verified
+
+BHARAT FORGE LIMITED has informed the Exchange regarding Acquisition (including agreement to acquire)
+
+[Open source ↗](https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_201_WebXMLFile_20261229_103740830.xml)
+
+---
+
+### Bharat Forge Limited: Acquisition (including agreement to acquire)
+**MA** · India · ✓ Verified
+
+BHARAT FORGE LIMITED has informed the Exchange regarding Acquisition (including agreement to acquire)
+
+[Open source ↗](https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_201_WebXMLFile_20261229_103550000.xml)
+
+---
+
+### Desai & Diwanji acts on Gujarat Victory Forgings ₹281 crore IPO
+**IPO** · ₹281 cr · India · Reported
+
+Gujarat Victory Forgings Limited has raised ₹281.2 crore from an initial public offering comprised of a fresh issue of up to 6,500,000 Equity Shares and an Offer for Sale by the Promoter Selling Shareholder of up to 12,000,000 Equity…
+
+[Open source ↗](https://www.barandbench.com/law-firms/dealstreet/desai-diwanji-acts-on-gujarat-victory-forgings-281-crore-ipo)
+
+---
+
+### GameChanger Law advises investors on VyomIC $11.5 million fundraise
+**PE** · $11.5 mn · Bengaluru · Reported
+
+AeroDome Technologies Private Limited, dba VyomIC, has raised $11.5 million from a funding round led by Zerodha’s Rainmatter, with participation from GVFL and existing investors Speciale Invest, BYT Capital and DeVC. GameChanger Law…
+
+[Open source ↗](https://www.barandbench.com/law-firms/dealstreet/gamechanger-law-advises-investors-on-vyomic-115-million-fundraise)
 
 ---
 
