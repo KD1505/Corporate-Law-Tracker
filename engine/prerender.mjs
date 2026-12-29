@@ -24,8 +24,9 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { attachEvidenceDossier } from "./deal-evidence.mjs";
-import { groupPossibleRelatedFilings, pairCrossListed } from "./transaction-threads.mjs";
+import { groupPossibleRelatedFilings, pairCrossListed, foldRepeats } from "./transaction-threads.mjs";
 import { sanitiseDeal, dossierCounts } from "./quality.mjs";
+import { CORRECTED_ON, CORRECTIONS as RECORD_CORRECTIONS } from "./corrections.mjs";
 import { renderSitemap } from "./sitemap.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -331,6 +332,10 @@ const PUBLIC_FORM = `<a href="${issueLink("Correction: ","Page address:\nWhat is
 const mailNote = EMAIL_LIVE ? "" : `<p><b>Our email addresses are not receiving messages yet.</b> Until they are, please use the ${PUBLIC_FORM}. It needs a free GitHub account and anyone can read it, so leave out personal or confidential information.</p>`;
 const CONTACT = "editor@corplawtracker.com";
 const CORRECTIONS = "corrections@corplawtracker.com";
+const correctionRows = () => Object.entries(RECORD_CORRECTIONS).map(([id, c]) => {
+  const d = publishedRecords.find(x => x.id === id);
+  return d ? `<tr><td>${esc(CORRECTED_ON)}</td><td><a href="${dealPath(d)}">${esc(d.headline)}</a></td><td>${esc(c.wrong)}</td><td>${esc(strip(c.sum))} <a href="${esc(c.source.url)}" rel="nofollow">Source</a></td></tr>` : "";
+}).join("");
 
 function govPage(slug,title,desc,body){
   return { slug, html: page({ title:`${title} | CorpLawTracker`, desc,
@@ -369,6 +374,7 @@ function governancePages(all, firms, updated){
      <h2>Pipeline &amp; cadence</h2><p>An automated pipeline ingests Indian corporate-law trade press and regulator feeds nightly, deduplicates, structures each item, and links it to the statutes engaged. The "last run" date is the date of the last successful pipeline run. There is no intraday updating.</p>
      <h2>Document-reviewed case study</h2><p>An editor has independently cross-checked transaction-specific materials and recorded limitations; review is dated. This status never follows merely from a successful URL response.</p>
      <h2>Official filing linked</h2><p>At least one transaction-specific official filing URL is recorded. This is <b>not</b> a fact-by-fact validation of the summary. Source availability is separately monitored.</p>
+     <h2>Summaries of exchange filings</h2><p>Many exchange records were summarised by software from the title of a filing, not from the document. Those records say so. We do not publish legal commentary or lists of statutes on them, and a notice that only names a type of event is kept in the <a href="/filings.html">disclosure archive</a> rather than counted as a deal.</p>
      <h2>Reported</h2><p>Sourced to credible trade press but a specific primary filing has not yet been matched. Treat as press-level reliability and open the source before relying on it.</p>
      <h2>OFFICIAL filing link</h2><p>The source points to a specific government, exchange, regulator or court disclosure; generic portals are excluded from corroboration. We verify claim-level accuracy separately.</p>
      <h2>Coverage &amp; known gaps</h2>
@@ -381,11 +387,11 @@ function governancePages(all, firms, updated){
     "CorpLawTracker's corrections policy and public corrections log. We do not silently edit.",
     `<p class="lead">We get things wrong. When we do, we fix the record and say so.</p>
      <p>Email <a href="mailto:${CORRECTIONS}">${CORRECTIONS}</a> with the item URL and the primary document. Please provide the original document and a concise explanation. Corrections are reviewed against available public evidence; no fixed turnaround is guaranteed.</p>${mailNote}
-     <p>Editor-confirmed substantive corrections should be reflected in the public log below. Automated research-record changes are separately recorded in <a href="/changes.html">Research changes</a>. These are different from corrections to factual errors.</p>
+     <p>Substantive corrections made against a named document are recorded in the public log below. Automated research-record changes are separately recorded in <a href="/changes.html">Research changes</a>. These are different from corrections to factual errors.</p>
      <h2>Corrections log</h2>
      <table><caption>Published corrections</caption>
      <thead><tr><th scope="col">Date</th><th scope="col">Item</th><th scope="col">What was wrong</th><th scope="col">What it now says</th></tr></thead>
-     <tbody><tr><td colspan="4">No corrections have been published yet. This log will record every one.</td></tr></tbody></table>`),
+     <tbody>${correctionRows()}</tbody></table>`),
 
   govPage("coverage","Coverage & method",
     "What CorpLawTracker covers, how much is verified, and where the known gaps are.",
@@ -518,6 +524,11 @@ function writeDataIndex(all, firms, updated){
     fs.writeFileSync(path.join(ddir, `${d.id}.json`), JSON.stringify(d));
     wrote++;
   }
+  // A record moved to the archive keeps its address, so its file must not keep the old text.
+  for (const d of filingArchive) {
+    const file = path.join(ddir, `${d.id}.json`);
+    if (fs.existsSync(file)) fs.writeFileSync(file, JSON.stringify(d));
+  }
   console.log(`  data/deals/: ${wrote} per-deal records`);
   const kb = (fs.statSync(out).size / 1024).toFixed(0);
   const srcKb = (fs.statSync(path.join(ROOT, "data.js")).size / 1024).toFixed(0);
@@ -529,6 +540,7 @@ function writeDataIndex(all, firms, updated){
 const DATA = loadData();
 const sanitised = (DATA.DEALS||[]).map(sanitiseDeal);
 pairCrossListed(sanitised);
+foldRepeats(sanitised);
 const publishedRecords = sanitised.map(attachEvidenceDossier);
 const filingArchive = publishedRecords.filter(d=>d.quality.kind!=="deal");
 const auditStats = dossierCounts(publishedRecords);
