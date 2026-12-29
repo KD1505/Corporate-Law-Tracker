@@ -1,6 +1,6 @@
 {
  "version": 1,
- "next": 92,
+ "next": 94,
  "entries": [
   {
    "n": 1,
@@ -1458,109 +1458,6 @@
    ],
    "firms": [],
    "base": null
-  },
-  {
-   "n": 61,
-   "on": "2026-12-29",
-   "id": "ocs-mitie",
-   "title": "OCS / Mitie",
-   "category": "Transactions",
-   "url": "/uk/deals/ocs-mitie.html",
-   "items": [
-    {
-     "type": "event",
-     "date": "2026-09-16",
-     "text": "Mitie shareholders approved the scheme with 99.7% of votes cast in favour",
-     "url": "https://www.mitie.com/wp-content/uploads/2026/11/Mitie-H1-FY27-Results.pdf"
-    },
-    {
-     "type": "event",
-     "date": "2026-10-19",
-     "text": "European Commission merger clearance received",
-     "url": "https://www.mitie.com/wp-content/uploads/2026/11/Mitie-H1-FY27-Results.pdf"
-    },
-    {
-     "type": "event",
-     "date": "2026-10-21",
-     "text": "UK national security condition satisfied",
-     "url": "https://www.mitie.com/wp-content/uploads/2026/11/Mitie-H1-FY27-Results.pdf"
-    },
-    {
-     "type": "adviser",
-     "firm": "weil",
-     "text": "Weil, Gotshal & Manges, advising OCS",
-     "url": "https://www.weil.com/articles/weil-advises-ocs-on-its-3-1-billion-recommended-acquisition-of-mitie-group-plc"
-    },
-    {
-     "type": "adviser",
-     "firm": "debevoise",
-     "text": "Debevoise & Plimpton, advising OCS",
-     "url": "https://www.debevoise.com/news/2026/07/debevoise-advises-ocs"
-    }
-   ],
-   "firms": [
-    "debevoise",
-    "linklaters",
-    "weil"
-   ],
-   "base": {
-    "title": "OCS / Mitie",
-    "category": "Transactions",
-    "eventDate": "2026-11-19",
-    "status": "Inquiry launched",
-    "deadline": [
-     "2027-01-20",
-     "CMA Phase 1 decision deadline",
-     "https://www.gov.uk/cma-cases/ocs-slash-mitie-merger-inquiry"
-    ],
-    "advisers": [
-     [
-      "linklaters",
-      "Linklaters",
-      "Mitie Group plc",
-      "https://www.linklaters.com/find-a-lawyer/daniel-cartwright"
-     ]
-    ],
-    "values": [
-     [
-      "Fully diluted acquisition value, including final dividend",
-      "Approximately £3.1bn",
-      "https://www.mitie.com/wp-content/uploads/2026/08/Project-Marlin_Scheme_Document.pdf"
-     ],
-     [
-      "Cash offer per share",
-      "218.5p",
-      "https://www.mitie.com/wp-content/uploads/2026/11/Mitie-H1-FY27-Results.pdf"
-     ],
-     [
-      "FY26 final dividend per share (paid separately)",
-      "3.1p",
-      "https://www.mitie.com/wp-content/uploads/2026/11/Mitie-H1-FY27-Results.pdf"
-     ]
-    ],
-    "timeline": [
-     [
-      "2026-07-21",
-      "Recommended acquisition agreed",
-      "https://www.mitie.com/investors/recommended-cash-offer-by-ocs-for-mitie/"
-     ],
-     [
-      "2026-09-15",
-      "CMA consultation opened",
-      "https://www.gov.uk/cma-cases/ocs-slash-mitie-merger-inquiry"
-     ],
-     [
-      "2026-11-18",
-      "Formal Phase 1 inquiry started",
-      "https://www.gov.uk/cma-cases/ocs-slash-mitie-merger-inquiry"
-     ],
-     [
-      "2026-11-19",
-      "Mitie reported approval progress and expected Q1 2027 completion",
-      "https://www.mitie.com/wp-content/uploads/2026/11/Mitie-H1-FY27-Results.pdf"
-     ]
-    ]
-   }
   },
   {
    "n": 62,
@@ -3483,6 +3380,195 @@
       "2026-11-25",
       "Issuer announces scheme publication and 17 December meetings",
       "https://www.tradingview.com/news/reuters.com,2026-11-25:newsml_RSY5251Ea:0-reg-mobico-group-plc-publication-of-scheme-document/"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 92,
+   "on": "2026-12-29",
+   "id": "ocs-mitie",
+   "title": "OCS / Mitie",
+   "category": "Transactions",
+   "url": "/uk/deals/ocs-mitie.html",
+   "items": [
+    {
+     "type": "event",
+     "date": "2026-09-16",
+     "text": "Mitie shareholders approved the scheme with 99.7% of votes cast in favour",
+     "url": "https://www.mitie.com/wp-content/uploads/2026/11/Mitie-H1-FY27-Results.pdf"
+    },
+    {
+     "type": "event",
+     "date": "2026-10-19",
+     "text": "European Commission merger clearance received",
+     "url": "https://www.mitie.com/wp-content/uploads/2026/11/Mitie-H1-FY27-Results.pdf"
+    },
+    {
+     "type": "event",
+     "date": "2026-10-21",
+     "text": "UK national security condition satisfied",
+     "url": "https://www.mitie.com/wp-content/uploads/2026/11/Mitie-H1-FY27-Results.pdf"
+    },
+    {
+     "type": "adviser",
+     "firm": "weil",
+     "text": "Weil, Gotshal & Manges, advising OCS",
+     "url": "https://www.weil.com/articles/weil-advises-ocs-on-its-3-1-billion-recommended-acquisition-of-mitie-group-plc"
+    },
+    {
+     "type": "adviser",
+     "firm": "debevoise",
+     "text": "Debevoise & Plimpton, advising OCS",
+     "url": "https://www.debevoise.com/news/2026/07/debevoise-advises-ocs"
+    },
+    {
+     "type": "adviser",
+     "firm": "clifford-chance",
+     "text": "Clifford Chance, advising Lenders to OCS",
+     "url": "https://thedealmatter.com/deals/weil-linklaters-clifford-chance-devevoise-plimpton-act-on-mitie-group-acquisition-by-ocs/"
+    }
+   ],
+   "firms": [
+    "clifford-chance",
+    "debevoise",
+    "linklaters",
+    "weil"
+   ],
+   "base": {
+    "title": "OCS / Mitie",
+    "category": "Transactions",
+    "eventDate": "2026-11-19",
+    "status": "Inquiry launched",
+    "deadline": [
+     "2027-01-20",
+     "CMA Phase 1 decision deadline",
+     "https://www.gov.uk/cma-cases/ocs-slash-mitie-merger-inquiry"
+    ],
+    "advisers": [
+     [
+      "linklaters",
+      "Linklaters",
+      "Mitie Group plc",
+      "https://www.linklaters.com/find-a-lawyer/daniel-cartwright"
+     ]
+    ],
+    "values": [
+     [
+      "Fully diluted acquisition value, including final dividend",
+      "Approximately £3.1bn",
+      "https://www.mitie.com/wp-content/uploads/2026/08/Project-Marlin_Scheme_Document.pdf"
+     ],
+     [
+      "Cash offer per share",
+      "218.5p",
+      "https://www.mitie.com/wp-content/uploads/2026/11/Mitie-H1-FY27-Results.pdf"
+     ],
+     [
+      "FY26 final dividend per share (paid separately)",
+      "3.1p",
+      "https://www.mitie.com/wp-content/uploads/2026/11/Mitie-H1-FY27-Results.pdf"
+     ]
+    ],
+    "timeline": [
+     [
+      "2026-07-21",
+      "Recommended acquisition agreed",
+      "https://www.mitie.com/investors/recommended-cash-offer-by-ocs-for-mitie/"
+     ],
+     [
+      "2026-09-15",
+      "CMA consultation opened",
+      "https://www.gov.uk/cma-cases/ocs-slash-mitie-merger-inquiry"
+     ],
+     [
+      "2026-11-18",
+      "Formal Phase 1 inquiry started",
+      "https://www.gov.uk/cma-cases/ocs-slash-mitie-merger-inquiry"
+     ],
+     [
+      "2026-11-19",
+      "Mitie reported approval progress and expected Q1 2027 completion",
+      "https://www.mitie.com/wp-content/uploads/2026/11/Mitie-H1-FY27-Results.pdf"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 93,
+   "on": "2026-12-29",
+   "id": "greencore-bakkavor",
+   "title": "Greencore / Bakkavor",
+   "category": "Transactions",
+   "url": "/uk/deals/greencore-bakkavor.html",
+   "items": [
+    {
+     "type": "value",
+     "text": "Recommended offer value at announcement: Approximately £1.2bn",
+     "url": "https://www.slaughterandmay.com/recent-work/greencore-on-its-recommended-acquisition-of-bakkavor/"
+    },
+    {
+     "type": "value",
+     "text": "Cash per Bakkavor share, before the share element: 85p",
+     "url": "https://www.slaughterandmay.com/recent-work/greencore-on-its-recommended-acquisition-of-bakkavor/"
+    }
+   ],
+   "firms": [
+    "freshfields",
+    "slaughter-may"
+   ],
+   "base": {
+    "title": "Greencore / Bakkavor",
+    "category": "Transactions",
+    "eventDate": "2026-01-16",
+    "status": "Completed; CMA undertakings accepted",
+    "deadline": null,
+    "advisers": [
+     [
+      "slaughter-may",
+      "Slaughter and May",
+      "Greencore Group plc",
+      "https://www.slaughterandmay.com/recent-work/greencore-on-its-recommended-acquisition-of-bakkavor/"
+     ],
+     [
+      "freshfields",
+      "Freshfields",
+      "Bakkavor Group plc",
+      "https://www.freshfields.com/en/our-thinking/news/news-search/2025/05/freshfields-advises-bakkavor-on-its-recommended-acquisition-by-greencore"
+     ]
+    ],
+    "values": [
+     [
+      "Recommended offer headline value (target counsel disclosure)",
+      "Approximately £1.2bn",
+      "https://www.freshfields.com/en/find-a-lawyer/w/wade-kat"
+     ]
+    ],
+    "timeline": [
+     [
+      "2025-05-15",
+      "Recommended acquisition announced",
+      "https://www.slaughterandmay.com/recent-work/greencore-on-its-recommended-acquisition-of-bakkavor/"
+     ],
+     [
+      "2025-09-01",
+      "Formal inquiry commenced",
+      "https://www.gov.uk/cma-cases/greencore-slash-bakkavor-merger-inquiry"
+     ],
+     [
+      "2025-10-27",
+      "Competition concerns identified",
+      "https://www.gov.uk/cma-cases/greencore-slash-bakkavor-merger-inquiry"
+     ],
+     [
+      "2025-12-17",
+      "Undertakings accepted",
+      "https://www.gov.uk/cma-cases/greencore-slash-bakkavor-merger-inquiry"
+     ],
+     [
+      "2026-01-16",
+      "Acquisition completed",
+      "https://www.greencore.com/greencoregroup-plc-h1-interim-results-fy26/"
      ]
     ]
    }
@@ -5617,9 +5703,14 @@
    ],
    "values": [
     [
-     "Recommended offer headline value (target counsel disclosure)",
+     "Recommended offer value at announcement",
      "Approximately £1.2bn",
-     "https://www.freshfields.com/en/find-a-lawyer/w/wade-kat"
+     "https://www.slaughterandmay.com/recent-work/greencore-on-its-recommended-acquisition-of-bakkavor/"
+    ],
+    [
+     "Cash per Bakkavor share, before the share element",
+     "85p",
+     "https://www.slaughterandmay.com/recent-work/greencore-on-its-recommended-acquisition-of-bakkavor/"
     ]
    ],
    "timeline": [
@@ -5797,7 +5888,11 @@
    "category": "Transactions",
    "eventDate": "2026-12-10",
    "status": "Offer unconditional; consortium at 65.6% on 10 December 2026; independent board opposed",
-   "deadline": null,
+   "deadline": [
+    "2026-12-29",
+    "Last day to accept the cash offer, as reported in November",
+    "https://www.ajbell.co.uk/news/articles/brief-helios-declares-cab-payments-takeover-offer-unconditional"
+   ],
    "advisers": [
     [
      "akin-gump",
@@ -6932,7 +7027,7 @@
      "linklaters",
      "Linklaters",
      "Mitie Group plc",
-     "https://www.linklaters.com/find-a-lawyer/daniel-cartwright"
+     "https://www.mitie.com/wp-content/uploads/2026/10/Update-on-Regulatory-Conditions.pdf"
     ],
     [
      "weil",
@@ -6945,6 +7040,12 @@
      "Debevoise & Plimpton",
      "OCS",
      "https://www.debevoise.com/news/2026/07/debevoise-advises-ocs"
+    ],
+    [
+     "clifford-chance",
+     "Clifford Chance",
+     "Lenders to OCS",
+     "https://thedealmatter.com/deals/weil-linklaters-clifford-chance-devevoise-plimpton-act-on-mitie-group-acquisition-by-ocs/"
     ]
    ],
    "values": [

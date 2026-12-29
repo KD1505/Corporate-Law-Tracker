@@ -7,6 +7,19 @@ X-WR-CALNAME:CorpLawTracker: UK deal and regulation dates
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:helios-cab-payments@corplawtracker.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Helios consortium / CAB Payments: Last day to accept the cash offer
+ \, as reported in November
+DESCRIPTION:Recorded from https://www.ajbell.co.uk/news/articles/brief-heli
+ os-declares-cab-payments-takeover-offer-unconditional. Dates can move\, so
+  check the source.
+URL:https://www.corplawtracker.com/uk/deals/helios-cab-payments.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:firstcash-ramsdens@corplawtracker.com
 DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20261231

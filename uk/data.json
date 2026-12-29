@@ -31,20 +31,20 @@
           "url": "https://www.mitie.com/wp-content/uploads/2026/11/Mitie-H1-FY27-Results.pdf"
         },
         {
-          "name": "Linklaters public mandate summary",
-          "url": "https://www.linklaters.com/about-us/news-and-deals/deals/2026/august/linklaters-advises-prologis-on-its-recommended-offer-for-segro-plc"
-        },
-        {
-          "name": "Linklaters corporate lawyer transaction experience",
-          "url": "https://www.linklaters.com/find-a-lawyer/daniel-cartwright"
-        },
-        {
           "name": "Weil bidder mandate, 21 July 2026",
           "url": "https://www.weil.com/articles/weil-advises-ocs-on-its-3-1-billion-recommended-acquisition-of-mitie-group-plc"
         },
         {
           "name": "Debevoise bidder mandate, 22 July 2026",
           "url": "https://www.debevoise.com/news/2026/07/debevoise-advises-ocs"
+        },
+        {
+          "name": "Mitie and OCS — regulatory conditions update, 21 October 2026",
+          "url": "https://www.mitie.com/wp-content/uploads/2026/10/Update-on-Regulatory-Conditions.pdf"
+        },
+        {
+          "name": "The Deal Matter — law firm roles (secondary)",
+          "url": "https://thedealmatter.com/deals/weil-linklaters-clifford-chance-devevoise-plimpton-act-on-mitie-group-acquisition-by-ocs/"
         }
       ],
       "related": [
@@ -148,8 +148,8 @@
           "firm": "Linklaters",
           "firmId": "linklaters",
           "client": "Mitie Group plc",
-          "scope": "Target-side public M&A (firm experience disclosure)",
-          "source": "https://www.linklaters.com/find-a-lawyer/daniel-cartwright"
+          "scope": "Recommended cash acquisition; target counsel",
+          "source": "https://www.mitie.com/wp-content/uploads/2026/10/Update-on-Regulatory-Conditions.pdf"
         },
         {
           "firm": "Weil, Gotshal & Manges",
@@ -164,6 +164,13 @@
           "client": "OCS",
           "scope": "Financing and competition",
           "source": "https://www.debevoise.com/news/2026/07/debevoise-advises-ocs"
+        },
+        {
+          "firm": "Clifford Chance",
+          "firmId": "clifford-chance",
+          "client": "Lenders to OCS",
+          "scope": "Acquisition financing (press report)",
+          "source": "https://thedealmatter.com/deals/weil-linklaters-clifford-chance-devevoise-plimpton-act-on-mitie-group-acquisition-by-ocs/"
         }
       ],
       "research": {
@@ -171,7 +178,7 @@
         "claims": [
           {
             "heading": "Scheme mechanics and consideration",
-            "text": "Mitie is incorporated in Scotland. The scheme document specifies a Scottish court-sanctioned Part 26 process, 218.5p per share payable by OCS plus a separate FY26 dividend of 3.1p. The published £3.1bn acquisition value includes the latter. Linklaters' experience disclosure independently identifies the £3.1bn recommended acquisition, but does not verify the individual components.",
+            "text": "Mitie is incorporated in Scotland. The scheme document specifies a Scottish court-sanctioned Part 26 process. OCS pays 218.5p per share, and Mitie paid a separate FY26 dividend of 3.1p on 27 August 2026. Together that is 221.6p, and the published value of about £3.1bn includes the dividend. The long stop date is 21 July 2027.",
             "qualification": "documented",
             "evidence": [
               {
@@ -180,9 +187,9 @@
                 "locator": "Part Two §2 and Part Seven §15.3 (printed p. 106)"
               },
               {
-                "url": "https://www.linklaters.com/find-a-lawyer/daniel-cartwright",
-                "publisher": "Linklaters",
-                "locator": "Transaction experience: headline acquisition value"
+                "publisher": "Weil, Gotshal & Manges",
+                "url": "https://www.weil.com/articles/weil-advises-ocs-on-its-3-1-billion-recommended-acquisition-of-mitie-group-plc",
+                "locator": "£3.1bn recommended acquisition"
               }
             ]
           },
@@ -212,17 +219,12 @@
           },
           {
             "heading": "Adviser attribution",
-            "text": "Linklaters lists the OCS/Mitie offer among its major public M&A mandates and a corporate lawyer's published experience specifies advice to Mitie. The latter provides the client-side attribution; the generic transaction list alone would not. On the bidder side, Weil discloses advice to OCS on the acquisition and Debevoise discloses advice to OCS on financing and competition.",
+            "text": "The parties' October update names Linklaters as legal adviser to Mitie and Weil as legal adviser to OCS. Debevoise says it advised OCS on financing and competition. A press report names Clifford Chance as counsel to the lenders.",
             "evidence": [
               {
-                "url": "https://www.linklaters.com/about-us/news-and-deals/deals/2026/august/linklaters-advises-prologis-on-its-recommended-offer-for-segro-plc",
-                "publisher": "Linklaters",
-                "locator": "Public M&A mandate list"
-              },
-              {
-                "url": "https://www.linklaters.com/find-a-lawyer/daniel-cartwright",
-                "publisher": "Linklaters",
-                "locator": "Named lawyer's client experience"
+                "publisher": "Mitie and OCS",
+                "url": "https://www.mitie.com/wp-content/uploads/2026/10/Update-on-Regulatory-Conditions.pdf",
+                "locator": "Legal advisers named in the notices"
               },
               {
                 "url": "https://www.weil.com/articles/weil-advises-ocs-on-its-3-1-billion-recommended-acquisition-of-mitie-group-plc",
@@ -233,13 +235,18 @@
                 "url": "https://www.debevoise.com/news/2026/07/debevoise-advises-ocs",
                 "publisher": "Debevoise & Plimpton",
                 "locator": "OCS mandate"
+              },
+              {
+                "publisher": "The Deal Matter",
+                "url": "https://thedealmatter.com/deals/weil-linklaters-clifford-chance-devevoise-plimpton-act-on-mitie-group-acquisition-by-ocs/",
+                "locator": "Law firm roles"
               }
             ],
             "qualification": "documented"
           },
           {
             "heading": "Funding documents and security",
-            "text": "Part Two §10 describes equity from CD&R funds and term loan financing. Lazard confirms available cash resources. Part Seven describes the interim facility guarantee structure and Scottish-law share pledge and assignation in security. The offer hub separately lists debt/equity commitment letters, interim loan agreement and amended commitment papers, and a clean-team agreement. Terms may have changed; the initial summary must be read with the amendments.",
+            "text": "Part Two §10 describes equity from CD&R funds and term loan financing. Lazard confirms available cash resources. Part Seven describes the interim facility guarantee structure and Scottish-law share pledge and assignation in security. The offer hub separately lists debt/equity commitment letters, interim loan agreement and amended commitment papers, and a clean-team agreement. Terms may have changed; the initial summary must be read with the amendments. The financing passages come from an earlier read of the scheme document and were not re-read on 29 December 2026.",
             "qualification": "documented",
             "evidence": [
               {
@@ -251,6 +258,23 @@
                 "url": "https://www.mitie.com/investors/recommended-cash-offer-by-ocs-for-mitie/",
                 "publisher": "Mitie",
                 "locator": "Offer related agreements and financing arrangement letters"
+              }
+            ]
+          },
+          {
+            "heading": "Interim dividend",
+            "qualification": "documented",
+            "text": "Mitie also declared an FY27 interim dividend of 1.3p, payable on 18 December 2026. The scheme document had allowed one of up to 1.3p if the deal had not taken effect by 19 November.",
+            "evidence": [
+              {
+                "url": "https://www.mitie.com/wp-content/uploads/2026/11/Mitie-H1-FY27-Results.pdf",
+                "publisher": "Mitie",
+                "locator": "Half-year results: dividend"
+              },
+              {
+                "url": "https://www.mitie.com/wp-content/uploads/2026/08/Project-Marlin_Scheme_Document.pdf",
+                "publisher": "Mitie",
+                "locator": "Permitted interim dividend"
               }
             ]
           }
@@ -283,6 +307,11 @@
         ],
         "documents": [
           {
+            "title": "Mitie and OCS — regulatory conditions update, 21 October 2026",
+            "url": "https://www.mitie.com/wp-content/uploads/2026/10/Update-on-Regulatory-Conditions.pdf",
+            "purpose": "European clearance and the legal advisers named"
+          },
+          {
             "title": "Mitie offer documents",
             "url": "https://www.mitie.com/investors/recommended-cash-offer-by-ocs-for-mitie/",
             "purpose": "Scheme, financing amendments and supporting materials"
@@ -293,18 +322,13 @@
             "purpose": "Phase 1 timetable"
           },
           {
-            "title": "Linklaters experience",
-            "url": "https://www.linklaters.com/find-a-lawyer/daniel-cartwright",
-            "purpose": "Target-side adviser attribution"
-          },
-          {
             "title": "August scheme document",
             "url": "https://www.mitie.com/wp-content/uploads/2026/08/Project-Marlin_Scheme_Document.pdf",
             "purpose": "Part Two: consideration, financing and voting; Part Three: conditions; Part Seven: facility and security disclosures"
           }
         ],
         "openQuestions": [
-          "Lending syndicate and lender counsel not yet established.",
+          "Which banks are lending, and on what final terms?",
           "Latest scheme amendment terms, detailed financing conditions and regulator outcomes require document inspection."
         ],
         "relatedDeals": [
@@ -5701,7 +5725,7 @@
         "claims": [
           {
             "heading": "Public offer and conditions",
-            "text": "The recommended combination provides 0.0920 Prologis shares for each SEGRO share, with a partial cash alternative. The bidder's announcement and the target's later trading update establish agreement and shareholder approval; the October CMA invitation does not establish regulatory clearance or completion.",
+            "text": "The recommended combination provides 0.0920 new Prologis shares for each SEGRO share. SEGRO holders can instead take part of the price in cash, up to about £3.5bn in total. The basic entitlement is 258p in cash plus 0.0690 Prologis shares, and requests above the cap are scaled back. SEGRO reports shareholder approval on 28 September. The October CMA invitation to comment does not establish clearance or completion.",
             "evidence": [
               {
                 "url": "https://ir.prologis.com/news-events/press-releases/detail/1049/prologis-announces-recommended-acquisition-of-segro-plc",
@@ -5771,6 +5795,23 @@
               }
             ],
             "qualification": "documented"
+          },
+          {
+            "heading": "Dividends and the bidder’s vote",
+            "qualification": "documented",
+            "text": "SEGRO shareholders can keep a 2026 interim dividend of up to 10.14p and a final dividend of up to 22.56p. Prologis says its own shareholders do not need to approve the deal, and it expects closing in the first half of 2027.",
+            "evidence": [
+              {
+                "url": "https://ir.prologis.com/news-events/press-releases/detail/1049/prologis-announces-recommended-acquisition-of-segro-plc",
+                "publisher": "Prologis",
+                "locator": "Terms and timing"
+              },
+              {
+                "url": "https://www.segro.com/en/investors/financial-results-centre/q3-trading-update",
+                "publisher": "SEGRO",
+                "locator": "Expected completion"
+              }
+            ]
           }
         ],
         "workstreams": [
@@ -6184,7 +6225,7 @@
           },
           {
             "heading": "Funding and conditions",
-            "text": "The scheme describes a bridge facility and the bidder advisers’ resources confirmation. Admission of the new shares and court sanction were conditions. The initial long-stop date was 31 December 2025, with a specified extension mechanism for Phase 2 review. The CMA in fact cleared the deal on 1 July 2025.",
+            "text": "The scheme describes a bridge facility and the bidder advisers’ resources confirmation. Admission of the new shares and court sanction were conditions. The initial long-stop date was 31 December 2025, extending to 27 October 2026 if there had been a Phase 2 reference. The CMA in fact cleared the deal on 1 July 2025. The bridge facility passage comes from an earlier read and was not re-read on 29 December 2026.",
             "evidence": [
               {
                 "url": "https://data.fca.org.uk/artefacts/NSM/Portal/NI-000112476/NI-000112476.pdf",
@@ -7082,7 +7123,7 @@
     {
       "jurisdiction": "UK",
       "category": "Transactions",
-      "verifiedOn": "2026-11-24",
+      "verifiedOn": "2026-12-29",
       "id": "greencore-bakkavor",
       "title": "Greencore / Bakkavor",
       "eventDate": "2026-01-16",
@@ -7170,14 +7211,24 @@
       ],
       "values": [
         {
-          "label": "Recommended offer headline value (target counsel disclosure)",
+          "label": "Recommended offer value at announcement",
           "amount": "Approximately £1.2bn",
           "numericAmount": 1200000000,
           "basis": "historical-offer-value",
-          "source": "https://www.freshfields.com/en/find-a-lawyer/w/wade-kat",
+          "source": "https://www.slaughterandmay.com/recent-work/greencore-on-its-recommended-acquisition-of-bakkavor/",
           "currency": "GBP",
           "unit": "currency",
           "disclosure": "approximate"
+        },
+        {
+          "label": "Cash per Bakkavor share, before the share element",
+          "amount": "85p",
+          "numericAmount": 0.85,
+          "basis": "cash-per-share",
+          "source": "https://www.slaughterandmay.com/recent-work/greencore-on-its-recommended-acquisition-of-bakkavor/",
+          "currency": "GBP",
+          "unit": "currency-per-share",
+          "disclosure": "stated"
         }
       ],
       "advisers": [
@@ -7197,7 +7248,7 @@
         }
       ],
       "research": {
-        "reviewedOn": "2026-11-24",
+        "reviewedOn": "2026-12-29",
         "claims": [
           {
             "heading": "Closing versus clearance",
@@ -7235,7 +7286,7 @@
           },
           {
             "heading": "Mandates and offer value",
-            "text": "Buyer and target counsel identify their respective clients. Freshfields describes an approximately £1.2bn recommended offer, not closing purchase accounting.",
+            "text": "Slaughter and May advised Greencore and Freshfields advised Bakkavor. Both describe an offer worth about £1.2bn. Each Bakkavor share carried 0.604 Greencore shares, 85p in cash and a contingent value right linked to a sale of Bakkavor’s US business.",
             "evidence": [
               {
                 "url": "https://www.slaughterandmay.com/recent-work/greencore-on-its-recommended-acquisition-of-bakkavor/",
@@ -7257,7 +7308,7 @@
           },
           {
             "heading": "Business context",
-            "text": "The firms describe convenience-food and fresh prepared-food businesses; Greencore reports combined operations following completion.",
+            "text": "The firms describe convenience-food and fresh prepared-food businesses; Greencore reports combined operations following completion. At its half-year results Greencore said it was on track for at least £80m of annual cost savings within three years of the deal.",
             "evidence": [
               {
                 "url": "https://www.slaughterandmay.com/recent-work/greencore-on-its-recommended-acquisition-of-bakkavor/",
@@ -7332,14 +7383,16 @@
           }
         ],
         "openQuestions": [
-          "Full scheme consideration, CVR, financing and final remedy implementation require further document-level research."
+          "Has the Bristol business been sold, and to whom?",
+          "Has the contingent value right paid anything?",
+          "How was the cash part financed?"
         ],
         "relatedDeals": [
           "carlsberg-britvic",
           "ocs-mitie"
         ]
       },
-      "evidenceScope": "Targeted public-source review; not a comprehensive independent verification of every claim or confidential term."
+      "evidenceScope": "We read the CMA case page, Greencore's half-year results and both law firms' announcements. We did not read the scheme document."
     },
     {
       "jurisdiction": "UK",
@@ -11437,7 +11490,7 @@
           },
           {
             "heading": "Debt, fees and rollover",
-            "text": "The interim senior term facility is £1.75bn; bidder costs were estimated at £123.4m before tax, including £13.7m for legal advice. These are forecast expenses rather than actual consideration. The rollover alternative uses loan notes convertible into private equity on implementation.",
+            "text": "The interim senior term facility is £1.75bn; bidder costs were estimated at £123.4m before tax, including £13.7m for legal advice. These are forecast expenses rather than actual consideration. The rollover alternative uses loan notes convertible into private equity on implementation. These figures come from an earlier read of Parts II and IX of the scheme document and were not re-read on 29 December 2026.",
             "evidence": [
               {
                 "publisher": "HL / Harp Bidco scheme document",
@@ -11698,7 +11751,7 @@
         "claims": [
           {
             "heading": "Offer lifecycle",
-            "text": "The offer excludes VESA-controlled shares. Bidco declared it unconditional on 30 April; EP Group later confirmed the acquisition completed in 2025. Final settlement and compulsory acquisition dates require further review.",
+            "text": "The offer excludes shares controlled by VESA. Bidco declared it unconditional on 30 April 2025, when it counted about 80.06% of the shares: acceptances for about 52.49% and the shares it bought from VESA that day. The listing was to be cancelled no earlier than 2 June 2025, and Bidco said it would use compulsory purchase if it reached 90%. EP Group later listed the acquisition among those completed in 2025. The final settlement and compulsory purchase dates were not found.",
             "evidence": [
               {
                 "publisher": "EP UK Bidco offer document",
@@ -14185,7 +14238,7 @@
           },
           {
             "heading": "Nexora sold for less than that level",
-            "text": "The sale was agreed at an enterprise value of US$725m. An extra 42p a share is expected if it closes before the end of July.",
+            "text": "The sale to funds managed by One Equity Partners was agreed at an enterprise value of US$725m and was expected to complete at the start of March 2027. An extra 42p a share is expected if it closes before the end of July.",
             "evidence": [
               {
                 "url": "https://global.morningstar.com/en-gb/news/alliance-news/1791532022965654200/dcc-energy-sells-unit-for-over-usd700-million-as-kkr-buyout-looms",
@@ -18580,7 +18633,7 @@
       "fact": "The Helios consortium now controls CAB Payments, although the independent board opposed its offer. By 10 December 2026 it owned or had acceptances for about 65.6% of the shares. The offer became unconditional on 24 November at US$1.15 a share in cash, which values the company at about £221m or US$297m. The consortium plans to end the listing if it reaches 75%.",
       "analysis": "This case shows the power of a shareholder that already owns 45%. StoneX offered 110p a share, well above the roughly 83p value of Helios’s offer in November, but withdrew after Helios refused to support it. The board could call Helios’s price too low, yet it could not produce a rival sale without its largest shareholder. Helios then lowered its acceptance condition from 75% to 50%, so it could take control without persuading most other investors. That leaves the remaining shareholders with a difficult choice. They can accept a price their board calls unfair, or stay as a minority under a controlling owner that may later seek to end the listing. The unlisted alternative is capped, so it is not a complete answer. The legal lesson is that a rejected offer can still succeed if the bidder’s stake is large enough.",
       "legalWork": "Akin’s team for the consortium covered corporate, finance, antitrust, financial regulation and international trade. Counsel for the independent board would focus on its duties, its circular to shareholders and the conflict created by the Helios stake.",
-      "watch": "Look for the final acceptance level after the December closing dates. At 75% of voting rights the consortium intends to apply to end the listing and make CAB Payments a private company.",
+      "watch": "The cash offer was reported to close on 29 December 2026. Look for the final acceptance level. At 75% of voting rights the consortium intends to apply to end the listing and make CAB Payments a private company.",
       "interview": "What can an independent board do for minority shareholders when the largest shareholder is also the bidder?",
       "financing": "The pages read do not describe how the cash offer is funded.",
       "regulatory": "The March offer depended on approvals set out as pre-conditions. They covered the Dutch Central Bank, the Central Bank of Nigeria, the UK Prudential Regulation Authority and Financial Conduct Authority, US banking supervisors and the CEMAC Commission in Central Africa. The offer was declared unconditional on 24 November 2026, after the acceptance condition was lowered to 50%.",
@@ -18714,7 +18767,7 @@
           },
           {
             "heading": "Still short of the 75% needed to delist",
-            "text": "The consortium held or had acceptances for about 65.60% on 10 December 2026. It intends to end the listing if it reaches 75%.",
+            "text": "The consortium held or had acceptances for about 65.60% on 10 December 2026, of which it already owned about 56.46%. It intends to end the listing if it reaches 75%. The unlisted share alternative was due to close on 22 December.",
             "evidence": [
               {
                 "url": "https://thefintechtimes.com/payments/helios-consortium-secures-656-cab-payments-final-offer",
@@ -18840,6 +18893,11 @@
         "relatedDeals": [
           "peel-harworth"
         ]
+      },
+      "deadline": {
+        "date": "2026-12-29",
+        "label": "Last day to accept the cash offer, as reported in November",
+        "source": "https://www.ajbell.co.uk/news/articles/brief-helios-declares-cab-payments-takeover-offer-unconditional"
       }
     },
     {
