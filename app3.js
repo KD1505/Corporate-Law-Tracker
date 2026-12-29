@@ -279,7 +279,7 @@ function primarySrc(d){const off=(d.sources||[]).find(s=>srcOfficial(s));return 
 function confidenceMeter(d){
   const sources=(d.sources||[]),direct=sources.filter(s=>specificOfficial(s.url)).length;
   const other=sources.length-direct;
-  const audit=d.quality?.reviewed||d.quality?.reviewStatus==="editorial-document-review";
+  const audit=isVerified(d)||d.quality?.reviewStatus==="editorial-document-review";
   const label=audit?"Document-reviewed case study":direct?"Official source linked · details not fully audited":"Reported source · official filing not yet matched";
   const count=direct+" specific official link"+(direct===1?"":"s")+(other?" · "+other+" other source"+(other===1?"":"s"):"");
   return '<div class="confm" title="Source coverage, not a numerical accuracy score"><span class="confm-l">Research status</span><span class="confm-v">'+label+'</span><span class="confm-d">'+count+'</span></div>';
