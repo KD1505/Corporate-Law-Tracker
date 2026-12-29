@@ -87,7 +87,7 @@
   .icbtn{width:34px;height:34px;border-radius:9px;border:1px solid var(--line);background:var(--surface);color:var(--ink2);cursor:pointer;display:grid;place-items:center;font-size:14px;transition:.15s}
   .icbtn:hover{border-color:var(--accent);color:var(--accent)}
 
-  .wrap{display:grid;grid-template-columns:236px minmax(0,1fr) 300px;height:calc(100vh - 66px)}
+  .wrap{display:grid;grid-template-columns:236px minmax(0,1fr) 300px;height:calc(100vh - var(--mast-height,105px))}
   aside{border-right:1px solid var(--line);background:var(--surface);overflow-y:auto;padding:24px 14px}
   .main{overflow-y:auto;padding:40px max(48px,calc((100% - 1060px)/2)) 90px}
   .rail{border-left:1px solid var(--line);background:var(--surface);overflow-y:auto;padding:26px 18px}
@@ -529,11 +529,6 @@
   .confm-v{font-weight:700;font-size:13px;color:var(--ink)}
   .confm-d{font-size:12px;color:var(--ink3)}
 
-  /* One-line orientation banner (cold first-timers; dismissible) */
-  .orient{display:flex;align-items:center;gap:12px;padding:9px 15px;margin:0 0 16px;background:var(--accent-soft);border:1px solid var(--line);border-radius:var(--r-sm);font-size:12.5px;color:var(--ink2);line-height:1.4}
-  .orient span{flex:1}
-  .orientx{border:none;background:none;color:var(--ink3);cursor:pointer;font-size:13px;padding:2px 6px;line-height:1;flex:none}
-  .orientx:hover{color:var(--ink)}
 
   /* ---- Daily-brief subscribe ---- */
   .brief-cta{margin:22px 0 4px;padding:20px 22px;border:1px solid var(--line);border-radius:var(--r);background:linear-gradient(180deg,var(--accent-soft),transparent)}
@@ -702,28 +697,16 @@ html[data-theme="dark"] .clt-wordmark{content:url(/brand/wordmark-dark.svg)}
 body:not(.ready) :has(>.blk){visibility:hidden}
 .pbadges{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px}.pbadges>*{white-space:nowrap}.priocard .pmeta{display:block;line-height:1.6;font-size:12.5px}.priocard .pmeta b{color:var(--green);font-variant-numeric:tabular-nums}.priocard h3{font-size:18px;line-height:1.35}
 </style>
-<script defer src="/shared/analytics.js?v=1"></script></head>
+<script defer src="/shared/analytics.js?v=1"></script><link rel="stylesheet" href="/shared/mast.css?v=1"></head>
 <body>
 <a class="skiplink" href="#main">Skip to main content</a>
-<header role="banner">
-  <button class="navtoggle" id="navToggle" aria-label="Open navigation menu" aria-expanded="false">☰</button>
-  <a class="brand" href="/india.html" aria-label="CorpLawTracker India home"><img src="/brand/icon.svg" alt="" width="32" height="32"><div class="nm"><img class="clt-wordmark" src="/brand/wordmark.svg" alt="CorpLawTracker" width="178" height="24"><span class="sub">LEGAL &amp; COMMERCIAL INTELLIGENCE · INDIA</span></div></a>
-  <div class="search">
+<header class="clt-mast" role="banner"><div class="clt-mast-row"><button class="navtoggle" id="navToggle" aria-label="Open dashboard sections" aria-expanded="false">☰</button><a class="brand" href="/india.html" aria-label="CorpLawTracker India home"><img src="/brand/icon.svg" width="36" height="36" alt=""><span><img class="clt-wordmark" src="/brand/wordmark.svg" alt="CorpLawTracker" width="178" height="24"><small>LEGAL &amp; COMMERCIAL INTELLIGENCE</small></span></a><div class="search">
     <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#8b93a3" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4-4"/></svg>
     <label for="q" class="sr-only">Search deals, companies, law firms, partners and statutes</label>
     <input id="q" type="search" autocomplete="off" placeholder="Search deals, companies, firms, partners">
     <span class="kbd">⌘K</span>
     <button class="advbtn" id="advOpen">Advanced</button>
-  </div>
-  <div class="hstatus">
-    <div class="asof"><b><span class="okdot"></span><span id="updated">Updated 29 Dec 2026</span></b><span id="asofsub">Source collection status is independently monitored</span></div>
-    <button class="briefbtn" id="briefOpen">Daily brief</button>
-    <a class="methlink" href="/" aria-label="Switch to United Kingdom intelligence">UK edition</a>
-    <a class="methlink" href="academy.html">Academy</a>
-    <button class="methlink" id="methOpen">Methodology</button>
-    <button class="icbtn" id="theme" aria-label="Switch between light and dark mode" title="Light or dark mode"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 1.8a6.2 6.2 0 0 1 0 12.4z" fill="currentColor"/></svg></button>
-  </div>
-</header>
+  </div><nav class="clt-editions" aria-label="Edition"><a href="/"><span class="long">United Kingdom</span><span class="short">UK</span></a><a href="/india.html" aria-current="true">India</a></nav></div><nav class="clt-nav" aria-label="Main"><div class="clt-nav-in"><a href="/india.html" aria-current="page">Overview</a><a href="/deals.html">Deals</a><a href="/firms.html">Law firms</a><a href="/filings.html">Filings</a><a href="/changes.html">Research changes</a><a href="/academy.html">Academy</a><div class="clt-tools"><div class="asof"><b><span class="okdot"></span><span id="updated">Updated 29 Dec 2026</span></b><span id="asofsub">Source collection status is independently monitored</span></div><button class="tool" id="briefOpen">Daily brief</button><button class="tool" id="methOpen">Methodology</button><button class="icbtn" id="theme" aria-label="Switch between light and dark mode" title="Light or dark mode"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 1.8a6.2 6.2 0 0 1 0 12.4z" fill="currentColor"/></svg></button></div></div></nav></header>
 <div class="navbackdrop" id="navBackdrop"></div>
 
 <div class="wrap">
@@ -1064,7 +1047,7 @@ body:not(.ready) :has(>.blk){visibility:hidden}
       .catch(function(){window.CLT_COMPANY_ALIASES=[];});});
 
   var code=Promise.all(PARTS.map(function(f){
-    return fetchBounded(f+"?v=20261229070452-1979").then(function(r){
+    return fetchBounded(f+"?v=20261229071849-1979").then(function(r){
       if(!r.ok) throw new Error(f+" -> HTTP "+r.status);
       return r.text();
     });

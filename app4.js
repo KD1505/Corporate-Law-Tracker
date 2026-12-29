@@ -429,8 +429,7 @@ function renderFeed(title,list,sub){
   const body=feedHtml(sorted,density==="compact"?dealRow:dealCard,empty);
   const label=route.name==="watch"?"Watchlist":currentLabel();
   $("main").innerHTML=`
-    ${home&&!lsGet("clt_orient_hidden",false)?`<div class="orient"><span><b style="color:var(--ink)">Source-linked corporate transaction research for India</b> - document coverage and editorial review vary by record.</span><button class="orientx" id="orientX" aria-label="Dismiss this">✕</button></div>`:""}
-    ${home?`<div class="coverage"><span class="cv-dot"></span><b>${(window.CLT_DATA&&window.CLT_DATA.UPDATED)||"Last data build not confirmed"}</b> · exchange feeds can be delayed or blocked · <a href="/coverage.html">Detailed source coverage</a></div>`:""}
+    ${home?`<div class="coverage"><span class="cv-dot"></span><b>${(window.CLT_DATA&&window.CLT_DATA.UPDATED)||"Last data build not confirmed"}</b> · some recent NSE and BSE notices may be missing · <a href="/coverage.html">What is covered</a></div>`:""}
     ${home?`<div class="stats" id="stats"></div>`:""}
     ${home?cltSinceLastVisit()+priorityBand()+deadlineStrip():""}
     <div class="vh"><h2>${title}</h2><span class="sub">${sub||(sorted.length.toLocaleString("en-GB")+(sorted.length===1?" record":" records"))}</span>${clear}</div>
@@ -443,7 +442,6 @@ function renderFeed(title,list,sub){
   bindCards();bindToolbar(list,label);
   $("main").querySelectorAll("[data-nav]").forEach(n=>n.onclick=()=>go({name:n.dataset.nav}));
   $("main").querySelectorAll("[data-sort]").forEach(n=>n.onclick=()=>{sortMode=n.dataset.sort;lsSet("clt_sort",sortMode);render();});
-  $("orientX")&&($("orientX").onclick=()=>{lsSet("clt_orient_hidden",true);render();});
   bindBriefCta();
   $("heroX")&&($("heroX").onclick=()=>{lsSet("clt_hero_hidden",true);render();toast("You can reread the pitch under Methodology");});
   $("heroGo")&&($("heroGo").onclick=()=>go({name:"foryou"}));
