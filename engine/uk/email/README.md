@@ -26,7 +26,7 @@ Brevo holds the only copy of addresses, choices and consent (time, wording versi
 ## Opening
 
 1. Get the owner's agreement in writing.
-2. Set `OPEN` to `true`, run `git apply engine/uk/email/privacy.patch`, `node engine/prerender.mjs` (commit only `privacy.html` from its output) and `node engine/uk/render.mjs`. Changing `engine/prerender.mjs` on main starts the India update job.
+2. Set `OPEN` to `true`, run `git apply --3way engine/uk/email/privacy.patch` (make the same edits by hand if the script has moved on), `node engine/prerender.mjs` (commit only `privacy.html` from its output) and `node engine/uk/render.mjs`. Changing `engine/prerender.mjs` on main starts the India update job.
 3. Run the tests. One fails if email is open and the privacy notice still says it is not.
 4. On the preview, sign up with a test address, confirm, change choices and stop.
 5. Merge, then repeat step 4 on the live site.

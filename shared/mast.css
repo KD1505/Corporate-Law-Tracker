@@ -1,0 +1,58 @@
+/* Shared header, navigation and footer. Selectors are scoped so each area's own rules cannot restyle them. */
+:root{--mast-height:105px}
+header.clt-mast{--m-bg:#fff;--m-ink:var(--clt-brand,#16243f);--m-soft:var(--clt-muted,#53656e);--m-line:var(--clt-line,#dce3e2);--m-tint:var(--clt-brand-tint,#edf1f7);--m-accent:var(--clt-accent,#225c57);position:sticky;top:0;z-index:40;display:block;height:auto;margin:0;padding:0;background:var(--m-bg);color:var(--m-ink);border:0;border-top:3px solid var(--clt-brand,#16243f);border-bottom:1px solid var(--m-line);font-family:var(--clt-sans,system-ui,sans-serif);backdrop-filter:none}
+html[data-theme=dark] header.clt-mast{--m-bg:var(--surface,#17171b);--m-ink:var(--ink,#ececf1);--m-soft:var(--ink2,#b4b8c4);--m-line:var(--line,#2b2c34);--m-tint:var(--accent-soft,#22303a);--m-accent:#75c4b9;border-top-color:#75c4b9}
+.clt-mast *{box-sizing:border-box}
+.clt-mast .clt-mast-row,.clt-mast .clt-nav-in,.clt-foot>div{max-width:1500px;margin:0 auto;padding:0 32px}
+.clt-mast .clt-mast-row{display:flex;align-items:center;gap:20px;min-height:60px}
+.clt-mast .brand{display:inline-flex;align-items:center;gap:10px;margin:0;padding:0;color:var(--m-ink);text-decoration:none;line-height:1.15;flex:none}
+.clt-mast .brand>img{width:34px;height:34px;flex:none}
+.clt-mast .brand>span{display:block}
+.clt-mast .brand small{display:block;margin-top:3px;font:650 9px/1.2 var(--clt-sans,system-ui,sans-serif);letter-spacing:1.05px;color:var(--m-soft)}
+.clt-mast .clt-editions{display:flex;margin:0 0 0 auto;padding:3px;gap:2px;border:1px solid var(--m-line);border-radius:7px;background:var(--m-tint);flex:none}
+.clt-mast .clt-editions a{display:flex;align-items:center;min-height:32px;padding:4px 13px;border:0;border-radius:5px;background:none;color:var(--m-ink);font-size:13px;font-weight:600;line-height:1.2;text-decoration:none;white-space:nowrap}
+.clt-mast .clt-editions a:hover{text-decoration:underline;text-underline-offset:3px}
+.clt-mast .clt-editions a[aria-current]{background:var(--clt-brand,#16243f);color:#fff}
+.clt-mast .short{display:none}
+.clt-mast .mast-search{position:relative;flex:1 1 auto;max-width:460px;margin:0 auto}
+.clt-mast .mast-search input{width:100%;min-height:40px;padding:8px 14px;font:14px/1.4 var(--clt-sans,system-ui,sans-serif);border:1px solid var(--clt-control,#75847f);border-radius:6px;background:var(--clt-paper,#f6f7f6);color:inherit}
+.clt-mast .mast-search input:focus{background:#fff}
+.clt-mast .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.clt-mast .clt-nav{display:block;margin:0;padding:0;border-top:1px solid var(--m-line)}
+.clt-mast .clt-nav-in{position:relative;display:flex;align-items:stretch;gap:4px 26px;min-height:41px}
+.clt-mast .clt-nav a{display:inline-flex;align-items:center;min-height:41px;margin:0;padding:3px 0 0;border:0;border-bottom:3px solid transparent;border-radius:0;background:none;color:var(--m-soft);font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap}
+.clt-mast .clt-nav a:hover{color:var(--m-ink);border-bottom-color:var(--m-line)}
+.clt-mast .clt-nav a[aria-current]{color:var(--m-ink);border-bottom-color:var(--m-accent)}
+.clt-mast .clt-tools{display:flex;align-items:center;gap:18px;margin-left:auto}
+.clt-mast [data-follow-count]{margin-left:6px;padding:1px 7px;border-radius:9px;background:var(--m-accent);color:#fff;font-size:12px}
+.clt-mast [data-follow-count][hidden]{display:none}
+.clt-mast :focus-visible{outline:3px solid var(--clt-focus,#916217);outline-offset:2px}
+footer.clt-foot{margin:56px 0 0;padding:26px 0 34px;border:0;border-top:1px solid var(--clt-line,#dce3e2);background:#fff;color:var(--clt-muted,#53656e);font:13px/1.6 var(--clt-sans,system-ui,sans-serif);text-align:left;max-width:none}
+html[data-theme=dark] footer.clt-foot{background:var(--surface,#17171b);color:var(--ink2,#b4b8c4);border-color:var(--line,#2b2c34)}
+.clt-foot p{margin:0 0 10px;max-width:820px;font-size:13px;color:inherit}
+.clt-foot nav{display:flex;flex-wrap:wrap;gap:2px 20px}
+.clt-foot nav a{display:inline-flex;align-items:center;min-height:32px;color:inherit;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:1000px){.clt-mast .long{display:none}.clt-mast .short{display:inline}}
+@media(max-width:780px){
+:root{--mast-height:0px}
+header.clt-mast{position:static}
+.clt-mast .clt-mast-row{flex-wrap:wrap;gap:10px;padding:10px 16px;min-height:0}
+.clt-mast .brand{gap:8px}.clt-mast .brand>img{width:30px;height:30px}.clt-mast .brand small{display:none}
+.clt-mast .clt-editions a{min-height:36px;padding:4px 11px}
+.clt-mast .mast-search{order:3;flex:1 1 100%;max-width:none}.clt-mast .mast-search input{min-height:44px;font-size:16px}
+.clt-mast .clt-nav-in{gap:22px;padding:0 16px;overflow-x:auto;scrollbar-width:none;min-height:44px}.clt-mast .clt-nav-in::-webkit-scrollbar{display:none}
+.clt-mast .clt-nav a{min-height:44px}
+.clt-foot>div{padding:0 16px}.clt-foot nav a{min-height:44px}
+}
+@media print{header.clt-mast,footer.clt-foot{display:none!important}}
+/* India dashboard controls that sit inside the shared header. */
+.clt-mast .search{flex:1 1 auto;max-width:560px;min-width:0;margin:0 auto}
+.clt-mast .clt-tools .tool{all:unset;box-sizing:border-box;display:inline-flex;align-items:center;min-height:36px;color:var(--m-soft);font-size:13px;font-weight:600;cursor:pointer;white-space:nowrap}
+.clt-mast .clt-tools .tool:hover{color:var(--m-ink);text-decoration:underline;text-underline-offset:4px}
+.clt-mast .clt-tools .tool:focus-visible{outline:3px solid var(--clt-focus,#916217);outline-offset:2px}
+.clt-mast .clt-tools .asof{display:flex;align-items:center;gap:10px;font-size:12px;text-align:left}
+.clt-mast .clt-tools .icbtn{width:32px;height:32px;min-height:32px}
+@media(max-width:1250px){.clt-mast .clt-tools .asof #asofsub{display:none}}
+@media(max-width:1000px){.clt-mast .clt-tools .asof{display:none}}
+@media(max-width:780px){.clt-mast .search{order:3;flex:1 1 100%;max-width:none}.clt-mast .navtoggle{width:40px;height:40px}.clt-mast .clt-tools{margin-left:0}.clt-mast .clt-tools .tool{min-height:44px}.clt-mast .clt-tools .icbtn{width:44px;height:36px}}
+.clt-mast .clt-tools .asof #asofsub{display:none}

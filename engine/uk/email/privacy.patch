@@ -1,16 +1,16 @@
 diff --git a/engine/prerender.mjs b/engine/prerender.mjs
-index b580e36461..6c717cfb90 100644
+index 128ef981ea..2ecafaedf9 100644
 --- a/engine/prerender.mjs
 +++ b/engine/prerender.mjs
-@@ -28,6 +28,7 @@ import { groupPossibleRelatedFilings, pairCrossListed, foldRepeats } from "./tra
- import { sanitiseDeal, dossierCounts } from "./quality.mjs";
+@@ -29,6 +29,7 @@ import { sanitiseDeal, dossierCounts } from "./quality.mjs";
  import { CORRECTED_ON, CORRECTIONS as RECORD_CORRECTIONS } from "./corrections.mjs";
  import { renderSitemap } from "./sitemap.mjs";
+ import { mast, foot, mastHead, indiaSearch, ukSearch } from "./mast.mjs";
 +import { OPEN as EMAIL_OPEN } from "./uk/email/config.mjs";
  
  const __dirname = path.dirname(fileURLToPath(import.meta.url));
  // Location-robust: find the repo root by locating data.js, whether this file
-@@ -337,6 +338,20 @@ const correctionRows = () => Object.entries(RECORD_CORRECTIONS).map(([id, c]) =>
+@@ -341,6 +342,20 @@ const correctionRows = () => Object.entries(RECORD_CORRECTIONS).map(([id, c]) =>
    return d ? `<tr><td>${esc(CORRECTED_ON)}</td><td><a href="${dealPath(d)}">${esc(d.headline)}</a></td><td>${esc(c.wrong)}</td><td>${esc(strip(c.sum))} <a href="${esc(c.source.url)}" rel="nofollow">Source</a></td></tr>` : "";
  }).join("");
  
@@ -30,8 +30,8 @@ index b580e36461..6c717cfb90 100644
 +};
  function govPage(slug,title,desc,body){
    return { slug, html: page({ title:`${title} | CorpLawTracker`, desc,
-     canonical:`${SITE}/${slug}.html`, crumbs:`<a href="/india.html">India home</a> / ${esc(title)}`,
-@@ -423,12 +438,12 @@ function governancePages(all, firms, updated){
+     canonical:`${SITE}/${slug}.html`, edition:/^(about|contact|corrections|terms|privacy)$/.test(slug)?"uk":"in", crumbs:/^(about|contact|corrections|terms|privacy)$/.test(slug)?`<a href="/">Home</a> / ${esc(title)}`:`<a href="/india.html">India home</a> / ${esc(title)}`,
+@@ -427,12 +442,12 @@ function governancePages(all, firms, updated){
  
    govPage("privacy","Privacy notice",
      "What CorpLawTracker collects, why, and how to exercise your rights.",

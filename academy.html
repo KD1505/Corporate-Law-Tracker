@@ -66,7 +66,7 @@
   .htabs a:hover{border-color:var(--accent);color:var(--accent)}
 
   .hero{padding:70px 0 36px}
-  .hero h1{font-family:var(--serif);font-size:clamp(32px,5vw,54px);line-height:1.05;letter-spacing:-1.1px;font-weight:700;max-width:18ch}
+  .hero h1{font-family:var(--serif);font-size:clamp(32px,5vw,54px);line-height:1.05;letter-spacing:-.8px;font-weight:450;max-width:18ch}
   .hero h1 em{font-style:italic;color:var(--accent2)}
   .hero .lede{font-size:17.5px;color:var(--ink2);max-width:60ch;margin-top:20px}
   .hero .lede b{color:var(--ink);font-weight:650}
@@ -87,7 +87,7 @@
   @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
   .ph{display:flex;align-items:baseline;gap:14px;border-bottom:1px solid var(--line);padding-bottom:14px;margin:18px 0 6px}
   .ph .pn{font-family:var(--mono);font-size:12px;color:var(--accent);font-weight:600}
-  .ph h2{font-family:var(--serif);font-size:clamp(24px,3.4vw,34px);line-height:1.1;letter-spacing:-.6px;font-weight:700}
+  .ph h2{font-family:var(--serif);font-size:clamp(24px,3.4vw,34px);line-height:1.1;letter-spacing:-.4px;font-weight:450}
   .pintro{font-size:16px;color:var(--ink2);max-width:66ch;margin:14px 0 8px}
   .pintro b{color:var(--ink);font-weight:650}
 
@@ -138,17 +138,14 @@
 
 html[data-theme="light"] header{border-top:3px solid var(--clt-brand,#16243f)}html[data-theme="light"] .hero h1,html[data-theme="light"] .hero h1 em{color:var(--clt-brand,#16243f)}html[data-theme="light"] .goal.on{border-color:var(--clt-brand,#16243f);background:var(--clt-brand-tint,#edf1f7);box-shadow:none}html[data-theme="light"] .brand .nm{color:var(--clt-brand,#16243f)}
 </style>
-<script defer src="/shared/analytics.js?v=1"></script></head>
+<script defer src="/shared/analytics.js?v=1"></script><link rel="stylesheet" href="/shared/mast.css?v=1"></head>
 <body>
 
-<header>
-  <a class="brand" href="/india.html"><img src="/brand/icon.svg" alt="" width="32" height="32"><div class="nm">India Academy<span>INDIAN CORPORATE LAW</span></div></a>
-  <nav class="htabs"><a href="india.html">India dashboard</a> · <a href="/#academy">UK Academy</a></nav>
-</header>
+<header class="clt-mast" role="banner"><div class="clt-mast-row"><a class="brand" href="/india.html" aria-label="CorpLawTracker India home"><img src="/brand/icon.svg" width="36" height="36" alt=""><span><img class="clt-wordmark" src="/brand/wordmark.svg" alt="CorpLawTracker" width="178" height="24"><small>LEGAL &amp; COMMERCIAL INTELLIGENCE</small></span></a><nav class="clt-editions" aria-label="Edition"><a href="/"><span class="long">United Kingdom</span><span class="short">UK</span></a><a href="/india.html" aria-current="true">India</a></nav></div><nav class="clt-nav" aria-label="Main"><div class="clt-nav-in"><a href="/india.html">Overview</a><a href="/deals.html">Deals</a><a href="/firms.html">Law firms</a><a href="/filings.html">Filings</a><a href="/changes.html">Research changes</a><a href="/academy.html" aria-current="page">Academy</a></div></nav><script>{const n=document.querySelector(".clt-nav-in"),a=n.querySelector("[aria-current]");if(a&&a.offsetLeft+a.offsetWidth>n.clientWidth)n.scrollLeft=a.offsetLeft-n.clientWidth/2+a.offsetWidth/2}</script></header>
 
 <div class="wrap">
   <div class="hero">
-    <div class="mono" style="margin-bottom:18px">Built from the data the tracker already gathers</div>
+    <div class="mono" style="margin-bottom:18px">Corporate law interview preparation</div>
     <h1>Tell us your goal. We'll tell you <em>what to know.</em></h1>
     <p class="lede">The tracker gives you the market and lets you draw your own conclusions. The Academy does the same for your career: pick a goal and get a clear, honest <b>reference list</b> of what a good candidate or junior actually knows - no fluff, no motivational filler.</p>
   </div>
@@ -251,9 +248,7 @@ html[data-theme="light"] header{border-top:3px solid var(--clt-brand,#16243f)}ht
     </div>
   </section>
 
-  <footer>
-    CorpLaw Academy - a section of CorpLawTracker. Reference lists, not advice: you decide what to do with them. · <a href="india.html">← Back to the dashboard</a>
-  </footer>
+  <footer class="clt-foot"><div><p><b>CorpLawTracker</b> · Independent research and current awareness for the United Kingdom and India. Not legal, financial or careers advice; check the linked source before you rely on it.</p><nav aria-label="Footer"><a href="/methodology.html">Methodology</a><a href="/coverage.html">Coverage</a><a href="/brief.xml">Brief RSS</a><a href="/about.html">About</a><a href="/corrections.html">Corrections</a><a href="/contact.html">Contact</a><a href="/terms.html">Terms</a><a href="/privacy.html">Privacy</a></nav></div></footer>
 </div>
 
 <script>
