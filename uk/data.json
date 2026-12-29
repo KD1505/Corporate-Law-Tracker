@@ -12706,10 +12706,10 @@
         ]
       ],
       "structure": "Possible joint cash offer, planned as a scheme of arrangement, with the US business going to Japan Tobacco.",
-      "fact": "No firm offer has been made for Imperial Brands. On 24 December 2026 its board said it was minded to recommend a proposal from Altria and Japan Tobacco worth £40 a share in cash, plus permitted dividends of up to 170.06p. That values Imperial at about £30bn. The bidders have until 5pm on 15 January 2027 to make a firm offer or walk away, unless the deadline is extended again.",
-      "analysis": "The bidders want different parts of Imperial, and that shapes the whole deal. Japan Tobacco would take the US business, while Altria, which is itself a US tobacco company, would not be combining Imperial's US brands with its own. The split is a way of designing the competition problem out before regulators ask. It also means the two bidders must agree who carries which liabilities, who controls the bid, and what happens if one side's approvals fail. The price took five proposals to settle, from £36.40 to £40, and the last was declared final. A bidder that says its price is final is generally held to that statement under the Takeover Code, although Altria and Japan Tobacco reserved the right to increase it in stated cases. The remaining argument is mainly about conditions and timing. The dividend terms run into 2028, which tells shareholders that a long approval process is expected.",
+      "fact": "No firm offer has been made for Imperial Brands. On 24 December 2026 its board said it was minded to recommend a proposal from Altria and Japan Tobacco worth £40 a share in cash, plus permitted dividends. Those add up to 170.06p if the deal completes in the last quarter of 2027. That values Imperial at about £30bn. The bidders have until 5pm on 15 January 2027 to make a firm offer or walk away, unless the deadline is extended again.",
+      "analysis": "The bidders want different parts of Imperial, and that shapes the whole deal. Japan Tobacco would take the US business, while Altria, which is itself a US tobacco company, would not be combining Imperial's US brands with its own. The split is a way of designing the competition problem out before regulators ask. It also means the two bidders must agree who carries which liabilities, who controls the bid, and what happens if one side's approvals fail. The price took five proposals to settle, from £36.40 to £40, and the last was declared final. A bidder that says its price is final is generally held to that statement under the Takeover Code, although Altria and Japan Tobacco reserved the right to increase it in stated cases. The remaining argument is mainly about conditions and timing. The dividend terms run into 2028, so the bidders have allowed for a long approval process. Altria says it is highly confident of approvals before 1 April 2028.",
       "legalWork": "Lawyers draft the consortium agreement, the plan for dividing the business, the firm offer announcement and the scheme papers. They also map competition and tobacco regulation in many countries.",
-      "watch": "By 5pm on 15 January 2027 the bidders must announce a firm offer, say they will not bid, or obtain another extension. Check whether the final price carries any reservation and which approvals become conditions.",
+      "watch": "By 5pm on 15 January 2027 the bidders must announce a firm offer, say they will not bid, or obtain another extension. The bidders may raise the price only if a third party bids or the Takeover Panel agrees in exceptional circumstances. Check which approvals become conditions.",
       "interview": "Two rivals bid together and plan to divide the target. What must they agree between themselves before they can announce a firm offer?",
       "regulatory": "No firm offer exists, so there are no formal conditions yet. Altria said a firm announcement depends on pre-conditions that include due diligence. The pages read do not report any competition clearance.",
       "related": [
@@ -13234,7 +13234,7 @@
           "basis": "cash-per-share",
           "currency": "GBP",
           "numericAmount": 60,
-          "source": "https://eqtgroup.com/news/recommended-final-cash-acquisition-of-intertek-group-plc-agreed",
+          "source": "https://www.slaughterandmay.com/insights/client-case-studies/maximising-value-the-10-9bn-take-private-of-intertek-group-plc/",
           "unit": "currency-per-share",
           "disclosure": "stated"
         },
@@ -13244,7 +13244,7 @@
           "basis": "dividend-per-share",
           "currency": "GBP",
           "numericAmount": 1.077,
-          "source": "https://eqtgroup.com/news/recommended-final-cash-acquisition-of-intertek-group-plc-agreed",
+          "source": "https://www.slaughterandmay.com/insights/client-case-studies/maximising-value-the-10-9bn-take-private-of-intertek-group-plc/",
           "unit": "currency-per-share",
           "disclosure": "stated"
         }
@@ -13322,9 +13322,9 @@
             "text": "Shareholders are due £61.077 a share in total: £60.00 in cash and a 107.7p final dividend for 2025.",
             "evidence": [
               {
-                "url": "https://eqtgroup.com/news/recommended-final-cash-acquisition-of-intertek-group-plc-agreed",
-                "publisher": "EQT",
-                "locator": "Offer terms"
+                "url": "https://www.slaughterandmay.com/insights/client-case-studies/maximising-value-the-10-9bn-take-private-of-intertek-group-plc/",
+                "publisher": "Slaughter and May",
+                "locator": "Terms of the final offer"
               },
               {
                 "url": "https://www.linklaters.com/about-us/news-and-deals/deals/2026/june/linklaters-advises-luxinva-as-consortium-partner-to-eqt",
@@ -13351,12 +13351,29 @@
             "text": "The price is about 59% above the £37.78 close on 9 April 2026.",
             "evidence": [
               {
-                "url": "https://eqtgroup.com/news/recommended-final-cash-acquisition-of-intertek-group-plc-agreed",
-                "publisher": "EQT",
-                "locator": "Premium section"
+                "url": "https://www.slaughterandmay.com/insights/client-case-studies/maximising-value-the-10-9bn-take-private-of-intertek-group-plc/",
+                "publisher": "Slaughter and May",
+                "locator": "Terms of the final offer"
               }
             ],
             "qualification": "documented"
+          },
+          {
+            "heading": "The board backed the price before the firm offer",
+            "qualification": "documented",
+            "text": "Intertek backed EQT’s final £60 proposal in May 2026. The firm offer followed on 18 June. Reports of the equity value range from £9.3bn to £9.5bn, depending on the method.",
+            "evidence": [
+              {
+                "url": "https://www.ajbell.co.uk/news/articles/brief-intertek-says-takeover-be-completed-first-quarter",
+                "publisher": "AJ Bell",
+                "locator": "Background to the offer"
+              },
+              {
+                "url": "https://www.slaughterandmay.com/insights/client-case-studies/maximising-value-the-10-9bn-take-private-of-intertek-group-plc/",
+                "publisher": "Slaughter and May",
+                "locator": "Equity value"
+              }
+            ]
           }
         ],
         "workstreams": [
@@ -13417,7 +13434,7 @@
       "title": "Advent and Bain Capital / Melrose Industries",
       "eventDate": "2026-12-18",
       "announcedOn": "2026-12-09",
-      "verifiedOn": "2026-12-29",
+      "verifiedOn": "https://www.thetakeoverpanel.org.uk/wp-content/uploads/2026/09/Panel-Statement-2026_14.pdf",
       "status": "Possible offer; two interested bidders, no firm offer yet",
       "sector": "Industrials: aerospace and defence",
       "parties": [
@@ -14600,7 +14617,7 @@
           "basis": "equity-value",
           "currency": "GBP",
           "numericAmount": 4136000000,
-          "source": "https://new.abb.com/news/detail/137499/abb-expands-automation-offering-with-acquisition-of-rotork",
+          "source": "https://library.e.abb.com/public/906aa150f578486fa07781808eef9bf0/Rule%202.7%20Announcement.pdf?x-sign=rsdv%2FlE0432c8tvodMLKO2Z1gXKokFDL2Gn2AZ1fF2nzNnl2qWDuOg%2FhSWrNNuB1",
           "unit": "currency",
           "disclosure": "approximate"
         },
@@ -14610,7 +14627,7 @@
           "basis": "enterprise-value",
           "currency": "GBP",
           "numericAmount": 4084000000,
-          "source": "https://new.abb.com/news/detail/137499/abb-expands-automation-offering-with-acquisition-of-rotork",
+          "source": "https://library.e.abb.com/public/906aa150f578486fa07781808eef9bf0/Rule%202.7%20Announcement.pdf?x-sign=rsdv%2FlE0432c8tvodMLKO2Z1gXKokFDL2Gn2AZ1fF2nzNnl2qWDuOg%2FhSWrNNuB1",
           "unit": "currency",
           "disclosure": "approximate"
         },
@@ -16550,9 +16567,19 @@
       ],
       "timeline": [
         {
+          "date": "2026-04-07",
+          "event": "Gamma announces early talks with interested parties",
+          "source": "https://www.thetakeoverpanel.org.uk/wp-content/uploads/2026/09/Panel-Statement-2026_14.pdf"
+        },
+        {
           "date": "2026-09-01",
           "event": "Recommended cash offer announced at 1,120p a share",
           "source": "https://www.lw.com/en/news/2026/09/latham-advises-epiris-on-its-proposed-recommended-cash-offer-for-gamma-communications"
+        },
+        {
+          "date": "2026-09-25",
+          "event": "Scheme document published, with meetings called for 20 October",
+          "source": "https://www.thetakeoverpanel.org.uk/wp-content/uploads/2026/09/Panel-Statement-2026_14.pdf"
         },
         {
           "date": "2026-09-29",
@@ -16966,11 +16993,11 @@
         ]
       ],
       "structure": "Contractual cash offer that began as a voluntary hostile bid, became a Rule 9 mandatory offer and ended as a recommended final offer.",
-      "fact": "Peel’s offer for Harworth is unconditional, and the squeeze-out of the remaining shareholders began in November 2026. The final price was 187p a share in cash, valuing Harworth at about £631m. Peel opened at 172.5p and held about 29% of the company before the bid.",
-      "analysis": "This bid shows how a large existing stake changes a hostile takeover. Peel started with about 29%, just below the 30% level at which Rule 9 of the Takeover Code normally requires a cash offer to everyone. Crossing that line reduced its freedom over conditions, but it also told other shareholders that control was moving. An offer to shareholders suited the position because a scheme of arrangement needs the target’s cooperation, which Peel did not have at first. Harworth’s board criticised the timing of the bid, and the price rose by 8.4% before it agreed. For land-rich companies, the central argument is whether the share price or the long-term value of the sites is the fair reference point. The later squeeze-out matters because Peel’s original shares do not count towards the statutory test for the shares under offer.",
+      "fact": "Peel’s offer for Harworth is unconditional, and the squeeze-out of the remaining shareholders began in November 2026. The final price was 187p a share in cash, valuing Harworth at about £632m. Peel opened at 172.5p and held just under 30% of the company, with the parties acting with it, before the bid.",
+      "analysis": "This bid shows how a large existing stake changes a hostile takeover. Peel and the parties acting with it started with 29.96%, just below the 30% level at which Rule 9 of the Takeover Code normally requires a cash offer to everyone. Crossing that line reduced its freedom over conditions, but it also told other shareholders that control was moving. An offer to shareholders suited the position because a scheme of arrangement needs the target’s cooperation, which Peel did not have at first. Harworth’s board criticised the timing of the bid, and the price rose by 8.4% before it agreed. For land-rich companies, the central argument is whether the share price or the long-term value of the sites is the fair reference point. The later squeeze-out matters because Peel’s original shares do not count towards the statutory test for the shares under offer.",
       "legalWork": "Lawyers would run the offer document and acceptance process, manage the move from a voluntary to a mandatory offer, and prepare the statutory notices to remaining shareholders. Travers Smith’s team also covered tax, finance and employee share incentives.",
       "watch": "Look for confirmation that the compulsory purchase of the remaining shares has finished. No end date was found in the pages read.",
-      "interview": "Why might a bidder with a 29% stake choose to trigger a mandatory offer when its first approach has been rejected?",
+      "interview": "Why might a bidder with a stake just under 30% choose to trigger a mandatory offer when its first approach has been rejected?",
       "financing": "Place North West reports that NatWest and HSBC funded Peel. The facility size and terms were not in the pages read.",
       "regulatory": "The pages read name no merger control or foreign investment approval. The Takeover Code governed the change from a voluntary to a mandatory offer.",
       "sources": [
@@ -17008,11 +17035,11 @@
       "values": [
         {
           "label": "Final offer value",
-          "amount": "£631m",
+          "amount": "About £632m",
           "basis": "equity-value",
           "currency": "GBP",
-          "numericAmount": 631000000,
-          "source": "https://www.gibsondunn.com/uk-public-ma-the-year-in-a-minute-december-2026/",
+          "numericAmount": 632000000,
+          "source": "https://www.aoshearman.com/en/news/ao-shearman-is-advising-harworth-in-relation-to-the-recommended-gbp632-million-offer",
           "unit": "currency",
           "disclosure": "approximate"
         },
@@ -17066,7 +17093,7 @@
         },
         {
           "date": "2026-11-12",
-          "event": "Date reported for Harworth’s exit from the London Stock Exchange",
+          "event": "Harworth due to leave the London Stock Exchange",
           "source": "https://www.placenorthwest.co.uk/harworth-to-exit-london-stock-exchange-after-630m-hostile-takeover/"
         }
       ],
@@ -17076,7 +17103,7 @@
         "claims": [
           {
             "heading": "Three stages of one bid",
-            "text": "Peel’s hostile offer became a Rule 9 mandatory offer and then a recommended and final offer of £631m. Harworth’s counsel gives the value as about £632m.",
+            "text": "Peel’s hostile offer of 172.5p was raised to 177.5p and became a mandatory offer under Rule 9. It ended as a recommended and final offer of 187p. Harworth’s counsel values that at about £632m, and Gibson Dunn gives £631m.",
             "evidence": [
               {
                 "url": "https://www.gibsondunn.com/uk-public-ma-the-year-in-a-minute-december-2026/",
@@ -17110,7 +17137,7 @@
           },
           {
             "heading": "Control and minority shareholders",
-            "text": "Peel and its concert parties secured more than 75% of Harworth’s shares. Squeeze-out procedures to reach full ownership started in November 2026.",
+            "text": "Peel and its concert parties secured at least 75% of Harworth’s shares. Squeeze-out procedures to reach full ownership started in November 2026.",
             "evidence": [
               {
                 "url": "https://www.placenorthwest.co.uk/harworth-to-exit-london-stock-exchange-after-630m-hostile-takeover/",
@@ -17136,6 +17163,18 @@
               }
             ],
             "qualification": "party-position"
+          },
+          {
+            "heading": "The opening stake",
+            "qualification": "documented",
+            "text": "Peel’s concert party held 97.9 million Harworth shares, or 29.96%, when the first offer was announced on 6 August 2026.",
+            "evidence": [
+              {
+                "url": "https://www.ajbell.co.uk/news/articles/harworth-contemplates-surprise-takeover-offer-largest-shareholder",
+                "publisher": "AJ Bell",
+                "locator": "Concert party holding"
+              }
+            ]
           }
         ],
         "workstreams": [
@@ -18849,6 +18888,10 @@
         {
           "name": "Kalkine: scheme becomes effective, 2 July 2026",
           "url": "https://kalkine.co.uk/news/announcements/treatt-plc-acquired-by-dohler-as-court-sanctioned-scheme-of-arrangement-becomes-effective-at-305p-per-share"
+        },
+        {
+          "name": "MarketScreener: Döhler to buy the remaining 72.10% of Treatt, 29 April 2026",
+          "url": "https://www.marketscreener.com/news/dohler-finance-management-b-v-agreed-to-acquire-remaining-72-10-stake-in-treatt-plc-for-130-milli-ce7f58dada88f124"
         }
       ],
       "factSources": [
@@ -18915,7 +18958,7 @@
           "source": "https://kalkine.co.uk/news/announcements/treatt-plc-acquired-by-dohler-as-court-sanctioned-scheme-of-arrangement-becomes-effective-at-305p-per-share"
         }
       ],
-      "evidenceScope": "We read both sides' law firm pages and one news report of completion. We found no copy of the offer announcement or scheme document that we could open on the companies' own sites, so the terms rest on those pages.",
+      "evidenceScope": "We read both sides' law firm pages and two news reports. We found no copy of the offer announcement or scheme document that we could open on the companies' own sites, so the terms rest on those pages.",
       "research": {
         "reviewedOn": "2026-12-27",
         "claims": [
@@ -18950,12 +18993,17 @@
           },
           {
             "heading": "Existing stake",
-            "text": "Döhler acquired a significant stake in Treatt in 2025, before it launched the offer.",
+            "text": "Döhler acquired a significant stake in Treatt in 2025, before it launched the offer. MarketScreener describes the offer as being for the remaining 72.10%, which means Döhler already held about 27.9%.",
             "evidence": [
               {
                 "url": "https://www.simmons-simmons.com/en/about-us/news/simmons-simmons-advises-d-hler-on-acquisition-of-treatt",
                 "publisher": "Simmons & Simmons",
                 "locator": "Deal background"
+              },
+              {
+                "url": "https://www.marketscreener.com/news/dohler-finance-management-b-v-agreed-to-acquire-remaining-72-10-stake-in-treatt-plc-for-130-milli-ce7f58dada88f124",
+                "publisher": "MarketScreener",
+                "locator": "Stake to be acquired"
               }
             ],
             "qualification": "documented"
@@ -19024,7 +19072,6 @@
           }
         ],
         "openQuestions": [
-          "The exact size of Döhler's stake was not stated in the pages read.",
           "The shareholder vote figures were not read.",
           "The four competition decisions were not read."
         ],
@@ -19059,7 +19106,7 @@
         ]
       ],
       "structure": "Recommended cash takeover by a court-approved scheme of arrangement, with dividends forming part of the total value for shareholders.",
-      "fact": "Ratio Petroleum’s takeover of Pharos Energy is still pending because Egypt has not given its consent. On 20 November 2026 Egypt’s petroleum ministry said the government could not grant it, citing doubts about Ratio’s technical expertise and finances. The improved offer is worth 32.82p a share, or about £146.4m, plus a final dividend. Serica Energy made a rival recommended offer but withdrew in August.",
+      "fact": "Ratio Petroleum’s takeover of Pharos Energy is still pending because Egypt has not given its consent. On 20 November 2026 Egypt’s petroleum ministry said the government could not grant it, citing doubts about Ratio’s technical expertise and finances. The improved offer is worth 32.82p a share, or about £146.4m, plus a 0.93p final dividend already paid in July. Serica Energy made a rival recommended offer but withdrew in August.",
       "analysis": "Ratio won the bidding contest but has not yet secured the approval that decides whether the deal can happen. Its improved offer persuaded the board to switch its recommendation from Serica. The Egyptian ministry then questioned whether Ratio has the technical skill and money to be a suitable owner. More money for Pharos shareholders does not answer that concern. Ratio may need to show experienced staff, funding commitments or an acceptable operating plan. The position also shows the cost of losing a rival bidder: Serica cannot return for 12 months without the Takeover Panel’s consent, so Pharos has no ready alternative if Egypt’s refusal stands. The long stop date in July 2027 gives the parties time, but it does not oblige the ministry to change its mind. A trainee should separate a condition that is still open from one that has failed.",
       "legalWork": "Pinsent Masons advises Ratio and Ashurst advises Pharos. The main task now is to address the Egyptian condition, then obtain the court order and file it with the Registrar of Companies.",
       "watch": "Look for a change in the Egyptian ministry’s position and a date for the court hearing. The long stop date is 15 July 2027, although it can be extended.",
