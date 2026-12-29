@@ -257,14 +257,9 @@ function copyText(txt,msg){
 }
 function fallbackCopy(txt){const ta=document.createElement("textarea");ta.value=txt;document.body.appendChild(ta);ta.select();try{document.execCommand("copy");}catch{}ta.remove();}
 function parseDealDate(s=""){const t=Date.parse(s);return isNaN(t)?0:t;}
-function relAge(s=""){
-  const t=parseDealDate(s); if(!t)return s||"";
-  const days=Math.floor((Date.now()-t)/86400000);
-  if(days<=0)return "today"; if(days===1)return "1d"; if(days<7)return days+"d";
-  if(days<35)return Math.round(days/7)+"w"; if(days<365)return Math.round(days/30)+"mo";
-  return Math.round(days/365)+"y";
-}
-function ageChip(d){return `<span class="age" title="${escA(d.time)}">${relAge(d.time)}</span>`;}
+function ageChip(d){return `<span class="age" title="${escA(d.time)}">${shortDate(d.time)}</span>`;}
+/* The year shows only when it is not this year. */
+function shortDate(s=""){const y=" "+new Date().getFullYear();return s.endsWith(y)?s.slice(0,-y.length):s;}
 const TIP_VERIFIED="Document-intensive record reviewed against primary materials; check each cited fact before relying on it.";
 const TIP_REPORTED="Credible trade-press sourcing; specific primary filing not yet matched. See Methodology.";
 const TIP_OFFICIAL="A specific official filing is linked; this is not full claim-level verification.";
