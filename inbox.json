@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "updatedAt": "2026-12-29T02:15:30.606Z",
+ "items": [],
+ "receipts": [
+  {
+   "source": "NSE",
+   "at": "2026-12-29T02:15:30.067Z",
+   "ok": true,
+   "http": 200,
+   "items": 191,
+   "newest": "2026-12-28T21:11:11.000Z",
+   "oldest": "2026-12-28T18:41:49.000Z",
+   "attempts": 1,
+   "error": null
+  },
+  {
+   "source": "BSE",
+   "at": "2026-12-29T02:15:30.115Z",
+   "ok": true,
+   "http": 200,
+   "items": 1959,
+   "newest": "2026-12-28T21:50:41.000Z",
+   "oldest": "2026-12-28T18:34:06.000Z",
+   "attempts": 1,
+   "error": null
+  }
+ ]
+}
