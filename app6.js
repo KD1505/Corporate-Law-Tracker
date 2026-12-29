@@ -3,12 +3,14 @@ function parseRegDate(s=""){const m=String(s).match(/(\d{1,2})\s+([A-Za-z]{3,})\
 function renderCalendar(){
   const entries=[],now=new Date();now.setHours(0,0,0,0);
   const ahead=upcomingDeadlines();
-  REGITEMS.filter(r=>r.status!=="Commentary").forEach(r=>entries.push({t:parseRegDate(r.effective),date:r.effective,title:r.title,note:r.impact,tag:r.reg,law:(r.laws&&r.laws[0])||null,deal:(r.deals&&r.deals[0])||r.linkDeal||null}));
+  const unread=r=>r.published||/^see notification/i.test(r.effective||"");
+  const published=REGITEMS.filter(r=>r.status!=="Commentary"&&unread(r)).map(r=>({t:parseRegDate(r.published||r.effective),date:"Published "+(r.published||String(r.effective).replace(/.*published\s+([^)]+)\).*/i,"$1")),title:r.title,note:r.impact,tag:r.reg,law:(r.laws&&r.laws[0])||null,src:(r.sources||[])[0]})).sort((a,b)=>b.t-a.t);
+  REGITEMS.filter(r=>r.status!=="Commentary"&&!unread(r)).forEach(r=>entries.push({t:parseRegDate(r.effective),date:r.effective,title:r.title,note:r.impact,tag:r.reg,law:(r.laws&&r.laws[0])||null,deal:(r.deals&&r.deals[0])||r.linkDeal||null}));
   Object.entries(LAWDETAIL).forEach(([lid,D])=>(D.amendments||[]).forEach(a=>{const f=findLaw(lid);entries.push({t:parseRegDate(a.date),date:a.date,title:(f?f.it.t:lid)+(a.t?": "+a.t:""),note:a.d,tag:"Amendment",law:lid,deal:null});}));
   entries.sort((a,b)=>b.t-a.t);
-  const row=e=>`<div class="calrow"><div class="cal-d">${e.date}</div><div class="cal-b"><h3 class="cal-t">${e.title} <span class="rpill" style="font-size:11px">${e.tag}</span></h3><div class="cal-n">${e.note}</div><div class="cal-links">${e.law?`<span class="lawchip" data-law="${e.law}">§ Open in Library</span>`:""}${e.deal?dealChip(e.deal):""}</div></div></div>`;
+  const row=e=>`<div class="calrow"><div class="cal-d">${e.date}</div><div class="cal-b"><h3 class="cal-t">${e.title} <span class="rpill" style="font-size:11px">${e.tag}</span></h3><div class="cal-n">${e.note}</div><div class="cal-links">${e.src&&e.src.url?`<a href="${e.src.url}" target="_blank" rel="noopener">Read the notification</a> `:""}${e.law?`<span class="lawchip" data-law="${e.law}">§ Open in Library</span>`:""}${e.deal?dealChip(e.deal):""}</div></div></div>`;
   const future=[...ahead.map(x=>({date:x.date,title:x.r.title,note:x.label||x.r.action,tag:x.r.reg+" deadline",law:(x.r.laws||[])[0]||null})),...entries.filter(e=>e.t>+now).reverse()];
-  const rows=`<div class="calh">Coming up</div>${future.map(row).join("")||'<p class="note">No upcoming dates on file. This calendar is not a complete list of Indian regulatory deadlines.</p>'}<div class="calh">In effect or decided, newest first</div>${entries.filter(e=>e.t<=+now).map(row).join("")}`;
+  const rows=`<div class="calh">Coming up</div>${future.map(row).join("")||'<p class="note">No upcoming dates on file. This calendar is not a complete list of Indian regulatory deadlines.</p>'}${published.length?`<div class="calh">Recently published: check the notification for its effective date</div>${published.map(row).join("")}`:""}<div class="calh">In effect or decided, newest first</div>${entries.filter(e=>e.t<=+now).map(row).join("")}`;
   $("main").innerHTML=`<div class="vh"><h2>Regulatory Calendar</h2><span class="sub">Deadlines, commencement dates and amendments covered by the library</span></div>${rows}
     <div class="foot">Selected items only. Check the regulator’s current text before advising.</div>`;
   $("main").querySelectorAll("[data-law]").forEach(n=>n.onclick=()=>go({name:"law",id:n.dataset.law}));

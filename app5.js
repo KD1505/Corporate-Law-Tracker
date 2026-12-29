@@ -234,7 +234,7 @@ function renderRegulatory(){
     const src=(r.sources||[]).map(s=>`<div class="srcitem"><div class="st"><span class="snm">${s.name}</span>${s.official?`<span class="otag" title="${escA(TIP_OFFICIAL)}">OFFICIAL</span>`:''}<a class="sgo" href="${s.url}" target="_blank" rel="noopener">Open ↗</a></div><div class="sblurb">${s.blurb}</div></div>`).join("");
     return `<div class="regc">
       <div class="rt">${r.title}</div>
-      <div class="rmeta"><span class="rpill">${r.reg}</span><span class="rpill">${r.status}</span><span class="rpill">Effective: ${r.effective}</span>${r.deadline&&r.deadline!=="—"?`<span class="rpill dead">⏱ ${r.deadline}</span>`:""}</div>
+      <div class="rmeta"><span class="rpill">${r.reg}</span><span class="rpill">${r.status}</span><span class="rpill">${r.published?`Published ${r.published} · effective date: see notification`:`Effective: ${r.effective}`}</span>${r.deadline&&r.deadline!=="—"?`<span class="rpill dead">⏱ ${r.deadline}</span>`:""}</div>
       <div class="rlab">What it changes</div><p>${r.impact}</p>
       <div class="rlab">Action for your documents</div><p class="ract">${r.action}</p>
       <div class="rlab" style="margin-bottom:8px">Sources</div>${src||`<p>No source link is recorded for this item. Check the regulator’s own text before relying on it.</p>`}

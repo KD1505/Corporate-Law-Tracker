@@ -39,3 +39,7 @@ test("the list search written into static pages is valid JavaScript",()=>{
  assert.doesNotThrow(()=>new Function(js));
  assert.match(js,/\\s\+/);
 });
+test("a publication date is never shown as an effective date",()=>{
+ assert.match(read("app6.js"),/check the notification for its effective date/);
+ assert.match(read("app5.js"),/r\.published\?`Published/);
+});

@@ -683,7 +683,7 @@ a.more{text-decoration:none}
 /* One set of corner sizes. Pills are for status only. */
 .search input,.advbtn,.methlink,.icbtn,.abtn,.tsel,.seg,.toolbar,.moverow,.pitem,.dlitem,.doc,.webchip,.mbtn,.brief-form input,.brief-form button,.navtoggle{border-radius:6px}.modal{border-radius:10px}.fwitem.central,.fwitem.amended,.srcitem .sblurb{border-radius:0 4px 4px 0}.impl{border-radius:6px}.hero,.brief-cta{border-radius:8px}
 html[data-theme="dark"] .clt-wordmark{content:url(/brand/wordmark-dark.svg)}
-@media(min-width:781px){.search{max-width:620px;min-width:260px}.hstatus{gap:10px}.asof #asofsub{display:none}}
+@media(min-width:781px){.search{max-width:620px;min-width:260px}.hstatus{gap:10px}.asof #asofsub:not(.warn){display:none}}
 @media(min-width:781px) and (max-width:1500px){#methOpen{display:none}}
 @media(min-width:781px) and (max-width:1120px){#briefOpen,.hstatus a[href="academy.html"]{display:none}}
 @media(max-width:780px){
@@ -1087,7 +1087,10 @@ html[data-theme="dark"] .clt-wordmark{content:url(/brand/wordmark-dark.svg)}
     fetch("data/source-health.json", {cache:"no-store"}).then(function(r){if(!r.ok)throw Error("unavailable");return r.json();}).then(function(h){
       var e=document.getElementById("asofsub");if(!e)return;
       var failed=(h.monitors||[]).filter(function(m){return m.status==="failed";});
-      if(failed.length){e.textContent="⚠ "+failed.map(function(m){return m.source;}).join(" / ")+" feed delayed — see Coverage";e.style.color="#a85427";}
+      var partial=(h.monitors||[]).filter(function(m){return (m.days||[]).slice(1).some(function(d){return /^(not collected|failed|partial)$/.test(d.status);});});
+      e.classList.toggle("warn",!!(failed.length||partial.length));
+      if(!failed.length&&partial.length){e.textContent=partial.map(function(m){return m.source;}).join(" and ")+": some recent days incomplete";}
+      else if(failed.length){e.textContent="⚠ "+failed.map(function(m){return m.source;}).join(" / ")+" feed delayed — see Coverage";e.style.color="#a85427";}
       else e.textContent="Automated collection status · see Coverage";
       e.title="Feeds can be blocked or delayed even when the website builds successfully.";
     }).catch(function(){var e=document.getElementById("asofsub");if(e)e.textContent="Source freshness not independently confirmed";});
