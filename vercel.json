@@ -4,8 +4,20 @@
   "functions": {
     "api/feed.mjs": {
       "includeFiles": "uk/updates.json"
+    },
+    "api/email.mjs": {
+      "includeFiles": "uk/updates.json"
+    },
+    "api/email-daily.mjs": {
+      "includeFiles": "{uk/updates.json,uk/data.json,engine/uk/follow/weekly/*.json}"
     }
   },
+  "crons": [
+    {
+      "path": "/api/email-daily",
+      "schedule": "0 7 * * *"
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",

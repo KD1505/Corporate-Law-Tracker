@@ -21,26 +21,28 @@ jobs:
       - uses: actions/setup-node@v5
         with:
           node-version: '22'
-      - run: node --check uk/app.js && node --check uk/research.js && node --test engine/uk/test.mjs engine/uk/research-audit.test.mjs engine/uk/nightly-research.test.mjs engine/uk/careers/test.mjs && node engine/uk/careers/discover.mjs --check && node --check uk/careers/workspace.js && node engine/uk/nightly-research.mjs --check && node engine/uk/research-audit.mjs > /tmp/uk-research-audit.json && node engine/uk/render.mjs --check
+      - run: node --check uk/app.js && node --check uk/research.js && node --test engine/uk/test.mjs engine/uk/academy/lessons.test.mjs engine/uk/research-audit.test.mjs engine/uk/nightly-research.test.mjs engine/uk/careers/test.mjs && node engine/uk/careers/discover.mjs --check && node --check uk/careers/workspace.js && node engine/uk/nightly-research.mjs --check && node engine/uk/research-audit.mjs > /tmp/uk-research-audit.json && node engine/uk/render.mjs --check
       - run: node --test engine/uk/commercial/audit.test.mjs && node engine/uk/commercial/audit.mjs
       - run: node --check uk/careers/opportunity-status.js && node --test engine/uk/careers/opportunity-status.test.mjs
       - run: node --test engine/uk/commercial/evidence-inventory.test.mjs && node engine/uk/commercial/evidence-inventory.mjs > /tmp/uk-evidence-review.json
       - run: node --test engine/uk/commercial/source-check-register.test.mjs && node engine/uk/commercial/source-check-register.mjs
       - run: node --test engine/uk/commercial/source-rights.test.mjs && node engine/uk/commercial/source-rights.mjs > /tmp/uk-source-rights.json
       - run: node --test engine/uk/commercial/editorial-triage.test.mjs && node engine/uk/commercial/editorial-triage.mjs > /tmp/uk-editorial-triage.json
+      - run: node --check uk/follow.js && node --check uk/email.js && node --test engine/uk/follow/follow.test.mjs engine/uk/email/email.test.mjs
+      - run: npm install --no-save --package-lock=false playwright-core@1.51.1 axe-core@4.10.3
+      - run: node engine/uk/browser-test.mjs
+      - run: node engine/uk/quality-browser.mjs
+      - run: node engine/uk/academy/browser-test.mjs
+      - run: node engine/uk/follow/browser-test.mjs
+      - run: node engine/uk/email/browser-test.mjs
+      - run: node engine/uk/careers/browser-test.mjs
+      - run: node --test engine/uk/commercial/health.test.mjs engine/uk/commercial/publication-observer.test.mjs && node engine/uk/commercial/health-browser.mjs
       - run: python3 -m pip install --quiet --break-system-packages python-docx==1.2.0 openpyxl==3.1.5
       - name: Practice Lab regression suites
         env:
           REQUIRE_NATIVE_PACK: '1'
         run: node engine/uk/careers/practice-lab/build-lab.mjs --check && node --test engine/uk/careers/practice-lab/*.test.mjs
-      - run: node --check uk/follow.js && node --test engine/uk/follow/follow.test.mjs
-      - run: npm install --no-save --package-lock=false playwright-core@1.51.1 axe-core@4.10.3
-      - run: node engine/uk/browser-test.mjs
-      - run: node engine/uk/quality-browser.mjs
-      - run: node engine/uk/follow/browser-test.mjs
-      - run: node engine/uk/careers/browser-test.mjs
       - run: node engine/uk/careers/practice-lab/browser-lab.mjs
-      - run: node --test engine/uk/commercial/health.test.mjs engine/uk/commercial/publication-observer.test.mjs && node engine/uk/commercial/health-browser.mjs
       - if: always()
         uses: actions/upload-artifact@v4
         with:
