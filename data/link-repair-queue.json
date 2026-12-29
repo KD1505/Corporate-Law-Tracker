@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-29T12:11:26.657Z",
+  "generatedAt": "2026-12-29T22:51:16.449Z",
   "sourceCheckAt": "2026-12-29",
-  "flaggedURLs": 65,
-  "queuedURLs": 65,
+  "flaggedURLs": 72,
+  "queuedURLs": 72,
   "note": "Historical automated 404/410 observations require independent reconfirmation, especially on regulator websites.",
   "items": [
     {
@@ -373,10 +373,50 @@
       "maxPriority": 17
     },
     {
+      "url": "https://www.nseindia.com/regulations/listing-regulations.html",
+      "httpStatus": 404,
+      "affectedRecords": [
+        "nse-GATECHDVR-21-Aug-2026144542"
+      ],
+      "maxPriority": 17
+    },
+    {
+      "url": "https://www.nseindia.com/corporate/content/listed_companies.htm",
+      "httpStatus": 404,
+      "affectedRecords": [
+        "nse-ELGIEQUIP-20-Aug-2026185808"
+      ],
+      "maxPriority": 17
+    },
+    {
+      "url": "https://www.nseindia.com/corporate/listing",
+      "httpStatus": 404,
+      "affectedRecords": [
+        "nse-KMSUGAR-20-Aug-2026144238"
+      ],
+      "maxPriority": 17
+    },
+    {
+      "url": "https://www.nseindia.com/corporates/corporate_index.html",
+      "httpStatus": 404,
+      "affectedRecords": [
+        "nse-KSHITIJPOL-20-Aug-2026232210"
+      ],
+      "maxPriority": 17
+    },
+    {
       "url": "https://www.sebi.gov.in/legal/regulations/feb-2015/securities-and-exchange-board-of-india-listing-obligations-and-disclosure-requirements-regulations-2015_34393.html",
       "httpStatus": 404,
       "affectedRecords": [
         "nse-HAPPSTMNDS-18-Aug-2026204334"
+      ],
+      "maxPriority": 17
+    },
+    {
+      "url": "https://www.nseindia.com/corporates/listingCompanies.html",
+      "httpStatus": 404,
+      "affectedRecords": [
+        "nse-VALUEIND-18-Aug-2026181451"
       ],
       "maxPriority": 17
     },
@@ -491,6 +531,22 @@
       "httpStatus": 404,
       "affectedRecords": [
         "BSE-rss-6c377a40ca7dc119f36aa9"
+      ],
+      "maxPriority": 13
+    },
+    {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3cf67013-e76e-47ca-97d9-21e188a9b6a2.pdf",
+      "httpStatus": 404,
+      "affectedRecords": [
+        "NSE-rss-3bde51824082579db670bc"
+      ],
+      "maxPriority": 13
+    },
+    {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a6bfee6a-b52a-406a-bf64-e398b65d2852.pdf",
+      "httpStatus": 404,
+      "affectedRecords": [
+        "BSE-rss-f541697d60508e6a16e7e8"
       ],
       "maxPriority": 13
     },
