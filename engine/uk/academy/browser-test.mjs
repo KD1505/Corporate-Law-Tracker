@@ -1,0 +1,15 @@
+import {chromium} from "playwright-core";import http from "node:http";import fs from "node:fs";import path from "node:path";import assert from "node:assert/strict";import {createRequire} from "node:module";
+import {lessons,lessonPath} from "./pages.mjs";
+const root=path.resolve(new URL("../../../",import.meta.url).pathname),types={".html":"text/html",".js":"text/javascript",".css":"text/css",".json":"application/json",".svg":"image/svg+xml",".png":"image/png",".woff2":"font/woff2"};
+const server=http.createServer((q,r)=>{const f=path.join(root,decodeURIComponent(new URL(q.url,"http://x").pathname));if(!f.startsWith(root)||!fs.existsSync(f)||fs.statSync(f).isDirectory()){r.writeHead(404);return r.end()}r.writeHead(200,{"content-type":types[path.extname(f)]||"text/plain"});r.end(fs.readFileSync(f))});
+await new Promise(r=>server.listen(0,"127.0.0.1",r));const base="http://127.0.0.1:"+server.address().port,axe=createRequire(import.meta.url).resolve("axe-core/axe.min.js");
+const browser=await chromium.launch({executablePath:process.env.CHROME_PATH||"/usr/bin/google-chrome",headless:true,args:["--no-sandbox"]});
+try{const context=await browser.newContext({viewport:{width:360,height:740}}),page=await context.newPage(),errors=[];page.on("pageerror",e=>errors.push(e.message));
+ for(const p of ["/uk/academy/index.html",...lessons.map(lessonPath)]){await page.goto(base+p);assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),"sideways scroll: "+p);await page.evaluate(()=>document.querySelectorAll("details").forEach(d=>d.open=true));await page.addScriptTag({path:axe});const bad=await page.evaluate(async()=>(await axe.run(document,{runOnly:["wcag2a","wcag2aa","wcag21aa"]})).violations.map(v=>v.id+": "+v.nodes[0].target));assert.deepEqual(bad,[],p)}
+ const first=lessonPath(lessons[0]);await page.goto(base+first);await page.fill("#lesson-answer","Both limbs must be met");await page.check(".lesson-marks input >> nth=0");await page.reload();
+ assert.equal(await page.inputValue("#lesson-answer"),"Both limbs must be met");assert(await page.isChecked(".lesson-marks input >> nth=0"));
+ const quiz=page.locator(".lesson-quiz").first();await quiz.locator("input").nth(lessons[0].quiz[0].a).check();await quiz.locator("button").click();assert.equal(await quiz.locator(".lesson-result").textContent(),"Correct.");
+ await page.goto(base+"/uk/academy/index.html");assert.match(await page.locator(".lesson-progress").first().textContent(),/You marked 1 of 6/);
+ const blocked=await browser.newContext();await blocked.addInitScript(()=>{Storage.prototype.setItem=()=>{throw Error("blocked")}});const p2=await blocked.newPage();await p2.goto(base+first);await p2.fill("#lesson-answer","x");await p2.waitForFunction(()=>/Not saved/.test(document.getElementById("lesson-status").textContent));
+ assert.deepEqual(errors,[]);console.log("Academy lessons pass: "+lessons.length+" pages at 360px, accessibility, saved work, blocked storage")}
+finally{await browser.close();server.close()}
