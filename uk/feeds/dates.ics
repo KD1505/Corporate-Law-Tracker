@@ -1,0 +1,109 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CorpLawTracker//Dates//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CorpLawTracker: UK deal and regulation dates
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:firstcash-ramsdens@corplawtracker.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:FirstCash / Ramsdens: Last day to offer undertakings in lieu of Pha
+ se 2
+DESCRIPTION:Recorded from https://assets.publishing.service.gov.uk/media/6b
+ 295d25151adcdc01d0cbd7/FirstCash_Ramsdens_-_summary_of_phase_1_decision.pd
+ f. Dates can move\, so check the source.
+URL:https://www.corplawtracker.com/uk/deals/firstcash-ramsdens.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:strategic-sites@corplawtracker.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:£700m Strategic Sites Accelerator: Strategic Sites Accelerator pil
+ ot applications close
+DESCRIPTION:Recorded from https://www.business.gov.uk/campaign/strategic-si
+ tes-accelerator/. Dates can move\, so check the source.
+URL:https://www.corplawtracker.com/uk/briefings/2026-11-02.html#strategic-s
+ ites
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ifpr-review@corplawtracker.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:FCA review of investment firms prudential regime: IFPR feedback dea
+ dline
+DESCRIPTION:Recorded from https://www.fca.org.uk/publications/calls-input/r
+ eview-investment-firms-prudential-regime-ifpr. Dates can move\, so check t
+ he source.
+URL:https://www.corplawtracker.com/uk/briefings/2026-11-18.html#ifpr-review
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ocs-mitie@corplawtracker.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:OCS / Mitie: CMA Phase 1 decision deadline
+DESCRIPTION:Recorded from https://www.gov.uk/cma-cases/ocs-slash-mitie-merg
+ er-inquiry. Dates can move\, so check the source.
+URL:https://www.corplawtracker.com/uk/deals/ocs-mitie.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:akzonobel-axalta@corplawtracker.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:AkzoNobel / Axalta: CMA decision on whether to accept undertakings 
+ (extendable)
+DESCRIPTION:Recorded from https://assets.publishing.service.gov.uk/media/6b
+ 1fd34db13e8be19e32d14c/Full_text_decision_AkzoNobelAxalta.pdf. Dates can m
+ ove\, so check the source.
+URL:https://www.corplawtracker.com/uk/deals/akzonobel-axalta.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mccormick-unilever@corplawtracker.com
+DTSTAMP:20261227T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:McCormick / Unilever Foods: CMA decision on whether to accept under
+ takings (extendable)
+DESCRIPTION:Recorded from https://assets.publishing.service.gov.uk/media/6b
+ 2010adb13e8be19e32d1ae/McCormick-Unilever_full_text_decision.pdf. Dates ca
+ n move\, so check the source.
+URL:https://www.corplawtracker.com/uk/deals/mccormick-unilever.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sky-itv@corplawtracker.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Sky / ITV Media and Entertainment: CMA and Ofcom reports due
+DESCRIPTION:Recorded from https://www.gov.uk/cma-cases/sky-slash-itv-merger
+ -inquiry. Dates can move\, so check the source.
+URL:https://www.corplawtracker.com/uk/deals/sky-itv.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:code-scope@corplawtracker.com
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Takeover Code scope and transition: Takeover Code transition period
+  ends (11.59pm)
+DESCRIPTION:Recorded from https://www.thetakeoverpanel.org.uk/wp-content/up
+ loads/2024/11/Transitional_appendix.pdf. Dates can move\, so check the sou
+ rce.
+URL:https://www.corplawtracker.com/uk/briefings/2025-02-03.html#code-scope
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
