@@ -15,9 +15,8 @@ $("reading-share").onclick=()=>copy(address(),"Link copied. Anyone who opens it 
 $("reading-cite").onclick=()=>copy([...chosen].map(id=>first.get(id).dataset.cite+" accessed "+today).join("\n"),plural(chosen.size)+" copied as citations");
 $("reading-print").onclick=()=>print();$("reading-clear").onclick=()=>{chosen.clear();name.value="";if(opened)location.href="/uk/reading/index.html";else sync()};
 function heading(){$("reading-title").textContent=name.value.trim()||"Shared reading list"}
-if(opened){heading();$("reading-intro").textContent=plural(chosen.size)+" chosen from CorpLawTracker, each with its structure and original documents.";const list=$("reading-chosen").querySelector("ol");for(const id of chosen){const el=first.get(id).cloneNode(true);el.querySelector(".reading-pick").remove();list.append(el)}$("reading-chosen").hidden=false;topics.hidden=true;name.parentElement.hidden=true;$("reading-clear").textContent="Make your own list";document.querySelector(".reading-nav").hidden=true}
-else for(const el of items)el.querySelector(".reading-pick").hidden=false;
+if(opened){heading();$("reading-intro").textContent=plural(chosen.size)+" chosen from CorpLawTracker, each with its structure and original documents.";const list=$("reading-chosen").querySelector("ol");for(const id of chosen){const el=first.get(id).cloneNode(true);el.querySelector(".reading-pick").remove();list.append(el)}$("reading-chosen").hidden=false;topics.hidden=true;name.parentElement.hidden=true;$("reading-clear").textContent="Make your own list";document.querySelector(".reading-nav").hidden=true}else if(document.documentElement.classList.contains("reading-shared"))location.replace("/uk/reading/index.html");
 const jump=document.createElement("a");jump.className="reading-jump";jump.href="#reading-bar";jump.hidden=true;document.getElementById("main").append(jump);
 if("IntersectionObserver"in window)new IntersectionObserver(([e])=>{away=!e.isIntersecting&&!opened;tip()}).observe(bar);
-bar.hidden=false;sync();
+sync();
 })();
