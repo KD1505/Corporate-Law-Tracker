@@ -29,6 +29,7 @@ import { sanitiseDeal, dossierCounts } from "./quality.mjs";
 import { CORRECTED_ON, CORRECTIONS as RECORD_CORRECTIONS } from "./corrections.mjs";
 import { renderSitemap } from "./sitemap.mjs";
 import { buildAcademy } from "./academy.mjs";
+import { citeBlock, citeHead } from "./cite.mjs";
 import { mast, foot, mastHead, indiaSearch, ukSearch } from "./mast.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -61,7 +62,7 @@ function loadData() {
   return data;
 }
 const MONTHS = { Jan:0,Feb:1,Mar:2,Apr:3,May:4,Jun:5,Jul:6,Aug:7,Sep:8,Oct:9,Nov:10,Dec:11 };
-const pdate = t => { const m = String(t||"").match(/(\d{1,2})\s+([A-Za-z]{3})\s+(\d{4})/); return m ? new Date(+m[3],MONTHS[m[2]]??0,+m[1]) : new Date(0); };
+const pdate = t => { const m = String(t||"").match(/(\d{1,2})\s+([A-Za-z]{3})[a-z]*\s+(\d{4})/); return m ? new Date(+m[3],MONTHS[m[2]]??0,+m[1]) : new Date(0); };
 const esc = s => String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
 const strip = s => String(s||"").replace(/<[^>]+>/g,"");
 const clamp = (s,n) => { s=strip(s).trim(); return s.length>n ? s.slice(0,n-1).replace(/\s+\S*$/,"")+"…" : s; };
@@ -76,7 +77,7 @@ const dealFirms = d => [...new Set((d.firms||[]).map(f=>f.name).filter(Boolean))
 
 /* ---- shared shell ---- */
 const navSection = u => /\/(d\/|deals\.html)/.test(u) ? "Deals" : /\/firms?[/.]/.test(u) ? "Law firms" : /\/filings\.html/.test(u) ? "Filings" : /\/changes\.html/.test(u) ? "Research changes" : "";
-function page({ title, desc, canonical, jsonld, body, crumbs, noindex, edition="in" }) {
+function page({ title, desc, canonical, jsonld, body, crumbs, noindex, edition="in", head="" }) {
   return `<!doctype html><html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)}</title>
@@ -139,7 +140,7 @@ body{overflow-wrap:anywhere}ul.links li{content-visibility:auto;contain-intrinsi
 .cta{display:inline-block;margin:22px 0 0;background:var(--accent);color:#fff;text-decoration:none;padding:11px 20px;border-radius:6px;font-weight:600;font-size:14px}
 
 h1,h2{color:var(--clt-brand,#16243f)}
-</style><script defer src="/shared/analytics.js?v=1"></script>${mastHead}</head><body><a class="skiplink" href="#content">Skip to main content</a>${mast({edition,current:edition==="in"?navSection(canonical):"",search:edition==="in"?indiaSearch:ukSearch})}<div class="wrap">
+</style><script defer src="/shared/analytics.js?v=1"></script>${mastHead}${head}</head><body><a class="skiplink" href="#content">Skip to main content</a>${mast({edition,current:edition==="in"?navSection(canonical):"",search:edition==="in"?indiaSearch:ukSearch})}<div class="wrap">
 ${crumbs?`<nav class="crumbs" aria-label="Breadcrumb">${crumbs}</nav>`:""}
 <main id="content" tabindex="-1">
 ${body}
@@ -226,6 +227,7 @@ ${(d.possibleRelatedFilings||[]).length?`<h2>Possibly related filings</h2><p><b>
 ${(d.sources&&d.sources.length)?`<h2>Sources</h2><ul class="links">${d.sources.map(s=>`<li><a href="${esc(s.url)}" rel="nofollow">${esc(s.name)}</a>${s.official?" · official":""}</li>`).join("")}</ul>`:""}
 ${d.evidenceDossier && !d.transaction ? `<details class="limits"><summary>What this record does not confirm</summary><p>${esc(d.evidenceDossier.coverageStatement)}</p>${d.evidenceDossier.gaps?.length ? `<ul>${d.evidenceDossier.gaps.map(g=>`<li>${esc(g)}</li>`).join("")}</ul>` : ""}</details>` : ""}
 ${rel.length?`<h2>Related deals</h2><ul class="links">${rel.map(({x:r,why:w})=>`<li><a class="card" href="${dealPath(r)}"><span class="ct">${esc(r.headline)}</span><span class="cs">${esc(r.time||"")}${known(r.value)?" · "+esc(r.value):""} · ${esc(w)}</span></a></li>`).join("")}</ul>`:""}
+${citeBlock({title:strip(d.headline),edition:"India",date:d.time||"undated",iso:pdate(d.time).getTime()?pdate(d.time).toISOString().slice(0,10):"",path:dealPath(d)},"The date is the date of the recorded event. ")}
 </div><aside class="glance" aria-labelledby="glance-title"><h2 id="glance-title">Key facts</h2><dl>${glance.map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join("")}</dl>
 ${first?`<a class="cta" href="${esc(first.url)}" rel="nofollow">${first.official?"Read the official filing":"Read the source"}</a>`:""}<a class="cta plain" href="/india.html#/deal/${encodeURIComponent(d.id)}">Save or compare in the dashboard</a>
 <p><a href="${EMAIL_LIVE?`mailto:corrections@corplawtracker.com?subject=${encodeURIComponent("Source or factual correction: "+d.id)}&body=${encodeURIComponent("Deal: "+canonical+"\nPlease describe the correction and attach or link the primary evidence:")}`:esc(issueLink("Correction: "+d.id,"Page: "+canonical+"\nWhat is wrong:\nLink to the primary document:"))}" rel="noopener noreferrer">Report a factual error on this record</a>${EMAIL_LIVE?"":" (public form on GitHub)"}</p></aside></div>
@@ -233,7 +235,7 @@ ${first?`<a class="cta" href="${esc(first.url)}" rel="nofollow">${first.official
   const jsonld = { "@context":"https://schema.org", "@type":"NewsArticle", headline: strip(d.headline),
     datePublished: pdate(d.time).toISOString().slice(0,10), description: clamp(d.sum||d.detail,300), url: canonical,
     isAccessibleForFree:true, publisher:{ "@type":"Organization", name:"CorpLawTracker", url:SITE } };
-  return page({ noindex:d.quality?.kind!=="deal", title:`${strip(d.headline)} | CorpLawTracker`, desc:clamp(d.implication||d.sum||d.detail,300),
+  return page({ head:citeHead, noindex:d.quality?.kind!=="deal", title:`${strip(d.headline)} | CorpLawTracker`, desc:clamp(d.implication||d.sum||d.detail,300),
     canonical, jsonld, crumbs:`<a href="/india.html">India home</a> / <a href="/deals.html">Deals</a> / ${esc(clamp(d.headline,60))}`, body });
 }
 
