@@ -436,9 +436,9 @@
       ],
       "source": "FCA 2026/33",
       "url": "https://api-handbook.fca.org.uk/files/instrument/GLOSSARY-PRIN-SYSC-COCON-GEN-INSPRU-COBS-MCOB-BCOBS-CMCOB-FPCOB-PDCOB-CASS-PROD-SUP-DISP-ATCS-COLL-CONC-PERG-WDPG-RPPD/FCA%202026/33-2026-06-26.pdf",
-      "version": "In force 26 June 2026, with later dates for some annexes",
+      "version": "In force 26 June 2026, except Annex H Parts 2, 4 and 6 (27 July 2026) and Annex N (25 September 2026)",
       "checkedOn": "2026-12-29",
-      "result": "The PRIN 2A changes appear to be mainly terminology. The CONC and DISP annexes were not read and still need checking."
+      "result": "The PRIN 2A changes appear to be mainly terminology. The DISP annex (Q) and CONC annex (T) could not be read: the retrievable text stops in the CASS annex (N), at about page 77 of 106. They still need checking."
     },
     {
       "projects": [
@@ -452,23 +452,63 @@
     },
     {
       "projects": [
+        "PL-06"
+      ],
+      "source": "FCA Handbook DISP 1.4.1R and 1.6.2R",
+      "url": "https://api-handbook.fca.org.uk/files/sourcebook/DISP.pdf",
+      "version": "November 2026",
+      "checkedOn": "2026-12-29",
+      "result": "Read through a page reader that returns summaries and short quotes, not the full text. DISP 1.4.1R: investigate competently, diligently and impartially. DISP 1.6.2R: final or other written response by the end of eight weeks after receipt. Exceptions and application rules were not checked."
+    },
+    {
+      "projects": [
+        "PL-06"
+      ],
+      "source": "Other 2026 FCA instruments amending CONC or DISP",
+      "url": "https://api-handbook.fca.org.uk/files/instrument/GLOSSARY-ICOBS-CONC-UNFCOG/FCA%202026/47-2026-07-31.pdf",
+      "version": "2026/2 (1 April 2026) and 2026/47 (31 July 2026)",
+      "checkedOn": "2026-12-29",
+      "result": "Located, not read. CONC itself was not read."
+    },
+    {
+      "projects": [
         "PL-05"
       ],
-      "source": "Proceeds of Crime Act 2002, ss 330 and 333A",
-      "url": "https://www.legislation.gov.uk/ukpga/2002/29/part/7",
-      "version": null,
+      "source": "Proceeds of Crime Act 2002, s 330",
+      "url": "https://www.legislation.gov.uk/ukpga/2002/29/section/330",
+      "version": "Up to date to 11 December 2026 (stored copy)",
       "checkedOn": "2026-12-29",
-      "result": "Not retrieved. The service had not generated the text when asked."
+      "result": "Read through a page reader that returns summaries and short quotes, not the full text. Subsections (1) to (4) and (9A) were covered. The service lists changes not yet applied, including from 2026 c. 20 and 2025 c. 31; their effect was not checked. A direct download returned no text, so no hash is recorded."
+    },
+    {
+      "projects": [
+        "PL-05"
+      ],
+      "source": "Proceeds of Crime Act 2002, s 333A",
+      "url": "https://www.legislation.gov.uk/ukpga/2002/29/section/333A",
+      "version": "Up to date to 9 December 2026 (stored copy)",
+      "checkedOn": "2026-12-29",
+      "result": "Read through a page reader that returns summaries and short quotes, not the full text. Subsections (1) and (3) were covered. The exceptions in ss 333B to 333D were not read. The service lists changes not yet applied; their effect was not checked. A direct download returned no text, so no hash is recorded."
     },
     {
       "projects": [
         "PL-08"
       ],
-      "source": "Wood v Capita [2017] UKSC 24 and Rock Advertising v MWB [2018] UKSC 24",
-      "url": "https://www.supremecourt.uk/cases/uksc-2016-0152",
-      "version": null,
+      "source": "Wood v Capita [2017] UKSC 24",
+      "url": "https://caselaw.nationalarchives.gov.uk/uksc/2017/24/data.pdf",
+      "version": "Judgment of 29 March 2017",
       "checkedOn": "2026-12-29",
-      "result": "Official case pages located. The judgments were not read."
+      "result": "Read through a page reader that returns summaries and short quotes, not the full text. Paragraphs 9 to 15, on the approach to interpretation, were covered. The full judgment and later treatment were not read."
+    },
+    {
+      "projects": [
+        "PL-08"
+      ],
+      "source": "Rock Advertising v MWB [2018] UKSC 24",
+      "url": "https://caselaw.nationalarchives.gov.uk/uksc/2018/24/data.pdf",
+      "version": "Judgment of 16 May 2018",
+      "checkedOn": "2026-12-29",
+      "result": "Read through a page reader that returns summaries and short quotes, not the full text. Paragraphs 10 to 18 (Lord Sumption) were covered, with a summary of Lord Briggs at 20 to 32. Later treatment was not read."
     }
   ]
 }
