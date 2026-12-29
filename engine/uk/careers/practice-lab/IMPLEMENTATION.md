@@ -57,4 +57,9 @@ Primary source https://www.legislation.gov.uk/eur/2016/679/article/28/2026-09-30
 - **Tests.** `node --test` for this directory, `build-lab.mjs --check` and `browser-lab.mjs` (all ten pages in Chrome) run in CI.
 - **Answers.** No page loads an editorial answer for these nine projects. `.vercelignore` keeps this directory off the site. Existing answers are still readable on GitHub, so do not add or expand any here until a private repository exists.
 
-**Still blocking release for every project:** primary-source verification at the scenario date and independent review by a qualified lawyer. Nothing here is released. For PL-07, check how the Economic Crime and Corporate Transparency Act changes to company-held registers affect evidence items E02 and E05.
+**Still blocking release for every project:** primary-source verification at the scenario date and independent review by a qualified lawyer. Nothing here is released.
+
+## Tranche 8 — full statutory text retrieved (29 December 2026)
+`legal-provisions.json` records the version, status and text hash of 33 provisions behind PL-02, PL-03, PL-04, PL-07 and PL-10. `node check-sources.mjs` reports any that change. The direct-retrieval gaps for UK GDPR Article 28, UCTA 1977 ss 2, 3 and 11 and SGSA 1982 s 13 are closed. PL-05 (money laundering), PL-06 (FCA rules), PL-08 and PL-09 are not covered yet.
+
+**PL-07 correction needed.** Companies Act 2006 ss 162 and 167 were omitted from 18 November 2025, and s 790M is omitted too. Changes of director are now notified under s 167G, within 14 days. The PL-07 reference still cites s 167. Correct it in the private repository, and have the reviewer confirm that E05 still works now that a company keeps no statutory register of directors.
