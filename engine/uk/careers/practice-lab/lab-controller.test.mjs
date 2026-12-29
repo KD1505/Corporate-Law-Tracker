@@ -1,8 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {createWorkspace} from './pl05-workspace-controller.mjs';
-const schema=JSON.parse(readFileSync(new URL('./PL-05-workspace-schema.json',import.meta.url),'utf8'));
+import {createWorkspace} from '../../../../uk/careers/practice-lab/lab/controller.mjs';
+const schema=JSON.parse(readFileSync(new URL('./projects/pl-05.json',import.meta.url),'utf8'));
 const memory=()=>{const m=new Map();return {getItem:k=>m.get(k)??null,setItem:(k,v)=>m.set(k,v)};};
 test('all sections editable and snapshots detached',()=>{
  const w=createWorkspace(schema,memory());

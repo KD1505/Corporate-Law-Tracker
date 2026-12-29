@@ -1,4 +1,4 @@
-import {validateDraft,restoreDraft,csvCell} from './pl05-draft-validation.mjs';
+import {validateDraft,restoreDraft,csvCell} from './validation.mjs';
 export function emptyDraft(schema) {
   return validateDraft(schema,{project:schema.project,revision:schema.revision,sections:Object.fromEntries(schema.sections.map(s=>[s.id,s.columns?[]:Object.fromEntries(s.fields.map(k=>[k,'']))]))});
 }

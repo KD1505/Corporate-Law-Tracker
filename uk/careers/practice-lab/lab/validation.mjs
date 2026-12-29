@@ -1,4 +1,4 @@
-// Draft PL-05 workspace data validation; no DOM, network or persistence side effects.
+// Practice Lab draft workspace data validation; no DOM, network or persistence side effects.
 export function validateDraft(schema, draft) {
   if (!draft || draft.project !== schema.project || draft.revision !== schema.revision) throw Error("Incompatible scenario");
   if (!draft.sections || typeof draft.sections !== "object" || Array.isArray(draft.sections)) throw Error("Invalid sections");
@@ -12,7 +12,7 @@ export function validateDraft(schema, draft) {
       if (!Array.isArray(value) || value.length > 200) throw Error("Invalid rows");
       clean[s.id] = value.map(row => {
         if (!Array.isArray(row) || row.length !== s.columns.length) throw Error("Invalid row width");
-        return row.map(cell);
+        return row.map((v,i) => { const options = s.options?.[s.columns[i]]; if (options && v !== "" && !options.includes(v)) throw Error("Invalid option"); return cell(v); });
       });
     } else {
       if (!value || typeof value !== "object" || Array.isArray(value) || Object.keys(value).length !== s.fields.length) throw Error("Invalid fields");

@@ -1,0 +1,215 @@
+{
+  "project": "PL-08",
+  "revision": "alder-quay-v1",
+  "title": "Obligations register for a managed service",
+  "summary": "Turn a signed contract, an amendment and a messy inbox into a register the business can run on.",
+  "area": "Commercial contracts",
+  "time": "3 to 5 hours",
+  "skills": [
+    "Contract extraction",
+    "Deadlines",
+    "Change control"
+  ],
+  "candidateSource": "PL-08-CANDIDATE-DRAFT.md",
+  "evidenceIds": [
+    "E01",
+    "E02",
+    "E03",
+    "E04",
+    "E05",
+    "E06",
+    "E07",
+    "E08",
+    "E09",
+    "E10"
+  ],
+  "brief": [
+    "You are a junior legal operations analyst at Alder Quay Services. The operations director wants a register of what the company and its supplier must do. The date is 5 December 2026.",
+    "Separate binding commitments, conditional duties, internal targets and disputed points. English law governs the contract. Your job is to extract and escalate, not to decide enforceability."
+  ],
+  "tasks": [
+    "Build the register. Use a separate row for each credit, each version of the reporting duty and the exit trigger.",
+    "Build a deadline calendar and show how you worked out each date.",
+    "Write up the financial exposure. Keep signed and unsigned items apart.",
+    "Rank the exceptions by urgency with an action, an owner and the evidence needed.",
+    "Design a change-control and monitoring workflow.",
+    "Write a one-page management briefing."
+  ],
+  "sections": [
+    {
+      "id": "register",
+      "label": "Obligations register",
+      "rowLabel": "Obligation",
+      "columns": [
+        "obligation",
+        "evidence IDs",
+        "type",
+        "who must do it",
+        "accountable role",
+        "trigger",
+        "deadline",
+        "recurrence",
+        "proof of completion",
+        "status",
+        "next review"
+      ],
+      "help": "Quote the requirement closely. Do not invent clause numbers.",
+      "options": {
+        "type": [
+          "Binding",
+          "Conditional",
+          "Internal target",
+          "Disputed",
+          "Not binding"
+        ],
+        "status": [
+          "Open",
+          "Done with evidence",
+          "Claimed, no evidence",
+          "Not triggered"
+        ]
+      }
+    },
+    {
+      "id": "calendar",
+      "label": "Deadline calendar",
+      "rowLabel": "Deadline",
+      "columns": [
+        "deadline",
+        "rule",
+        "how you worked it out",
+        "weekend or holiday effect",
+        "evidence IDs",
+        "reminder date"
+      ],
+      "help": "Say whether the rule depends on sending or on receipt."
+    },
+    {
+      "id": "calculations",
+      "label": "Calculations",
+      "rowLabel": "Calculation",
+      "columns": [
+        "measure",
+        "working",
+        "result",
+        "evidence IDs",
+        "what it shows"
+      ],
+      "calculate": {
+        "from": "working",
+        "to": "result"
+      },
+      "help": "Show every figure you rely on. Keep the working so someone else can check it."
+    },
+    {
+      "id": "exceptions",
+      "label": "Exceptions",
+      "rowLabel": "Exception",
+      "columns": [
+        "exception",
+        "evidence IDs",
+        "urgency",
+        "action",
+        "owner",
+        "evidence needed"
+      ],
+      "help": "Most urgent first.",
+      "options": {
+        "urgency": [
+          "Today",
+          "This week",
+          "This month",
+          "Later"
+        ]
+      }
+    },
+    {
+      "id": "workflow",
+      "label": "Change control and monitoring",
+      "fields": [
+        "how a change becomes binding",
+        "versions and history",
+        "approval and audit trail",
+        "monitoring and escalation"
+      ],
+      "help": "Design something a small team would follow."
+    },
+    {
+      "id": "briefing",
+      "label": "Management briefing",
+      "fields": [
+        "summary",
+        "decisions needed",
+        "money at stake",
+        "open questions"
+      ],
+      "help": "One page."
+    },
+    {
+      "id": "declaration",
+      "label": "Your contribution",
+      "fields": [
+        "what I did myself",
+        "help I used, including AI",
+        "what I would check next"
+      ],
+      "help": "Keep an honest record. It makes this work usable in an interview."
+    }
+  ],
+  "rubric": [
+    {
+      "criterion": "Extraction and evidence",
+      "points": 30
+    },
+    {
+      "criterion": "Deadlines and triggers",
+      "points": 20
+    },
+    {
+      "criterion": "Financial reconciliation",
+      "points": 15
+    },
+    {
+      "criterion": "Prioritising exceptions",
+      "points": 15
+    },
+    {
+      "criterion": "Change control and audit",
+      "points": 10
+    },
+    {
+      "criterion": "Briefing and reflection",
+      "points": 10
+    }
+  ],
+  "questions": [
+    "How do you tell a duty from a target?",
+    "Which document governs each reporting period, and why?",
+    "How did you calculate the renewal notice date?",
+    "What would prove receipt of a notice?",
+    "How did you avoid counting a credit twice?",
+    "How should an unsigned change be recorded?",
+    "How do you track a duty that depends on an event?",
+    "How does a contractual notice differ from a statutory one?",
+    "How would you audit the dashboard?",
+    "How do you keep old obligations visible after an amendment?"
+  ],
+  "sources": [
+    {
+      "label": "Wood v Capita [2017] UKSC 24",
+      "url": "https://www.supremecourt.uk/cases/uksc-2015-0212"
+    },
+    {
+      "label": "Rock Advertising v MWB [2018] UKSC 24",
+      "url": "https://www.supremecourt.uk/cases/uksc-2016-0152"
+    },
+    {
+      "label": "UK bank holidays",
+      "url": "https://www.gov.uk/bank-holidays"
+    }
+  ],
+  "release": {
+    "published": false,
+    "independentReview": false
+  }
+}

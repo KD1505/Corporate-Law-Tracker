@@ -1,0 +1,213 @@
+{
+  "project": "PL-03",
+  "revision": "district-heating-v1",
+  "title": "Construction finance: conditional drawdown",
+  "summary": "Advise a lender whether a borrower can draw on a £400m facility for a heat network.",
+  "area": "Banking and finance",
+  "time": "4 to 6 hours",
+  "skills": [
+    "Conditions precedent",
+    "Funding analysis",
+    "Security"
+  ],
+  "candidateSource": "PL-03-CANDIDATE-DRAFT.md",
+  "evidenceIds": [
+    "E01",
+    "E02",
+    "E03",
+    "E04",
+    "E05",
+    "E06",
+    "E07",
+    "E08",
+    "E09",
+    "E10"
+  ],
+  "brief": [
+    "You support lender’s counsel on a £400m senior facility for a district heating network. The borrower has asked for its first draw. The decision date is 6 December 2026.",
+    "Prepare a recommendation on the draw, not a legal opinion. All amounts in the evidence are in £ millions."
+  ],
+  "tasks": [
+    "Reconcile sources and uses, then update them for the latest forecast.",
+    "Work out what amount, if any, the evidence supports for the first draw.",
+    "Track every condition with its evidence, owner and who could waive it.",
+    "Check the security package. Treat execution, registration and priority as separate questions.",
+    "Write a credit briefing and a draft reply to the borrower."
+  ],
+  "sections": [
+    {
+      "id": "calculations",
+      "label": "Calculations",
+      "rowLabel": "Calculation",
+      "columns": [
+        "measure",
+        "working",
+        "result",
+        "evidence IDs",
+        "what it shows"
+      ],
+      "calculate": {
+        "from": "working",
+        "to": "result"
+      },
+      "help": "Show every figure you rely on. Keep the working so someone else can check it."
+    },
+    {
+      "id": "conditions",
+      "label": "Conditions tracker",
+      "rowLabel": "Condition",
+      "columns": [
+        "condition",
+        "evidence IDs",
+        "status",
+        "what is missing",
+        "owner",
+        "deadline",
+        "who can waive"
+      ],
+      "help": "Record what the evidence shows, not what was promised.",
+      "options": {
+        "status": [
+          "Satisfied",
+          "Partly satisfied",
+          "Not satisfied",
+          "Unclear"
+        ]
+      }
+    },
+    {
+      "id": "security",
+      "label": "Security checklist",
+      "rowLabel": "Security item",
+      "columns": [
+        "security document",
+        "executed",
+        "registered",
+        "priority",
+        "evidence IDs",
+        "next step"
+      ],
+      "help": "Record each stage separately.",
+      "options": {
+        "executed": [
+          "Yes",
+          "No",
+          "Unclear"
+        ],
+        "registered": [
+          "Yes",
+          "No",
+          "Unclear",
+          "Not applicable"
+        ]
+      }
+    },
+    {
+      "id": "risks",
+      "label": "Project risks",
+      "rowLabel": "Risk",
+      "columns": [
+        "risk",
+        "evidence IDs",
+        "effect on lender",
+        "severity",
+        "mitigation",
+        "owner"
+      ],
+      "help": "Focus on what affects repayment or completion.",
+      "options": {
+        "severity": [
+          "High",
+          "Medium",
+          "Low"
+        ]
+      }
+    },
+    {
+      "id": "briefing",
+      "label": "Credit briefing",
+      "fields": [
+        "recommendation",
+        "reasons",
+        "conditions to any draw",
+        "escalation and authority",
+        "open questions"
+      ],
+      "help": "Aim for two pages."
+    },
+    {
+      "id": "reply",
+      "label": "Reply to the borrower",
+      "fields": [
+        "draft"
+      ],
+      "help": "Do not imply approval or give up any of the lender’s rights."
+    },
+    {
+      "id": "declaration",
+      "label": "Your contribution",
+      "fields": [
+        "what I did myself",
+        "help I used, including AI",
+        "what I would check next"
+      ],
+      "help": "Keep an honest record. It makes this work usable in an interview."
+    }
+  ],
+  "rubric": [
+    {
+      "criterion": "Funding arithmetic",
+      "points": 25
+    },
+    {
+      "criterion": "Conditions and ownership",
+      "points": 25
+    },
+    {
+      "criterion": "Security and legal research",
+      "points": 20
+    },
+    {
+      "criterion": "Construction risk",
+      "points": 15
+    },
+    {
+      "criterion": "Communication",
+      "points": 10
+    },
+    {
+      "criterion": "Record of your own work",
+      "points": 5
+    }
+  ],
+  "questions": [
+    "How did you decide what amount the evidence supports?",
+    "What is the difference between a commitment and available cash?",
+    "How did the new forecast change the funding position?",
+    "How would you treat a sponsor’s email of support?",
+    "How should a lender think about delay damages?",
+    "Why separate signing security from registering it?",
+    "What does a direct agreement do for a lender?",
+    "How would you handle insurance that is about to expire?",
+    "Who can waive a condition?",
+    "How would you present uncertainty to a credit committee?"
+  ],
+  "sources": [
+    {
+      "label": "Companies Act 2006, Part 25",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/part/25"
+    },
+    {
+      "label": "Land Registration Act 2002",
+      "url": "https://www.legislation.gov.uk/ukpga/2002/9/contents"
+    },
+    {
+      "label": "Housing Grants, Construction and Regeneration Act 1996, Part II",
+      "url": "https://www.legislation.gov.uk/ukpga/1996/53/part/II"
+    }
+  ],
+  "release": {
+    "published": false,
+    "independentReview": false
+  }
+}

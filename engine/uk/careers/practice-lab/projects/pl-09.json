@@ -1,0 +1,215 @@
+{
+  "project": "PL-09",
+  "revision": "alder-clm-v1",
+  "title": "Contract lifecycle: a clean migration",
+  "summary": "Move contracts out of inboxes and spreadsheets into a register people can trust.",
+  "area": "Legal operations",
+  "time": "4 to 5 hours",
+  "skills": [
+    "Contract data",
+    "Data quality",
+    "Renewals"
+  ],
+  "candidateSource": "PL-09-CANDIDATE-DRAFT.md",
+  "evidenceIds": [
+    "E01",
+    "E02",
+    "E03",
+    "E04",
+    "E05",
+    "E06",
+    "E07",
+    "E08",
+    "E09",
+    "E10"
+  ],
+  "brief": [
+    "You are a junior legal operations analyst at Alder Circuit Services. The legal team wants its contracts moved from email and spreadsheets into a register before 15 December. Today is 5 December 2026. Amounts exclude VAT.",
+    "Keep the original evidence. Do not contact any counterparty."
+  ],
+  "tasks": [
+    "Build one register with a single row per contract and the evidence behind each field.",
+    "Log every exception. Keep proposed terms apart from executed terms.",
+    "Calculate known supplier spend and customer revenue separately. Never treat a missing value as zero.",
+    "Design the lifecycle from intake to archive, with who approves each step.",
+    "Write tests the migration must pass before launch.",
+    "Write a 250-word briefing for the legal operations lead."
+  ],
+  "sections": [
+    {
+      "id": "register",
+      "label": "Contract register",
+      "rowLabel": "Contract",
+      "columns": [
+        "contract ID",
+        "version relied on",
+        "proof of signature",
+        "owner",
+        "status",
+        "direction",
+        "annual value",
+        "expiry",
+        "notice rule",
+        "notice deadline",
+        "evidence IDs",
+        "what is uncertain"
+      ],
+      "help": "Write “unknown” rather than guessing.",
+      "options": {
+        "direction": [
+          "Supplier spend",
+          "Customer revenue",
+          "Unknown"
+        ],
+        "status": [
+          "Executed",
+          "Not executed",
+          "Execution unproven",
+          "Incomplete"
+        ]
+      }
+    },
+    {
+      "id": "exceptions",
+      "label": "Exception log",
+      "rowLabel": "Exception",
+      "columns": [
+        "exception",
+        "evidence IDs",
+        "severity",
+        "how to fix it",
+        "owner",
+        "due date"
+      ],
+      "help": "Include problems in the export itself.",
+      "options": {
+        "severity": [
+          "Critical",
+          "High",
+          "Medium",
+          "Low"
+        ]
+      }
+    },
+    {
+      "id": "calculations",
+      "label": "Calculations",
+      "rowLabel": "Calculation",
+      "columns": [
+        "measure",
+        "working",
+        "result",
+        "evidence IDs",
+        "what it shows"
+      ],
+      "calculate": {
+        "from": "working",
+        "to": "result"
+      },
+      "help": "Show every figure you rely on. Keep the working so someone else can check it."
+    },
+    {
+      "id": "lifecycle",
+      "label": "Lifecycle states",
+      "rowLabel": "State",
+      "columns": [
+        "state",
+        "what moves it forward",
+        "who approves",
+        "evidence required",
+        "if it fails"
+      ],
+      "help": "Cover amendments, renewals and failed delivery."
+    },
+    {
+      "id": "tests",
+      "label": "Migration tests",
+      "rowLabel": "Test",
+      "columns": [
+        "test",
+        "evidence IDs",
+        "steps",
+        "expected result",
+        "pass or fail"
+      ],
+      "help": "Write tests another person could run.",
+      "options": {
+        "pass or fail": [
+          "Not run",
+          "Pass",
+          "Fail"
+        ]
+      }
+    },
+    {
+      "id": "briefing",
+      "label": "Decision briefing",
+      "fields": [
+        "briefing"
+      ],
+      "help": "About 250 words."
+    },
+    {
+      "id": "declaration",
+      "label": "Your contribution",
+      "fields": [
+        "what I did myself",
+        "help I used, including AI",
+        "what I would check next"
+      ],
+      "help": "Keep an honest record. It makes this work usable in an interview."
+    }
+  ],
+  "rubric": [
+    {
+      "criterion": "Register accuracy and evidence",
+      "points": 25
+    },
+    {
+      "criterion": "Notice dates and escalation",
+      "points": 20
+    },
+    {
+      "criterion": "Financial reconciliation",
+      "points": 15
+    },
+    {
+      "criterion": "Lifecycle and ownership",
+      "points": 15
+    },
+    {
+      "criterion": "Migration controls and tests",
+      "points": 15
+    },
+    {
+      "criterion": "Briefing and uncertainty",
+      "points": 10
+    }
+  ],
+  "questions": [
+    "How do you identify the version in force?",
+    "What evidence shows a contract was signed?",
+    "What follows when a notice date has passed?",
+    "How is sending a notice different from its receipt?",
+    "Why keep spend and revenue apart?",
+    "How do you handle missing dates?",
+    "What makes a migration reversible?",
+    "Who should approve a departure from standard terms?",
+    "How would you test access by role?",
+    "Which measures show data quality honestly?"
+  ],
+  "sources": [
+    {
+      "label": "Law Commission: electronic execution of documents",
+      "url": "https://lawcom.gov.uk/project/electronic-execution-of-documents/"
+    },
+    {
+      "label": "Data Protection Act 2018",
+      "url": "https://www.legislation.gov.uk/ukpga/2018/12/contents"
+    }
+  ],
+  "release": {
+    "published": false,
+    "independentReview": false
+  }
+}

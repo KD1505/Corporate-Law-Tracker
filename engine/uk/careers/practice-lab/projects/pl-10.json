@@ -1,0 +1,214 @@
+{
+  "project": "PL-10",
+  "revision": "alder-circuit-systems-v1",
+  "title": "Board governance: a conflicted purchase",
+  "summary": "Help a board take a £2.4m decision properly when one director is on the other side.",
+  "area": "Corporate governance",
+  "time": "3 to 5 hours",
+  "skills": [
+    "Directors’ conflicts",
+    "Quorum",
+    "Board papers"
+  ],
+  "candidateSource": "PL-10-CANDIDATE-DRAFT.md",
+  "evidenceIds": [
+    "E01",
+    "E02",
+    "E03",
+    "E04",
+    "E05",
+    "E06",
+    "E07",
+    "E08",
+    "E09",
+    "E10"
+  ],
+  "brief": [
+    "You support the company secretary of Alder Circuit Systems Ltd, a private English company with its own articles. The board wants to buy equipment, and one bidder is controlled by a director. The date is 6 December 2026.",
+    "Prepare the board to decide properly. Record only what the evidence supports."
+  ],
+  "tasks": [
+    "Map each director’s conflict and whether they count towards the quorum.",
+    "Compare the bids on a like-for-like basis and test the effect on cash.",
+    "Track every approval the purchase needs, with an owner and a deadline.",
+    "Prepare a neutral agenda and a minutes template that does not assume the outcome.",
+    "Write a two-page board briefing."
+  ],
+  "sections": [
+    {
+      "id": "conflicts",
+      "label": "Conflicts and quorum",
+      "rowLabel": "Director",
+      "columns": [
+        "director",
+        "interest",
+        "declared and recorded",
+        "available",
+        "counts towards quorum",
+        "evidence IDs",
+        "next step"
+      ],
+      "help": "Use the articles in the evidence.",
+      "options": {
+        "counts towards quorum": [
+          "Yes",
+          "No",
+          "Unclear"
+        ],
+        "available": [
+          "Yes",
+          "No",
+          "Unclear"
+        ]
+      }
+    },
+    {
+      "id": "bids",
+      "label": "Bid comparison",
+      "rowLabel": "Bid",
+      "columns": [
+        "bidder",
+        "quoted price",
+        "adjustments",
+        "comparable price",
+        "differences in scope",
+        "evidence IDs"
+      ],
+      "help": "Adjust only for what the evidence shows."
+    },
+    {
+      "id": "calculations",
+      "label": "Calculations",
+      "rowLabel": "Calculation",
+      "columns": [
+        "measure",
+        "working",
+        "result",
+        "evidence IDs",
+        "what it shows"
+      ],
+      "calculate": {
+        "from": "working",
+        "to": "result"
+      },
+      "help": "Show every figure you rely on. Keep the working so someone else can check it."
+    },
+    {
+      "id": "approvals",
+      "label": "Approvals tracker",
+      "rowLabel": "Approval",
+      "columns": [
+        "approval",
+        "why it may be needed",
+        "evidence IDs",
+        "status",
+        "owner",
+        "deadline"
+      ],
+      "help": "Include approvals that may come from outside the board.",
+      "options": {
+        "status": [
+          "Obtained",
+          "Needed",
+          "May be needed",
+          "Not needed"
+        ]
+      }
+    },
+    {
+      "id": "papers",
+      "label": "Agenda and minutes",
+      "fields": [
+        "neutral agenda",
+        "minutes template"
+      ],
+      "help": "Leave attendance, declarations and votes blank."
+    },
+    {
+      "id": "briefing",
+      "label": "Board briefing",
+      "fields": [
+        "recommendation",
+        "reasons",
+        "conditions",
+        "risks if the board decides now",
+        "open questions"
+      ],
+      "help": "Aim for two pages."
+    },
+    {
+      "id": "declaration",
+      "label": "Your contribution",
+      "fields": [
+        "what I did myself",
+        "help I used, including AI",
+        "what I would check next"
+      ],
+      "help": "Keep an honest record. It makes this work usable in an interview."
+    }
+  ],
+  "rubric": [
+    {
+      "criterion": "Evidence",
+      "points": 15
+    },
+    {
+      "criterion": "Conflicts and quorum",
+      "points": 20
+    },
+    {
+      "criterion": "Statutory and shareholder approval",
+      "points": 20
+    },
+    {
+      "criterion": "Commercial arithmetic",
+      "points": 15
+    },
+    {
+      "criterion": "Tracker and escalation",
+      "points": 15
+    },
+    {
+      "criterion": "Minutes",
+      "points": 10
+    },
+    {
+      "criterion": "Sources and record of your own work",
+      "points": 5
+    }
+  ],
+  "questions": [
+    "What would you advise the board to do, and why?",
+    "How did you decide who counts towards the quorum?",
+    "What would you do if a director dropped off the call?",
+    "How did you compare the bids?",
+    "What does the purchase do to the company’s cash?",
+    "When might shareholders need to approve a purchase?",
+    "Is board approval always enough?",
+    "How would you deal with an offer that is about to expire?",
+    "What belongs in board minutes, and what does not?",
+    "How would you describe this exercise to an employer?"
+  ],
+  "sources": [
+    {
+      "label": "Companies Act 2006, ss 171 to 177",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/part/10/chapter/2"
+    },
+    {
+      "label": "Companies Act 2006, s 190",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/190"
+    },
+    {
+      "label": "Companies Act 2006, s 248",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/248"
+    },
+    {
+      "label": "Companies Act 2006, ss 252 to 254",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/252"
+    }
+  ],
+  "release": {
+    "published": false,
+    "independentReview": false
+  }
+}

@@ -32,11 +32,12 @@ jobs:
       - name: Practice Lab regression suites
         env:
           REQUIRE_NATIVE_PACK: '1'
-        run: node --test engine/uk/careers/practice-lab/*.test.mjs
+        run: node engine/uk/careers/practice-lab/build-lab.mjs --check && node --test engine/uk/careers/practice-lab/*.test.mjs
       - run: npm install --no-save --package-lock=false playwright-core@1.51.1 axe-core@4.10.3
       - run: node engine/uk/browser-test.mjs
       - run: node engine/uk/quality-browser.mjs
       - run: node engine/uk/careers/browser-test.mjs
+      - run: node engine/uk/careers/practice-lab/browser-lab.mjs
       - run: node --test engine/uk/commercial/health.test.mjs engine/uk/commercial/publication-observer.test.mjs && node engine/uk/commercial/health-browser.mjs
       - if: always()
         uses: actions/upload-artifact@v4

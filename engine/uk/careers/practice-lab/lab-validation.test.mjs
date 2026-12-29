@@ -1,9 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {validateDraft,restoreDraft,csvCell} from './pl05-draft-validation.mjs';
-const schema=JSON.parse(readFileSync(new URL('./PL-05-workspace-schema.json',import.meta.url),'utf8'));
-const fresh=()=>({project:schema.project,revision:schema.revision,sections:Object.fromEntries(schema.sections.map(s=>[s.id,s.columns?[s.columns.map(()=> 'synthetic')]:Object.fromEntries(s.fields.map(k=>[k,'']))]))});
+import {validateDraft,restoreDraft,csvCell} from '../../../../uk/careers/practice-lab/lab/validation.mjs';
+const schema=JSON.parse(readFileSync(new URL('./projects/pl-05.json',import.meta.url),'utf8'));
+const fresh=()=>({project:schema.project,revision:schema.revision,sections:Object.fromEntries(schema.sections.map(s=>[s.id,s.columns?[s.columns.map(c=>s.options?.[c]?'':'synthetic')]:Object.fromEntries(s.fields.map(k=>[k,'']))]))});
 test('valid draft round trips without sharing row references',()=>{const d=fresh();const v=validateDraft(schema,d);assert.deepEqual(JSON.parse(JSON.stringify(v)),d);assert.notEqual(v.sections.ownership[0],d.sections.ownership[0]);});
 test('reject wrong project and revision',()=>{for(const key of ['project','revision']){const d=fresh();d[key]='wrong';assert.throws(()=>validateDraft(schema,d),/Incompatible/);}});
 test('reject unknown and missing sections',()=>{const d=fresh();d.sections.extra=[];assert.throws(()=>validateDraft(schema,d));delete d.sections.extra;delete d.sections.trail;assert.throws(()=>validateDraft(schema,d));});
@@ -11,3 +11,4 @@ test('reject invalid row width, cell type and excessive rows',()=>{for(const row
 test('reject invalid memo fields and oversized cell',()=>{const d=fresh();d.sections.decision.recommendation='x'.repeat(20001);assert.throws(()=>validateDraft(schema,d));d.sections.decision.recommendation='';delete d.sections.decision.conditions;assert.throws(()=>validateDraft(schema,d));});
 test('restore requires explicit consent and never mutates existing draft on failure',()=>{const d=fresh(),before=JSON.stringify(d);assert.equal(restoreDraft(schema,d,'invalid',false),d);assert.throws(()=>restoreDraft(schema,d,'invalid',true));assert.throws(()=>restoreDraft(schema,d,'x'.repeat(2000001),true));assert.equal(JSON.stringify(d),before);assert.deepEqual(JSON.parse(JSON.stringify(restoreDraft(schema,d,before,true))),d);});
 test('CSV formula prefixes and quotes',()=>{for(const s of ['=1+1','+1','-1','@SUM(A1)','  =1','\ttext','\rtext','\ntext','\uFEFF=1'])assert.equal(csvCell(s),'"\''+s+'"');assert.equal(csvCell('a"b'),'"a""b"');assert.equal(csvCell('ordinary'),'"ordinary"');});
+test('choice columns accept only listed options',()=>{const d=fresh();const s=schema.sections.find(x=>x.options),c=Object.keys(s.options)[0],i=s.columns.indexOf(c);d.sections[s.id][0][i]=s.options[c][0];assert.doesNotThrow(()=>validateDraft(schema,d));d.sections[s.id][0][i]='other';assert.throws(()=>validateDraft(schema,d),/Invalid option/);});

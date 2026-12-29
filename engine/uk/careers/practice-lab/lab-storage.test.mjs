@@ -1,8 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {emptyDraft,storageKey,saveLocal,loadLocal,exportSection} from './pl05-local-workspace.mjs';
-const schema=JSON.parse(readFileSync(new URL('./PL-05-workspace-schema.json',import.meta.url),'utf8'));
+import {emptyDraft,storageKey,saveLocal,loadLocal,exportSection} from '../../../../uk/careers/practice-lab/lab/storage.mjs';
+const schema=JSON.parse(readFileSync(new URL('./projects/pl-05.json',import.meta.url),'utf8'));
 const memory=()=>{const m=new Map();return {getItem:k=>m.get(k)??null,setItem:(k,v)=>m.set(k,v)};};
 test('empty draft contains every section',()=>{const d=emptyDraft(schema);assert.deepEqual(Object.keys(d.sections).sort(),schema.sections.map(s=>s.id).sort());});
 test('round trip and explicit consent',()=>{const s=memory(),d=emptyDraft(schema);d.sections.decision.recommendation='synthetic';saveLocal(schema,d,s);const current=emptyDraft(schema);assert.equal(loadLocal(schema,current,s,false),current);assert.equal(loadLocal(schema,current,s,true).sections.decision.recommendation,'synthetic');});
