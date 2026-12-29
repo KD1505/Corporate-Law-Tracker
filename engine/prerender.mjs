@@ -24,7 +24,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { attachEvidenceDossier } from "./deal-evidence.mjs";
-import { groupPossibleRelatedFilings } from "./transaction-threads.mjs";
+import { groupPossibleRelatedFilings, pairCrossListed } from "./transaction-threads.mjs";
 import { sanitiseDeal, dossierCounts } from "./quality.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -374,13 +374,16 @@ function governancePages(all, firms, updated){
      <tr><th scope="row">Date range</th><td>${esc(range)}</td></tr>
      <tr><th scope="row">Last successful run</th><td>${esc(updated)}</td></tr>
      </tbody></table>
-     <h2>Sources monitored</h2><p>Direct automated collection: BSE and NSE corporate disclosures; Bar & Bench trade reporting; and RBI / PIB RSS where available. Other regulator documents may appear through cross-linking and additional research, but <b>SEBI, CCI, IBBI, MCA and NCLT are not claimed as complete direct monitored feeds</b>. Source coverage is partial, and upstream access may fail. See the <a href="/data/source-health.json">source health report</a>.</p>
+     <h2>Sources monitored</h2><p>Collected automatically: the public announcement feeds of NSE and BSE, notifications from the RBI, circulars, regulations and consultation papers from SEBI, and Bar & Bench trade reporting. <b>CCI, IBBI, MCA and NCLT are not monitored as feeds</b>; their documents appear only where a matter led us to them. We read only feeds that publishers offer to automated readers. If one refuses us, we show the gap below.</p>
+     ${sourceTables()}
      <h2>Known gaps</h2>
      <p>These are real and we would rather state them than have you discover them:</p>
      <ul class="links">
        <li>Firms that do not publicise mandates are <b>systematically undercounted</b>. Any ranking here measures our coverage, not market share.</li>
        <li>Private transactions with no filing obligation and no press coverage do not appear.</li>
        <li>Counsel attribution reflects what the source states. Where only one side is named, only that side is recorded.</li>
+       <li>Dual-listed companies often file the same announcement on both exchanges. We publish it once and cite both documents.</li>
+       <li>An exchange record is marked completed only where the filing says so. Otherwise it is marked announced.</li>
        <li>Exchange filings are ingested above a materiality threshold; routine periodic disclosures may be omitted by design.</li>
      </ul>
      <p><a href="/methodology.html">Full methodology →</a></p>`),
@@ -497,7 +500,9 @@ function writeDataIndex(all, firms, updated){
 
 /* ============================ MAIN ============================ */
 const DATA = loadData();
-const publishedRecords = (DATA.DEALS||[]).map(sanitiseDeal).map(attachEvidenceDossier);
+const sanitised = (DATA.DEALS||[]).map(sanitiseDeal);
+pairCrossListed(sanitised);
+const publishedRecords = sanitised.map(attachEvidenceDossier);
 const filingArchive = publishedRecords.filter(d=>d.quality.kind!=="deal");
 const auditStats = dossierCounts(publishedRecords);
 const all = publishedRecords.filter(d=>d.quality.kind==="deal").sort((a,b)=>pdate(b.time)-pdate(a.time));
@@ -609,6 +614,18 @@ fs.writeFileSync(path.join(ROOT,"deals.html"), dealsIndex(all));
 fs.writeFileSync(path.join(ROOT,"filings.html"), filingsIndex(filingArchive));
 fs.writeFileSync(path.join(ROOT,"firms.html"), firmsIndex(firms));
 // governance pages - operator, editor, corrections, coverage, privacy, terms
+// What we managed to read, by source and by day, from the build's own receipts.
+function sourceTables() {
+  let h; try { h = JSON.parse(fs.readFileSync(path.join(ROOT,"data","source-health.json"),"utf8")); } catch { return ""; }
+  const when = t => t ? new Date(new Date(t).getTime()+5.5*36e5).toISOString().replace("T"," ").slice(0,16)+" IST" : "Not recorded";
+  const ex = (h.monitors||[]).filter(m=>Array.isArray(m.days));
+  const rows = (h.monitors||[]).map(m=>`<tr><th scope="row">${esc(m.source)}</th><td>${esc(m.status)}${m.error?` (${esc(m.error)})`:""}</td><td>${m.lastSuccess?when(m.lastSuccess):"Not recorded"}</td></tr>`).join("");
+  const cell = d => !d ? "Not recorded" : d.readThroughIST ? `${d.status==="read to close of day"?"Read to close of day":"Read to "+esc(d.readThroughIST)+" IST"}` : d.status==="failed"?"Could not be read":"Not collected";
+  const days = ex[0]?.days?.map((d,i)=>`<tr><th scope="row">${esc(d.date)}</th>${ex.map(m=>`<td>${cell(m.days[i])}</td>`).join("")}</tr>`).join("")||"";
+  return `<table><caption>Source status at the last build</caption><thead><tr><th scope="col">Source</th><th scope="col">Status</th><th scope="col">Last read</th></tr></thead><tbody>${rows}</tbody></table>`
+   +(days?`<table><caption>Exchange announcements held, by day</caption><thead><tr><th scope="col">Day</th>${ex.map(m=>`<th scope="col">${esc(m.source)}</th>`).join("")}</tr></thead><tbody>${days}</tbody></table><p>Each exchange feed lists one day and restarts at midnight. Anything filed after the time shown was not collected, so a quiet day here is not proof of a quiet market. The same data is available as a <a href="/data/source-health.json">source report</a>.</p>`:"");
+}
+
 const GOV = governancePages(all, firms, (DATA.UPDATED||"").replace(/^Updated\s+/,""));
 writeDataIndex(all, firms, DATA.UPDATED || "");
 try{fs.writeFileSync(path.join(ROOT,"changes.html"),changesPage(JSON.parse(fs.readFileSync(path.join(ROOT,"data","deal-changes.json"),"utf8")).events||[]));}catch(e){console.warn("changes hub failed: "+e.message);}

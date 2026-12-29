@@ -21,7 +21,7 @@ function ST(s){return (typeof STAGES!=="undefined"&&STAGES[s])||{l:String(s||"â€
 function CL(g){return (typeof CITYLABEL!=="undefined"&&CITYLABEL[g])||String(g||"India");}
 const SECTORS=["All Sectors","Technology","BFSI","Pharma & Healthcare","Energy & Renewables","Infrastructure","Real Estate","Consumer & Retail","Telecom","FMCG","Metals & Mining","Financial Services","Industrials"];
 // official / primary-source detection (the moat signal)
-const OFFICIAL_RE=/(^|\.)(sebi\.gov\.in|rbi\.org\.in|cci\.gov\.in|ibbi\.gov\.in|mca\.gov\.in|bseindia\.com|nseindia\.com|nclt\.gov\.in|nclat\.gov\.in|sci\.gov\.in|pib\.gov\.in|gov\.in|nic\.in)$/i;
+const OFFICIAL_RE=/(^|\.)(sebi\.gov\.in|rbi\.org\.in|cci\.gov\.in|ibbi\.gov\.in|mca\.gov\.in|bseindia\.com|nseindia\.(?:com|in)|nclt\.gov\.in|nclat\.gov\.in|sci\.gov\.in|pib\.gov\.in|gov\.in|nic\.in)$/i;
 function srcOfficial(s){try{const u=new URL(s?.url||"");return /^https?:$/.test(u.protocol)&&OFFICIAL_RE.test(u.hostname.replace(/^www\./,""));}catch{return false;}}
 // official / primary verification points by deal type - collated for EVERY deal (the moat)
 function officialPointers(type){

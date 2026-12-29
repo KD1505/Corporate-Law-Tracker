@@ -39,3 +39,14 @@ rather than 4-5 specific corroborating article URLs (that discovery needs paid w
   `/* DEALS-END */` in `index.html` is regenerated on each run.
 - To change cadence, edit the `cron` line in the workflow (it uses UTC; 17:30 UTC = 23:00 IST).
 - Local test: `cd engine && npm install && node build.mjs` (add `ANTHROPIC_API_KEY=...` in front for AI mode).
+
+## Exchange feeds
+
+NSE and BSE each publish an RSS feed of announcements that covers one Indian calendar day and restarts at midnight IST.
+`.github/workflows/india-feeds.yml` reads both through the day and keeps possible deals from the last 14 days on the `india-feed-inbox` branch.
+The nightly build reads that inbox. `data/source-health.json` records every day's coverage, including the hours that were not collected.
+
+- `feeds.mjs`: the permitted feeds, retries, receipts and day coverage. RBI and SEBI feeds are listed here too.
+- `filing-facts.mjs`: what one filing can support, such as its value, stage and headline. It runs at ingestion and again at publication.
+- The BSE and NSE website JSON endpoints are not used. BSE refuses automated requests and NSE's website terms prohibit automated collection.
+- The former `backfill_days` input depended on those endpoints and has been removed.
