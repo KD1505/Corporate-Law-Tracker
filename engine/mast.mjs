@@ -8,7 +8,7 @@ export const NAV={
 /* Shown at the right-hand end of the navigation row. */
 export const TOOLS={uk:'<a href="/uk/following.html">Following<span data-follow-count hidden></span></a>',in:""};
 const FOOT={
- uk:[["Research standards","/uk/coverage.html"],["Source library","/uk/sources.html"]],
+ uk:[["Reading lists","/uk/reading/index.html"],["Research standards","/uk/coverage.html"],["Source library","/uk/sources.html"]],
  in:[["Methodology","/methodology.html"],["Coverage","/coverage.html"],["Brief RSS","/brief.xml"]]
 };
 const SHARED=[["About","/about.html"],["Corrections","/corrections.html"],["Contact","/contact.html"],["Terms","/terms.html"],["Privacy","/privacy.html"]];
