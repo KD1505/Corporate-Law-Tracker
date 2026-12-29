@@ -4,10 +4,10 @@ function buildStats(){
   const firmsNamed=new Set(DEALS.flatMap(d=>dealFirms(d)).filter(firmKnown)).size,official=DEALS.filter(d=>dealHasOfficial(d));
   const counsel=DEALS.filter(d=>(d.firms||[]).some(f=>firmKnown(f.name)));
   const groups=[
-   {n:DEALS.length,l:"Transaction records",d:"updated nightly · all sources linked",h:"#/"},
-   {n:official.length,l:"Official filing linked",d:`${share(official.length)} link to a specific exchange or regulator document`,h:"#/?ev=filing"},
+   {n:DEALS.length,l:"Deals",d:"every one linked to a source",h:"#/"},
+   {n:official.length,l:"Official filing linked",d:`${share(official.length)} link to the exchange or regulator`,h:"#/?ev=filing"},
    {n:counsel.length,l:"Counsel named",d:`${share(counsel.length)} name at least one law firm`,h:"#/analytics"},
-   {n:firmsNamed,l:"Law firms named",d:"with the records behind each one",h:"#/firms"}
+   {n:firmsNamed,l:"Law firms named",d:"open a firm to see its deals",h:"#/firms"}
   ];
   $("stats").innerHTML=groups.map(g=>`<a class="stat" href="${g.h}"><span class="n">${g.n.toLocaleString("en-GB")}</span><span class="l">${g.l}</span><span class="d">${g.d}</span></a>`).join("");
 }

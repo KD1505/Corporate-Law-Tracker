@@ -18,27 +18,6 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://www.corplawtracker.com/brand/share.png">
 <link rel="icon" type="image/png" sizes="96x96" href="/brand/favicon.png">
-<script>
-/* Academy reads the same corpus as the app. Load the slim index (about 2 MB)
-   rather than the full data.js; keep static learning material when the index fails. */
-(function(){
-  function expand(r){ return { id:r.id, headline:r.h||"", sum:r.s||"", type:r.t||"",
-    time:r.d||"", value:r.v||"\u2014",
-    firms:(r.f||[]).map(function(n){return {name:n};}),
-    sources:(r.src||[]).map(function(x){return {name:x.n,url:x.u,official:!!x.o};}) }; }
-  function ready(){ if(typeof window.onCltData==="function") window.onCltData(); }
-  fetch("data/index.json",{signal:AbortSignal.timeout(12000)})
-    .then(function(r){ if(!r.ok) throw new Error("index HTTP "+r.status); return r.json(); })
-    .then(function(j){
-      if(!j||!j.deals||!j.deals.length) throw new Error("empty index");
-      window.CLT_DATA={ DEALS:j.deals.map(expand), UPDATED:j.updated||"" };
-      ready();
-    })
-    .catch(function(){
-      window.CLT_DATA={DEALS:[],UPDATED:"Live deal index unavailable; static learning material remains available"}; ready();
-    });
-})();
-</script>
 <link rel="stylesheet" href="/shared/tokens.css?v=3">
 <style>
   :root{
@@ -52,6 +31,7 @@
   html{scroll-behavior:smooth}
   body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.6;-webkit-font-smoothing:antialiased}
   a{color:var(--accent);text-decoration:none}
+  .pos a,.empty a,.ac-empty a{text-decoration:underline;text-underline-offset:3px}
   ::selection{background:var(--accent-soft);color:var(--accent)}
   .mono{font-family:var(--mono);font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:var(--ink3);font-weight:600}
   .wrap{max-width:1000px;margin:0 auto;padding:0 26px}
@@ -65,8 +45,8 @@
   .htabs a{font-size:12.5px;font-weight:600;color:var(--ink2);padding:7px 13px;border-radius:7px;border:1px solid var(--line);background:var(--surface)}
   .htabs a:hover{border-color:var(--accent);color:var(--accent)}
 
-  .hero{padding:70px 0 36px}
-  .hero h1{font-family:var(--serif);font-size:clamp(32px,5vw,54px);line-height:1.05;letter-spacing:-.8px;font-weight:450;max-width:18ch}
+  .hero{padding:44px 0 22px}
+  .hero h1{font-family:var(--serif);font-size:clamp(30px,4vw,44px);line-height:1.12;letter-spacing:-.6px;font-weight:450;max-width:24ch}
   .hero h1 em{font-style:italic;color:var(--accent2)}
   .hero .lede{font-size:17.5px;color:var(--ink2);max-width:60ch;margin-top:20px}
   .hero .lede b{color:var(--ink);font-weight:650}
@@ -93,11 +73,11 @@
 
   .block{margin-top:26px}
   .block .bh{display:flex;align-items:baseline;gap:10px;margin-bottom:11px}
-  .block .bh .bn{font-family:var(--mono);font-size:11px;color:var(--accent);font-weight:700;letter-spacing:.5px}
+  .block .bh .bn{display:none;font-size:11px;color:var(--accent);font-weight:700;letter-spacing:.5px}
   .block .bh h3{font-family:var(--serif);font-size:19px;font-weight:700;letter-spacing:-.2px}
   ul.ck{list-style:none;display:grid;gap:9px}
   ul.ck li{position:relative;padding-left:24px;font-size:14.5px;color:var(--ink2);line-height:1.55}
-  ul.ck li::before{content:"";position:absolute;left:3px;top:3px;width:13px;height:13px;border:1.5px solid var(--accent);border-radius:4px}
+  ul.ck li::before{content:"";position:absolute;left:5px;top:.6em;width:6px;height:6px;border-radius:50%;background:var(--accent)}
   ul.ck li b{color:var(--ink);font-weight:650}
   .two{display:grid;grid-template-columns:1fr 1fr;gap:14px 40px}
   @media(max-width:760px){.two{grid-template-columns:1fr}}
@@ -106,24 +86,25 @@
 
   /* firm picker */
   .firmbar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:22px 0 6px}
-  .firmbar label{font-family:var(--mono);font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--ink3);font-weight:600}
+  .firmbar label{font-size:13.5px;color:var(--ink2);font-weight:650}
   select{font:inherit;font-size:15px;font-weight:600;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:9px;padding:9px 14px;cursor:pointer;outline:none;min-width:280px}
   select:focus{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
   .firmcard{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:24px 26px;margin-top:16px}
   .firmcard h3{font-family:var(--serif);font-size:24px;font-weight:700;letter-spacing:-.4px}
   .firmcard .pos{font-size:14.5px;color:var(--ink2);margin:6px 0 4px;max-width:70ch}
   .firmcard .secn{margin-top:18px}
-  .firmcard .secn h4{font-family:var(--mono);font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--ink3);font-weight:600;margin-bottom:9px}
+  .firmcard .secn h4{font-size:13.5px;color:var(--ink2);font-weight:650;margin-bottom:9px}
   .pills{display:flex;flex-wrap:wrap;gap:7px}
+  .pill b{margin-left:4px;font-weight:700}.deal .dh small{display:block;font-size:12px;font-weight:450;color:var(--ink3);margin-top:2px}
   .pill{font-size:12.5px;font-weight:600;color:var(--accent);background:var(--accent-soft);border-radius:999px;padding:4px 12px}
   .deals{display:grid;gap:8px}
   .deal{display:flex;align-items:center;gap:11px;border:1px solid var(--line);border-radius:9px;padding:10px 13px;transition:border-color .14s}
   .deal:hover{border-color:var(--accent)}
-  .deal .dt{font-family:var(--mono);font-size:9px;font-weight:700;letter-spacing:.4px;text-transform:uppercase;color:var(--accent2);background:var(--accent-soft);padding:3px 7px;border-radius:5px;flex:none;width:54px;text-align:center}
+  .deal .dt{font-size:11px;font-weight:650;color:var(--accent2);background:var(--accent-soft);padding:3px 7px;border-radius:5px;flex:none;min-width:92px;text-align:center}
   .deal .dh{flex:1;min-width:0;font-size:13.5px;font-weight:600;color:var(--ink);line-height:1.35}
-  .deal .dv{font-family:var(--mono);font-size:12px;font-weight:700;color:var(--ink2);white-space:nowrap}
+  .deal .dv{font-size:13px;font-weight:700;color:var(--ink2);white-space:nowrap}
   .deal a.dh:hover{color:var(--accent)}
-  .empty{font-size:13.5px;color:var(--ink3);font-style:italic;padding:6px 0}
+  .empty{font-size:14px;color:var(--ink3);padding:6px 0}
 
   footer{padding:44px 0 70px;color:var(--ink3);font-size:13px;border-top:1px solid var(--line);margin-top:30px}
   footer a{font-weight:600}
@@ -137,6 +118,7 @@
   header{background:var(--surface);backdrop-filter:none}.htabs{flex-wrap:wrap;align-items:center}.htabs a{border-color:var(--clt-control,#75847f)}.brand .nm{font-family:var(--sans);color:var(--ink)}@media(max-width:520px){header{height:auto;min-height:58px;padding:10px 12px;flex-wrap:wrap}.htabs{margin-left:0;gap:5px}.htabs a{padding:6px 8px;font-size:12px}}
 
 html[data-theme="light"] header{border-top:3px solid var(--clt-brand,#16243f)}html[data-theme="light"] .hero h1,html[data-theme="light"] .hero h1 em{color:var(--clt-brand,#16243f)}html[data-theme="light"] .goal.on{border-color:var(--clt-brand,#16243f);background:var(--clt-brand-tint,#edf1f7);box-shadow:none}html[data-theme="light"] .brand .nm{color:var(--clt-brand,#16243f)}
+@media(max-width:560px){.deal{flex-wrap:wrap}.deal .dh{flex:1 1 100%;order:3}.deal .dv{margin-left:auto}.goal{padding:15px 17px}.goals{gap:9px}.firmcard{padding:18px 16px}select{min-width:0;width:100%}}
 </style>
 <script defer src="/shared/analytics.js?v=1"></script><link rel="stylesheet" href="/shared/mast.css?v=1"></head>
 <body>
@@ -145,21 +127,20 @@ html[data-theme="light"] header{border-top:3px solid var(--clt-brand,#16243f)}ht
 
 <div class="wrap">
   <div class="hero">
-    <div class="mono" style="margin-bottom:18px">Corporate law interview preparation</div>
-    <h1>Tell us your goal. We'll tell you <em>what to know.</em></h1>
-    <p class="lede">The tracker gives you the market and lets you draw your own conclusions. The Academy does the same for your career: pick a goal and get a clear, honest <b>reference list</b> of what a good candidate or junior actually knows - no fluff, no motivational filler.</p>
+    <h1>Prepare for corporate law interviews in India</h1>
+    <p class="lede">The law, deal mechanics and recent transactions that corporate teams ask about, with timed drills and firm-by-firm preparation.</p>
   </div>
 
   <div class="goals" id="goals">
-    <button class="goal on" data-p="job"><div class="gi">Goal 01</div><div class="gt">Land a Tier-1 job</div><div class="gd">What to know and be able to do before you apply.</div></button>
-    <button class="goal" data-p="firm"><div class="gi">Goal 02</div><div class="gt">Ace an interview at a firm</div><div class="gd">Firm-by-firm prep, built from their live deal activity.</div></button>
-    <button class="goal" data-p="grad"><div class="gi">Goal 03</div><div class="gt">Survive your first 1–2 years</div><div class="gd">What a new associate must know in the first months.</div></button>
+    <button type="button" class="goal on" data-p="job" aria-pressed="true"><div class="gt">Master the M&amp;A interview</div><div class="gd">17 modules, a checklist, a rapid-fire drill and deals to discuss.</div></button>
+    <button type="button" class="goal" data-p="firm" aria-pressed="false"><div class="gt">Prepare for a particular firm</div><div class="gd">Its recent deals in our records, and questions to ask.</div></button>
+    <button type="button" class="goal" data-p="grad" aria-pressed="false"><div class="gt">Start work as an associate</div><div class="gd">What a trusted junior can do in the first two years.</div></button>
   </div>
 
   <section>
     <!-- ============ GOAL 1 : LAND A JOB ============ -->
     <div class="panel on" id="p-job">
-      <div class="ph"><span class="pn">01</span><h2>Land a Tier-1 job</h2></div>
+      <div class="ph"><h2>The interview syllabus</h2></div>
       <p class="pintro">Tier-1 firms don't expect you to know how to run a deal - they expect <b>commercial awareness, genuine interest, and the practical foundations</b>. This is the knowledge that separates a candidate who "did well in moots" from one who sounds like they already belong in the room.</p>
 
       <div class="block"><div class="bh"><span class="bn">A</span><h3>Know the market (this is where the tracker is your edge)</h3></div>
@@ -206,19 +187,19 @@ html[data-theme="light"] header{border-top:3px solid var(--clt-brand,#16243f)}ht
 
     <!-- ============ GOAL 2 : FIRM INTERVIEW ============ -->
     <div class="panel" id="p-firm">
-      <div class="ph"><span class="pn">02</span><h2>Ace an interview at a specific firm</h2></div>
-      <p class="pintro">Walk in knowing <b>their</b> work, not just generic prep. Pick a firm and you'll get its positioning, its strongest practices, what to read, smart questions to ask - and the <b>actual recent matters the tracker is following</b> for that firm, so you can speak to live deals.</p>
+      <div class="ph"><h2>Prepare for a particular firm</h2></div>
+      <p class="pintro">Choose a firm to see its recent deals in our records and the kinds of work they show. Coverage is selective, so this describes the records, not the firm’s size or strength.</p>
       <div class="firmbar">
         <label for="firmsel">Choose a firm</label>
-        <select id="firmsel"></select>
+        <select id="firmsel"><option>Loading firms</option></select>
       </div>
       <div id="firmout"></div>
-      <div class="tip" style="margin-top:18px"><b>Why this works:</b> the recent-matters list is pulled live from the tracker's deal data - as the tracker grows, your prep gets richer automatically. Read each deal on the dashboard before you interview.</div>
+      
     </div>
 
     <!-- ============ GOAL 3 : FIRST 1-2 YEARS ============ -->
     <div class="panel" id="p-grad">
-      <div class="ph"><span class="pn">03</span><h2>Survive your first 1–2 years</h2></div>
+      <div class="ph"><h2>Your first two years</h2></div>
       <p class="pintro">Nobody expects you to be brilliant in month one - they expect you to be <b>reliable, careful and easy to delegate to</b>. This is the reference list of what a trusted junior can actually do, in rough order of when you'll need it.</p>
 
       <div class="two">
@@ -247,71 +228,40 @@ html[data-theme="light"] header{border-top:3px solid var(--clt-brand,#16243f)}ht
       </div>
     </div>
   </section>
-
-  <footer class="clt-foot"><div><p><b>CorpLawTracker</b> · Independent research and current awareness for the United Kingdom and India. Not legal, financial or careers advice; check the linked source before you rely on it.</p><nav aria-label="Footer"><a href="/methodology.html">Methodology</a><a href="/coverage.html">Coverage</a><a href="/brief.xml">Brief RSS</a><a href="/about.html">About</a><a href="/corrections.html">Corrections</a><a href="/contact.html">Contact</a><a href="/terms.html">Terms</a><a href="/privacy.html">Privacy</a></nav></div></footer>
 </div>
+<footer class="clt-foot"><div><p><b>CorpLawTracker</b> · Independent research and current awareness for the United Kingdom and India. Not legal, financial or careers advice; check the linked source before you rely on it.</p><nav aria-label="Footer"><a href="/methodology.html">Methodology</a><a href="/coverage.html">Coverage</a><a href="/brief.xml">Brief RSS</a><a href="/about.html">About</a><a href="/corrections.html">Corrections</a><a href="/contact.html">Contact</a><a href="/terms.html">Terms</a><a href="/privacy.html">Privacy</a></nav></div></footer>
 
 <script>
-  // ---- goal switching ----
-  const goals = [...document.querySelectorAll('.goal')];
+  const goals=[...document.querySelectorAll('.goal')];
   function show(p){
-    goals.forEach(g=>g.classList.toggle('on', g.dataset.p===p));
-    document.querySelectorAll('.panel').forEach(el=>el.classList.toggle('on', el.id==='p-'+p));
-    if(p==='firm') renderFirm();
+    goals.forEach(g=>{const on=g.dataset.p===p;g.classList.toggle('on',on);g.setAttribute('aria-pressed',String(on));});
+    document.querySelectorAll('.panel').forEach(el=>el.classList.toggle('on',el.id==='p-'+p));
   }
-  goals.forEach(g=>g.addEventListener('click',()=>show(g.dataset.p)));
-
-  // ---- firm interview prep (authored + live deals from data.js) ----
-  const FIRMS = [
-    {n:"Cyril Amarchand Mangaldas", a:["Cyril Amarchand"], pos:"India's largest full-service firm; the default for marquee M&A, capital markets and complex, multi-practice mandates.", str:["M&A","Capital Markets","Private Equity","Banking & Finance","Disputes","Competition"], read:["Their flagship M&A and capital-markets mandates","How they staff large, multi-practice deals"], q:["How does the firm develop juniors across practice groups?","Which sectors is the firm investing in next?"]},
-    {n:"Shardul Amarchand Mangaldas", a:["Shardul Amarchand"], pos:"Full-service powerhouse with particular depth in competition, M&A, banking and a leading insolvency practice.", str:["M&A","Competition","Banking & Finance","Insolvency","Disputes","Capital Markets"], read:["Their competition/CCI and restructuring work","Recent high-value M&A they've led"], q:["How has the insolvency practice evolved post-IBC?","What does the firm look for beyond grades?"]},
-    {n:"AZB & Partners", a:["AZB"], pos:"A transactional heavyweight, especially renowned for private equity, M&A and competition/antitrust.", str:["Private Equity","M&A","Competition","Funds","Banking & Finance"], read:["Their PE and fund-formation mandates","Their antitrust/merger-control practice"], q:["What makes the firm's PE practice distinctive?","How do juniors get exposure to clients early?"]},
-    {n:"Khaitan & Co", a:["Khaitan"], pos:"One of India's oldest full-service firms; deep benches in corporate/M&A, PE, capital markets, banking and tax.", str:["M&A","Private Equity","Capital Markets","Banking & Finance","Tax"], read:["Their capital-markets (QIP/IPO) activity","Cross-border M&A and fundraises they've advised"], q:["How does the firm balance specialisation with breadth early on?","Which practices are expanding fastest?"]},
-    {n:"Trilegal", a:["Trilegal"], pos:"Fast-growing full-service firm; strong in energy & infrastructure, banking, competition, TMT and corporate.", str:["Energy & Infrastructure","Banking & Finance","Competition","TMT","M&A"], read:["Their projects/energy mandates","Their technology and competition work"], q:["What's driving the firm's growth in energy and TMT?","How is responsibility delegated to juniors?"]},
-    {n:"JSA", a:["JSA","J Sagar"], pos:"Full-service firm with standout projects/energy, banking & finance, disputes and a busy M&A and competition practice.", str:["Projects & Infrastructure","Banking & Finance","Disputes","M&A","Competition"], read:["Their lender-side financing and projects work","Their disputes and arbitration practice"], q:["How does the projects practice train juniors?","What kinds of matters would I see in year one?"]},
-    {n:"IndusLaw", a:["IndusLaw","INDUSLAW"], pos:"Leading firm for private equity/venture capital, startups and technology - the go-to for the new-economy ecosystem.", str:["Private Equity / VC","Technology","Startups","Employment","M&A"], read:["Their VC funding-round and startup work","Their technology and data practice"], q:["What's distinctive about advising founders and funds?","How does the firm keep pace with the startup market?"]},
-    {n:"Talwar Thakore & Associates", a:["TT&A","Talwar Thakore"], pos:"Highly regarded for banking & finance, M&A and capital markets; known for quality over volume.", str:["Banking & Finance","M&A","Capital Markets","Regulatory"], read:["Their finance and capital-markets mandates","Their cross-border transactional work"], q:["How does a lean, high-quality model shape a junior's experience?","What does the firm prioritise in training?"]},
-    {n:"Saraf and Partners", a:["Saraf"], pos:"A newer full-service firm that scaled rapidly; active in corporate/M&A, funds and disputes.", str:["M&A","Funds","Disputes","Banking & Finance"], read:["Their corporate and funds mandates","How a young firm builds its practice"], q:["What's the opportunity in joining a fast-scaling firm?","How is the firm differentiating itself?"]},
-    {n:"S&R Associates", a:["S&R"], pos:"Boutique-calibre firm with a leading capital-markets practice and strong M&A and disputes.", str:["Capital Markets","M&A","Disputes","Securities"], read:["Their IPO/ECM and US-securities work","Their high-stakes disputes"], q:["What makes the capital-markets practice stand out?","How much primary drafting do juniors get?"]},
-    {n:"Nishith Desai Associates", a:["Nishith Desai"], pos:"Research-driven firm renowned for funds, tax, technology and cross-border structuring.", str:["Funds","Tax","Technology","Cross-border","M&A"], read:["Their fund-formation and international-tax work","Their research papers and thought leadership"], q:["How does the firm's research culture shape juniors?","What's distinctive about its funds and tax practice?"]},
-    {n:"DSK Legal", a:["DSK Legal","DSK"], pos:"Full-service firm with strong corporate/M&A, banking, disputes and real-estate practices.", str:["M&A","Banking & Finance","Disputes","Real Estate"], read:["Their corporate and finance mandates","Their disputes practice"], q:["Which practices are growing at the firm?","What would a first-year typically work on?"]},
-    {n:"Economic Laws Practice (ELP)", a:["Economic Laws Practice","ELP"], pos:"Known for tax, competition, international trade and regulatory work alongside corporate and disputes.", str:["Tax","Competition","International Trade","Regulatory","Disputes"], read:["Their tax and trade/WTO work","Their competition mandates"], q:["How does specialist regulatory work develop a junior?","What sectors is the firm most active in?"]},
-    {n:"Luthra and Luthra Partners", a:["Luthra"], pos:"Long-established firm strong in banking & finance, projects, capital markets and M&A.", str:["Banking & Finance","Projects","Capital Markets","M&A","Disputes"], read:["Their finance and projects mandates","Recent capital-markets work"], q:["How is responsibility shared on financing deals?","Which practices is the firm investing in?"]},
-    {n:"Bharucha & Partners", a:["Bharucha"], pos:"Respected firm with M&A, banking, disputes and regulatory practices; known for quality.", str:["M&A","Banking & Finance","Disputes","Regulatory"], read:["Their transactional and disputes mandates"], q:["What does the firm value in its juniors?","How much client contact do juniors get?"]},
-    {n:"Argus Partners", a:["Argus"], pos:"Full-service firm active in M&A, private equity, banking and disputes across key sectors.", str:["M&A","Private Equity","Banking & Finance","Disputes"], read:["Their M&A and PE mandates"], q:["What's the firm's growth trajectory?","Which sectors define its work?"]},
-    {n:"DMD Advocates", a:["DMD"], pos:"Full-service firm with corporate/M&A, disputes, media and regulatory strengths.", str:["M&A","Disputes","Media & Regulatory","Banking & Finance"], read:["Their corporate and disputes mandates"], q:["What kinds of matters define the firm?","How are juniors developed?"]},
-    {n:"SNG & Partners", a:["SNG"], pos:"Known for banking & finance, private client and restructuring work.", str:["Banking & Finance","Private Client","Restructuring","Real Estate"], read:["Their finance and restructuring mandates"], q:["What's distinctive about the finance practice?","Which sectors are most active?"]},
-  ];
-  function DEALSNOW(){ return (window.CLT_DATA&&window.CLT_DATA.DEALS)||[]; }
-  const TYPEL = {ma:"M&A",ipo:"ECM",pe:"PE/VC",ibc:"IBC",bank:"Bank",reg:"Reg",lit:"Disp"};
-  function esc(s){return (s||"").replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));}
-  function dealsFor(f){
-    return DEALSNOW().filter(d=>(d.firms||[]).some(fm=>f.a.some(al=>(fm.name||"").toLowerCase().includes(al.toLowerCase())))).slice(0,8);
-  }
+  goals.forEach(g=>g.addEventListener('click',()=>{show(g.dataset.p);history.replaceState(null,"",g.dataset.p==="job"?location.pathname:"#"+g.dataset.p);}));
+  const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  const sel=document.getElementById('firmsel'),out=document.getElementById('firmout');
+  // Asked of any firm: open questions that assume nothing about it.
+  const ASK=["On a deal like the ones above, what would a junior in the team have done in the final week?","How is work allocated to juniors, and how much of it involves drafting?","How often do juniors move between practice groups, and who decides?","What separates the associates who progress here from those who do not?"];
+  let feed=null;
+  const pills=l=>'<div class="pills">'+l.map(([n,c])=>'<span class="pill">'+esc(n)+' <b>'+c+'</b></span>').join("")+'</div>';
   function renderFirm(){
-    const sel=document.getElementById('firmsel');
-    if(!sel.options.length){ FIRMS.forEach((f,i)=>{const o=document.createElement('option');o.value=i;o.textContent=f.n;sel.appendChild(o);}); }
-    const f=FIRMS[sel.value||0];
-    const ds=dealsFor(f);
-    const dealHtml = ds.length ? ds.map(d=>{
-      const url=(d.sources&&d.sources[0]&&d.sources[0].url)||"";
-      const hh=url?`<a class="dh" href="${esc(url)}" target="_blank" rel="noopener">${esc(d.headline)}</a>`:`<span class="dh">${esc(d.headline)}</span>`;
-      return `<div class="deal"><span class="dt">${TYPEL[d.type]||"Deal"}</span>${hh}${d.value&&d.value!=="—"?`<span class="dv">${esc(d.value)}</span>`:""}</div>`;
-    }).join("") : `<div class="empty">No matters tracked for this firm yet - the list fills in as the tracker grows. Meanwhile, read their recent deals on the dashboard.</div>`;
-    document.getElementById('firmout').innerHTML = `
-      <div class="firmcard">
-        <h3>${esc(f.n)}</h3>
-        <p class="pos">${esc(f.pos)}</p>
-        <div class="secn"><h4>Strongest practices</h4><div class="pills">${f.str.map(s=>`<span class="pill">${esc(s)}</span>`).join("")}</div></div>
-        <div class="secn"><h4>Recent matters the tracker is following</h4><div class="deals">${dealHtml}</div></div>
-        <div class="secn"><h4>Know before you go</h4><ul class="ck">${f.read.map(r=>`<li>${esc(r)}</li>`).join("")}</ul></div>
-        <div class="secn"><h4>Smart questions to ask them</h4><ul class="ck">${f.q.map(r=>`<li>${esc(r)}</li>`).join("")}</ul></div>
-      </div>`;
+    const f=feed&&feed.firms.find(x=>x.name===sel.value);if(!f)return;
+    out.innerHTML='<div class="firmcard"><h3>'+esc(f.name)+'</h3><p class="pos">Named in '+f.records+' deals in our India records. <a href="'+esc(f.path)+'">Open the full firm page</a></p>'
+      +'<div class="secn"><h4>Kinds of deal</h4>'+pills(f.types)+'</div>'+(f.sectors.length?'<div class="secn"><h4>Sectors</h4>'+pills(f.sectors)+'</div>':"")
+      +'<div class="secn"><h4>Latest deals to read</h4><div class="deals">'+f.deals.map(d=>'<a class="deal" href="'+esc(d.path)+'"><span class="dt">'+esc(d.type)+'</span><span class="dh">'+esc(d.headline)+'<small>'+esc(d.date)+'</small></span>'+(d.value?'<span class="dv">'+esc(d.value)+'</span>':"")+'</a>').join("")+'</div></div>'
+      +'<div class="secn"><h4>For each deal, be ready to say</h4><ul class="ck"><li>Who was on each side, and whom the firm acted for</li><li>What was bought, sold or raised, and why</li><li>Which approval or condition mattered most</li><li>What you would have checked first</li></ul></div>'
+      +'<div class="secn"><h4>Questions to ask them</h4><ul class="ck">'+ASK.map(q=>'<li>'+esc(q)+'</li>').join("")+'</ul></div></div>';
   }
-  document.addEventListener('change',e=>{ if(e.target&&e.target.id==='firmsel') renderFirm(); });
-  window.onCltData=function(){ const p=document.getElementById('firmsel'); if(p) renderFirm(); };
+  sel.addEventListener('change',()=>{renderFirm();history.replaceState(null,"","#firm="+encodeURIComponent(sel.value));});
+  window.cltAcademy=fetch("/data/academy-updates.json").then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json();}).then(j=>{
+    if(!Array.isArray(j.firms))throw Error("old format");feed=j;
+    sel.innerHTML=j.firms.map(f=>'<option value="'+esc(f.name)+'">'+esc(f.name)+' ('+f.records+')</option>').join("");
+    let want="";try{want=decodeURIComponent((location.hash.match(/^#firm=(.+)/)||[])[1]||"");}catch{}
+    const top=j.firms.slice().sort((a,b)=>b.records-a.records)[0];sel.value=j.firms.some(f=>f.name===want)?want:top.name;renderFirm();return j;
+  }).catch(()=>{sel.innerHTML='<option>Not available</option>';sel.disabled=true;out.innerHTML='<p class="empty">Recent deals could not be loaded. Browse the <a href="/firms.html">law firm list</a> instead.</p>';return null;});
+  const start=(location.hash.match(/^#(firm|grad)/)||[])[1];if(start)show(start);
 </script>
 
-<script src="academy-curriculum.js"></script>
+<script src="/academy-curriculum.js?v=2"></script>
 </body>
 </html>

@@ -1,446 +1,3294 @@
 {
-  "generatedAt": "2026-12-29T07:04:48.946Z",
-  "algorithm": "material-change-only-v1",
-  "updates": [
+ "updated": "2026-12-29",
+ "deals": [
+  {
+   "headline": "Bajaj Finance completes ₹11,700-crore QIP allotment of 114.15 million shares at ₹1,025",
+   "date": "17 Nov 2026",
+   "type": "IPO / ECM",
+   "value": "₹11,700 cr",
+   "firms": [
+    "Cyril Amarchand Mangaldas",
+    "Trilegal",
+    "Linklaters"
+   ],
+   "summary": "Bajaj Finance's QIP Allotment Committee filing reports allotment of 114,146,341 fully paid-up ₹1 equity shares to QIBs at ₹1,025 per share (including ₹1,024 premium), above the ₹992.25 SEBI ICDR floor, totalling approximately ₹117,000 million (₹11,700 crore). Paid-up equity shares rose from 6,225,954,304 to 6,340,100,645.",
+   "question": "Who receives the proceeds, the company or its shareholders? Which route was used, and why might the issuer have preferred it?",
+   "path": "/d/cyril-amarchand-mangaldas-trilegal-linklaters-act-on-bajaj-finance-11700-crore-qip.html"
+  },
+  {
+   "headline": "Aegis Logistics closes ₹3,500-crore QIP; 28.93 million shares allocated at ₹1,210",
+   "date": "16 Nov 2026",
+   "type": "IPO / ECM",
+   "value": "₹3,500 cr",
+   "firms": [
+    "AZB & Partners",
+    "Hogan Lovells Cadwalader",
+    "Cyril Amarchand Mangaldas",
+    "Linklaters"
+   ],
+   "summary": "Aegis Logistics's NSE disclosure confirms that its institutional placement opened on 11 November 2026 and was closed on 16 November after receipt of applications and escrow funds from eligible QIBs.",
+   "question": "Who receives the proceeds, the company or its shareholders? Which route was used, and why might the issuer have preferred it?",
+   "path": "/d/azb-hlc-cam-linklaters-act-on-aegis-logistics-3500-crore-qip.html"
+  },
+  {
+   "headline": "Marico completes additional 20% Cosmix purchase for ₹113.65 crore, increasing ownership to 80%",
+   "date": "6 Nov 2026",
+   "type": "M&A / JV",
+   "value": "₹113.65 cr",
+   "firms": [
+    "Vertices Partners"
+   ],
+   "summary": "Marico's signed exchange disclosure confirms a completed acquisition of an additional 20% stake in its Bengaluru-headquartered subsidiary Cosmix Wellness Private Limited on 6 November 2026 for ₹113.65 crore in cash. It already held 60% following a February 2026 purchase; the additional tranche brings ownership to 80%.",
+   "question": "What is being bought: shares, a business or assets? Which approvals would you check first, and what could stop the deal between signing and closing?",
+   "path": "/d/vertices-partners-advises-marico-on-113-crore-stake-acquisition-in-cosmix.html"
+  },
+  {
+   "headline": "CAM advises PV Krishna Reddy on raising ₹6,700 crore through structured NCD financing to consolidate his ownership in MEIL",
+   "date": "8 Dec 2026",
+   "type": "Banking & Finance",
+   "value": "₹6,700 cr",
+   "firms": [
+    "Cyril Amarchand Mangaldas"
+   ],
+   "summary": "Cyril Amarchand Mangaldas has advised PV Krishna Reddy, the MD and promoter of Megha Engineering & Infrastructures Limited, and MEIL group entities on a structured financing of ₹6,700 crore.",
+   "question": "What does the money pay for, and what would the lender want as security? What changes if the lender or the currency is foreign?",
+   "path": "/d/cam-advises-pv-krishna-reddy-on-raising-6700-crore-through-structured-ncd-financing-to-consolidate-his-ownership-in-meil.html"
+  },
+  {
+   "headline": "Anagram Partners, Khaitan & Co act on Brookfield's $1.7 billion acquisition of PGP Glass from Blackstone",
+   "date": "30 Nov 2026",
+   "type": "M&A / JV",
+   "value": "$1.7 bn",
+   "firms": [
+    "Khaitan & Co",
+    "Anagram Partners"
+   ],
+   "summary": "Brookfield Asset Management has acquired PGP Glass Limited, a leading global specialty glass packaging manufacturer, from funds managed by Blackstone Private Equity for $1.7 billion.",
+   "question": "What is being bought: shares, a business or assets? Which approvals would you check first, and what could stop the deal between signing and closing?",
+   "path": "/d/anagram-partners-khaitan-co-act-on-brookfields-17-billion-acquisition-of-pgp-glass-from-blackstone.html"
+  },
+  {
+   "headline": "Khaitan & Co advises Persistent Systems on ₹7,600 crore acquisition financing",
+   "date": "19 Nov 2026",
+   "type": "Banking & Finance",
+   "value": "₹7,600 cr",
+   "firms": [
+    "Khaitan & Co"
+   ],
+   "summary": "Khaitan & Co acted as legal advisors to Persistent Systems Limited on its acquisition financing and general corporate purposes funding for the proposed acquisition of Nagarro SE, a German-listed digital engineering company.",
+   "question": "What does the money pay for, and what would the lender want as security? What changes if the lender or the currency is foreign?",
+   "path": "/d/khaitan-co-advises-persistent-systems-on-7600-crore-acquisition-financing.html"
+  }
+ ],
+ "rules": [
+  {
+   "title": "Reserve Bank of India (Payment Systems – Miscellaneous) Directions, 2026",
+   "regulator": "RBI",
+   "date": "24 Dec 2026",
+   "source": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13808&Mode=0",
+   "note": ""
+  },
+  {
+   "title": "Reserve Bank of India (Digital Payments – Customer Protection) Directions, 2026",
+   "regulator": "RBI",
+   "date": "24 Dec 2026",
+   "source": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13807&Mode=0",
+   "note": ""
+  },
+  {
+   "title": "Reserve Bank of India (Payment Systems – Operational Governance) Directions, 2026",
+   "regulator": "RBI",
+   "date": "24 Dec 2026",
+   "source": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13806&Mode=0",
+   "note": ""
+  },
+  {
+   "title": "Reserve Bank of India (Rural Co-operative Banks - Governance) Second Amendment Directions, 2026",
+   "regulator": "RBI",
+   "date": "22 Dec 2026",
+   "source": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13802&Mode=0",
+   "note": ""
+  },
+  {
+   "title": "Reserve Bank of India (Urban Co-operative Banks - Governance) Second Amendment Directions, 2026",
+   "regulator": "RBI",
+   "date": "22 Dec 2026",
+   "source": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13801&Mode=0",
+   "note": ""
+  },
+  {
+   "title": "Reserve Bank of India (All India Financial Institutions - Miscellaneous) Amendment Directions, 2026",
+   "regulator": "RBI",
+   "date": "22 Dec 2026",
+   "source": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13800&Mode=0",
+   "note": ""
+  },
+  {
+   "title": "Reserve Bank of India (Regional Rural Banks - Governance) Amendment Directions, 2026",
+   "regulator": "RBI",
+   "date": "22 Dec 2026",
+   "source": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13799&Mode=0",
+   "note": ""
+  },
+  {
+   "title": "Reserve Bank of India (Asset Reconstruction Companies) Second Amendment Directions, 2026",
+   "regulator": "RBI",
+   "date": "22 Dec 2026",
+   "source": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13805&Mode=0",
+   "note": ""
+  }
+ ],
+ "firms": [
+  {
+   "name": "A&O Shearman",
+   "path": "/firm/aando-shearman.html",
+   "records": 11,
+   "types": [
+    [
+     "IPO / ECM",
+     6
+    ],
+    [
+     "Banking & Finance",
+     3
+    ],
+    [
+     "M&A / JV",
+     1
+    ],
+    [
+     "PE / VC",
+     1
+    ]
+   ],
+   "sectors": [
+    [
+     "Energy & Renewables",
+     3
+    ],
+    [
+     "Technology",
+     3
+    ],
+    [
+     "BFSI",
+     2
+    ],
+    [
+     "Industrials",
+     1
+    ]
+   ],
+   "deals": [
     {
-      "id": "academy-2026-12-29-0-nse-rss-de63e6581405f48ec4b484",
-      "sourceId": "nse-rss-de63e6581405f48ec4b484",
-      "date": "29 Dec 2026",
-      "category": "Companies Act",
-      "headline": "DCM Shriram Limited: Acquisition (including agreement to acquire)",
-      "why": "DCM SHRIRAM LIMITED has informed the Exchange regarding Update-Acquisition/Scheme/Sale/Disposal-XBRL",
-      "interviewPrompt": "Identify the corporate approval/capital step, the document or filing affected, and the consequence of getting it wrong.",
-      "source": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_785_WebXMLFile_20261229_111833209.xml",
-      "sourceName": "NSE filing - DCM Shriram Limited"
+     "headline": "TT&A, A&O Shearman advise Asian Development Bank on sanctioning $200 million to Power Grid Corporation of India",
+     "date": "29 Dec 2026",
+     "value": "$200 mn",
+     "type": "Banking & Finance",
+     "path": "/d/tta-ao-shearman-advise-asian-development-bank-on-sanctioning-200-million-to-power-grid-corporation-of-india.html"
     },
     {
-      "id": "academy-2026-12-29-0-rbi-13802",
-      "sourceId": "rbi-13802",
-      "date": "2026-12-29",
-      "category": "FEMA / FDI",
-      "headline": "Reserve Bank of India (Rural Co-operative Banks - Governance) Second Amendment Directions, 2026",
-      "why": "This development changes or illustrates a transaction issue in FEMA / FDI.",
-      "interviewPrompt": "State the route/cap/pricing/reporting issue, then explain which approval, filing or SPA condition it changes.",
-      "source": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13802&Mode=0",
-      "sourceName": "RBI"
+     "headline": "Cyril Amarchand Mangaldas, Trilegal, A&O Shearman act on Encube ₹2,830 crore IPO",
+     "date": "11 Dec 2026",
+     "value": "₹2,830 cr",
+     "type": "IPO / ECM",
+     "path": "/d/cyril-amarchand-mangaldas-trilegal-act-on-encube-2830-crore-ipo.html"
     },
     {
-      "id": "academy-2026-12-29-1-rbi-13801",
-      "sourceId": "rbi-13801",
-      "date": "2026-12-29",
-      "category": "FEMA / FDI",
-      "headline": "Reserve Bank of India (Urban Co-operative Banks - Governance) Second Amendment Directions, 2026",
-      "why": "This development changes or illustrates a transaction issue in FEMA / FDI.",
-      "interviewPrompt": "State the route/cap/pricing/reporting issue, then explain which approval, filing or SPA condition it changes.",
-      "source": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13801&Mode=0",
-      "sourceName": "RBI"
+     "headline": "TT&A, A&O Shearman advise broker on sale of ₹250 crore Anthem Biosciences shares by Portsmouth Tech",
+     "date": "26 Oct 2026",
+     "value": "₹250 cr",
+     "type": "PE / VC",
+     "path": "/d/tta-ao-shearman-advise-broker-on-sale-of-250-crore-anthem-biosciences-shares-by-portsmouth-tech.html"
     },
     {
-      "id": "academy-2026-12-29-2-rbi-13800",
-      "sourceId": "rbi-13800",
-      "date": "2026-12-29",
-      "category": "FEMA / FDI",
-      "headline": "Reserve Bank of India (All India Financial Institutions - Miscellaneous) Amendment Directions, 2026",
-      "why": "This development changes or illustrates a transaction issue in FEMA / FDI.",
-      "interviewPrompt": "State the route/cap/pricing/reporting issue, then explain which approval, filing or SPA condition it changes.",
-      "source": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13800&Mode=0",
-      "sourceName": "RBI"
+     "headline": "Cyril Amarchand Mangaldas, Trilegal, A&O Shearman act on Karamtara Engineering ₹875 crore IPO",
+     "date": "23 Sept 2026",
+     "value": "₹875 cr",
+     "type": "IPO / ECM",
+     "path": "/d/cyril-amarchand-mangaldas-trilegal-ao-shearman-act-on-karamtara-engineering-875-crore-ipo.html"
     },
     {
-      "id": "academy-2026-12-29-0-rbi-13805",
-      "sourceId": "rbi-13805",
-      "date": "2026-12-29",
-      "category": "FEMA / FDI",
-      "headline": "Reserve Bank of India (Asset Reconstruction Companies) Second Amendment Directions, 2026",
-      "why": "This development changes or illustrates a transaction issue in FEMA / FDI.",
-      "interviewPrompt": "State the route/cap/pricing/reporting issue, then explain which approval, filing or SPA condition it changes.",
-      "source": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13805&Mode=0",
-      "sourceName": "RBI"
+     "headline": "Cyril Amarchand Mangaldas, Khaitan & Co, A&O Shearman act on Pernia's Pop Up Shop ₹680 crore IPO",
+     "date": "16 Sept 2026",
+     "value": "₹680 cr",
+     "type": "IPO / ECM",
+     "path": "/d/cyril-amarchand-mangaldas-khaitan-co-ao-shearman-act-on-pernias-pop-up-shop-680-crore-ipo.html"
     },
     {
-      "id": "academy-2026-12-29-1-rbi-13804",
-      "sourceId": "rbi-13804",
-      "date": "2026-12-29",
-      "category": "FEMA / FDI",
-      "headline": "Reserve Bank of India (Credit Information Companies) Amendment Directions, 2026",
-      "why": "This development changes or illustrates a transaction issue in FEMA / FDI.",
-      "interviewPrompt": "State the route/cap/pricing/reporting issue, then explain which approval, filing or SPA condition it changes.",
-      "source": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13804&Mode=0",
-      "sourceName": "RBI"
-    },
-    {
-      "id": "academy-2026-12-29-2-rbi-13803",
-      "sourceId": "rbi-13803",
-      "date": "2026-12-29",
-      "category": "FEMA / FDI",
-      "headline": "Reserve Bank of India (Non-Banking Financial Companies - Governance) Second Amendment Directions, 2026",
-      "why": "This development changes or illustrates a transaction issue in FEMA / FDI.",
-      "interviewPrompt": "State the route/cap/pricing/reporting issue, then explain which approval, filing or SPA condition it changes.",
-      "source": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13803&Mode=0",
-      "sourceName": "RBI"
-    },
-    {
-      "id": "academy-2026-12-24-0-ic-regfin-legal-tta-aequitas-act-on-hocco-securi",
-      "sourceId": "ic-regfin-legal-tta-aequitas-act-on-hocco-securing-460-crore-from-sofina-group",
-      "date": "24 Dec 2026",
-      "category": "Competition / CCI",
-      "headline": "IC RegFin Legal, TT&A, Aequitas act on Hocco securing ₹460 crore from Sofina Group",
-      "why": "Hocco Foods Pvt Ltd has secured a ₹460 crore investment from Belgium-based Sofina Group, through a combination of a fresh capital infusion of ₹290 crore and a secondary component of ₹170 crore, facilitating exits for some of Hocco’s early…",
-      "interviewPrompt": "Explain the trigger, whether standstill applies, and how the point changes conditions precedent, long-stop date or remedies drafting.",
-      "source": "https://www.barandbench.com/law-firms/dealstreet/ic-regfin-legal-tta-aequitas-act-on-hocco-securing-460-crore-from-sofina-group",
-      "sourceName": "Bar & Bench - Dealstreet"
-    },
-    {
-      "id": "academy-2026-12-24-1-bse-rss-320a8b48488038aca65d1a",
-      "sourceId": "bse-rss-320a8b48488038aca65d1a",
-      "date": "25 Dec 2026",
-      "category": "Companies Act",
-      "headline": "Health X Platform Ltd (533259)",
-      "why": "Health X Platform Ltd (533259) - We are enclosing herewith intimation regarding receipt of Observation Letters from BSE Ltd and NSE in relation to Composite Scheme of Arrangement and Amalgamation.",
-      "interviewPrompt": "Identify the corporate approval/capital step, the document or filing affected, and the consequence of getting it wrong.",
-      "source": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b22dd091-d41b-4791-a501-3c6fda23d919.pdf",
-      "sourceName": "BSE RSS"
-    },
-    {
-      "id": "academy-2026-12-22-0-kwality-walls-scoops-up-637-majority-stake-in-go",
-      "sourceId": "kwality-walls-scoops-up-637-majority-stake-in-go-zero-anagram-partners-sr-associates-advise",
-      "date": "22 Dec 2026",
-      "category": "Competition / CCI",
-      "headline": "Kwality Wall’s scoops up 63.7% majority stake in Go Zero; Anagram Partners, S&R Associates advise",
-      "why": "Kwality Wall’s (India) Limited has acquired a majority stake of 63.7% in SKKY Desserts Private Limited, operator of wellness ice cream brand Go Zero, by way of a combination of primary subscription and secondary purchase. The balance…",
-      "interviewPrompt": "Explain the trigger, whether standstill applies, and how the point changes conditions precedent, long-stop date or remedies drafting.",
-      "source": "https://www.barandbench.com/law-firms/dealstreet/kwality-walls-scoops-up-637-majority-stake-in-go-zero-anagram-partners-sr-associates-advise",
-      "sourceName": "Bar & Bench - Dealstreet"
-    },
-    {
-      "id": "academy-2026-12-22-1-dsk-legal-jsa-synapse-lexstart-act-on-creme-cast",
-      "sourceId": "dsk-legal-jsa-synapse-lexstart-act-on-creme-castle-series-a-fundraise",
-      "date": "22 Dec 2026",
-      "category": "Competition / CCI",
-      "headline": "DSK Legal, JSA, Synapse, LexStart act on Creme Castle Series A fundraise",
-      "why": "Cremetech Tailored Foods Private Limited, dba Creme Castle, has raised $5 million from a Series A fundraise led by Sharrp Ventures, with participation from Daksham Growth Ventures, AYRA Ventures and V3 Ventures, through a combination of…",
-      "interviewPrompt": "Explain the trigger, whether standstill applies, and how the point changes conditions precedent, long-stop date or remedies drafting.",
-      "source": "https://www.barandbench.com/law-firms/dealstreet/dsk-legal-jsa-synapse-lexstart-act-on-creme-castle-series-a-fundraise",
-      "sourceName": "Bar & Bench - Dealstreet"
-    },
-    {
-      "id": "academy-2026-12-18-0-nse-bluspring-18-dec-2026223922",
-      "sourceId": "nse-bluspring-18-dec-2026223922",
-      "date": "18 Dec 2026",
-      "category": "Companies Act",
-      "headline": "Bluspring Enterprises Limited: Amalgamation/Merger",
-      "why": "Amalgamation/Merger - Bluspring Enterprises Limited has informed the Exchange about Scheme of Amalgamation of wholly-owned subsidiaries of the Company and the Effective Date of the Scheme.",
-      "interviewPrompt": "Identify the corporate approval/capital step, the document or filing affected, and the consequence of getting it wrong.",
-      "source": "https://nsearchives.nseindia.in/corporate/BLUSPRING_18122026223910_StxIntimationEffectiveDateBNHOPLSESI.pdf",
-      "sourceName": "NSE filing - Bluspring Enterprises Limited"
-    },
-    {
-      "id": "academy-2026-12-18-1-nse-jswenergy-16-dec-2026214753",
-      "sourceId": "nse-jswenergy-16-dec-2026214753",
-      "date": "16 Dec 2026",
-      "category": "FEMA / FDI",
-      "headline": "JSW Energy Limited: General Updates",
-      "why": "General Updates - JSW Energy Limited has informed the Exchange about Effective Date of the Scheme of Arrangement between GE Power India Limited ( GEPIL or Demerged Company ) and JSW Energy Limited ( Company or Resulting Company ) and…",
-      "interviewPrompt": "State the route/cap/pricing/reporting issue, then explain which approval, filing or SPA condition it changes.",
-      "source": "https://nsearchives.nseindia.in/corporate/KRUTIKAJSWEL_16122026214735_SEintimationeffectivedate.pdf",
-      "sourceName": "NSE filing - JSW Energy Limited"
-    },
-    {
-      "id": "academy-2026-12-18-2-nse-nhpc-16-dec-2026180018",
-      "sourceId": "nse-nhpc-16-dec-2026180018",
-      "date": "16 Dec 2026",
-      "category": "Companies Act",
-      "headline": "NHPC Limited: General Updates",
-      "why": "General Updates - NHPC Limited has informed the Exchange about effective date of Scheme of Amalgamation of Jalpower Corporation Limited with NHPC Limited",
-      "interviewPrompt": "Identify the corporate approval/capital step, the document or filing affected, and the consequence of getting it wrong.",
-      "source": "https://nsearchives.nseindia.in/corporate/NHPC_16122026175958_STX_Amalgamation_JPCL_.pdf",
-      "sourceName": "NSE filing - NHPC Limited"
-    },
-    {
-      "id": "academy-2026-12-17-0-resolt-partners-advises-ixigo-on-150-million-maj",
-      "sourceId": "resolt-partners-advises-ixigo-on-150-million-majority-acquisition-and-open-offer-of-yatra-india",
-      "date": "17 Dec 2026",
-      "category": "FEMA / FDI",
-      "headline": "Resolüt Partners advises ixigo on ~$150 million majority acquisition and open offer of Yatra India",
-      "why": "Le Travenues Technology Limited (ixigo) is set to acquire a controlling stake of up to 62.66% in Yatra Online Limited from subsidiaries of its Nasdaq-listed parent, Yatra Online, Inc., for a consideration of up to ~$110 million. In…",
-      "interviewPrompt": "State the route/cap/pricing/reporting issue, then explain which approval, filing or SPA condition it changes.",
-      "source": "https://www.barandbench.com/law-firms/dealstreet/resolt-partners-advises-ixigo-on-150-million-majority-acquisition-and-open-offer-of-yatra-india",
-      "sourceName": "Bar & Bench - Dealstreet"
-    },
-    {
-      "id": "academy-2026-12-16-0-nse-rss-bf85987536da5373aa2ea2",
-      "sourceId": "nse-rss-bf85987536da5373aa2ea2",
-      "date": "16 Dec 2026",
-      "category": "Companies Act",
-      "headline": "Prime Focus Limited",
-      "why": "Prime Focus Limited - PRIME FOCUS LIMITED has informed the Exchange regarding Update-Acquisition/Scheme/Sale/Disposal-XBRL |SUBJECT: Update-Sale or disposal of unit(s)/division(s)/subsidiary-XBRL",
-      "interviewPrompt": "Identify the corporate approval/capital step, the document or filing affected, and the consequence of getting it wrong.",
-      "source": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_2413_WebXMLFile_20261216_133731199.xml",
-      "sourceName": "NSE RSS"
-    },
-    {
-      "id": "academy-2026-12-16-1-bse-rss-fe81d996341ec96fc87601",
-      "sourceId": "bse-rss-fe81d996341ec96fc87601",
-      "date": "16 Dec 2026",
-      "category": "Listed M&A / SEBI",
-      "headline": "MRO-Tek Networks Ltd (532376)",
-      "why": "MRO-Tek Networks Ltd (532376) - The Exchange has received the disclosure under Regulation 29(1) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 for Khushali Aniruddha Mehta",
-      "interviewPrompt": "Identify the SAST/LODR/PIT trigger, disclosure or open-offer consequence, and the timetable impact.",
-      "source": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/F2DC97F0_261E_4C81_AF2F_F3CA658452E6_133418.pdf",
-      "sourceName": "BSE RSS"
-    },
-    {
-      "id": "academy-2026-12-16-2-nse-rss-24b718c818c662e583de33",
-      "sourceId": "nse-rss-24b718c818c662e583de33",
-      "date": "16 Dec 2026",
-      "category": "Companies Act",
-      "headline": "Prime Focus Limited",
-      "why": "Prime Focus Limited - PRIME FOCUS LIMITED has informed the Exchange regarding Update-Acquisition/Scheme/Sale/Disposal-XBRL |SUBJECT: Update-Sale or disposal of unit(s)/division(s)/subsidiary-XBRL",
-      "interviewPrompt": "Identify the corporate approval/capital step, the document or filing affected, and the consequence of getting it wrong.",
-      "source": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_2413_WebXMLFile_20261216_133320253.xml",
-      "sourceName": "NSE RSS"
-    },
-    {
-      "id": "academy-2026-12-15-0-nse-rss-fd33e058133c782209d6e7",
-      "sourceId": "nse-rss-fd33e058133c782209d6e7",
-      "date": "15 Dec 2026",
-      "category": "Listed M&A / SEBI",
-      "headline": "Manika Plastech Limited",
-      "why": "Manika Plastech Limited - Manika Plastech Limited has informed the Exchange regarding 'Declaration under Regulation 29(2) & 29(3) of SEBI (Substantial Acquisition of Shares & Takeover) Regulations, 2011'. |SUBJECT: Updates",
-      "interviewPrompt": "Identify the SAST/LODR/PIT trigger, disclosure or open-offer consequence, and the timetable impact.",
-      "source": "https://nsearchives.nseindia.in/corporate/MANIKAPLASTECH_15122026185735_Reg_29_of_SEBI_SAST.pdf",
-      "sourceName": "NSE RSS"
-    },
-    {
-      "id": "academy-2026-12-15-1-nse-rss-bd18e66f523077c5681619",
-      "sourceId": "nse-rss-bd18e66f523077c5681619",
-      "date": "15 Dec 2026",
-      "category": "FEMA / FDI",
-      "headline": "Skipper Limited",
-      "why": "Skipper Limited - Intimation under Regulation 30 of the Securities and Exchange Board of India (ListingObligations and Disclosure Requirements) Regulation, 2015 - Execution of Share Purchase Agreementfor acquisition of Sansha Fastener…",
-      "interviewPrompt": "State the route/cap/pricing/reporting issue, then explain which approval, filing or SPA condition it changes.",
-      "source": "https://nsearchives.nseindia.in/corporate/skipper_15122026181828_SPAINTIMATION.pdf",
-      "sourceName": "NSE RSS"
-    },
-    {
-      "id": "academy-2026-12-15-2-nse-rss-015293822be5f6ccb6cf74",
-      "sourceId": "nse-rss-015293822be5f6ccb6cf74",
-      "date": "15 Dec 2026",
-      "category": "FEMA / FDI",
-      "headline": "Skipper Limited",
-      "why": "Skipper Limited - Intimation under Regulation 30 of the Securities and Exchange Board of India (ListingObligations and Disclosure Requirements) Regulation, 2015 - Execution of Share Purchase Agreement for acquisition of Sansha Fastener…",
-      "interviewPrompt": "State the route/cap/pricing/reporting issue, then explain which approval, filing or SPA condition it changes.",
-      "source": "https://nsearchives.nseindia.in/corporate/skipper_15122026181435_SPAINTIMATION.pdf",
-      "sourceName": "NSE RSS"
-    },
-    {
-      "id": "academy-2026-12-14-0-rajani-associates-advises-automobile-corporation",
-      "sourceId": "rajani-associates-advises-automobile-corporation-of-india-on-buyback-of-shares",
-      "date": "14 Dec 2026",
-      "category": "FEMA / FDI",
-      "headline": "Rajani Associates advises Automobile Corporation of India on buyback of shares",
-      "why": "Automobile Corporation of Goa Limited has executed a buy-back of shares through a tender offer process, aggregating to ₹29 crore. Rajani Associates advised Automobile Corporation of India on this transaction.",
-      "interviewPrompt": "State the route/cap/pricing/reporting issue, then explain which approval, filing or SPA condition it changes.",
-      "source": "https://www.barandbench.com/law-firms/dealstreet/rajani-associates-advises-automobile-corporation-of-india-on-buyback-of-shares",
-      "sourceName": "Bar & Bench - Dealstreet"
-    },
-    {
-      "id": "academy-2026-12-14-1-nse-rss-9b239c1cea9740d87e4791",
-      "sourceId": "nse-rss-9b239c1cea9740d87e4791",
-      "date": "14 Dec 2026",
-      "category": "Deal Structuring",
-      "headline": "Quadrant Future Tek Limited",
-      "why": "Quadrant Future Tek Limited - Parminder Kaur and Anumeet Kaur has submitted to the Exchange a copy of Disclosures under Regulation 10(6)-Report to stock Exchange in respect of any acquisition made in reliance upon exemption provided for in…",
-      "interviewPrompt": "Explain why the structure matters commercially, then identify the legal risk and the clause/approval that manages it.",
-      "source": "https://nsearchives.nseindia.in/corporate/team_sandeshc_14122026112640_Disclosure1.pdf",
-      "sourceName": "NSE RSS"
-    },
-    {
-      "id": "academy-2026-12-13-0-nse-visl-11-dec-2026191413",
-      "sourceId": "nse-visl-11-dec-2026191413",
-      "date": "11 Dec 2026",
-      "category": "Listed M&A / SEBI",
-      "headline": "Vedanta Iron and Steel Limited: Amalgamation/Merger",
-      "why": "Amalgamation/Merger - Please find enclosed the intimation under Regulation 30 of LODR.",
-      "interviewPrompt": "Identify the SAST/LODR/PIT trigger, disclosure or open-offer consequence, and the timetable impact.",
-      "source": "https://nsearchives.nseindia.in/corporate/VEDANTAIRONSTEEL_11122026191348_sAVED.pdf",
-      "sourceName": "NSE filing - Vedanta Iron and Steel Limited"
-    },
-    {
-      "id": "academy-2026-12-13-1-nse-akg-11-dec-2026172018",
-      "sourceId": "nse-akg-11-dec-2026172018",
-      "date": "11 Dec 2026",
-      "category": "Listed M&A / SEBI",
-      "headline": "Akg Exim Limited: Updates",
-      "why": "Updates - Akg Exim Limited has informed the Exchange regarding 'Disclosure under Regulation 29(2) of the SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011'.",
-      "interviewPrompt": "Identify the SAST/LODR/PIT trigger, disclosure or open-offer consequence, and the timetable impact.",
-      "source": "https://nsearchives.nseindia.in/corporate/AKG_11122026172008_Reg_29.pdf",
-      "sourceName": "NSE filing - Akg Exim Limited"
-    },
-    {
-      "id": "academy-2026-12-13-2-nse-priviscl-11-dec-2026171938",
-      "sourceId": "nse-priviscl-11-dec-2026171938",
-      "date": "11 Dec 2026",
-      "category": "Companies Act",
-      "headline": "Privi Speciality Chemicals Limited: Amalgamation/Merger",
-      "why": "Amalgamation/Merger - Privi Speciality Chemicals Limited has informed the Exchange about the Notice pursuant to the Order dated November 6,2026 passed by the Hon ble NCLT, Mumbai Bench in the matter of Scheme of Amalgamation",
-      "interviewPrompt": "Identify the corporate approval/capital step, the document or filing affected, and the consequence of getting it wrong.",
-      "source": "https://nsearchives.nseindia.in/corporate/FAIRCHEMDP_11122026171906_NoticetoNSEPSCLbyCompanysigned.pdf",
-      "sourceName": "NSE filing - Privi Speciality Chemicals Limited"
-    },
-    {
-      "id": "academy-2026-12-12-0-nse-ramcocem-10-dec-2026153950",
-      "sourceId": "nse-ramcocem-10-dec-2026153950",
-      "date": "10 Dec 2026",
-      "category": "Companies Act",
-      "headline": "The Ramco Cements Limited: Amalgamation/Merger",
-      "why": "Amalgamation/Merger - The Ramco Cements Limited has informed the Exchange about Effective date of Scheme of Amalgamation",
-      "interviewPrompt": "Identify the corporate approval/capital step, the document or filing affected, and the consequence of getting it wrong.",
-      "source": "https://nsearchives.nseindia.in/corporate/RAMCOCEM_10122026153932_rwfmergeffectdate.pdf",
-      "sourceName": "NSE filing - The Ramco Cements Limited"
-    },
-    {
-      "id": "academy-2026-12-12-1-nse-hdfclife-12-dec-2026114638",
-      "sourceId": "nse-hdfclife-12-dec-2026114638",
-      "date": "12 Dec 2026",
-      "category": "Companies Act",
-      "headline": "HDFC Life Insurance Company Limited: General Updates",
-      "why": "General Updates - HDFC Life Insurance Company Limited has informed the Exchange about IRDAI Approval - Acquisition of equity shares of HDFC Life Insurance Company Limited by ICICI Prudential Mutual Fund through its various Schemes.",
-      "interviewPrompt": "Identify the corporate approval/capital step, the document or filing affected, and the consequence of getting it wrong.",
-      "source": "https://nsearchives.nseindia.in/corporate/HDFCLIFE2_12122026114453_SE_Intimation.pdf",
-      "sourceName": "NSE filing - HDFC Life Insurance Company Limited"
-    },
-    {
-      "id": "academy-2026-12-12-2-nse-kapston-11-dec-2026194318",
-      "sourceId": "nse-kapston-11-dec-2026194318",
-      "date": "11 Dec 2026",
-      "category": "Listed M&A / SEBI",
-      "headline": "Kapston Services Limited: General Updates",
-      "why": "General Updates - Kapston Services Limited has informed the Exchange about Disclosure under Regulation 29(2) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 Disposal of shares",
-      "interviewPrompt": "Identify the SAST/LODR/PIT trigger, disclosure or open-offer consequence, and the timetable impact.",
-      "source": "https://nsearchives.nseindia.in/corporate/KAPSTON_11122026194305_KSL_REG_29_2_.pdf",
-      "sourceName": "NSE filing - Kapston Services Limited"
-    },
-    {
-      "id": "academy-2026-12-11-0-nse-rss-a92bec2745ddb018e7bd82",
-      "sourceId": "nse-rss-a92bec2745ddb018e7bd82",
-      "date": "11 Dec 2026",
-      "category": "FEMA / FDI",
-      "headline": "NBCC (India) Limited",
-      "why": "NBCC (India) Limited - NBCC (India) Limited has informed the Exchange regarding 'Update in the matter of Scheme of Arrangement for Merger between HSCC (India) Limited with NBCC (India) Limited and their respective Shareholders and…",
-      "interviewPrompt": "State the route/cap/pricing/reporting issue, then explain which approval, filing or SPA condition it changes.",
-      "source": "https://nsearchives.nseindia.in/corporate/NBCC_11122026133632_IntimationofDateofHeraingNSEBSE11122026.pdf",
-      "sourceName": "NSE RSS"
-    },
-    {
-      "id": "academy-2026-12-11-1-bse-rss-81858f9dbb85c93fc9ce23",
-      "sourceId": "bse-rss-81858f9dbb85c93fc9ce23",
-      "date": "11 Dec 2026",
-      "category": "Listed M&A / SEBI",
-      "headline": "Shalimar Paints Ltd-$ (509874)",
-      "why": "Shalimar Paints Ltd-$ (509874) - The Exchange has received the disclosure under Regulation 29(2) of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 for Altitude Investment Fund PCC - Cell 1",
-      "interviewPrompt": "Identify the SAST/LODR/PIT trigger, disclosure or open-offer consequence, and the timetable impact.",
-      "source": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/E05185B3_AAB0_4084_9B13_EAF4F906C8D5_133513.pdf",
-      "sourceName": "BSE RSS"
-    },
-    {
-      "id": "academy-2026-12-11-2-bse-rss-0e38b844f5016e621e4fbf",
-      "sourceId": "bse-rss-0e38b844f5016e621e4fbf",
-      "date": "11 Dec 2026",
-      "category": "Listed M&A / SEBI",
-      "headline": "Allcargo Logistics Ltd (532749)",
-      "why": "Allcargo Logistics Ltd (532749) - The Exchange has received the disclosure under Regulation 10(7) in respect of acquisition under Regulation 10(1)(a)(i)of SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011 for Shashi…",
-      "interviewPrompt": "Identify the SAST/LODR/PIT trigger, disclosure or open-offer consequence, and the timetable impact.",
-      "source": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/17EA8EE1_BDF8_4AFD_84EF_2B605384D815_133356.pdf",
-      "sourceName": "BSE RSS"
-    },
-    {
-      "id": "academy-2026-12-10-0-nse-rss-947343828bbf2ba9f906d6",
-      "sourceId": "nse-rss-947343828bbf2ba9f906d6",
-      "date": "10 Dec 2026",
-      "category": "FEMA / FDI",
-      "headline": "Bhagyanagar India Limited",
-      "why": "Bhagyanagar India Limited - Bhagyanagar India Limited has informed the Exchange about Listing and Trading approval for equity shares of Tieramet Limited issued and allotted pursuant to Composite Scheme of Arrangement. |SUBJECT: General…",
-      "interviewPrompt": "State the route/cap/pricing/reporting issue, then explain which approval, filing or SPA condition it changes.",
-      "source": "https://nsearchives.nseindia.in/corporate/BHAGYANGR_10122026095518_SEletterTradingApproval.pdf",
-      "sourceName": "NSE RSS"
-    },
-    {
-      "id": "academy-2026-12-10-1-nse-rss-ac4ea0a4dc38126ffed0c0",
-      "sourceId": "nse-rss-ac4ea0a4dc38126ffed0c0",
-      "date": "10 Dec 2026",
-      "category": "IBC / Distressed M&A",
-      "headline": "MBL Infrastructure Limited",
-      "why": "MBL Infrastructure Limited - Approval of Resolution Plan of Suratgarh Bikaner Toll Road Company Pvt Ltd by Committee of Creditors |SUBJECT: General Updates",
-      "interviewPrompt": "Explain what changes for bidder eligibility, process certainty, liabilities and implementation of the resolution plan.",
-      "source": "https://nsearchives.nseindia.in/corporate/MBLINFRA_10122026113457_Approvalofresolutionplan10122026.pdf",
-      "sourceName": "NSE RSS"
-    },
-    {
-      "id": "academy-2026-12-05-0-jsa-advises-zoom-on-significant-strategic-equity",
-      "sourceId": "jsa-advises-zoom-on-significant-strategic-equity-investment-in-international-sports-broadcasting-company",
-      "date": "5 Dec 2026",
-      "category": "Competition / CCI",
-      "headline": "JSA advises Zoom on significant strategic equity investment in International Sports Broadcasting Company",
-      "why": "Zoom Communications Private Limited has made a strategic equity investment in International Sports Broadcasting Company (ISB), a Spain-based global sports broadcasting and services company, through a combination of a primary subscription…",
-      "interviewPrompt": "Explain the trigger, whether standstill applies, and how the point changes conditions precedent, long-stop date or remedies drafting.",
-      "source": "https://www.barandbench.com/law-firms/dealstreet/jsa-advises-zoom-on-significant-strategic-equity-investment-in-international-sports-broadcasting-company",
-      "sourceName": "Bar & Bench - Dealstreet"
-    },
-    {
-      "id": "academy-2026-12-03-0-vidhigya-associates-advises-modi-family-on-addit",
-      "sourceId": "vidhigya-associates-advises-modi-family-on-additional-stake-acquisition-and-open-offer-for-the-south-india-paper-mills",
-      "date": "3 Dec 2026",
-      "category": "FEMA / FDI",
-      "headline": "Vidhigya Associates advises Modi family on additional stake acquisition and open offer for The South India Paper Mills",
-      "why": "Vidhigya Associates, Advocates has advised the Modi family, as acquirers together with persons acting in concert, on the acquisition of a further stake in The South India Paper Mills Limited from the selling shareholders, and on the…",
-      "interviewPrompt": "State the route/cap/pricing/reporting issue, then explain which approval, filing or SPA condition it changes.",
-      "source": "https://www.barandbench.com/law-firms/dealstreet/vidhigya-associates-advises-modi-family-on-additional-stake-acquisition-and-open-offer-for-the-south-india-paper-mills",
-      "sourceName": "Bar & Bench - Dealstreet"
-    },
-    {
-      "id": "academy-2026-12-02-0-nse-rss-df4f279c34400b2e1271a1",
-      "sourceId": "nse-rss-df4f279c34400b2e1271a1",
-      "date": "2 Dec 2026",
-      "category": "Companies Act",
-      "headline": "FSN E-Commerce Ventures Limited",
-      "why": "FSN E-Commerce Ventures Limited - FSN E COMMERCE VENTURES LIMITED has informed the Exchange regarding Update-Acquisition/Scheme/Sale/Disposal-XBRL |SUBJECT: Update-Acquisition (including agreement to acquire)-XBRL",
-      "interviewPrompt": "Identify the corporate approval/capital step, the document or filing affected, and the consequence of getting it wrong.",
-      "source": "https://nsearchives.nseindia.com/corporate/xbrl/REG30_Restructuring_19825_WebXMLFile_20261202_185516434.xml",
-      "sourceName": "NSE RSS"
-    },
-    {
-      "id": "academy-2026-12-02-1-nse-rss-0b1f5ebea50afcc861ebe0",
-      "sourceId": "nse-rss-0b1f5ebea50afcc861ebe0",
-      "date": "2 Dec 2026",
-      "category": "Listed M&A / SEBI",
-      "headline": "Tribhovandas Bhimji Zaveri Limited",
-      "why": "Tribhovandas Bhimji Zaveri Limited - Tribhovandas Bhimji Zaveri Limited has informed the Exchange about ISD for Open Offer - Pre tendering Stage |SUBJECT: ISD for Open Offer-Pre Tendering Stage",
-      "interviewPrompt": "Identify the SAST/LODR/PIT trigger, disclosure or open-offer consequence, and the timetable impact.",
-      "source": "https://nsearchives.nseindia.com/corporate/xbrl/TAKEOVER_OPENOFFER_PRE_1762971_02122026063301_WEB.xml",
-      "sourceName": "NSE RSS"
-    },
-    {
-      "id": "academy-2026-12-02-2-nse-rss-ab2a5cc0ae3b4852ad3440",
-      "sourceId": "nse-rss-ab2a5cc0ae3b4852ad3440",
-      "date": "2 Dec 2026",
-      "category": "Listed M&A / SEBI",
-      "headline": "Elevate Campuses Limited",
-      "why": "Elevate Campuses Limited - Intimation under Regulation 30 of SEBI (LODR), 2015 - Incorporation of Wholly Owned Subsidiaries of the Elevate Campuses Limited. |SUBJECT: Acquisition",
-      "interviewPrompt": "Identify the SAST/LODR/PIT trigger, disclosure or open-offer consequence, and the timetable impact.",
-      "source": "https://nsearchives.nseindia.com/corporate/ELEVATE_02122026174706_SE_Intimation_COI_Infraschool_2_and_5_Signed.pdf",
-      "sourceName": "NSE RSS"
-    },
-    {
-      "id": "academy-2026-12-01-0-nse-sapphire-01-dec-2026221009",
-      "sourceId": "nse-sapphire-01-dec-2026221009",
-      "date": "1 Dec 2026",
-      "category": "FEMA / FDI",
-      "headline": "Sapphire Foods India Limited: General Updates",
-      "why": "General Updates - Sapphire Foods India Limited has informed the Exchange about filing of Joint First Motion Application in relation to the proposed Scheme of Arrangement amongst Sapphire Foods India Limited and Devyani International Limited",
-      "interviewPrompt": "State the route/cap/pricing/reporting issue, then explain which approval, filing or SPA condition it changes.",
-      "source": "https://nsearchives.nseindia.in/corporate/SAPPHIRE_01122026220935_NSE.pdf",
-      "sourceName": "NSE filing - Sapphire Foods India Limited"
+     "headline": "Cyril Amarchand Mangaldas, Trilegal, A&O Shearman act on Adani Energy Solutions ₹3,500 crore QIP",
+     "date": "5 Aug 2026",
+     "value": "₹3,500 cr",
+     "type": "IPO / ECM",
+     "path": "/d/cyril-amarchand-mangaldas-trilegal-ao-shearman-act-on-adani-energy-solutions-3500-crore-qip.html"
     }
-  ]
+   ]
+  },
+  {
+   "name": "ALMT Legal",
+   "path": "/firm/almt-legal.html",
+   "records": 8,
+   "types": [
+    [
+     "M&A / JV",
+     3
+    ],
+    [
+     "PE / VC",
+     3
+    ],
+    [
+     "IPO / ECM",
+     2
+    ]
+   ],
+   "sectors": [
+    [
+     "Pharma & Healthcare",
+     4
+    ],
+    [
+     "Industrials",
+     2
+    ],
+    [
+     "Consumer & Retail",
+     1
+    ],
+    [
+     "Metals & Mining",
+     1
+    ]
+   ],
+   "deals": [
+    {
+     "headline": "Shardul Amarchand Mangaldas, ALMT Legal, JSA act on Tonbo Imaging ₹852 crore IPO",
+     "date": "27 Oct 2026",
+     "value": "₹852 cr",
+     "type": "IPO / ECM",
+     "path": "/d/shardul-amarchand-mangaldas-jsa-act-on-tonbo-imaging-852-crore-ipo.html"
+    },
+    {
+     "headline": "ALMT Legal acts on Vishal Nirmiti ₹178 crore IPO",
+     "date": "10 Oct 2026",
+     "value": "₹178 cr",
+     "type": "IPO / ECM",
+     "path": "/d/almt-legal-acts-on-vishal-nirmiti-178-crore-ipo.html"
+    },
+    {
+     "headline": "ALMT Legal, K Law act on Kappi Machines funds and partnership with Sedna HoReCa",
+     "date": "11 Aug 2026",
+     "value": "₹50 cr",
+     "type": "M&A / JV",
+     "path": "/d/almt-legal-k-law-act-on-kappi-machines-funds-and-partnership-with-sedna-horeca.html"
+    },
+    {
+     "headline": "Prochant Healthcare secures strategic investment from Longshore Capital Partners; teams from ALMT Legal, SAM, Greenberg Traurig, McDermott advise on global and India legs.",
+     "date": "23 Jul 2026",
+     "value": "",
+     "type": "PE / VC",
+     "path": "/d/almt-legal-sam-greenberg-traurig-mcdermott-act-on-prochant-securing-investment-from-longshore-capital-partners.html"
+    },
+    {
+     "headline": "ALMT Legal, Khaitan & Co, Latham & Watkins act on acquisition of Exdion Health by Experity",
+     "date": "13 Jul 2026",
+     "value": "",
+     "type": "M&A / JV",
+     "path": "/d/almt-legal-khaitan-co-latham-watkins-act-on-acquisition-of-exdion-health-by-experity.html"
+    },
+    {
+     "headline": "ALMT Legal advises Okintek Capital on investment in Clinevo Technologies",
+     "date": "2 Jul 2026",
+     "value": "",
+     "type": "M&A / JV",
+     "path": "/d/almt-legal-advises-okintek-capital-on-investment-in-clinevo-technologies.html"
+    }
+   ]
+  },
+  {
+   "name": "Anagram Partners",
+   "path": "/firm/anagram-partners.html",
+   "records": 5,
+   "types": [
+    [
+     "M&A / JV",
+     2
+    ],
+    [
+     "PE / VC",
+     2
+    ],
+    [
+     "Regulatory",
+     1
+    ]
+   ],
+   "sectors": [
+    [
+     "Infrastructure",
+     2
+    ],
+    [
+     "Consumer & Retail",
+     1
+    ],
+    [
+     "FMCG",
+     1
+    ],
+    [
+     "Industrials",
+     1
+    ]
+   ],
+   "deals": [
+    {
+     "headline": "Kwality Wall’s scoops up 63.7% majority stake in Go Zero; Anagram Partners, S&R Associates advise",
+     "date": "22 Dec 2026",
+     "value": "",
+     "type": "PE / VC",
+     "path": "/d/kwality-walls-scoops-up-637-majority-stake-in-go-zero-anagram-partners-sr-associates-advise.html"
+    },
+    {
+     "headline": "Anagram Partners, Khaitan & Co act on Brookfield's $1.7 billion acquisition of PGP Glass from Blackstone",
+     "date": "30 Nov 2026",
+     "value": "$1.7 bn",
+     "type": "M&A / JV",
+     "path": "/d/anagram-partners-khaitan-co-act-on-brookfields-17-billion-acquisition-of-pgp-glass-from-blackstone.html"
+    },
+    {
+     "headline": "Anagram Partners advises Actis on sale of highway assets to NXT-Infra Trust",
+     "date": "14 Sept 2026",
+     "value": "",
+     "type": "Regulatory",
+     "path": "/d/anagram-partners-advises-actis-on-sale-of-highway-assets-to-nxt-infra-trust.html"
+    },
+    {
+     "headline": "Anagram Partners, River Law act on Investcorp's ₹500 crore acquisition of 20Cube",
+     "date": "4 Sept 2026",
+     "value": "₹500 cr",
+     "type": "M&A / JV",
+     "path": "/d/anagram-partners-river-law-act-on-investcorps-500-crore-acquisition-of-20cube.html"
+    },
+    {
+     "headline": "CPP Investments commits C$1 billion to CtrlS for equity stake and hyperscale datacenter joint venture in India",
+     "date": "17 Jun 2026",
+     "value": "₹7,000 cr (C$1 bn / ~$741 mn)",
+     "type": "PE / VC",
+     "path": "/d/anagram-partners-advises-ctrls-on-c1-billion-partnership-with-cpp-investments-for-datacenter-business.html"
+    }
+   ]
+  },
+  {
+   "name": "Argus Partners",
+   "path": "/firm/argus-partners.html",
+   "records": 11,
+   "types": [
+    [
+     "PE / VC",
+     6
+    ],
+    [
+     "M&A / JV",
+     4
+    ],
+    [
+     "IPO / ECM",
+     1
+    ]
+   ],
+   "sectors": [
+    [
+     "Technology",
+     5
+    ],
+    [
+     "Industrials",
+     2
+    ],
+    [
+     "BFSI",
+     1
+    ],
+    [
+     "Consumer & Retail",
+     1
+    ]
+   ],
+   "deals": [
+    {
+     "headline": "Shardul Amarchand Mangaldas, Khaitan & Co, Argus Partners act on TBX $30 million Series C fundraise",
+     "date": "23 Dec 2026",
+     "value": "$30 mn",
+     "type": "PE / VC",
+     "path": "/d/khaitan-co-advises-lead-investor-unbound-on-tbx-30-million-series-c-fundraise.html"
+    },
+    {
+     "headline": "Argus Partners advises MakeMyTrip on acquisition of majority stake in Quick Ride",
+     "date": "18 Nov 2026",
+     "value": "",
+     "type": "M&A / JV",
+     "path": "/d/argus-partners-advises-makemytrip-on-acquisition-of-majority-stake-in-quick-ride.html"
+    },
+    {
+     "headline": "Argus Partners advises altM on $10 million Series A fundraise",
+     "date": "17 Nov 2026",
+     "value": "$10 mn",
+     "type": "PE / VC",
+     "path": "/d/argus-partners-advises-altm-on-10-million-series-a-fundraise.html"
+    },
+    {
+     "headline": "Argus Partners acts on Scimplify $25 million Series C fundraise",
+     "date": "31 Oct 2026",
+     "value": "$25 mn",
+     "type": "PE / VC",
+     "path": "/d/argus-partners-acts-on-scimplify-25-million-series-c-fundraise.html"
+    },
+    {
+     "headline": "JSA, Argus Partners act on myTVS ₹425 crore Series D fundraise",
+     "date": "30 Oct 2026",
+     "value": "₹425 cr",
+     "type": "PE / VC",
+     "path": "/d/jsa-argus-partners-act-on-mytvs-425-crore-series-d-fundraise.html"
+    },
+    {
+     "headline": "Argus Partners assists Lux in acquiring licensing for Reebok garments",
+     "date": "15 Jul 2026",
+     "value": "",
+     "type": "M&A / JV",
+     "path": "/d/argus-partners-assists-lux-in-acquiring-licensing-for-reebok-garments.html"
+    }
+   ]
+  },
+  {
+   "name": "AZB & Partners",
+   "path": "/firm/azb-and-partners.html",
+   "records": 21,
+   "types": [
+    [
+     "IPO / ECM",
+     9
+    ],
+    [
+     "M&A / JV",
+     4
+    ],
+    [
+     "PE / VC",
+     4
+    ],
+    [
+     "Banking & Finance",
+     2
+    ]
+   ],
+   "sectors": [
+    [
+     "Industrials",
+     6
+    ],
+    [
+     "Pharma & Healthcare",
+     5
+    ],
+    [
+     "BFSI",
+     3
+    ],
+    [
+     "Technology",
+     3
+    ]
+   ],
+   "deals": [
+    {
+     "headline": "Khaitan & Co, AZB act on Rafael Advanced Defense Systems - Centum Electronics joint venture",
+     "date": "22 Dec 2026",
+     "value": "",
+     "type": "PE / VC",
+     "path": "/d/khaitan-co-azb-act-on-rafael-advanced-defense-systems-centum-electronics-joint-venture.html"
+    },
+    {
+     "headline": "AZB, Shardul Amarchand Mangaldas, Sidley Austin act on AU Small Finance Bank ₹6,000 crore QIP",
+     "date": "16 Dec 2026",
+     "value": "₹6,000 cr",
+     "type": "IPO / ECM",
+     "path": "/d/azb-shardul-amarchand-mangaldas-sidley-austin-act-on-au-small-finance-bank-6000-crore-qip.html"
+    },
+    {
+     "headline": "Akasa Air secures fresh funding from Amansa Capital, MITIMCo; AZB advised",
+     "date": "14 Dec 2026",
+     "value": "",
+     "type": "M&A / JV",
+     "path": "/d/akasa-air-secures-fresh-funding-from-amansa-capital-mitimco-azb-advised.html"
+    },
+    {
+     "headline": "Cyril Amarchand Mangaldas, AZB act on Arka Fincap securing investment from TPG's The Rise Funds",
+     "date": "10 Dec 2026",
+     "value": "₹525 cr",
+     "type": "Banking & Finance",
+     "path": "/d/cyril-amarchand-mangaldas-azb-act-on-arka-fincap-securing-investment-from-tpgs-the-rise-funds.html"
+    },
+    {
+     "headline": "Aegis Logistics closes ₹3,500-crore QIP; 28.93 million shares allocated at ₹1,210",
+     "date": "16 Nov 2026",
+     "value": "₹3,500 cr",
+     "type": "IPO / ECM",
+     "path": "/d/azb-hlc-cam-linklaters-act-on-aegis-logistics-3500-crore-qip.html"
+    },
+    {
+     "headline": "AZB & Partners, S&R Associates, Hogan Lovells Cadwalader acts on Paras Hospitals ₹1,450 crore IPO",
+     "date": "31 Oct 2026",
+     "value": "₹1,450 cr",
+     "type": "IPO / ECM",
+     "path": "/d/azb-partners-sr-associates-hogan-lovells-cadwalader-acts-on-paras-hospitals-1450-crore-ipo.html"
+    }
+   ]
+  },
+  {
+   "name": "Bharucha & Partners",
+   "path": "/firm/bharucha-and-partners.html",
+   "records": 5,
+   "types": [
+    [
+     "Regulatory",
+     2
+    ],
+    [
+     "IPO / ECM",
+     1
+    ],
+    [
+     "M&A / JV",
+     1
+    ],
+    [
+     "PE / VC",
+     1
+    ]
+   ],
+   "sectors": [
+    [
+     "BFSI",
+     1
+    ],
+    [
+     "Energy & Renewables",
+     1
+    ],
+    [
+     "Industrials",
+     1
+    ],
+    [
+     "Technology",
+     1
+    ]
+   ],
+   "deals": [
+    {
+     "headline": "Bharucha, Kanga & Co act on Swaraj Green Power and Fuel ₹1,100 crore proposed IPO",
+     "date": "24 Dec 2026",
+     "value": "₹1,100 cr",
+     "type": "IPO / ECM",
+     "path": "/d/bharucha-kanga-co-act-on-swaraj-green-power-and-fuel-1100-crore-proposed-ipo.html"
+    },
+    {
+     "headline": "InsuranceDekho merges with RenewBuy; DSK, Khaitan, CAM, CMS INDUSLAW, TT&A, Bharucha, EVA Law advise",
+     "date": "22 Oct 2026",
+     "value": "₹6,600 cr",
+     "type": "M&A / JV",
+     "path": "/d/insurancedekho-merges-with-renewbuy-dsk-khaitan-cam-cms-induslaw-tta-bharucha-eva-law-advise.html"
+    },
+    {
+     "headline": "upGrad acquires Unacademy for $206 million; JSA, CMS INDUSLAW, Khaitan, River Law, CAM, SAM, BLC, Bharucha advise",
+     "date": "4 Sept 2026",
+     "value": "$206 mn",
+     "type": "Regulatory",
+     "path": "/d/upgrad-acquires-unacademy-for-206-million-jsa-khaitan-river-law-cam-sam-blc-bharucha-cms-induslaw-advise.html"
+    },
+    {
+     "headline": "River Mobility closes $120 million Series C (equity + venture debt) led by Indian institutional investors Elev8 & Claypond, marking first major backing from domestic capital alongside global strategic and impact investors.",
+     "date": "5 Aug 2026",
+     "value": "$120 million (₹1,141 crore approx.)",
+     "type": "PE / VC",
+     "path": "/d/bharucha-partners-shardul-amarchand-mangaldas-khaitan-co-act-on-river-mobility-120-million-series-c-fundraise.html"
+    },
+    {
+     "headline": "Bombay HC quashes retrospective one-time spectrum levy on Airtel, Vodafone Idea",
+     "date": "8 Jun 2026",
+     "value": "",
+     "type": "Regulatory",
+     "path": "/d/airtel-spectrum.html"
+    }
+   ]
+  },
+  {
+   "name": "CMS INDUSLAW",
+   "path": "/firm/cms-induslaw.html",
+   "records": 40,
+   "types": [
+    [
+     "IPO / ECM",
+     13
+    ],
+    [
+     "M&A / JV",
+     11
+    ],
+    [
+     "PE / VC",
+     9
+    ],
+    [
+     "Banking & Finance",
+     4
+    ]
+   ],
+   "sectors": [
+    [
+     "Industrials",
+     17
+    ],
+    [
+     "Consumer & Retail",
+     7
+    ],
+    [
+     "Technology",
+     6
+    ],
+    [
+     "BFSI",
+     2
+    ]
+   ],
+   "deals": [
+    {
+     "headline": "CMS INDUSLAW advises NABARD on securing $200 million financing from AIIB",
+     "date": "22 Dec 2026",
+     "value": "$200 mn",
+     "type": "Banking & Finance",
+     "path": "/d/cms-induslaw-advises-nabard-on-securing-200-million-financing-from-aiib.html"
+    },
+    {
+     "headline": "CMS INDUSLAW, JSA, Cooley act on Sky Gold and Diamonds ₹1,701 crore QIP",
+     "date": "11 Dec 2026",
+     "value": "₹1,701 cr",
+     "type": "IPO / ECM",
+     "path": "/d/cms-induslaw-jsa-cooley-act-on-sky-gold-and-diamonds-1701-crore-qip.html"
+    },
+    {
+     "headline": "CMS INDUSLAW advises Flair on bulk share sale",
+     "date": "7 Dec 2026",
+     "value": "",
+     "type": "M&A / JV",
+     "path": "/d/cms-induslaw-advises-flair-on-bulk-share-sale.html"
+    },
+    {
+     "headline": "Trilegal, CMS INDUSLAW act on Foodlink ₹360 crore IPO",
+     "date": "4 Dec 2026",
+     "value": "₹360 cr",
+     "type": "IPO / ECM",
+     "path": "/d/trilegal-cms-induslaw-act-on-foodlink-360-crore-ipo.html"
+    },
+    {
+     "headline": "CMS INDUSLAW advises Bosch on sale of stake in AI Shield to Protectt.AI",
+     "date": "4 Dec 2026",
+     "value": "",
+     "type": "M&A / JV",
+     "path": "/d/cms-induslaw-advises-bosch-on-sale-of-stake-in-ai-shield-to-protecttai.html"
+    },
+    {
+     "headline": "CMS INDUSLAW, CMS advise Modine on spin-off and merger of its Performance Technologies business with Gentherm",
+     "date": "1 Dec 2026",
+     "value": "$1 bn",
+     "type": "M&A / JV",
+     "path": "/d/cms-induslaw-cms-advise-modine-on-spin-off-and-merger-of-its-performance-technologies-business-with-gentherm.html"
+    }
+   ]
+  },
+  {
+   "name": "Cyril Amarchand Mangaldas",
+   "path": "/firm/cyril-amarchand-mangaldas.html",
+   "records": 87,
+   "types": [
+    [
+     "IPO / ECM",
+     46
+    ],
+    [
+     "M&A / JV",
+     20
+    ],
+    [
+     "PE / VC",
+     11
+    ],
+    [
+     "Banking & Finance",
+     6
+    ]
+   ],
+   "sectors": [
+    [
+     "Industrials",
+     25
+    ],
+    [
+     "Energy & Renewables",
+     14
+    ],
+    [
+     "BFSI",
+     13
+    ],
+    [
+     "Technology",
+     13
+    ]
+   ],
+   "deals": [
+    {
+     "headline": "Cyril Amarchand Mangaldas, DSK Legal act on SKF Engineering's acquisition of Luberr",
+     "date": "24 Dec 2026",
+     "value": "",
+     "type": "M&A / JV",
+     "path": "/d/cyril-amarchand-mangaldas-dsk-legal-act-on-skf-engineerings-acquisition-of-luberr.html"
+    },
+    {
+     "headline": "Cyril Amarchand Mangaldas, TT&A, Hogan Lovells Cadwalader act on Capri Loans ₹3,500 crore QIP",
+     "date": "23 Dec 2026",
+     "value": "₹3,500 cr",
+     "type": "IPO / ECM",
+     "path": "/d/cyril-amarchand-mangaldas-tta-hogan-lovells-cadwalader-act-on-capri-loans-3500-crore-qip.html"
+    },
+    {
+     "headline": "Cyril Amarchand Mangaldas, S&R Associates, Sidley Austin act on Fibe ₹1,418 crore IPO",
+     "date": "22 Dec 2026",
+     "value": "₹1,418 cr",
+     "type": "IPO / ECM",
+     "path": "/d/cyril-amarchand-mangaldas-sr-associates-sidley-austin-act-on-fibe-1418-crore-ipo.html"
+    },
+    {
+     "headline": "Cyril Amarchand Mangaldas, JSA, Khaitan & Co act on Atomberg ₹1,329 crore IPO",
+     "date": "22 Dec 2026",
+     "value": "₹1,329 cr",
+     "type": "IPO / ECM",
+     "path": "/d/cyril-amarchand-mangaldas-jsa-khaitan-co-act-on-atomberg-1329-crore-ipo.html"
+    },
+    {
+     "headline": "Cyril Amarchand Mangaldas advises Elevation Capital on ~₹2,000 crore PayTM share sale",
+     "date": "22 Dec 2026",
+     "value": "₹2,000 cr",
+     "type": "M&A / JV",
+     "path": "/d/cyril-amarchand-mangaldas-advises-elevation-capital-on-2000-crore-paytm-share-sale.html"
+    },
+    {
+     "headline": "CAM, Trilegal, JSA, Sidley Austin act on Veritas Finance ₹1,183 crore IPO",
+     "date": "21 Dec 2026",
+     "value": "₹1,183 cr",
+     "type": "IPO / ECM",
+     "path": "/d/cam-trilegal-jsa-sidley-austin-act-on-veritas-finance-1183-crore-ipo.html"
+    }
+   ]
+  },
+  {
+   "name": "Dentons Link Legal",
+   "path": "/firm/dentons-link-legal.html",
+   "records": 7,
+   "types": [
+    [
+     "IPO / ECM",
+     3
+    ],
+    [
+     "PE / VC",
+     2
+    ],
+    [
+     "Insolvency",
+     1
+    ],
+    [
+     "Regulatory",
+     1
+    ]
+   ],
+   "sectors": [
+    [
+     "Energy & Renewables",
+     3
+    ],
+    [
+     "Financial Services",
+     1
+    ],
+    [
+     "Industrials",
+     1
+    ],
+    [
+     "Infrastructure",
+     1
+    ]
+   ],
+   "deals": [
+    {
+     "headline": "Trilegal, Dentons Link Legal, Duane Morris & Selvam act on Mahanadi Coalfields ₹8,981 crore IPO",
+     "date": "4 Dec 2026",
+     "value": "₹8,981 cr",
+     "type": "IPO / ECM",
+     "path": "/d/trilegal-dentons-link-legal-duane-morris-selvam-act-on-mahanadi-coalfields-8981-crore.html"
+    },
+    {
+     "headline": "Dentons Link Legal, Luthra act on Iris Global ₹200 crore+ proposed IPO",
+     "date": "17 Nov 2026",
+     "value": "₹200 cr",
+     "type": "IPO / ECM",
+     "path": "/d/dentons-link-legal-luthra-act-on-iris-global-200-crore-proposed-ipo.html"
+    },
+    {
+     "headline": "Khaitan & Co, Dentons Link Legal, Hogan Lovells Cadwalader act on INOX Green Energy ₹300 crore QIP",
+     "date": "14 Oct 2026",
+     "value": "₹300 cr",
+     "type": "IPO / ECM",
+     "path": "/d/khaitan-co-dentons-link-legal-hogan-lovells-cadwalader-act-on-inox-green-energy-300-crore-qip.html"
+    },
+    {
+     "headline": "India's largest-ever OFS: Government raises ₹31,552 crore (US$3.3 billion) by divesting 6.5% stake in LIC, achieving 10% public shareholding milestone ahead of May 2027 regulatory deadline.",
+     "date": "8 Aug 2026",
+     "value": "₹31,552 cr ($3.3 bn)",
+     "type": "Regulatory",
+     "path": "/d/dentons-link-legal-trilegal-sidley-austin-fbt-gibbons-act-on-33-billion-stake-sale-by-the-president-of-india-in-lic.html"
+    },
+    {
+     "headline": "Polycab enters group captive arrangement with Continuum Green Energy for renewable power at Jamnagar facility",
+     "date": "22 Jun 2026",
+     "value": "",
+     "type": "PE / VC",
+     "path": "/d/elp-acts-on-polycabs-investment-in-continuum-green-energy-for-captive-consumption.html"
+    },
+    {
+     "headline": "Dentons Link Legal assists Ace Aviation on ₹568 crore acquisition of Jet Airways' Boeing 777-300ER Aircraft",
+     "date": "6 Jun 2026",
+     "value": "₹568 cr",
+     "type": "Insolvency",
+     "path": "/d/dentons-link-legal-assists-ace-aviation-on-568-crore-acquisition-of-jet-airways-boeing-777-300er-aircrafts.html"
+    }
+   ]
+  },
+  {
+   "name": "Desai & Diwanji",
+   "path": "/firm/desai-and-diwanji.html",
+   "records": 9,
+   "types": [
+    [
+     "IPO / ECM",
+     4
+    ],
+    [
+     "Banking & Finance",
+     3
+    ],
+    [
+     "PE / VC",
+     2
+    ]
+   ],
+   "sectors": [
+    [
+     "BFSI",
+     3
+    ],
+    [
+     "Energy & Renewables",
+     2
+    ],
+    [
+     "Technology",
+     2
+    ],
+    [
+     "Infrastructure",
+     1
+    ]
+   ],
+   "deals": [
+    {
+     "headline": "Desai & Diwanji acts on Gujarat Victory Forgings ₹281 crore IPO",
+     "date": "29 Dec 2026",
+     "value": "₹281 cr",
+     "type": "IPO / ECM",
+     "path": "/d/desai-diwanji-acts-on-gujarat-victory-forgings-281-crore-ipo.html"
+    },
+    {
+     "headline": "Desai & Diwanji, TT&A act on Shapoorji Pallonji group's $390 million fundraise",
+     "date": "23 Dec 2026",
+     "value": "$390 mn",
+     "type": "Banking & Finance",
+     "path": "/d/desai-diwanji-tta-act-on-shapoorji-pallonji-groups-390-million-fundraise.html"
+    },
+    {
+     "headline": "Desai & Diwanji, Fox & Mandal act on Bombay Coated & Special Steels ₹185 crore IPO",
+     "date": "10 Nov 2026",
+     "value": "₹185 cr",
+     "type": "IPO / ECM",
+     "path": "/d/desai-diwanji-fox-mandal-bombay-coated-special-steels-185-crore-ipo.html"
+    },
+    {
+     "headline": "Desai & Diwanji acts on Anchor Offshore Services DRHP filing",
+     "date": "1 Oct 2026",
+     "value": "₹ 10",
+     "type": "IPO / ECM",
+     "path": "/d/desai-diwanji-acts-on-anchor-offshore-services-drhp-filing.html"
+    },
+    {
+     "headline": "NeoGeoInfo Technologies raised $20 million via primary subscription to compulsorily convertible preference shares and equity shares",
+     "date": "18 Aug 2026",
+     "value": "$20 million",
+     "type": "PE / VC",
+     "path": "/d/desai-diwanji-tta-act-on-neogeo-20-million-series-a-fundraise.html"
+    },
+    {
+     "headline": "Desai & Diwanji advises PNB-led consortium on sanctioning ₹2,150 crore to LCC Projects",
+     "date": "4 Aug 2026",
+     "value": "₹2,150 cr",
+     "type": "Banking & Finance",
+     "path": "/d/desai-diwanji-advises-pnb-led-consortium-on-sanctioning-2150-crore-to-lcc-projects.html"
+    }
+   ]
+  },
+  {
+   "name": "DMD Advocates",
+   "path": "/firm/dmd-advocates.html",
+   "records": 6,
+   "types": [
+    [
+     "PE / VC",
+     3
+    ],
+    [
+     "Banking & Finance",
+     1
+    ],
+    [
+     "M&A / JV",
+     1
+    ],
+    [
+     "Regulatory",
+     1
+    ]
+   ],
+   "sectors": [
+    [
+     "Industrials",
+     2
+    ],
+    [
+     "Pharma & Healthcare",
+     2
+    ],
+    [
+     "FMCG",
+     1
+    ],
+    [
+     "Telecom",
+     1
+    ]
+   ],
+   "deals": [
+    {
+     "headline": "DMD Advocates, EY Law Ireland advise Carbery Group on strategic investment in Bayfield Food Ingredients",
+     "date": "3 Dec 2026",
+     "value": "",
+     "type": "M&A / JV",
+     "path": "/d/dmd-advocates-ey-law-ireland-advise-carbery-group-on-strategic-investment-in-bayfield-food-ingredients.html"
+    },
+    {
+     "headline": "DMD Advocates advises NDR Auto Components on Joint Venture with South Korea’s DYA",
+     "date": "24 Nov 2026",
+     "value": "",
+     "type": "PE / VC",
+     "path": "/d/dmd-advocates-advises-ndr-auto-components-on-joint-venture-with-south-koreas-dya.html"
+    },
+    {
+     "headline": "Tata Capital Healthcare Fund and Blue Earth Capital announced a $30 million investment in Tenet Diagnostics for an undisclosed equity stake",
+     "date": "17 Aug 2026",
+     "value": "$30 million",
+     "type": "PE / VC",
+     "path": "/d/dmd-advocates-advises-investors-on-tenet-diagnostics-30-million-fundraise.html"
+    },
+    {
+     "headline": "DMD Advocates advises New Delhi Centre for Sight on multi-State Strategic Expansion",
+     "date": "30 Jul 2026",
+     "value": "",
+     "type": "PE / VC",
+     "path": "/d/dmd-advocates-advises-new-delhi-centre-for-sight-on-multi-state-strategic-expansion.html"
+    },
+    {
+     "headline": "DMD Advocates advises WSB Real Estate Partners on subscribing to Realnet Spaces NCDs",
+     "date": "9 Jul 2026",
+     "value": "",
+     "type": "Banking & Finance",
+     "path": "/d/dmd-advocates-advises-wsb-real-estate-partners-on-subscribing-to-realnet-spaces-ncds.html"
+    },
+    {
+     "headline": "Bombay HC quashes retrospective one-time spectrum levy on Airtel, Vodafone Idea",
+     "date": "8 Jun 2026",
+     "value": "",
+     "type": "Regulatory",
+     "path": "/d/airtel-spectrum.html"
+    }
+   ]
+  },
+  {
+   "name": "DSK Legal",
+   "path": "/firm/dsk-legal.html",
+   "records": 29,
+   "types": [
+    [
+     "PE / VC",
+     11
+    ],
+    [
+     "M&A / JV",
+     8
+    ],
+    [
+     "IPO / ECM",
+     5
+    ],
+    [
+     "Banking & Finance",
+     3
+    ]
+   ],
+   "sectors": [
+    [
+     "Industrials",
+     7
+    ],
+    [
+     "Technology",
+     5
+    ],
+    [
+     "BFSI",
+     4
+    ],
+    [
+     "Energy & Renewables",
+     3
+    ]
+   ],
+   "deals": [
+    {
+     "headline": "Cyril Amarchand Mangaldas, DSK Legal act on SKF Engineering's acquisition of Luberr",
+     "date": "24 Dec 2026",
+     "value": "",
+     "type": "M&A / JV",
+     "path": "/d/cyril-amarchand-mangaldas-dsk-legal-act-on-skf-engineerings-acquisition-of-luberr.html"
+    },
+    {
+     "headline": "DSK Legal advises Symbio on $20 million fundraise",
+     "date": "23 Dec 2026",
+     "value": "",
+     "type": "PE / VC",
+     "path": "/d/dsk-legal-advises-symbio-on-20-million-fundraise.html"
+    },
+    {
+     "headline": "DSK Legal, JSA, Synapse, LexStart act on Creme Castle Series A fundraise",
+     "date": "22 Dec 2026",
+     "value": "$5 mn",
+     "type": "PE / VC",
+     "path": "/d/dsk-legal-jsa-synapse-lexstart-act-on-creme-castle-series-a-fundraise.html"
+    },
+    {
+     "headline": "AMM Law Offices, DSK Legal act on Trefoil ₹300 crore fundraise",
+     "date": "18 Dec 2026",
+     "value": "₹300 cr",
+     "type": "PE / VC",
+     "path": "/d/amm-law-offices-dsk-legal-act-on-trefoil-300-crore-fundraise.html"
+    },
+    {
+     "headline": "DSK Legal acts on Hubtown ₹599 crore QIP",
+     "date": "17 Dec 2026",
+     "value": "₹599 cr",
+     "type": "IPO / ECM",
+     "path": "/d/dsk-legal-acts-on-hubtown-599-crore-qip.html"
+    },
+    {
+     "headline": "Fortis acquires Suguna Hospital for ₹277 crore; DSK Legal, CMJ Law Offices advise",
+     "date": "10 Dec 2026",
+     "value": "₹277 cr",
+     "type": "M&A / JV",
+     "path": "/d/fortis-acquires-suguna-hospital-for-277-crore-dsk-legal-cmj-law-offices-advise.html"
+    }
+   ]
+  },
+  {
+   "name": "Dua Associates",
+   "path": "/firm/dua-associates.html",
+   "records": 5,
+   "types": [
+    [
+     "Banking & Finance",
+     4
+    ],
+    [
+     "IPO / ECM",
+     1
+    ]
+   ],
+   "sectors": [
+    [
+     "Industrials",
+     2
+    ],
+    [
+     "BFSI",
+     1
+    ],
+    [
+     "Consumer & Retail",
+     1
+    ],
+    [
+     "Energy & Renewables",
+     1
+    ]
+   ],
+   "deals": [
+    {
+     "headline": "Dua Associates advises RateGain Travel Technologies on availing ₹340 crore financing from HDFC Bank",
+     "date": "19 Dec 2026",
+     "value": "₹340 cr",
+     "type": "Banking & Finance",
+     "path": "/d/dua-associates-advises-rategain-travel-technologies-on-availing-340-crore-financing-from-hdfc-bank.html"
+    },
+    {
+     "headline": "Dua Associates advises Piramal Finance on ₹125 crore financing for residential projects in Bengaluru",
+     "date": "21 Oct 2026",
+     "value": "₹125 cr",
+     "type": "Banking & Finance",
+     "path": "/d/dua-associates-advises-piramal-finance-on-125-crore-financing-for-residential-projects-in-bengaluru.html"
+    },
+    {
+     "headline": "Dua Associates advises Odyssey Energy Solutions on availing €7 million ECB from BIO",
+     "date": "21 Sept 2026",
+     "value": "",
+     "type": "Banking & Finance",
+     "path": "/d/dua-associates-advises-odyssey-energy-solutions-on-availing-7-million-ecb-from-bio.html"
+    },
+    {
+     "headline": "Dua Associates advises Piramal Finance on sanctioning ₹250 crore for Nimbus - The Palm Village",
+     "date": "13 Jul 2026",
+     "value": "₹250 cr",
+     "type": "Banking & Finance",
+     "path": "/d/dua-associates-advises-piramal-finance-on-sanctioning-250-crore-for-nimbus-the-palm-village.html"
+    },
+    {
+     "headline": "Dua Associates, Cooley advise Lingyi iTech on $1.06 billion IPO on Hong Kong SE",
+     "date": "2 Jul 2026",
+     "value": "$1.06 bn",
+     "type": "IPO / ECM",
+     "path": "/d/dua-associates-cooley-advises-lingyi-itech-on-106-billion-ipo-on-hong-kong-se.html"
+    }
+   ]
+  },
+  {
+   "name": "Duane Morris & Selvam",
+   "path": "/firm/duane-morris-and-selvam.html",
+   "records": 6,
+   "types": [
+    [
+     "IPO / ECM",
+     6
+    ]
+   ],
+   "sectors": [
+    [
+     "Industrials",
+     2
+    ],
+    [
+     "Metals & Mining",
+     2
+    ],
+    [
+     "Consumer & Retail",
+     1
+    ],
+    [
+     "Energy & Renewables",
+     1
+    ]
+   ],
+   "deals": [
+    {
+     "headline": "JSA, Duane Morris & Selvam act on Interarch QIP",
+     "date": "10 Dec 2026",
+     "value": "₹ 2",
+     "type": "IPO / ECM",
+     "path": "/d/jsa-duane-morris-selvam-act-on-interarch-qip.html"
+    },
+    {
+     "headline": "Trilegal, Dentons Link Legal, Duane Morris & Selvam act on Mahanadi Coalfields ₹8,981 crore IPO",
+     "date": "4 Dec 2026",
+     "value": "₹8,981 cr",
+     "type": "IPO / ECM",
+     "path": "/d/trilegal-dentons-link-legal-duane-morris-selvam-act-on-mahanadi-coalfields-8981-crore.html"
+    },
+    {
+     "headline": "Trilegal, Verist Law, TT&A, Duane Morris act on Kanohar Electricals ₹1,055 crore IPO",
+     "date": "21 Sept 2026",
+     "value": "₹1,055 cr",
+     "type": "IPO / ECM",
+     "path": "/d/trilegal-verist-law-tta-duane-morris-act-on-kanohar-electricals-1055-crore-ipo.html"
+    },
+    {
+     "headline": "JSA, CMS INDUSLAW, Duane Morris & Selvam act on Globus Spirits ₹200 crore QIP",
+     "date": "11 Aug 2026",
+     "value": "₹200 cr",
+     "type": "IPO / ECM",
+     "path": "/d/jsa-cms-induslaw-duane-morris-selvam-act-on-globus-spirits-200-crore-qip.html"
+    },
+    {
+     "headline": "CMS INDUSLAW, AZB & Partners, Duane Morris & Selvam act on Arvind ₹500 crore QIP",
+     "date": "11 Aug 2026",
+     "value": "₹500 cr",
+     "type": "IPO / ECM",
+     "path": "/d/cms-induslaw-azb-partners-duane-morris-selvam-act-on-arvind-500-crore-qip.html"
+    },
+    {
+     "headline": "JSA, Verist Law, Duane Morris & Selvam act on Manorama Industries ₹500 crore QIP",
+     "date": "6 Jul 2026",
+     "value": "₹500 cr",
+     "type": "IPO / ECM",
+     "path": "/d/jsa-verist-law-duane-morris-selvam-act-on-manoram-industries-500-crore-qip.html"
+    }
+   ]
+  },
+  {
+   "name": "Economic Laws Practice",
+   "path": "/firm/economic-laws-practice.html",
+   "records": 16,
+   "types": [
+    [
+     "M&A / JV",
+     11
+    ],
+    [
+     "IPO / ECM",
+     3
+    ],
+    [
+     "PE / VC",
+     2
+    ]
+   ],
+   "sectors": [
+    [
+     "Consumer & Retail",
+     7
+    ],
+    [
+     "Industrials",
+     3
+    ],
+    [
+     "Energy & Renewables",
+     2
+    ],
+    [
+     "Metals & Mining",
+     2
+    ]
+   ],
+   "deals": [
+    {
+     "headline": "ELP advises Embassy REIT on signing of hotel management agreement for Spark by Hilton Hinjewadi Embassy TechZone",
+     "date": "17 Dec 2026",
+     "value": "",
+     "type": "M&A / JV",
+     "path": "/d/elp-advises-embassy-reit-on-signing-of-hotel-management-agreement-for-spark-by-hilton-hinjewadi-embassy-techzone.html"
+    },
+    {
+     "headline": "ELP advises SLK Group on signing of hotels Pullman Bengaluru Airport, ibis Bengaluru Airport",
+     "date": "7 Dec 2026",
+     "value": "",
+     "type": "M&A / JV",
+     "path": "/d/elp-advises-slk-group-on-signing-of-hotels-pullman-bengaluru-airport-ibis-bengaluru-airport.html"
+    },
+    {
+     "headline": "ELP advises HRB Group on signing of a 31-key premium wilderness retreat on the edge of Nagarhole National Park",
+     "date": "4 Dec 2026",
+     "value": "",
+     "type": "M&A / JV",
+     "path": "/d/elp-advises-hrb-group-on-signing-of-a-31-key-premium-wilderness-retreat-on-the-edge-of-nagarhole-national-park.html"
+    },
+    {
+     "headline": "ELP advises Vihang Group on signing of two hotels with Radisson Group in Thane & Mira Bhayandar",
+     "date": "1 Dec 2026",
+     "value": "",
+     "type": "M&A / JV",
+     "path": "/d/elp-advises-vihang-group-on-signing-of-two-hotels-with-radisson-group-in-thane-mira-bhayandar.html"
+    },
+    {
+     "headline": "ELP advises IHCL on multi-hotel operating arrangement with Adani Airports",
+     "date": "27 Nov 2026",
+     "value": "",
+     "type": "M&A / JV",
+     "path": "/d/elp-advises-ihcl-on-multi-hotel-operating-arrangement-with-adani-airports.html"
+    },
+    {
+     "headline": "ELP advises IHCL on strategic franchise arrangement with Lords Hotels & Resorts",
+     "date": "24 Nov 2026",
+     "value": "",
+     "type": "M&A / JV",
+     "path": "/d/elp-advises-ihcl-on-strategic-franchise-arrangement-with-lords-hotels-resorts.html"
+    }
+   ]
+  },
+  {
+   "name": "Fox & Mandal",
+   "path": "/firm/fox-and-mandal.html",
+   "records": 5,
+   "types": [
+    [
+     "IPO / ECM",
+     3
+    ],
+    [
+     "M&A / JV",
+     2
+    ]
+   ],
+   "sectors": [
+    [
+     "Consumer & Retail",
+     1
+    ],
+    [
+     "FMCG",
+     1
+    ],
+    [
+     "Industrials",
+     1
+    ],
+    [
+     "Metals & Mining",
+     1
+    ]
+   ],
+   "deals": [
+    {
+     "headline": "Desai & Diwanji, Fox & Mandal act on Bombay Coated & Special Steels ₹185 crore IPO",
+     "date": "10 Nov 2026",
+     "value": "₹185 cr",
+     "type": "IPO / ECM",
+     "path": "/d/desai-diwanji-fox-mandal-bombay-coated-special-steels-185-crore-ipo.html"
+    },
+    {
+     "headline": "Fox & Mandal advised Asian Games medalist Jyothi Yarraji on brand promotion association with Cosmix",
+     "date": "5 Nov 2026",
+     "value": "",
+     "type": "M&A / JV",
+     "path": "/d/fox-mandal-advised-asian-games-medalist-jyothi-yarraji-on-brand-promotion-association-with-cosmix.html"
+    },
+    {
+     "headline": "Fox & Mandal, Shardul Amarchand Mangaldas act on Canada-based Infotech acquiring Zluri",
+     "date": "26 Oct 2026",
+     "value": "",
+     "type": "M&A / JV",
+     "path": "/d/fox-mandal-shardul-amarchand-mangaldas-act-on-canada-based-infotech-acquiring-zluri.html"
+    },
+    {
+     "headline": "Fox & Mandal advises Tenty Limited on proposed IPO",
+     "date": "21 Oct 2026",
+     "value": "",
+     "type": "IPO / ECM",
+     "path": "/d/fox-mandal-advises-tenty-limited-on-proposed-ipo.html"
+    },
+    {
+     "headline": "Fox & Mandal acts on SD International proposed IPO",
+     "date": "6 Oct 2026",
+     "value": "",
+     "type": "IPO / ECM",
+     "path": "/d/fox-mandal-acts-on-sd-international-proposed-ipo.html"
+    }
+   ]
+  },
+  {
+   "name": "Fox Mandal & Associates",
+   "path": "/firm/fox-mandal-and-associates.html",
+   "records": 8,
+   "types": [
+    [
+     "M&A / JV",
+     6
+    ],
+    [
+     "Banking & Finance",
+     1
+    ],
+    [
+     "PE / VC",
+     1
+    ]
+   ],
+   "sectors": [
+    [
+     "Industrials",
+     4
+    ],
+    [
+     "BFSI",
+     1
+    ],
+    [
+     "Consumer & Retail",
+     1
+    ],
+    [
+     "Pharma & Healthcare",
+     1
+    ]
+   ],
+   "deals": [
+    {
+     "headline": "Fox Mandal & Associates advises Mission of Mercy Hospital to partner with Narayana Health for its Park Street hospital",
+     "date": "3 Dec 2026",
+     "value": "₹100 cr",
+     "type": "M&A / JV",
+     "path": "/d/fox-mandal-associates-advises-mission-of-mercy-hospital-to-partner-with-narayana-health-for-its-park-street-hospital.html"
+    },
+    {
+     "headline": "Fox Mandal & Associates assists Nambiar Ensemble Residential Projects on acquisition of immovable properties in Karnataka",
+     "date": "1 Dec 2026",
+     "value": "",
+     "type": "M&A / JV",
+     "path": "/d/fox-mandal-associates-assists-nambiar-ensemble-residential-projects-on-acquisition-of-immovable-properties-in-karnataka.html"
+    },
+    {
+     "headline": "Fox Mandal & Associates advises Kotak Mahindra Investments on extending ₹300 crore+ to Adarsh Developers",
+     "date": "24 Nov 2026",
+     "value": "₹300 cr",
+     "type": "M&A / JV",
+     "path": "/d/fox-mandal-associates-advises-kotak-mahindra-investments-on-extending-300-crore-to-adarsh-developers.html"
+    },
+    {
+     "headline": "Fox Mandal & Associates advises Rockline Entertainments in M.S. Subbulakshmi biopic",
+     "date": "24 Sept 2026",
+     "value": "",
+     "type": "M&A / JV",
+     "path": "/d/fox-mandal-associates-advises-rockline-entertainments-in-ms-subbulakshmi-biopic.html"
+    },
+    {
+     "headline": "Fox Mandal & Associates advises on Brigade Enterprises’ entry into Coimbatore",
+     "date": "9 Sept 2026",
+     "value": "₹600 cr",
+     "type": "M&A / JV",
+     "path": "/d/fox-mandal-associates-advises-on-brigade-enterprises-entry-into-coimbatore.html"
+    },
+    {
+     "headline": "Fox Mandal & Associates advises landowners on revenue-sharing joint development with Puravankara in East Bengaluru",
+     "date": "14 Aug 2026",
+     "value": "",
+     "type": "M&A / JV",
+     "path": "/d/fox-mandal-associates-advises-landowners-on-revenue-sharing-joint-development-with-puravankara.html"
+    }
+   ]
+  },
+  {
+   "name": "GameChanger Law Advisors",
+   "path": "/firm/gamechanger-law-advisors.html",
+   "records": 7,
+   "types": [
+    [
+     "PE / VC",
+     7
+    ]
+   ],
+   "sectors": [
+    [
+     "Industrials",
+     4
+    ],
+    [
+     "Energy & Renewables",
+     2
+    ],
+    [
+     "Pharma & Healthcare",
+     1
+    ]
+   ],
+   "deals": [
+    {
+     "headline": "GameChanger Law advises investors on VyomIC $11.5 million fundraise",
+     "date": "29 Dec 2026",
+     "value": "$11.5 mn",
+     "type": "PE / VC",
+     "path": "/d/gamechanger-law-advises-investors-on-vyomic-115-million-fundraise.html"
+    },
+    {
+     "headline": "GameChanger Law advises investors on Anubal Fusion fundraise",
+     "date": "7 Dec 2026",
+     "value": "₹25 cr",
+     "type": "PE / VC",
+     "path": "/d/gamechanger-law-advises-investors-on-anubal-fusion-fundraise.html"
+    },
+    {
+     "headline": "GameChanger Law Advisors assists Speciale Invest and BYT Capital on investment in SUK-M",
+     "date": "30 Nov 2026",
+     "value": "",
+     "type": "PE / VC",
+     "path": "/d/gamechanger-law-advisors-assists-speciale-invest-and-byt-capital-on-investment-in-suk-m.html"
+    },
+    {
+     "headline": "Aritra Partners, GameChanger Law, Shardul Amarchand Mangaldas act on Arborum pre-Series fundraise",
+     "date": "24 Nov 2026",
+     "value": "",
+     "type": "PE / VC",
+     "path": "/d/aritra-partners-gamechanger-law-shardul-amarchand-mangaldas-act-on-arborum-pre-series-fundraise.html"
+    },
+    {
+     "headline": "Ikigai Law, GameChanger Law Advisors, Khaitan & Co act on Venomics AI pre-seed fundraise",
+     "date": "7 Nov 2026",
+     "value": "$2.7 mn",
+     "type": "PE / VC",
+     "path": "/d/ikigai-law-gamechanger-law-advisors-khaitan-co-act-on-venomics-ai-pre-seed-fundraise.html"
+    },
+    {
+     "headline": "GameChanger Law advises Speciale Invest on QNu Labs ₹200 crore Series A fundraise",
+     "date": "14 Sept 2026",
+     "value": "₹200 cr",
+     "type": "PE / VC",
+     "path": "/d/gamechanger-law-advises-speciale-invest-on-qnu-labs-200-crore-series-a-fundraise.html"
+    }
+   ]
+  },
+  {
+   "name": "Hogan Lovells",
+   "path": "/firm/hogan-lovells.html",
+   "records": 6,
+   "types": [
+    [
+     "IPO / ECM",
+     5
+    ],
+    [
+     "M&A / JV",
+     1
+    ]
+   ],
+   "sectors": [
+    [
+     "Energy & Renewables",
+     2
+    ],
+    [
+     "Industrials",
+     1
+    ],
+    [
+     "Metals & Mining",
+     1
+    ],
+    [
+     "Pharma & Healthcare",
+     1
+    ]
+   ],
+   "deals": [
+    {
+     "headline": "AZB, Cyril Amarchand Mangaldas, Hogan Lovells act on Blue Jet Healthcare ₹800 crore QIP",
+     "date": "15 Jul 2026",
+     "value": "₹800 cr",
+     "type": "IPO / ECM",
+     "path": "/d/azb-partners-cyril-amarchand-mangaldas-hogan-lovells-act-on-blue-jet-healthcare-800-crore-qip.html"
+    },
+    {
+     "headline": "Cyril Amarchand Mangaldas, AZB & Partners, Hogan Lovells act on Sterlite Technologies ₹1,500 crore QIP",
+     "date": "1 Jul 2026",
+     "value": "₹1,500 cr",
+     "type": "IPO / ECM",
+     "path": "/d/cyril-amarchand-mangaldas-azb-parnters-hogan-lovells-act-on-sterlite-technologies-1500-crore-qip.html"
+    },
+    {
+     "headline": "Craftsman Automation successfully raised ₹2,000 crore via QIP, placing 22,98,850 equity shares at ₹8,700 per share to institutional investors including HDFC MF, SBI MF, and HDFC Life.",
+     "date": "18 Jun 2026",
+     "value": "₹2,000 cr",
+     "type": "IPO / ECM",
+     "path": "/d/shardul-amarchand-mangaldas-jsa-hogan-lovells-act-on-craftsman-automation-2000-crore-qip.html"
+    },
+    {
+     "headline": "ACME Solar raises ₹2,800 cr via QIP; SAM, CAM and Hogan Lovells act",
+     "date": "8 Jun 2026",
+     "value": "₹2,800 cr",
+     "type": "IPO / ECM",
+     "path": "/d/acme-qip.html"
+    },
+    {
+     "headline": "CMR Green Technologies ₹630.6 crore offer-for-sale IPO advised by Crawford Bayley, DSK Legal, Hogan Lovells and Quillon Partners",
+     "date": "Jun 2026",
+     "value": "₹630.621 cr",
+     "type": "IPO / ECM",
+     "path": "/d/crawford-bayley-dsk-legal-hogan-lovells-quillon-partners-act-on-cmr-green-technologies-630-crore-ipo.html"
+    },
+    {
+     "headline": "ACME Solar completes ₹2,800 crore QIP in renewable energy play",
+     "date": "June 2026",
+     "value": "₹2,800 cr",
+     "type": "M&A / JV",
+     "path": "/d/shardul-amarchand-cyril-amarchand-hogan-lovells-act-on-acme-solar-2800-crore.html"
+    }
+   ]
+  },
+  {
+   "name": "Hogan Lovells Cadwalader",
+   "path": "/firm/hogan-lovells-cadwalader.html",
+   "records": 23,
+   "types": [
+    [
+     "IPO / ECM",
+     21
+    ],
+    [
+     "Banking & Finance",
+     1
+    ],
+    [
+     "PE / VC",
+     1
+    ]
+   ],
+   "sectors": [
+    [
+     "Industrials",
+     6
+    ],
+    [
+     "BFSI",
+     3
+    ],
+    [
+     "Energy & Renewables",
+     3
+    ],
+    [
+     "Metals & Mining",
+     3
+    ]
+   ],
+   "deals": [
+    {
+     "headline": "Cyril Amarchand Mangaldas, TT&A, Hogan Lovells Cadwalader act on Capri Loans ₹3,500 crore QIP",
+     "date": "23 Dec 2026",
+     "value": "₹3,500 cr",
+     "type": "IPO / ECM",
+     "path": "/d/cyril-amarchand-mangaldas-tta-hogan-lovells-cadwalader-act-on-capri-loans-3500-crore-qip.html"
+    },
+    {
+     "headline": "Khaitan & Co, JSA, Hogan Lovells Cadwalader act on Lalbaba Engineering ₹967 crore IPO",
+     "date": "19 Dec 2026",
+     "value": "₹967 cr",
+     "type": "IPO / ECM",
+     "path": "/d/khaitan-co-jsa-hogan-lovells-cadwalader-act-on-lalbaba-engineering-967-crore-ipo.html"
+    },
+    {
+     "headline": "Khaitan & Co, Trilegal, Hogan Lovells Cadwalader act on Milestone Gears ₹975 crore IPO",
+     "date": "17 Dec 2026",
+     "value": "₹975 cr",
+     "type": "IPO / ECM",
+     "path": "/d/khaitan-co-trilegal-hogan-lovells-cadwalader-act-on-milestone-gears-975-crore-ipo.html"
+    },
+    {
+     "headline": "Aegis Logistics closes ₹3,500-crore QIP; 28.93 million shares allocated at ₹1,210",
+     "date": "16 Nov 2026",
+     "value": "₹3,500 cr",
+     "type": "IPO / ECM",
+     "path": "/d/azb-hlc-cam-linklaters-act-on-aegis-logistics-3500-crore-qip.html"
+    },
+    {
+     "headline": "AZB & Partners, S&R Associates, Hogan Lovells Cadwalader acts on Paras Hospitals ₹1,450 crore IPO",
+     "date": "31 Oct 2026",
+     "value": "₹1,450 cr",
+     "type": "IPO / ECM",
+     "path": "/d/azb-partners-sr-associates-hogan-lovells-cadwalader-acts-on-paras-hospitals-1450-crore-ipo.html"
+    },
+    {
+     "headline": "Crawford Bayley, Trilegal, Hogan Lovells Cadwalader act on PTC Industries ₹1,800 crore QIP",
+     "date": "22 Oct 2026",
+     "value": "₹1,800 cr",
+     "type": "IPO / ECM",
+     "path": "/d/crawford-bayley-trilegal-hogan-lovells-cadwalader-act-on-ptc-industries-1800-crore-qip.html"
+    }
+   ]
+  },
+  {
+   "name": "IC RegFin Legal",
+   "path": "/firm/ic-regfin-legal.html",
+   "records": 9,
+   "types": [
+    [
+     "PE / VC",
+     5
+    ],
+    [
+     "M&A / JV",
+     4
+    ]
+   ],
+   "sectors": [
+    [
+     "Technology",
+     3
+    ],
+    [
+     "Consumer & Retail",
+     2
+    ],
+    [
+     "BFSI",
+     1
+    ],
+    [
+     "FMCG",
+     1
+    ]
+   ],
+   "deals": [
+    {
+     "headline": "IC RegFin Legal, TT&A, Aequitas act on Hocco securing ₹460 crore from Sofina Group",
+     "date": "24 Dec 2026",
+     "value": "₹460 cr",
+     "type": "PE / VC",
+     "path": "/d/ic-regfin-legal-tta-aequitas-act-on-hocco-securing-460-crore-from-sofina-group.html"
+    },
+    {
+     "headline": "Thinklaw, IC RegFin Legal act on VimproTech and Tips transferring businesses to LEAP India for ₹142 crore",
+     "date": "7 Dec 2026",
+     "value": "₹142 cr",
+     "type": "M&A / JV",
+     "path": "/d/thinklaw-advises-vimprotech-and-tips-on-142-crore-transfer-of-business-undertakings-to-leap-india.html"
+    },
+    {
+     "headline": "VERTICES PARTNERS, Shardul Amarchand Mangaldas, IC RegFin Legal act on Cüraa Series A fundraise",
+     "date": "17 Sept 2026",
+     "value": "₹40 cr",
+     "type": "PE / VC",
+     "path": "/d/vertices-partners-shardul-amarchand-mangaldas-ic-regfin-legal-act-on-craa-series-a-fundraise.html"
+    },
+    {
+     "headline": "IC RegFin Legal advises Oister Global on investment in Bombay Shaving Company",
+     "date": "15 Sept 2026",
+     "value": "",
+     "type": "M&A / JV",
+     "path": "/d/ic-regfin-legal-advises-oister-global-on-120-crore-investment-in-bombay-shaving-company.html"
+    },
+    {
+     "headline": "Imarticus Learning acquires Singapore's BELLS Institute of Higher Learning for ₹800 crore; IC RegFin Legal, Pioneer Legal advise",
+     "date": "11 Aug 2026",
+     "value": "₹800 cr",
+     "type": "M&A / JV",
+     "path": "/d/imarticus-learning-acquires-singapores-bells-institute-of-higher-learning-for-800-crore-ic-regfin-legal-pioneer-legal-ad.html"
+    },
+    {
+     "headline": "JSA, Collyer Law, Argus Partners, IC RegFin Legal act on Meesho's ₹202 crore acquisition of Kirana Club",
+     "date": "14 Jul 2026",
+     "value": "₹202 cr",
+     "type": "M&A / JV",
+     "path": "/d/jsa-collyer-law-ic-regfin-legal-act-on-meeshos-202-crore-acquisition-of-kirana-club.html"
+    }
+   ]
+  },
+  {
+   "name": "JSA",
+   "path": "/firm/jsa.html",
+   "records": 90,
+   "types": [
+    [
+     "PE / VC",
+     27
+    ],
+    [
+     "IPO / ECM",
+     21
+    ],
+    [
+     "M&A / JV",
+     20
+    ],
+    [
+     "Banking & Finance",
+     17
+    ]
+   ],
+   "sectors": [
+    [
+     "Technology",
+     17
+    ],
+    [
+     "Industrials",
+     14
+    ],
+    [
+     "Energy & Renewables",
+     12
+    ],
+    [
+     "Consumer & Retail",
+     11
+    ]
+   ],
+   "deals": [
+    {
+     "headline": "DSK Legal, JSA, Synapse, LexStart act on Creme Castle Series A fundraise",
+     "date": "22 Dec 2026",
+     "value": "$5 mn",
+     "type": "PE / VC",
+     "path": "/d/dsk-legal-jsa-synapse-lexstart-act-on-creme-castle-series-a-fundraise.html"
+    },
+    {
+     "headline": "Cyril Amarchand Mangaldas, JSA, Khaitan & Co act on Atomberg ₹1,329 crore IPO",
+     "date": "22 Dec 2026",
+     "value": "₹1,329 cr",
+     "type": "IPO / ECM",
+     "path": "/d/cyril-amarchand-mangaldas-jsa-khaitan-co-act-on-atomberg-1329-crore-ipo.html"
+    },
+    {
+     "headline": "CAM, Trilegal, JSA, Sidley Austin act on Veritas Finance ₹1,183 crore IPO",
+     "date": "21 Dec 2026",
+     "value": "₹1,183 cr",
+     "type": "IPO / ECM",
+     "path": "/d/cam-trilegal-jsa-sidley-austin-act-on-veritas-finance-1183-crore-ipo.html"
+    },
+    {
+     "headline": "Khaitan & Co, JSA, Hogan Lovells Cadwalader act on Lalbaba Engineering ₹967 crore IPO",
+     "date": "19 Dec 2026",
+     "value": "₹967 cr",
+     "type": "IPO / ECM",
+     "path": "/d/khaitan-co-jsa-hogan-lovells-cadwalader-act-on-lalbaba-engineering-967-crore-ipo.html"
+    },
+    {
+     "headline": "JSA advises lead investor A91 Partners on AidenAI $32 million Series A fundraise",
+     "date": "14 Dec 2026",
+     "value": "$32 mn",
+     "type": "PE / VC",
+     "path": "/d/jsa-advises-lead-investor-a91-partners-on-aidenai-32-million-series-a-fundraise.html"
+    },
+    {
+     "headline": "JSA advises Roadstar Infra on availing ₹2,753 crore financing from UBI, IIFCL",
+     "date": "12 Dec 2026",
+     "value": "₹2,753 cr",
+     "type": "Banking & Finance",
+     "path": "/d/jsa-advises-roadstar-infra-on-availing-2753-crore-financing-from-ubi-iifcl.html"
+    }
+   ]
+  },
+  {
+   "name": "Kanga & Co",
+   "path": "/firm/kanga-and-co.html",
+   "records": 9,
+   "types": [
+    [
+     "IPO / ECM",
+     7
+    ],
+    [
+     "M&A / JV",
+     2
+    ]
+   ],
+   "sectors": [
+    [
+     "Technology",
+     2
+    ],
+    [
+     "BFSI",
+     1
+    ],
+    [
+     "Consumer & Retail",
+     1
+    ],
+    [
+     "Energy & Renewables",
+     1
+    ]
+   ],
+   "deals": [
+    {
+     "headline": "Bharucha, Kanga & Co act on Swaraj Green Power and Fuel ₹1,100 crore proposed IPO",
+     "date": "24 Dec 2026",
+     "value": "₹1,100 cr",
+     "type": "IPO / ECM",
+     "path": "/d/bharucha-kanga-co-act-on-swaraj-green-power-and-fuel-1100-crore-proposed-ipo.html"
+    },
+    {
+     "headline": "Kanga & Co advises Anand Rathi Towers on ₹145 crore land acquisition in Worli, Mumbai",
+     "date": "17 Nov 2026",
+     "value": "₹145 cr",
+     "type": "M&A / JV",
+     "path": "/d/kanga-co-advises-anand-rathi-towers-on-145-crore-land-acquisition-in-worli-mumbai.html"
+    },
+    {
+     "headline": "Kanga & Co acts on Jai Parvati Forge ₹300 crore+ proposed IPO",
+     "date": "4 Nov 2026",
+     "value": "₹300 cr",
+     "type": "IPO / ECM",
+     "path": "/d/kanga-co-acts-on-jai-parvati-forge-300-crore-proposed-ipo.html"
+    },
+    {
+     "headline": "Anupam Rasayan India acquires controlling stake in Bliss GVS Pharma; Kanga & Co advises sellers",
+     "date": "28 Oct 2026",
+     "value": "",
+     "type": "M&A / JV",
+     "path": "/d/anupam-rasayan-india-acquires-controlling-stake-in-bliss-gvs-pharma-kanga-co-advises-sellers.html"
+    },
+    {
+     "headline": "Kanga & Co acts on Shankesh Jewellers ₹367 crore IPO",
+     "date": "16 Oct 2026",
+     "value": "₹367 cr",
+     "type": "IPO / ECM",
+     "path": "/d/kanga-co-acts-on-shankesh-jewellers-367-crore-ipo.html"
+    },
+    {
+     "headline": "Kanga & Co acts on Bandhan TMX ₹280 crore+ proposed IPO",
+     "date": "15 Oct 2026",
+     "value": "₹280 cr",
+     "type": "IPO / ECM",
+     "path": "/d/kanga-co-acts-on-bandhan-tmx-280-crore-proposed-ipo.html"
+    }
+   ]
+  },
+  {
+   "name": "Khaitan & Co",
+   "path": "/firm/khaitan-and-co.html",
+   "records": 133,
+   "types": [
+    [
+     "IPO / ECM",
+     44
+    ],
+    [
+     "M&A / JV",
+     42
+    ],
+    [
+     "PE / VC",
+     29
+    ],
+    [
+     "Banking & Finance",
+     12
+    ]
+   ],
+   "sectors": [
+    [
+     "Industrials",
+     27
+    ],
+    [
+     "Technology",
+     24
+    ],
+    [
+     "BFSI",
+     16
+    ],
+    [
+     "Energy & Renewables",
+     16
+    ]
+   ],
+   "deals": [
+    {
+     "headline": "Shardul Amarchand Mangaldas, Khaitan & Co, S&R Associates act on Oravel Stays ₹3,350 crore IPO",
+     "date": "24 Dec 2026",
+     "value": "₹3,350 cr",
+     "type": "IPO / ECM",
+     "path": "/d/shardul-amarchand-mangaldas-khaitan-co-sr-associates-act-on-oravel-stays-3350-crore-ipo.html"
+    },
+    {
+     "headline": "Shardul Amarchand Mangaldas, Khaitan & Co, Argus Partners act on TBX $30 million Series C fundraise",
+     "date": "23 Dec 2026",
+     "value": "$30 mn",
+     "type": "PE / VC",
+     "path": "/d/khaitan-co-advises-lead-investor-unbound-on-tbx-30-million-series-c-fundraise.html"
+    },
+    {
+     "headline": "Khaitan & Co advises Megaport on acquisition of Aryaka Networks",
+     "date": "22 Dec 2026",
+     "value": "",
+     "type": "M&A / JV",
+     "path": "/d/khaitan-co-advises-megaport-on-acquisition-of-aryaka-networks.html"
+    },
+    {
+     "headline": "Cyril Amarchand Mangaldas, JSA, Khaitan & Co act on Atomberg ₹1,329 crore IPO",
+     "date": "22 Dec 2026",
+     "value": "₹1,329 cr",
+     "type": "IPO / ECM",
+     "path": "/d/cyril-amarchand-mangaldas-jsa-khaitan-co-act-on-atomberg-1329-crore-ipo.html"
+    },
+    {
+     "headline": "Khaitan & Co, AZB act on Rafael Advanced Defense Systems - Centum Electronics joint venture",
+     "date": "22 Dec 2026",
+     "value": "",
+     "type": "PE / VC",
+     "path": "/d/khaitan-co-azb-act-on-rafael-advanced-defense-systems-centum-electronics-joint-venture.html"
+    },
+    {
+     "headline": "Khaitan & Co, Trilegal, Linklaters act on InCred Holding ₹1,494 crore IPO",
+     "date": "20 Dec 2026",
+     "value": "₹1,494 cr",
+     "type": "IPO / ECM",
+     "path": "/d/khaitan-co-trilegal-linklaters-act-on-incred-holding-1494-crore-ipo.html"
+    }
+   ]
+  },
+  {
+   "name": "Kochhar & Co",
+   "path": "/firm/kochhar-and-co.html",
+   "records": 9,
+   "types": [
+    [
+     "M&A / JV",
+     4
+    ],
+    [
+     "PE / VC",
+     3
+    ],
+    [
+     "Insolvency",
+     1
+    ],
+    [
+     "Regulatory",
+     1
+    ]
+   ],
+   "sectors": [
+    [
+     "Energy & Renewables",
+     3
+    ],
+    [
+     "Consumer & Retail",
+     2
+    ],
+    [
+     "Industrials",
+     2
+    ],
+    [
+     "Financial Services",
+     1
+    ]
+   ],
+   "deals": [
+    {
+     "headline": "Kochhar & Co assists S.R. Foundation on proposed investment in Rio Innobev",
+     "date": "3 Dec 2026",
+     "value": "",
+     "type": "M&A / JV",
+     "path": "/d/kochhar-co-assists-sr-foundation-on-proposed-investment-in-rio-innobev.html"
+    },
+    {
+     "headline": "Kochhar & Co advises EnerSys on India leg of its global acquisition of Ultralife Corporation",
+     "date": "28 Nov 2026",
+     "value": "",
+     "type": "M&A / JV",
+     "path": "/d/kochhar-co-advises-enersys-on-india-leg-of-its-global-acquisition-of-ultralife-corporation.html"
+    },
+    {
+     "headline": "Kochhar & Co advises Sarda Mines on sale of its dairy business",
+     "date": "10 Nov 2026",
+     "value": "",
+     "type": "PE / VC",
+     "path": "/d/kochhar-co-advises-sarda-mines-on-sale-of-its-dairy-business.html"
+    },
+    {
+     "headline": "Kochhar & Co advised Agrawal Infrabuild on submission of ₹1,200 crore resolution plan for Ludhiana Talwandi Toll Roads",
+     "date": "22 Oct 2026",
+     "value": "₹1,200 cr",
+     "type": "Insolvency",
+     "path": "/d/kochhar-co-advised-agrawal-infrabuild-on-submission-of-1200-crore-resolution-plan-for-ludhiana-talwandi-toll-roads.html"
+    },
+    {
+     "headline": "Kochhar & Co advises Samit Enterprises on follow-on investment in Australia-based SensOre",
+     "date": "15 Oct 2026",
+     "value": "",
+     "type": "M&A / JV",
+     "path": "/d/kochhar-co-advises-samit-enterprises-on-follow-on-investment-in-australia-based-sensore.html"
+    },
+    {
+     "headline": "Kochhar & Co advises investors on strategic stake acquisition in England-based Parklife Innovations",
+     "date": "15 Sept 2026",
+     "value": "",
+     "type": "PE / VC",
+     "path": "/d/kochhar-co-advises-investors-on-strategic-stake-acquisition-in-england-based-parklife-innovations.html"
+    }
+   ]
+  },
+  {
+   "name": "Latham & Watkins",
+   "path": "/firm/latham-and-watkins.html",
+   "records": 12,
+   "types": [
+    [
+     "IPO / ECM",
+     6
+    ],
+    [
+     "M&A / JV",
+     4
+    ],
+    [
+     "Banking & Finance",
+     1
+    ],
+    [
+     "PE / VC",
+     1
+    ]
+   ],
+   "sectors": [
+    [
+     "Technology",
+     5
+    ],
+    [
+     "Industrials",
+     3
+    ],
+    [
+     "BFSI",
+     1
+    ],
+    [
+     "Consumer & Retail",
+     1
+    ]
+   ],
+   "deals": [
+    {
+     "headline": "SAM, Khaitan, Latham & Watkins act as legal counsel on Razorpay’s proposed IPO with ₹2,700 cr fresh issue",
+     "date": "4 Dec 2026",
+     "value": "₹2,700 cr",
+     "type": "IPO / ECM",
+     "path": "/d/sam-khaitan-latham-watkins-act-as-legal-counsel-on-razorpays-proposed-ipo-with-2700-cr-fresh-issue.html"
+    },
+    {
+     "headline": "KIA to set up 2nd manufacturing unit in Andhra Pradesh; Shardul Amarchand Mangaldas, Latham & Watkins advise",
+     "date": "25 Nov 2026",
+     "value": "$2 bn",
+     "type": "M&A / JV",
+     "path": "/d/kia-to-set-up-2nd-manufacturing-unit-in-andhra-pradesh-shardul-amarchand-mangaldas-latham-watkins-advise.html"
+    },
+    {
+     "headline": "Khaitan, Latham, SAM, Linklaters act on Persistent Systems ₹4,264 crore QIP",
+     "date": "30 Oct 2026",
+     "value": "₹4,264 cr",
+     "type": "IPO / ECM",
+     "path": "/d/khaitan-latham-sam-linklaters-act-on-persistent-systems-4264-crore-qip.html"
+    },
+    {
+     "headline": "CAM, Khaitan, SAM, Latham act on Shiprocket ₹1,617 crore IPO",
+     "date": "19 Aug 2026",
+     "value": "₹1,617.48 cr",
+     "type": "IPO / ECM",
+     "path": "/d/cam-khaitan-sam-latham-act-on-shiprocket-1617-crore-ipo.html"
+    },
+    {
+     "headline": "Dhoot Transmission, India's No. 2 wiring harness manufacturer, completed a ₹3,067 cr book-built IPO with 74.21x subscription, listing at ₹1,200 per share (37.77% premium).",
+     "date": "17 Aug 2026",
+     "value": "₹3,066.89 cr",
+     "type": "IPO / ECM",
+     "path": "/d/cyril-amarchand-mangaldas-khaitan-co-latham-watkins-act-on-dhoot-transmission-3066-crore-ipo.html"
+    },
+    {
+     "headline": "Trilegal, Latham & Watkins, Goodwin act on Oxane Partners securing investment from TA Associates",
+     "date": "6 Aug 2026",
+     "value": "",
+     "type": "Banking & Finance",
+     "path": "/d/trilegal-latham-watkins-goodwin-act-on-oxane-partners-securing-investment-from-ta-associates.html"
+    }
+   ]
+  },
+  {
+   "name": "Legacy Law Offices",
+   "path": "/firm/legacy-law-offices.html",
+   "records": 17,
+   "types": [
+    [
+     "IPO / ECM",
+     17
+    ]
+   ],
+   "sectors": [
+    [
+     "Technology",
+     5
+    ],
+    [
+     "Energy & Renewables",
+     3
+    ],
+    [
+     "BFSI",
+     2
+    ],
+    [
+     "Consumer & Retail",
+     2
+    ]
+   ],
+   "deals": [
+    {
+     "headline": "Legacy Law Offices acts on HGS India IPO",
+     "date": "10 Nov 2026",
+     "value": "₹35 cr",
+     "type": "IPO / ECM",
+     "path": "/d/legacy-law-offices-acts-on-hgs-india-ipo.html"
+    },
+    {
+     "headline": "Legacy Law Offices acts on Solanki Mechanic Works IPO",
+     "date": "10 Oct 2026",
+     "value": "₹18 cr",
+     "type": "IPO / ECM",
+     "path": "/d/legacy-law-offices-acts-on-solanki-mechanic-works-ipo.html"
+    },
+    {
+     "headline": "Legacy Law Offices acts on Himalaya Nutravedics IPO",
+     "date": "9 Oct 2026",
+     "value": "₹26.5 cr",
+     "type": "IPO / ECM",
+     "path": "/d/legacy-law-offices-acts-on-himalaya-nutravedics-ipo.html"
+    },
+    {
+     "headline": "Legacy Law Offices acts on Auto Recycling Systems IPO",
+     "date": "8 Oct 2026",
+     "value": "₹72.26 cr",
+     "type": "IPO / ECM",
+     "path": "/d/legacy-law-offices-acts-on-auto-recycling-systems-ipo.html"
+    },
+    {
+     "headline": "Legacy Law Offices acts on SG Encon IPO",
+     "date": "6 Oct 2026",
+     "value": "₹75 cr",
+     "type": "IPO / ECM",
+     "path": "/d/legacy-law-offices-acts-on-sg-encon-ipo.html"
+    },
+    {
+     "headline": "MV Kini, Legacy Law Offices acts on Smart Roof Solar IPO",
+     "date": "5 Oct 2026",
+     "value": "₹43 cr",
+     "type": "IPO / ECM",
+     "path": "/d/mv-kini-legacy-law-offices-acts-on-smart-roof-solar-ipo.html"
+    }
+   ]
+  },
+  {
+   "name": "Linklaters",
+   "path": "/firm/linklaters.html",
+   "records": 23,
+   "types": [
+    [
+     "IPO / ECM",
+     12
+    ],
+    [
+     "Banking & Finance",
+     6
+    ],
+    [
+     "M&A / JV",
+     3
+    ],
+    [
+     "Disputes",
+     2
+    ]
+   ],
+   "sectors": [
+    [
+     "BFSI",
+     9
+    ],
+    [
+     "Technology",
+     5
+    ],
+    [
+     "Energy & Renewables",
+     4
+    ],
+    [
+     "Industrials",
+     3
+    ]
+   ],
+   "deals": [
+    {
+     "headline": "Khaitan & Co, Trilegal, Linklaters act on InCred Holding ₹1,494 crore IPO",
+     "date": "20 Dec 2026",
+     "value": "₹1,494 cr",
+     "type": "IPO / ECM",
+     "path": "/d/khaitan-co-trilegal-linklaters-act-on-incred-holding-1494-crore-ipo.html"
+    },
+    {
+     "headline": "Cyril Amarchand Mangaldas, S&R Associates, Linklaters act on Integris Medtech ₹1,112 crore IPO",
+     "date": "18 Dec 2026",
+     "value": "₹1,112 cr",
+     "type": "IPO / ECM",
+     "path": "/d/cyril-amarchand-mangaldas-sr-associates-linklaters-act-on-integris-medtech-1112-crore-ipo.html"
+    },
+    {
+     "headline": "Cyril Amarchand Mangaldas, Linklaters advise Adani Ports on acquisition of Evos",
+     "date": "25 Nov 2026",
+     "value": "",
+     "type": "Banking & Finance",
+     "path": "/d/cyril-amarchand-mangaldas-linklaters-advise-adani-ports-on-acquisition-of-evos.html"
+    },
+    {
+     "headline": "Bajaj Finance completes ₹11,700-crore QIP allotment of 114.15 million shares at ₹1,025",
+     "date": "17 Nov 2026",
+     "value": "₹11,700 cr",
+     "type": "IPO / ECM",
+     "path": "/d/cyril-amarchand-mangaldas-trilegal-linklaters-act-on-bajaj-finance-11700-crore-qip.html"
+    },
+    {
+     "headline": "Aegis Logistics closes ₹3,500-crore QIP; 28.93 million shares allocated at ₹1,210",
+     "date": "16 Nov 2026",
+     "value": "₹3,500 cr",
+     "type": "IPO / ECM",
+     "path": "/d/azb-hlc-cam-linklaters-act-on-aegis-logistics-3500-crore-qip.html"
+    },
+    {
+     "headline": "Shardul Amarchand Mangaldas, Cyril Amarchand Mangaldas, Linklaters act on Edelweiss Alternatives ₹1,200 crore IPO",
+     "date": "7 Nov 2026",
+     "value": "₹1,200 cr",
+     "type": "IPO / ECM",
+     "path": "/d/shardul-amarchand-mangaldas-cyril-amarchand-mangaldas-act-on-edelweiss-alternatives-1200-crore-ipo.html"
+    }
+   ]
+  },
+  {
+   "name": "Luthra and Luthra",
+   "path": "/firm/luthra-and-luthra.html",
+   "records": 11,
+   "types": [
+    [
+     "IPO / ECM",
+     5
+    ],
+    [
+     "Banking & Finance",
+     4
+    ],
+    [
+     "M&A / JV",
+     1
+    ],
+    [
+     "PE / VC",
+     1
+    ]
+   ],
+   "sectors": [
+    [
+     "Industrials",
+     5
+    ],
+    [
+     "Energy & Renewables",
+     4
+    ],
+    [
+     "Technology",
+     2
+    ]
+   ],
+   "deals": [
+    {
+     "headline": "Luthra advises HUDCO on sanctioning ₹5,000 crore to Adani Urban Developers for Dharavi Redevelopment Project",
+     "date": "21 Dec 2026",
+     "value": "₹5,000 cr",
+     "type": "Banking & Finance",
+     "path": "/d/luthra-advises-hudco-on-sanctioning-5000-crore-to-adani-urban-developers-for-dharavi-redevelopment-project.html"
+    },
+    {
+     "headline": "Luthra advises consortium of lenders on ₹1,891 crore financing for hybrid renewable energy project in Karnataka",
+     "date": "16 Dec 2026",
+     "value": "₹1,891 cr",
+     "type": "Banking & Finance",
+     "path": "/d/luthra-advises-consortium-of-lenders-on-1891-crore-financing-for-hybrid-renewable-energy-project-in-karnataka.html"
+    },
+    {
+     "headline": "Dentons Link Legal, Luthra act on Iris Global ₹200 crore+ proposed IPO",
+     "date": "17 Nov 2026",
+     "value": "₹200 cr",
+     "type": "IPO / ECM",
+     "path": "/d/dentons-link-legal-luthra-act-on-iris-global-200-crore-proposed-ipo.html"
+    },
+    {
+     "headline": "Luthra advises Maple Infrastructure Trust on ₹700 crore NCD issuance",
+     "date": "26 Oct 2026",
+     "value": "₹700 cr",
+     "type": "IPO / ECM",
+     "path": "/d/luthra-advises-maple-infrastructure-trust-on-700-crore-ncd-issuance.html"
+    },
+    {
+     "headline": "Luthra and Luthra acts on Armee Infotech on ₹300 crore IPO",
+     "date": "15 Oct 2026",
+     "value": "₹300 cr",
+     "type": "IPO / ECM",
+     "path": "/d/luthra-and-luthra-acts-on-armee-infotech-on-300-crore-ipo.html"
+    },
+    {
+     "headline": "Luthra acts on Rays of Belief ₹124 crore IPO",
+     "date": "22 Sept 2026",
+     "value": "₹124 cr",
+     "type": "IPO / ECM",
+     "path": "/d/luthra-and-luthra-acts-on-rays-of-belief-124-crore-ipo.html"
+    }
+   ]
+  },
+  {
+   "name": "Rajani Associates",
+   "path": "/firm/rajani-associates.html",
+   "records": 18,
+   "types": [
+    [
+     "IPO / ECM",
+     9
+    ],
+    [
+     "M&A / JV",
+     5
+    ],
+    [
+     "PE / VC",
+     3
+    ],
+    [
+     "Insolvency",
+     1
+    ]
+   ],
+   "sectors": [
+    [
+     "Industrials",
+     8
+    ],
+    [
+     "BFSI",
+     5
+    ],
+    [
+     "Energy & Renewables",
+     2
+    ],
+    [
+     "Pharma & Healthcare",
+     2
+    ]
+   ],
+   "deals": [
+    {
+     "headline": "Rajani Associates advises Automobile Corporation of India on buyback of shares",
+     "date": "14 Dec 2026",
+     "value": "₹29 cr",
+     "type": "M&A / JV",
+     "path": "/d/rajani-associates-advises-automobile-corporation-of-india-on-buyback-of-shares.html"
+    },
+    {
+     "headline": "Rajani Associates advises Quest Flow Controls on sale of stake to Jash Engineering",
+     "date": "12 Dec 2026",
+     "value": "",
+     "type": "M&A / JV",
+     "path": "/d/rajani-associates-advises-quest-flow-controls-on-sale-of-stake-to-jash-engineering.html"
+    },
+    {
+     "headline": "Rajani Associates, Saraf and Partners act on Redbrick Offices ₹530 crore fundraise",
+     "date": "25 Nov 2026",
+     "value": "₹530 cr",
+     "type": "PE / VC",
+     "path": "/d/rajani-associates-saraf-and-partners-act-on-redbrick-offices-530-crore-fundraise.html"
+    },
+    {
+     "headline": "Rajani Associates acts on Core4 Engineers IPO",
+     "date": "5 Nov 2026",
+     "value": "₹54.82 cr",
+     "type": "IPO / ECM",
+     "path": "/d/rajani-associates-acts-on-core4-engineers-ipo.html"
+    },
+    {
+     "headline": "Rajani Associates acts on Ravita Engineering Services ₹116 crore IPO",
+     "date": "31 Oct 2026",
+     "value": "₹116 cr",
+     "type": "IPO / ECM",
+     "path": "/d/rajani-associates-acts-on-ravita-engineering-services-116-crore-ipo.html"
+    },
+    {
+     "headline": "Rajani Associates acts on Scoobee Day Garments rights issue",
+     "date": "16 Oct 2026",
+     "value": "₹40.5 cr",
+     "type": "IPO / ECM",
+     "path": "/d/rajani-associates-acts-on-scoobee-day-garments-rights-issue.html"
+    }
+   ]
+  },
+  {
+   "name": "S&R Associates",
+   "path": "/firm/sandr-associates.html",
+   "records": 12,
+   "types": [
+    [
+     "IPO / ECM",
+     9
+    ],
+    [
+     "PE / VC",
+     2
+    ],
+    [
+     "M&A / JV",
+     1
+    ]
+   ],
+   "sectors": [
+    [
+     "Industrials",
+     5
+    ],
+    [
+     "Pharma & Healthcare",
+     3
+    ],
+    [
+     "Technology",
+     2
+    ],
+    [
+     "BFSI",
+     1
+    ]
+   ],
+   "deals": [
+    {
+     "headline": "Shardul Amarchand Mangaldas, Khaitan & Co, S&R Associates act on Oravel Stays ₹3,350 crore IPO",
+     "date": "24 Dec 2026",
+     "value": "₹3,350 cr",
+     "type": "IPO / ECM",
+     "path": "/d/shardul-amarchand-mangaldas-khaitan-co-sr-associates-act-on-oravel-stays-3350-crore-ipo.html"
+    },
+    {
+     "headline": "Kwality Wall’s scoops up 63.7% majority stake in Go Zero; Anagram Partners, S&R Associates advise",
+     "date": "22 Dec 2026",
+     "value": "",
+     "type": "PE / VC",
+     "path": "/d/kwality-walls-scoops-up-637-majority-stake-in-go-zero-anagram-partners-sr-associates-advise.html"
+    },
+    {
+     "headline": "Cyril Amarchand Mangaldas, S&R Associates, Sidley Austin act on Fibe ₹1,418 crore IPO",
+     "date": "22 Dec 2026",
+     "value": "₹1,418 cr",
+     "type": "IPO / ECM",
+     "path": "/d/cyril-amarchand-mangaldas-sr-associates-sidley-austin-act-on-fibe-1418-crore-ipo.html"
+    },
+    {
+     "headline": "Cyril Amarchand Mangaldas, S&R Associates, Linklaters act on Integris Medtech ₹1,112 crore IPO",
+     "date": "18 Dec 2026",
+     "value": "₹1,112 cr",
+     "type": "IPO / ECM",
+     "path": "/d/cyril-amarchand-mangaldas-sr-associates-linklaters-act-on-integris-medtech-1112-crore-ipo.html"
+    },
+    {
+     "headline": "Saraf & Partners, S&R advise on Fortis Healthcare's ₹2,182 crore acquisition of Gleneagles Healthcare India",
+     "date": "9 Dec 2026",
+     "value": "₹2,182 cr",
+     "type": "PE / VC",
+     "path": "/d/fortis-healthcare-acquires-gleneagles-healthcare-india-in-2182-crore-acquisition-saraf-partners-sr-associates-advise.html"
+    },
+    {
+     "headline": "AZB & Partners, S&R Associates, Hogan Lovells Cadwalader acts on Paras Hospitals ₹1,450 crore IPO",
+     "date": "31 Oct 2026",
+     "value": "₹1,450 cr",
+     "type": "IPO / ECM",
+     "path": "/d/azb-partners-sr-associates-hogan-lovells-cadwalader-acts-on-paras-hospitals-1450-crore-ipo.html"
+    }
+   ]
+  },
+  {
+   "name": "Saraf and Partners",
+   "path": "/firm/saraf-and-partners.html",
+   "records": 18,
+   "types": [
+    [
+     "PE / VC",
+     9
+    ],
+    [
+     "M&A / JV",
+     5
+    ],
+    [
+     "Banking & Finance",
+     1
+    ],
+    [
+     "Insolvency",
+     1
+    ]
+   ],
+   "sectors": [
+    [
+     "Technology",
+     6
+    ],
+    [
+     "Energy & Renewables",
+     3
+    ],
+    [
+     "Industrials",
+     3
+    ],
+    [
+     "Consumer & Retail",
+     2
+    ]
+   ],
+   "deals": [
+    {
+     "headline": "Saraf and Partners advises Brookfield Business Corporation on the India carve-out and restructuring of Multiplex Group",
+     "date": "24 Dec 2026",
+     "value": "",
+     "type": "M&A / JV",
+     "path": "/d/saraf-and-partners-advises-brookfield-business-corporation-on-the-india-carve-out-and-restructuring-of-multiplex-group.html"
+    },
+    {
+     "headline": "Saraf and Partners advises TR Capital on investment in VVDN Technologies",
+     "date": "23 Dec 2026",
+     "value": "",
+     "type": "PE / VC",
+     "path": "/d/saraf-and-partners-advises-tr-capital-on-investment-in-vvdn-technologies.html"
+    },
+    {
+     "headline": "Saraf and Partners advises August Energy on securing $25 million investment from PIDG",
+     "date": "17 Dec 2026",
+     "value": "$25 mn",
+     "type": "PE / VC",
+     "path": "/d/saraf-and-partners-advises-august-energy-on-securing-25-million-investment-from-pidg.html"
+    },
+    {
+     "headline": "Saraf and Partners advises JSW Infrastructure on joint venture with Royal Boskalis group",
+     "date": "12 Dec 2026",
+     "value": "",
+     "type": "PE / VC",
+     "path": "/d/saraf-and-partners-advises-jsw-infrastructure-on-joint-venture-with-royal-boskalis-group.html"
+    },
+    {
+     "headline": "Saraf & Partners, S&R advise on Fortis Healthcare's ₹2,182 crore acquisition of Gleneagles Healthcare India",
+     "date": "9 Dec 2026",
+     "value": "₹2,182 cr",
+     "type": "PE / VC",
+     "path": "/d/fortis-healthcare-acquires-gleneagles-healthcare-india-in-2182-crore-acquisition-saraf-partners-sr-associates-advise.html"
+    },
+    {
+     "headline": "Saraf and Partners acts for Resilient on Paytm block trade of ₹2,233 crore",
+     "date": "4 Dec 2026",
+     "value": "₹2,233 cr",
+     "type": "Regulatory",
+     "path": "/d/saraf-and-partners-acts-for-resilient-on-paytm-block-trade-of-2233-crore.html"
+    }
+   ]
+  },
+  {
+   "name": "Shardul Amarchand Mangaldas",
+   "path": "/firm/shardul-amarchand-mangaldas.html",
+   "records": 76,
+   "types": [
+    [
+     "IPO / ECM",
+     29
+    ],
+    [
+     "PE / VC",
+     18
+    ],
+    [
+     "M&A / JV",
+     14
+    ],
+    [
+     "Banking & Finance",
+     8
+    ]
+   ],
+   "sectors": [
+    [
+     "Industrials",
+     20
+    ],
+    [
+     "BFSI",
+     16
+    ],
+    [
+     "Energy & Renewables",
+     11
+    ],
+    [
+     "Technology",
+     10
+    ]
+   ],
+   "deals": [
+    {
+     "headline": "Shardul Amarchand Mangaldas, Khaitan & Co, S&R Associates act on Oravel Stays ₹3,350 crore IPO",
+     "date": "24 Dec 2026",
+     "value": "₹3,350 cr",
+     "type": "IPO / ECM",
+     "path": "/d/shardul-amarchand-mangaldas-khaitan-co-sr-associates-act-on-oravel-stays-3350-crore-ipo.html"
+    },
+    {
+     "headline": "Shardul Amarchand Mangaldas, Khaitan & Co, Argus Partners act on TBX $30 million Series C fundraise",
+     "date": "23 Dec 2026",
+     "value": "$30 mn",
+     "type": "PE / VC",
+     "path": "/d/khaitan-co-advises-lead-investor-unbound-on-tbx-30-million-series-c-fundraise.html"
+    },
+    {
+     "headline": "Shardul Amarchand Mangaldas advises Evonile Pharma on ₹884 crore rights issue",
+     "date": "17 Dec 2026",
+     "value": "₹884 cr",
+     "type": "IPO / ECM",
+     "path": "/d/shardul-amarchand-mangaldas-advises-evonile-pharma-on-884-crore-rights-issue.html"
+    },
+    {
+     "headline": "AZB, Shardul Amarchand Mangaldas, Sidley Austin act on AU Small Finance Bank ₹6,000 crore QIP",
+     "date": "16 Dec 2026",
+     "value": "₹6,000 cr",
+     "type": "IPO / ECM",
+     "path": "/d/azb-shardul-amarchand-mangaldas-sidley-austin-act-on-au-small-finance-bank-6000-crore-qip.html"
+    },
+    {
+     "headline": "SAM, CAM, Sidley Austin act on Poonawalla Fincorp ₹3,000 crore QIP",
+     "date": "12 Dec 2026",
+     "value": "₹3,000 cr",
+     "type": "IPO / ECM",
+     "path": "/d/shardul-amarchand-mangaldas-sidley-austin-act-on-poonawalla-fincorp-3000-crore-qip.html"
+    },
+    {
+     "headline": "Shardul Amarchand Mangaldas advises consortium of lenders led by SBI on debt restructuring of ACB (India) Limited",
+     "date": "12 Dec 2026",
+     "value": "₹2,861 cr",
+     "type": "Insolvency",
+     "path": "/d/shardul-amarchand-mangaldas-advises-consortium-of-lenders-led-by-sbi-on-debt-restructuring-of-acb-india-limited.html"
+    }
+   ]
+  },
+  {
+   "name": "Sidley Austin",
+   "path": "/firm/sidley-austin.html",
+   "records": 10,
+   "types": [
+    [
+     "IPO / ECM",
+     9
+    ],
+    [
+     "Regulatory",
+     1
+    ]
+   ],
+   "sectors": [
+    [
+     "BFSI",
+     4
+    ],
+    [
+     "Industrials",
+     2
+    ],
+    [
+     "Financial Services",
+     1
+    ],
+    [
+     "Metals & Mining",
+     1
+    ]
+   ],
+   "deals": [
+    {
+     "headline": "Cyril Amarchand Mangaldas, S&R Associates, Sidley Austin act on Fibe ₹1,418 crore IPO",
+     "date": "22 Dec 2026",
+     "value": "₹1,418 cr",
+     "type": "IPO / ECM",
+     "path": "/d/cyril-amarchand-mangaldas-sr-associates-sidley-austin-act-on-fibe-1418-crore-ipo.html"
+    },
+    {
+     "headline": "CAM, Trilegal, JSA, Sidley Austin act on Veritas Finance ₹1,183 crore IPO",
+     "date": "21 Dec 2026",
+     "value": "₹1,183 cr",
+     "type": "IPO / ECM",
+     "path": "/d/cam-trilegal-jsa-sidley-austin-act-on-veritas-finance-1183-crore-ipo.html"
+    },
+    {
+     "headline": "AZB, Shardul Amarchand Mangaldas, Sidley Austin act on AU Small Finance Bank ₹6,000 crore QIP",
+     "date": "16 Dec 2026",
+     "value": "₹6,000 cr",
+     "type": "IPO / ECM",
+     "path": "/d/azb-shardul-amarchand-mangaldas-sidley-austin-act-on-au-small-finance-bank-6000-crore-qip.html"
+    },
+    {
+     "headline": "SAM, CAM, Sidley Austin act on Poonawalla Fincorp ₹3,000 crore QIP",
+     "date": "12 Dec 2026",
+     "value": "₹3,000 cr",
+     "type": "IPO / ECM",
+     "path": "/d/shardul-amarchand-mangaldas-sidley-austin-act-on-poonawalla-fincorp-3000-crore-qip.html"
+    },
+    {
+     "headline": "CAM, TT&A, JSA, Sidley Austin act on AceVector ₹420 crore IPO",
+     "date": "9 Oct 2026",
+     "value": "₹420 cr",
+     "type": "IPO / ECM",
+     "path": "/d/cam-tta-jsa-sidley-austin-act-on-acevector-420-crore-ipo.html"
+    },
+    {
+     "headline": "JSA advises Belrise Industries on acquisition of Hyva India’s tipper body business",
+     "date": "10 Aug 2026",
+     "value": "₹1,700 cr",
+     "type": "IPO / ECM",
+     "path": "/d/jsa-advises-belrise-industries-on-acquisition-of-hyva-indias-tipper-body-business.html"
+    }
+   ]
+  },
+  {
+   "name": "Touchstone Partners",
+   "path": "/firm/touchstone-partners.html",
+   "records": 12,
+   "types": [
+    [
+     "PE / VC",
+     7
+    ],
+    [
+     "M&A / JV",
+     3
+    ],
+    [
+     "Banking & Finance",
+     1
+    ],
+    [
+     "Regulatory",
+     1
+    ]
+   ],
+   "sectors": [
+    [
+     "Industrials",
+     4
+    ],
+    [
+     "Technology",
+     4
+    ],
+    [
+     "BFSI",
+     2
+    ],
+    [
+     "Infrastructure",
+     1
+    ]
+   ],
+   "deals": [
+    {
+     "headline": "Touchstone Partners advises NEC India on acquisition of A5E Consulting",
+     "date": "24 Dec 2026",
+     "value": "",
+     "type": "M&A / JV",
+     "path": "/d/touchstone-partners-advises-nec-india-on-acquisition-of-a5e-consulting.html"
+    },
+    {
+     "headline": "Touchstone Partners advises Tencent on exit from Swiggy",
+     "date": "10 Nov 2026",
+     "value": "$104 mn",
+     "type": "M&A / JV",
+     "path": "/d/touchstone-partners-advises-tencent-on-exit-from-swiggy.html"
+    },
+    {
+     "headline": "DSK Legal, Touchstone Partners act on Stride Ventures' investment into Buildmex-Infra",
+     "date": "30 Oct 2026",
+     "value": "",
+     "type": "Banking & Finance",
+     "path": "/d/dsk-legal-touchstone-partners-act-on-stride-ventures-investment-into-buildmex-infra.html"
+    },
+    {
+     "headline": "Touchstone Partners advises Toothsi on multi-investor fundraise",
+     "date": "15 Oct 2026",
+     "value": "",
+     "type": "PE / VC",
+     "path": "/d/touchstone-partners-advises-toothsi-on-multi-investor-fundraise.html"
+    },
+    {
+     "headline": "Touchstone Partners advises Membrane Group on equity fundraise from Kurita Water Industries",
+     "date": "5 Oct 2026",
+     "value": "",
+     "type": "PE / VC",
+     "path": "/d/touchstone-partners-advises-membrane-group-on-equity-fundraise-from-kurita-water-industries.html"
+    },
+    {
+     "headline": "Shardul Amarchand Mangaldas, Khaitan, Touchstone Partners act on BizzNextgenFinance ₹215 crore Series A fundraise",
+     "date": "28 Sept 2026",
+     "value": "₹215 cr",
+     "type": "PE / VC",
+     "path": "/d/shardul-amarchand-mangaldas-khaitan-co-touchstone-partners-act-on-bizznextgenfinance-215-crore-series-a-fundraise.html"
+    }
+   ]
+  },
+  {
+   "name": "Trilegal",
+   "path": "/firm/trilegal.html",
+   "records": 97,
+   "types": [
+    [
+     "IPO / ECM",
+     47
+    ],
+    [
+     "M&A / JV",
+     23
+    ],
+    [
+     "PE / VC",
+     18
+    ],
+    [
+     "Banking & Finance",
+     5
+    ]
+   ],
+   "sectors": [
+    [
+     "Industrials",
+     21
+    ],
+    [
+     "Energy & Renewables",
+     18
+    ],
+    [
+     "Technology",
+     14
+    ],
+    [
+     "BFSI",
+     12
+    ]
+   ],
+   "deals": [
+    {
+     "headline": "CAM, Trilegal, JSA, Sidley Austin act on Veritas Finance ₹1,183 crore IPO",
+     "date": "21 Dec 2026",
+     "value": "₹1,183 cr",
+     "type": "IPO / ECM",
+     "path": "/d/cam-trilegal-jsa-sidley-austin-act-on-veritas-finance-1183-crore-ipo.html"
+    },
+    {
+     "headline": "Khaitan & Co, Trilegal, Linklaters act on InCred Holding ₹1,494 crore IPO",
+     "date": "20 Dec 2026",
+     "value": "₹1,494 cr",
+     "type": "IPO / ECM",
+     "path": "/d/khaitan-co-trilegal-linklaters-act-on-incred-holding-1494-crore-ipo.html"
+    },
+    {
+     "headline": "Trilegal advises Circulate Capital on $31 million equity investment commitment in Sree Sumangala",
+     "date": "19 Dec 2026",
+     "value": "₹300 cr",
+     "type": "M&A / JV",
+     "path": "/d/trilegal-advises-circulate-capital-on-31-million-equity-investment-commitment-in-sree-sumangala.html"
+    },
+    {
+     "headline": "Trilegal advises Style Union on ₹485 crore Series E fundraise",
+     "date": "18 Dec 2026",
+     "value": "₹485 cr",
+     "type": "PE / VC",
+     "path": "/d/trilegal-advises-style-union-on-485-crore-series-e-fundraise.html"
+    },
+    {
+     "headline": "Khaitan & Co, Trilegal, Hogan Lovells Cadwalader act on Milestone Gears ₹975 crore IPO",
+     "date": "17 Dec 2026",
+     "value": "₹975 cr",
+     "type": "IPO / ECM",
+     "path": "/d/khaitan-co-trilegal-hogan-lovells-cadwalader-act-on-milestone-gears-975-crore-ipo.html"
+    },
+    {
+     "headline": "Cyril Amarchand Mangaldas, Trilegal, A&O Shearman act on Encube ₹2,830 crore IPO",
+     "date": "11 Dec 2026",
+     "value": "₹2,830 cr",
+     "type": "IPO / ECM",
+     "path": "/d/cyril-amarchand-mangaldas-trilegal-act-on-encube-2830-crore-ipo.html"
+    }
+   ]
+  },
+  {
+   "name": "TT&A",
+   "path": "/firm/ttanda.html",
+   "records": 41,
+   "types": [
+    [
+     "PE / VC",
+     13
+    ],
+    [
+     "Banking & Finance",
+     12
+    ],
+    [
+     "IPO / ECM",
+     8
+    ],
+    [
+     "M&A / JV",
+     5
+    ]
+   ],
+   "sectors": [
+    [
+     "Technology",
+     12
+    ],
+    [
+     "BFSI",
+     9
+    ],
+    [
+     "Industrials",
+     6
+    ],
+    [
+     "Energy & Renewables",
+     5
+    ]
+   ],
+   "deals": [
+    {
+     "headline": "TT&A, A&O Shearman advise Asian Development Bank on sanctioning $200 million to Power Grid Corporation of India",
+     "date": "29 Dec 2026",
+     "value": "$200 mn",
+     "type": "Banking & Finance",
+     "path": "/d/tta-ao-shearman-advise-asian-development-bank-on-sanctioning-200-million-to-power-grid-corporation-of-india.html"
+    },
+    {
+     "headline": "IC RegFin Legal, TT&A, Aequitas act on Hocco securing ₹460 crore from Sofina Group",
+     "date": "24 Dec 2026",
+     "value": "₹460 cr",
+     "type": "PE / VC",
+     "path": "/d/ic-regfin-legal-tta-aequitas-act-on-hocco-securing-460-crore-from-sofina-group.html"
+    },
+    {
+     "headline": "Desai & Diwanji, TT&A act on Shapoorji Pallonji group's $390 million fundraise",
+     "date": "23 Dec 2026",
+     "value": "$390 mn",
+     "type": "Banking & Finance",
+     "path": "/d/desai-diwanji-tta-act-on-shapoorji-pallonji-groups-390-million-fundraise.html"
+    },
+    {
+     "headline": "Cyril Amarchand Mangaldas, TT&A, Hogan Lovells Cadwalader act on Capri Loans ₹3,500 crore QIP",
+     "date": "23 Dec 2026",
+     "value": "₹3,500 cr",
+     "type": "IPO / ECM",
+     "path": "/d/cyril-amarchand-mangaldas-tta-hogan-lovells-cadwalader-act-on-capri-loans-3500-crore-qip.html"
+    },
+    {
+     "headline": "Shardul Amarchand Mangaldas, HSF Kramer, TT&A, Baker Mckenzie act on British American Tobacco's complete exit from ITC Hotels",
+     "date": "3 Dec 2026",
+     "value": "₹23.4 billion",
+     "type": "PE / VC",
+     "path": "/d/shardul-amarchand-mangaldas-tta-baker-mckenzie-act-on-british-american-tobaccos-complete-exit-from-itc-hotels.html"
+    },
+    {
+     "headline": "Crane Ventures leads $14 million Series A fundraise of Green Aero; TT&A, Nilaya Legal, Anoma Legal advise",
+     "date": "30 Nov 2026",
+     "value": "$14 mn",
+     "type": "PE / VC",
+     "path": "/d/crane-ventures-leads-14-million-series-a-fundraise-of-green-aero-tta-nilaya-legal-anoma-legal-advise.html"
+    }
+   ]
+  },
+  {
+   "name": "Vertices Partners",
+   "path": "/firm/vertices-partners.html",
+   "records": 13,
+   "types": [
+    [
+     "PE / VC",
+     9
+    ],
+    [
+     "M&A / JV",
+     3
+    ],
+    [
+     "IPO / ECM",
+     1
+    ]
+   ],
+   "sectors": [
+    [
+     "Consumer & Retail",
+     5
+    ],
+    [
+     "Technology",
+     3
+    ],
+    [
+     "Industrials",
+     2
+    ],
+    [
+     "BFSI",
+     1
+    ]
+   ],
+   "deals": [
+    {
+     "headline": "VERTICES PARTNERS advises NEPRA on securing ₹110 crore investment from PIDG",
+     "date": "18 Dec 2026",
+     "value": "₹110 cr",
+     "type": "PE / VC",
+     "path": "/d/vertices-partners-advises-nepra-on-securing-110-crore-investment-from-pidg.html"
+    },
+    {
+     "headline": "Marico completes additional 20% Cosmix purchase for ₹113.65 crore, increasing ownership to 80%",
+     "date": "6 Nov 2026",
+     "value": "₹113.65 cr",
+     "type": "M&A / JV",
+     "path": "/d/vertices-partners-advises-marico-on-113-crore-stake-acquisition-in-cosmix.html"
+    },
+    {
+     "headline": "VERTICES PARTNERS acts on Karta AI seed fundraise",
+     "date": "29 Oct 2026",
+     "value": "₹28.52 cr",
+     "type": "PE / VC",
+     "path": "/d/vertices-partners-acts-on-karta-ai-seed-fundraise.html"
+    },
+    {
+     "headline": "VERTICES PARTNERS advises PLIX as Marico acquires additional stake for ₹1,012 crore",
+     "date": "9 Oct 2026",
+     "value": "₹1,012 cr",
+     "type": "M&A / JV",
+     "path": "/d/vertices-partners-advises-plix-as-marico-acquires-additional-stake-for-1012-crore.html"
+    },
+    {
+     "headline": "Samisti Legal, VERTICES PARTNERS act on Balwaan Krishi ₹100 crore Series B fundraise",
+     "date": "1 Oct 2026",
+     "value": "₹100 cr",
+     "type": "PE / VC",
+     "path": "/d/samisti-legal-vertices-partners-act-on-balwaan-krishi-100-crore-series-b-fundraise.html"
+    },
+    {
+     "headline": "Khaitan & Co, JSA, Hogan Lovells Cadwalader, VERTICES Partners act on Glass Wall Systems ₹427 crore IPO",
+     "date": "21 Sept 2026",
+     "value": "₹427 cr",
+     "type": "IPO / ECM",
+     "path": "/d/khaitan-co-jsa-hogan-lovells-cadwalader-vertices-partners-act-on-glass-wall-systems-427-crore-ipo.html"
+    }
+   ]
+  },
+  {
+   "name": "Vidhigya Associates",
+   "path": "/firm/vidhigya-associates.html",
+   "records": 9,
+   "types": [
+    [
+     "IPO / ECM",
+     7
+    ],
+    [
+     "Regulatory",
+     2
+    ]
+   ],
+   "sectors": [
+    [
+     "Consumer & Retail",
+     3
+    ],
+    [
+     "Industrials",
+     3
+    ],
+    [
+     "Energy & Renewables",
+     1
+    ],
+    [
+     "Metals & Mining",
+     1
+    ]
+   ],
+   "deals": [
+    {
+     "headline": "Vidhigya Associates advises Modi family on additional stake acquisition and open offer for The South India Paper Mills",
+     "date": "3 Dec 2026",
+     "value": "",
+     "type": "Regulatory",
+     "path": "/d/vidhigya-associates-advises-modi-family-on-additional-stake-acquisition-and-open-offer-for-the-south-india-paper-mills.html"
+    },
+    {
+     "headline": "Vidhigya Associates acts on Nityas Gems & Jewellery ₹108 crore IPO",
+     "date": "14 Oct 2026",
+     "value": "₹108 cr",
+     "type": "IPO / ECM",
+     "path": "/d/vidhigya-associates-acts-on-nityas-gems-jewellery-108-crore-ipo.html"
+    },
+    {
+     "headline": "Vidhigya Associates acts on A-One Steels India ₹405 crore IPO",
+     "date": "8 Oct 2026",
+     "value": "₹405 cr",
+     "type": "IPO / ECM",
+     "path": "/d/vidhigya-associates-acts-on-a-one-steels-india-405-crore-ipo.html"
+    },
+    {
+     "headline": "Vidhigya Associates acts on Swastika Infra’s ₹200 crore IPO and pre-IPO placement",
+     "date": "7 Oct 2026",
+     "value": "₹200 cr",
+     "type": "IPO / ECM",
+     "path": "/d/vidhigya-associates-acts-on-swastika-infras-200-crore-ipo-and-pre-ipo-placement.html"
+    },
+    {
+     "headline": "Vidhigya Associates acts on Adroit Industries' ₹150 crore IPO",
+     "date": "30 Sept 2026",
+     "value": "₹150 cr",
+     "type": "IPO / ECM",
+     "path": "/d/vidhigya-associates-acts-on-adroit-industries-150-crore-ipo.html"
+    },
+    {
+     "headline": "Vidhigya Associates acts on Veegaland Homes ₹210 crore IPO",
+     "date": "22 Sept 2026",
+     "value": "₹210 cr",
+     "type": "IPO / ECM",
+     "path": "/d/vidhigya-associates-acts-on-veegaland-homes-210-crore-ipo.html"
+    }
+   ]
+  }
+ ]
 }
