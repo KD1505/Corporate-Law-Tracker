@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T07:18:46.670Z",
+  "generatedAt": "2026-12-29T12:11:26.622Z",
   "groups": [
     {
       "headlineKey": "sammaan capital limited updates",
@@ -336,8 +336,15 @@
     },
     {
       "headlineKey": "astron paper board mill limited corporate insolvency resolution process",
-      "count": 20,
+      "count": 21,
       "entries": [
+        {
+          "id": "NSE-rss-af6e1ba2e699c078ad19dd",
+          "headline": "Astron Paper & Board Mill Limited: Corporate Insolvency Resolution Process",
+          "time": "29 Dec 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.in/corporate/ASTRON_29122026133002_Intimation.pdf"
+        },
         {
           "id": "nse-ASTRON-09-Dec-2026190103",
           "headline": "Astron Paper & Board Mill Limited: Corporate Insolvency Resolution Process",
@@ -435,13 +442,6 @@
           "time": "16 Sept 2026",
           "kind": "needs-research",
           "source": "https://nsearchives.nseindia.com/corporate/ASTRON_16092026161054_Intimation_regarding_E_Voting_in_4th_CoC.pdf"
-        },
-        {
-          "id": "nse-ASTRON-16-Sep-2026160958",
-          "headline": "Astron Paper & Board Mill Limited: Corporate Insolvency Resolution Process",
-          "time": "16 Sept 2026",
-          "kind": "needs-research",
-          "source": "https://nsearchives.nseindia.com/corporate/ASTRON_16092026160948_Intimation_regarding_delay_in_conducting_AGM.pdf"
         }
       ]
     },
@@ -1444,6 +1444,82 @@
       ]
     },
     {
+      "headlineKey": "future consumer limited corporate insolvency resolution process",
+      "count": 10,
+      "entries": [
+        {
+          "id": "NSE-rss-7c9ca0352d552bb70f956a",
+          "headline": "Future Consumer Limited: Corporate Insolvency Resolution Process",
+          "time": "29 Dec 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.in/corporate/FCEL1_29122026143816_List_of_Creditors_15_dec_2026.pdf"
+        },
+        {
+          "id": "nse-FCONSUMER-30-Nov-2026160726",
+          "headline": "Future Consumer Limited: Corporate Insolvency Resolution Process",
+          "time": "30 Nov 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.in/corporate/FCEL1_30112026160715_Postponement_4th_CoC.pdf"
+        },
+        {
+          "id": "nse-FCONSUMER-29-Nov-2026124856",
+          "headline": "Future Consumer Limited: Corporate Insolvency Resolution Process",
+          "time": "29 Nov 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.in/corporate/FCEL1_29112026124847_Intimation_for_4th_meeting_of_CoC_of_Future_Consumer_Limited.pdf"
+        },
+        {
+          "id": "nse-FCONSUMER-26-Oct-2026154018",
+          "headline": "Future Consumer Limited: Corporate Insolvency Resolution Process",
+          "time": "26 Oct 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.com/corporate/FCEL1_26102026154011_Intimation_of_Postponement_3rd_CoC26102026.pdf"
+        },
+        {
+          "id": "nse-FCONSUMER-22-Oct-2026112644",
+          "headline": "Future Consumer Limited: Corporate Insolvency Resolution Process",
+          "time": "22 Oct 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.com/corporate/FCEL1_22102026112633_Intimation_of_3rd_Meeting_of_CoC.pdf"
+        },
+        {
+          "id": "nse-FCONSUMER-07-Oct-2026161417",
+          "headline": "Future Consumer Limited: Corporate Insolvency Resolution Process",
+          "time": "7 Oct 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.com/corporate/FCEL1_07102026161409_Corrigendum_Form_G_FCL_with_covering_letter07102026.pdf"
+        },
+        {
+          "id": "nse-FCONSUMER-11-Sep-2026172049",
+          "headline": "Future Consumer Limited: Corporate Insolvency Resolution Process",
+          "time": "11 Sept 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.com/corporate/FCEL1_11092026172040_Form_G_FCL_with_covering_letter.pdf"
+        },
+        {
+          "id": "nse-FCONSUMER-26-Aug-2026115110",
+          "headline": "Future Consumer Limited: Corporate Insolvency Resolution Process",
+          "time": "26 Aug 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.com/corporate/FCEL1_26082026115101_Intimation_of_2nd_Meeting_of_CoC.pdf"
+        },
+        {
+          "id": "nse-FCONSUMER-02-Aug-2026130333",
+          "headline": "Future Consumer Limited: Corporate Insolvency Resolution Process",
+          "time": "2 Aug 2026",
+          "kind": "deal",
+          "source": "https://nsearchives.nseindia.com/corporate/FCEL1_02082026130321_Intimation_for_first_meeting_of_Committee_of_Creditors.pdf"
+        },
+        {
+          "id": "nse-FCONSUMER-08-Jul-2026200451",
+          "headline": "Future Consumer Limited: Corporate Insolvency Resolution Process",
+          "time": "8 Jul 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.com/corporate/FCEL1_08072026200441_20260708-FCL-Intimation_of_NCLT_Order_Final_signed.pdf"
+        }
+      ]
+    },
+    {
       "headlineKey": "power grid corporation of india limited acquisition",
       "count": 10,
       "entries": [
@@ -2027,75 +2103,6 @@
           "time": "14 Jul 2026",
           "kind": "deal",
           "source": "https://nsearchives.nseindia.com/corporate/SIMBHALS_14072026133456_Final_Annoucement_on_Judgement_on_Stay_Vacated_CIRP.pdf"
-        }
-      ]
-    },
-    {
-      "headlineKey": "future consumer limited corporate insolvency resolution process",
-      "count": 9,
-      "entries": [
-        {
-          "id": "nse-FCONSUMER-30-Nov-2026160726",
-          "headline": "Future Consumer Limited: Corporate Insolvency Resolution Process",
-          "time": "30 Nov 2026",
-          "kind": "deal",
-          "source": "https://nsearchives.nseindia.in/corporate/FCEL1_30112026160715_Postponement_4th_CoC.pdf"
-        },
-        {
-          "id": "nse-FCONSUMER-29-Nov-2026124856",
-          "headline": "Future Consumer Limited: Corporate Insolvency Resolution Process",
-          "time": "29 Nov 2026",
-          "kind": "deal",
-          "source": "https://nsearchives.nseindia.in/corporate/FCEL1_29112026124847_Intimation_for_4th_meeting_of_CoC_of_Future_Consumer_Limited.pdf"
-        },
-        {
-          "id": "nse-FCONSUMER-26-Oct-2026154018",
-          "headline": "Future Consumer Limited: Corporate Insolvency Resolution Process",
-          "time": "26 Oct 2026",
-          "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/FCEL1_26102026154011_Intimation_of_Postponement_3rd_CoC26102026.pdf"
-        },
-        {
-          "id": "nse-FCONSUMER-22-Oct-2026112644",
-          "headline": "Future Consumer Limited: Corporate Insolvency Resolution Process",
-          "time": "22 Oct 2026",
-          "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/FCEL1_22102026112633_Intimation_of_3rd_Meeting_of_CoC.pdf"
-        },
-        {
-          "id": "nse-FCONSUMER-07-Oct-2026161417",
-          "headline": "Future Consumer Limited: Corporate Insolvency Resolution Process",
-          "time": "7 Oct 2026",
-          "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/FCEL1_07102026161409_Corrigendum_Form_G_FCL_with_covering_letter07102026.pdf"
-        },
-        {
-          "id": "nse-FCONSUMER-11-Sep-2026172049",
-          "headline": "Future Consumer Limited: Corporate Insolvency Resolution Process",
-          "time": "11 Sept 2026",
-          "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/FCEL1_11092026172040_Form_G_FCL_with_covering_letter.pdf"
-        },
-        {
-          "id": "nse-FCONSUMER-26-Aug-2026115110",
-          "headline": "Future Consumer Limited: Corporate Insolvency Resolution Process",
-          "time": "26 Aug 2026",
-          "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/FCEL1_26082026115101_Intimation_of_2nd_Meeting_of_CoC.pdf"
-        },
-        {
-          "id": "nse-FCONSUMER-02-Aug-2026130333",
-          "headline": "Future Consumer Limited: Corporate Insolvency Resolution Process",
-          "time": "2 Aug 2026",
-          "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/FCEL1_02082026130321_Intimation_for_first_meeting_of_Committee_of_Creditors.pdf"
-        },
-        {
-          "id": "nse-FCONSUMER-08-Jul-2026200451",
-          "headline": "Future Consumer Limited: Corporate Insolvency Resolution Process",
-          "time": "8 Jul 2026",
-          "kind": "needs-research",
-          "source": "https://nsearchives.nseindia.com/corporate/FCEL1_08072026200441_20260708-FCL-Intimation_of_NCLT_Order_Final_signed.pdf"
         }
       ]
     },
@@ -3170,6 +3177,54 @@
           "time": "8 Jul 2026",
           "kind": "disclosure",
           "source": "https://nsearchives.nseindia.com/corporate/SBIN_08072026202646_BSE_NSE_SBIFML_08072026.pdf"
+        }
+      ]
+    },
+    {
+      "headlineKey": "indiamart intermesh limited acquisition including agreement to acquire",
+      "count": 6,
+      "entries": [
+        {
+          "id": "NSE-rss-837c7a78916ffb54b06c38",
+          "headline": "Indiamart Intermesh Limited: Acquisition (including agreement to acquire)",
+          "time": "29 Dec 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_17528_WebXMLFile_20261229_155535912.xml"
+        },
+        {
+          "id": "NSE-rss-41dffd889c177e79f36290",
+          "headline": "Indiamart Intermesh Limited: Acquisition (including agreement to acquire)",
+          "time": "29 Dec 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_17528_WebXMLFile_20261229_155509696.xml"
+        },
+        {
+          "id": "NSE-rss-ffc6a3704af1fe728e5ec7",
+          "headline": "Indiamart Intermesh Limited: Acquisition (including agreement to acquire)",
+          "time": "29 Dec 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_17528_WebXMLFile_20261229_155155119.xml"
+        },
+        {
+          "id": "NSE-rss-f0b420a5ecf9bd03a48692",
+          "headline": "Indiamart Intermesh Limited: Acquisition (including agreement to acquire)",
+          "time": "29 Dec 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_17528_WebXMLFile_20261229_145204473.xml"
+        },
+        {
+          "id": "NSE-rss-854694a3036419240f0680",
+          "headline": "Indiamart Intermesh Limited: Acquisition (including agreement to acquire)",
+          "time": "29 Dec 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_17528_WebXMLFile_20261229_144854223.xml"
+        },
+        {
+          "id": "NSE-rss-f5609b2632aea863912664",
+          "headline": "Indiamart Intermesh Limited: Acquisition (including agreement to acquire)",
+          "time": "29 Dec 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_17528_WebXMLFile_20261229_144040223.xml"
         }
       ]
     },
@@ -7541,6 +7596,33 @@
       ]
     },
     {
+      "headlineKey": "samvardhana motherson international limited acquisition",
+      "count": 3,
+      "entries": [
+        {
+          "id": "NSE-rss-b7c34827e4a4966f3aa22c",
+          "headline": "Samvardhana Motherson International Limited: Acquisition",
+          "time": "29 Dec 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.in/corporate/MOTHERSON_29122026154919_Update_on_acquisition.pdf"
+        },
+        {
+          "id": "NSE-rss-91227a8ec1e19da4599ca4",
+          "headline": "Samvardhana Motherson International Limited: Acquisition",
+          "time": "16 Dec 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.in/corporate/MOTHERSON_16122026115153_Acquisition_Integrated.pdf"
+        },
+        {
+          "id": "NSE-rss-ba1a1596ef1725e1c9bfed",
+          "headline": "Samvardhana Motherson International Limited: Acquisition",
+          "time": "16 Dec 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.in/corporate/MOTHERSON_16122026114739_Acquisition_Akebono.pdf"
+        }
+      ]
+    },
+    {
       "headlineKey": "grasim industries limited general updates",
       "count": 3,
       "entries": [
@@ -10997,6 +11079,46 @@
       ]
     },
     {
+      "headlineKey": "s h kelkar and company limited acquisition of to be incorporated companies",
+      "count": 2,
+      "entries": [
+        {
+          "id": "NSE-rss-8a09e02ff9aa9f7a2e80f2",
+          "headline": "S H Kelkar and Company Limited: Acquisition of 'to be incorporated companies'",
+          "time": "29 Dec 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_13234_WebXMLFile_20261229_160459816.xml"
+        },
+        {
+          "id": "NSE-rss-8b12c06a1d52c9ad726245",
+          "headline": "S H Kelkar and Company Limited: Acquisition of 'to be incorporated companies'",
+          "time": "29 Dec 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_13234_WebXMLFile_20261229_154439803.xml"
+        }
+      ]
+    },
+    {
+      "headlineKey": "s h kelkar and company limited acquisition",
+      "count": 2,
+      "entries": [
+        {
+          "id": "NSE-rss-429ffdc97485f922ce3324",
+          "headline": "S H Kelkar and Company Limited: Acquisition",
+          "time": "29 Dec 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.in/corporate/ankita_bhanushali_keva_co_in_29122026145224_SHKSEItimationincopoartionofKIPLsigned.pdf"
+        },
+        {
+          "id": "nse-SHK-01-Dec-2026153430",
+          "headline": "S H Kelkar and Company Limited: Acquisition",
+          "time": "1 Dec 2026",
+          "kind": "needs-research",
+          "source": "https://nsearchives.nseindia.in/corporate/9152077850_01122026153422_BMOUTCOME01122026.pdf"
+        }
+      ]
+    },
+    {
       "headlineKey": "bharat forge limited acquisition including agreement to acquire",
       "count": 2,
       "entries": [
@@ -11593,26 +11715,6 @@
           "time": "16 Dec 2026",
           "kind": "needs-research",
           "source": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/24463bed-bf71-4f78-86b0-64d4e8f95132.pdf"
-        }
-      ]
-    },
-    {
-      "headlineKey": "samvardhana motherson international limited acquisition",
-      "count": 2,
-      "entries": [
-        {
-          "id": "NSE-rss-91227a8ec1e19da4599ca4",
-          "headline": "Samvardhana Motherson International Limited: Acquisition",
-          "time": "16 Dec 2026",
-          "kind": "needs-research",
-          "source": "https://nsearchives.nseindia.in/corporate/MOTHERSON_16122026115153_Acquisition_Integrated.pdf"
-        },
-        {
-          "id": "NSE-rss-ba1a1596ef1725e1c9bfed",
-          "headline": "Samvardhana Motherson International Limited: Acquisition",
-          "time": "16 Dec 2026",
-          "kind": "needs-research",
-          "source": "https://nsearchives.nseindia.in/corporate/MOTHERSON_16122026114739_Acquisition_Akebono.pdf"
         }
       ]
     },
@@ -12293,66 +12395,6 @@
           "time": "2 Nov 2026",
           "kind": "needs-research",
           "source": "https://nsearchives.nseindia.com/corporate/ARVINDFASN_02112026184243_BM_Outcome_Acquisition_Q2_02112026.pdf"
-        }
-      ]
-    },
-    {
-      "headlineKey": "narayana hrudayalaya ltd demerger",
-      "count": 2,
-      "entries": [
-        {
-          "id": "nse-NH-30-Nov-2026160643",
-          "headline": "Narayana Hrudayalaya Ltd.: Demerger",
-          "time": "30 Nov 2026",
-          "kind": "deal",
-          "source": "https://nsearchives.nseindia.in/corporate/Narayana_30112026160608_SEDemerger_Effective_date_Intimation_Nov_30_2026.pdf"
-        },
-        {
-          "id": "nse-NH-04-Nov-2026223023",
-          "headline": "Narayana Hrudayalaya Ltd.: Demerger",
-          "time": "4 Nov 2026",
-          "kind": "deal",
-          "source": "https://nsearchives.nseindia.com/corporate/Narayana_04112026222839_SE-Order_-NHIC_Demerger.pdf"
-        }
-      ]
-    },
-    {
-      "headlineKey": "capri global capital limited general updates",
-      "count": 2,
-      "entries": [
-        {
-          "id": "nse-CGCL-28-Nov-2026200014",
-          "headline": "Capri Global Capital Limited: General Updates",
-          "time": "28 Nov 2026",
-          "kind": "disclosure",
-          "source": "https://nsearchives.nseindia.in/corporate/CGCL_28112026195956_Revised_Outcome_of_BM_28112026.pdf"
-        },
-        {
-          "id": "nse-CGCL-14-Oct-2026192916",
-          "headline": "Capri Global Capital Limited: General Updates",
-          "time": "14 Oct 2026",
-          "kind": "disclosure",
-          "source": "https://nsearchives.nseindia.com/corporate/CGCL_14102026192904_Outcome_of_Board_Meeting.pdf"
-        }
-      ]
-    },
-    {
-      "headlineKey": "craftsman automation limited general updates",
-      "count": 2,
-      "entries": [
-        {
-          "id": "nse-CRAFTSMAN-28-Nov-2026183209",
-          "headline": "Craftsman Automation Limited: General Updates",
-          "time": "28 Nov 2026",
-          "kind": "disclosure",
-          "source": "https://nsearchives.nseindia.in/corporate/CRAFTSMAN_28112026183153_Outcomesigned.pdf"
-        },
-        {
-          "id": "nse-CRAFTSMAN-08-Jul-2026171837",
-          "headline": "Craftsman Automation Limited: General Updates",
-          "time": "8 Jul 2026",
-          "kind": "disclosure",
-          "source": "https://nsearchives.nseindia.com/corporate/CRAFTSMAN_08072026171732_CraftsmanSEIntimationSolarcraftsigned.pdf"
         }
       ]
     }

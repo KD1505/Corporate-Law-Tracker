@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T07:18:46.675Z",
-  "totalExceptions": 1776,
+  "generatedAt": "2026-12-29T12:11:26.629Z",
+  "totalExceptions": 1791,
   "queued": 500,
   "note": "A bounded editor review queue, not a claim that all flagged entries have been manually checked.",
   "items": [
@@ -4638,6 +4638,156 @@
       ]
     },
     {
+      "id": "NSE-rss-4b306d25a1821e04ec6356",
+      "headline": "Foseco India Limited: Acquisition",
+      "kind": "needs-research",
+      "importance": "lo",
+      "score": 13,
+      "reasons": [
+        "Generic filing headline without material transaction facts"
+      ]
+    },
+    {
+      "id": "NSE-rss-8a09e02ff9aa9f7a2e80f2",
+      "headline": "S H Kelkar and Company Limited: Acquisition of 'to be incorporated companies'",
+      "kind": "needs-research",
+      "importance": "lo",
+      "score": 13,
+      "reasons": [
+        "The filing notice names a type of event but gives no details of it"
+      ]
+    },
+    {
+      "id": "NSE-rss-837c7a78916ffb54b06c38",
+      "headline": "Indiamart Intermesh Limited: Acquisition (including agreement to acquire)",
+      "kind": "needs-research",
+      "importance": "lo",
+      "score": 13,
+      "reasons": [
+        "The filing notice names a type of event but gives no details of it"
+      ]
+    },
+    {
+      "id": "NSE-rss-41dffd889c177e79f36290",
+      "headline": "Indiamart Intermesh Limited: Acquisition (including agreement to acquire)",
+      "kind": "needs-research",
+      "importance": "lo",
+      "score": 13,
+      "reasons": [
+        "The filing notice names a type of event but gives no details of it"
+      ]
+    },
+    {
+      "id": "NSE-rss-ffc6a3704af1fe728e5ec7",
+      "headline": "Indiamart Intermesh Limited: Acquisition (including agreement to acquire)",
+      "kind": "needs-research",
+      "importance": "lo",
+      "score": 13,
+      "reasons": [
+        "The filing notice names a type of event but gives no details of it"
+      ]
+    },
+    {
+      "id": "NSE-rss-b7c34827e4a4966f3aa22c",
+      "headline": "Samvardhana Motherson International Limited: Acquisition",
+      "kind": "needs-research",
+      "importance": "lo",
+      "score": 13,
+      "reasons": [
+        "Generic filing headline without material transaction facts"
+      ]
+    },
+    {
+      "id": "NSE-rss-8b12c06a1d52c9ad726245",
+      "headline": "S H Kelkar and Company Limited: Acquisition of 'to be incorporated companies'",
+      "kind": "needs-research",
+      "importance": "lo",
+      "score": 13,
+      "reasons": [
+        "The filing notice names a type of event but gives no details of it"
+      ]
+    },
+    {
+      "id": "NSE-rss-429ffdc97485f922ce3324",
+      "headline": "S H Kelkar and Company Limited: Acquisition",
+      "kind": "needs-research",
+      "importance": "lo",
+      "score": 13,
+      "reasons": [
+        "Generic filing headline without material transaction facts"
+      ]
+    },
+    {
+      "id": "NSE-rss-f0b420a5ecf9bd03a48692",
+      "headline": "Indiamart Intermesh Limited: Acquisition (including agreement to acquire)",
+      "kind": "needs-research",
+      "importance": "lo",
+      "score": 13,
+      "reasons": [
+        "The filing notice names a type of event but gives no details of it"
+      ]
+    },
+    {
+      "id": "NSE-rss-854694a3036419240f0680",
+      "headline": "Indiamart Intermesh Limited: Acquisition (including agreement to acquire)",
+      "kind": "needs-research",
+      "importance": "lo",
+      "score": 13,
+      "reasons": [
+        "The filing notice names a type of event but gives no details of it"
+      ]
+    },
+    {
+      "id": "NSE-rss-c502536d426aa7bfa3309f",
+      "headline": "Hero Motors Limited: Acquisition (including agreement to acquire)",
+      "kind": "needs-research",
+      "importance": "lo",
+      "score": 13,
+      "reasons": [
+        "The filing notice names a type of event but gives no details of it"
+      ]
+    },
+    {
+      "id": "NSE-rss-f5609b2632aea863912664",
+      "headline": "Indiamart Intermesh Limited: Acquisition (including agreement to acquire)",
+      "kind": "needs-research",
+      "importance": "lo",
+      "score": 13,
+      "reasons": [
+        "The filing notice names a type of event but gives no details of it"
+      ]
+    },
+    {
+      "id": "NSE-rss-c63a1910c4dfd25795fcc7",
+      "headline": "Asian Energy Services Limited: Press Release",
+      "kind": "needs-research",
+      "importance": "lo",
+      "score": 13,
+      "reasons": [
+        "Broad exchange update lacks a specific evidenced economic transaction or closing"
+      ]
+    },
+    {
+      "id": "NSE-rss-34f17a2023277d80820ee1",
+      "headline": "Bafna Pharmaceuticals Limited: Acquisition of 'to be incorporated companies'",
+      "kind": "needs-research",
+      "importance": "lo",
+      "score": 13,
+      "reasons": [
+        "The filing notice names a type of event but gives no details of it"
+      ]
+    },
+    {
+      "id": "NSE-rss-2d1e9a3d5a81f6b1e598ac",
+      "headline": "Banaras Beads Limited: Updates",
+      "kind": "needs-research",
+      "importance": "lo",
+      "score": 13,
+      "reasons": [
+        "Broad exchange update lacks a specific evidenced economic transaction or closing"
+      ]
+    },
+    {
       "id": "NSE-rss-62472b4d0f88f3e0251bf2",
       "headline": "DCM Shriram Limited: Acquisition",
       "kind": "needs-research",
@@ -4855,156 +5005,6 @@
       "score": 13,
       "reasons": [
         "Generic filing headline without material transaction facts"
-      ]
-    },
-    {
-      "id": "nse-ARKADE-16-Dec-2026233227",
-      "headline": "Arkade Developers Limited: Press Release",
-      "kind": "needs-research",
-      "importance": "lo",
-      "score": 13,
-      "reasons": [
-        "Broad exchange update lacks a specific evidenced economic transaction or closing"
-      ]
-    },
-    {
-      "id": "nse-HONASA-16-Dec-2026230249",
-      "headline": "Honasa Consumer Limited: Acquisition",
-      "kind": "needs-research",
-      "importance": "lo",
-      "score": 13,
-      "reasons": [
-        "Generic filing headline without material transaction facts"
-      ]
-    },
-    {
-      "id": "nse-GMRPUI-16-Dec-2026225105",
-      "headline": "GMR Power and Urban Infra Limited: Acquisition",
-      "kind": "needs-research",
-      "importance": "lo",
-      "score": 13,
-      "reasons": [
-        "Generic filing headline without material transaction facts"
-      ]
-    },
-    {
-      "id": "nse-APARINDS-16-Dec-2026203605",
-      "headline": "Apar Industries Limited: Acquisition",
-      "kind": "needs-research",
-      "importance": "lo",
-      "score": 13,
-      "reasons": [
-        "The filing notice names a type of event but gives no details of it"
-      ]
-    },
-    {
-      "id": "nse-GRASIM-16-Dec-2026195941",
-      "headline": "Grasim Industries Limited: Acquisition",
-      "kind": "needs-research",
-      "importance": "lo",
-      "score": 13,
-      "reasons": [
-        "Generic filing headline without material transaction facts"
-      ]
-    },
-    {
-      "id": "nse-KMEW-16-Dec-2026195507",
-      "headline": "Knowledge Marine & Engineering Works Limited: Amalgamation/Merger",
-      "kind": "needs-research",
-      "importance": "lo",
-      "score": 13,
-      "reasons": [
-        "The filing notice names a type of event but gives no details of it"
-      ]
-    },
-    {
-      "id": "nse-INDGN-16-Dec-2026194822",
-      "headline": "Indegene Limited: Acquisition",
-      "kind": "needs-research",
-      "importance": "lo",
-      "score": 13,
-      "reasons": [
-        "The filing notice names a type of event but gives no details of it"
-      ]
-    },
-    {
-      "id": "nse-HFCL-16-Dec-2026180806",
-      "headline": "HFCL Limited: Updates",
-      "kind": "needs-research",
-      "importance": "lo",
-      "score": 13,
-      "reasons": [
-        "Broad exchange update lacks a specific evidenced economic transaction or closing"
-      ]
-    },
-    {
-      "id": "nse-CRAFTSMAN-16-Dec-2026173451",
-      "headline": "Craftsman Automation Limited: Updates",
-      "kind": "needs-research",
-      "importance": "lo",
-      "score": 13,
-      "reasons": [
-        "Broad exchange update lacks a specific evidenced economic transaction or closing"
-      ]
-    },
-    {
-      "id": "nse-SUDARSCHEM-16-Dec-2026165811",
-      "headline": "Sudarshan Chemical Industries Limited: Acquisition",
-      "kind": "needs-research",
-      "importance": "lo",
-      "score": 13,
-      "reasons": [
-        "The filing notice names a type of event but gives no details of it"
-      ]
-    },
-    {
-      "id": "nse-ARVIND-16-Dec-2026161613",
-      "headline": "Arvind Limited: Acquisition",
-      "kind": "needs-research",
-      "importance": "lo",
-      "score": 13,
-      "reasons": [
-        "The filing notice names a type of event but gives no details of it"
-      ]
-    },
-    {
-      "id": "nse-MODIS-16-Dec-2026153930",
-      "headline": "Modis Navnirman Limited: Press Release",
-      "kind": "needs-research",
-      "importance": "lo",
-      "score": 13,
-      "reasons": [
-        "Broad exchange update lacks a specific evidenced economic transaction or closing"
-      ]
-    },
-    {
-      "id": "nse-HINDALCO-16-Dec-2026153438",
-      "headline": "Hindalco Industries Limited: Press Release",
-      "kind": "needs-research",
-      "importance": "lo",
-      "score": 13,
-      "reasons": [
-        "Broad exchange update lacks a specific evidenced economic transaction or closing"
-      ]
-    },
-    {
-      "id": "nse-PHOENIXLTD-16-Dec-2026150353",
-      "headline": "The Phoenix Mills Limited: Acquisition",
-      "kind": "needs-research",
-      "importance": "lo",
-      "score": 13,
-      "reasons": [
-        "The filing notice names a type of event but gives no details of it"
-      ]
-    },
-    {
-      "id": "nse-ULTRACEMCO-16-Dec-2026132933",
-      "headline": "UltraTech Cement Limited: Acquisition",
-      "kind": "needs-research",
-      "importance": "lo",
-      "score": 13,
-      "reasons": [
-        "The filing notice names a type of event but gives no details of it"
       ]
     }
   ]
