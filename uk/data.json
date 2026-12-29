@@ -276,12 +276,12 @@
       "jurisdiction": "UK",
       "category": "Transactions",
       "title": "McCormick / Unilever Foods",
-      "eventDate": "2026-11-25",
+      "eventDate": "2026-12-15",
       "status": "Phase 1 — proposed undertakings under consideration",
       "sector": "Consumer goods",
-      "fact": "The CMA said on 25 November that McCormick's proposed disposal of the Colman's brand to an approved purchaser could address its competition concerns. It is considering the undertakings; clearance has not been established. The Foods combination was announced on 31 March.",
+      "fact": "The CMA has until 27 January 2027 to decide whether to accept McCormick's proposed sale of the Colman's brand in place of a Phase 2 investigation. It can extend that to 25 March for special reasons. Its decision, published on 15 December, requires a buyer to be signed and found suitable before the undertakings are accepted. Clearance has not been established. The Foods combination was announced on 31 March.",
       "analysis": "The case illustrates how anticipated competition remedies can change the economic perimeter of a deal. A buyer must test whether any divestment would undermine the investment thesis or financing model.",
-      "watch": "Check the CMA for consultation, final acceptance or referral, purchaser approval and any subsequent changes to the deal perimeter.",
+      "watch": "Named buyer for Colman’s, the CMA consultation on that buyer and the undertakings, then the 27 January 2027 decision date.",
       "sources": [
         {
           "name": "CMA case",
@@ -314,13 +314,17 @@
         {
           "name": "CMA remedy announcement — 25 November",
           "url": "https://www.gov.uk/government/news/mccormick-offers-remedies-to-resolve-competition-concerns-in-unilever-foods-deal"
+        },
+        {
+          "name": "CMA decision that undertakings might be accepted, published 15 December 2026",
+          "url": "https://assets.publishing.service.gov.uk/media/6b2010adb13e8be19e32d1ae/McCormick-Unilever_full_text_decision.pdf"
         }
       ],
       "related": [
         "merger-control",
         "valuation"
       ],
-      "verifiedOn": "2026-11-25",
+      "verifiedOn": "2026-12-27",
       "dealType": "Cross-border M&A",
       "parties": [
         [
@@ -391,7 +395,7 @@
         }
       ],
       "financing": "The announcement identifies Citi, Goldman Sachs Bank USA and Morgan Stanley Senior Funding as bridge financing providers; the intended permanent funding includes new debt and cash.",
-      "regulatory": "The CMA's concerns relate to dry ingredient mixes and dry sauces sold to UK retailers. It considers proposed undertakings potentially acceptable; final acceptance or Phase 2 referral remains to be established. Other regulatory and transaction conditions remain relevant.",
+      "regulatory": "The CMA's concerns relate to dry ingredient mixes and dry sauces sold to UK retailers. It considers proposed undertakings potentially acceptable, subject to an upfront buyer and public consultation; it has until 27 January 2027, extendable to 25 March, to accept them or refer to Phase 2. Other regulatory and transaction conditions remain relevant.",
       "timeline": [
         {
           "date": "2026-03-31",
@@ -412,11 +416,17 @@
           "date": "2026-11-25",
           "event": "CMA said the proposed undertakings may address competition concerns; no final acceptance established",
           "source": "https://www.gov.uk/government/news/mccormick-offers-remedies-to-resolve-competition-concerns-in-unilever-foods-deal"
+        },
+        {
+          "date": "2026-12-15",
+          "event": "CMA published its decision that the undertakings might be accepted",
+          "source": "https://assets.publishing.service.gov.uk/media/6b2010adb13e8be19e32d1ae/McCormick-Unilever_full_text_decision.pdf"
         }
       ],
       "legalWork": "Carve-out perimeter, transition services, tax structuring, financing commitments and remedy allocation should be negotiated together. Assess whether a required divestment would undermine the economics of the combined foods business.",
       "interview": "How does a carve-out differ from a simple share acquisition, and what happens to the financing case if competition remedies remove profitable brands?",
       "factSources": [
+        "https://assets.publishing.service.gov.uk/media/6b2010adb13e8be19e32d1ae/McCormick-Unilever_full_text_decision.pdf",
         "https://www.gov.uk/government/news/mccormick-offers-remedies-to-resolve-competition-concerns-in-unilever-foods-deal",
         "https://www.gov.uk/cma-cases/mccormick-slash-unilever-merger-inquiry",
         "https://www.unilever.com/news/press-and-media/press-releases/2026/unilever-announces-the-combination-of-unilever-foods-with-mccormick/",
@@ -447,7 +457,7 @@
         }
       ],
       "research": {
-        "reviewedOn": "2026-11-25",
+        "reviewedOn": "2026-12-27",
         "claims": [
           {
             "heading": "Perimeter and consideration",
@@ -577,6 +587,18 @@
               }
             ],
             "qualification": "documented"
+          },
+          {
+            "heading": "Remedy timetable and buyer condition",
+            "text": "The proposed package would divest the entire Colman's brand globally with recipes, know-how and dedicated production assets. The CMA would accept it only after McCormick has signed with a buyer the CMA considers suitable. No upfront buyer had been identified in the 25 November decision, which describes a sales process that had attracted interest.",
+            "evidence": [
+              {
+                "url": "https://assets.publishing.service.gov.uk/media/6b2010adb13e8be19e32d1ae/McCormick-Unilever_full_text_decision.pdf",
+                "publisher": "CMA",
+                "locator": "Paragraphs 8, 15–18 and 25"
+              }
+            ],
+            "qualification": "documented"
           }
         ],
         "workstreams": [
@@ -640,6 +662,11 @@
             "title": "CMA remedy announcement",
             "url": "https://www.gov.uk/government/news/mccormick-offers-remedies-to-resolve-competition-concerns-in-unilever-foods-deal",
             "purpose": "Proposed Colman's disposal and next procedural stage"
+          },
+          {
+            "title": "CMA decision that undertakings might be accepted, published 15 December 2026",
+            "url": "https://assets.publishing.service.gov.uk/media/6b2010adb13e8be19e32d1ae/McCormick-Unilever_full_text_decision.pdf",
+            "purpose": "Colman’s divestment package, upfront buyer condition and decision timetable"
           }
         ],
         "openQuestions": [
@@ -653,7 +680,12 @@
           "greencore-bakkavor"
         ]
       },
-      "evidenceScope": "25 November lifecycle update based on dated official indexed extracts; direct case-page retrieval returned an older snapshot. Prior dossier evidence retained; this is not independent certification."
+      "evidenceScope": "25 November lifecycle update based on dated official indexed extracts; direct case-page retrieval returned an older snapshot. Prior dossier evidence retained; this is not independent certification.",
+      "deadline": {
+        "date": "2027-01-27",
+        "label": "CMA decision on whether to accept undertakings (extendable)",
+        "source": "https://assets.publishing.service.gov.uk/media/6b2010adb13e8be19e32d1ae/McCormick-Unilever_full_text_decision.pdf"
+      }
     },
     {
       "id": "sky-itv",
@@ -5242,7 +5274,7 @@
     {
       "jurisdiction": "UK",
       "category": "Transactions",
-      "verifiedOn": "2026-11-24",
+      "verifiedOn": "2026-12-27",
       "id": "prologis-segro",
       "title": "Prologis / SEGRO",
       "eventDate": "2026-10-27",
@@ -5260,8 +5292,8 @@
         ]
       ],
       "structure": "Recommended share offer with partial cash alternative, proposed Part 26 scheme.",
-      "fact": "Prologis announced a recommended offer for SEGRO in August 2026; SEGRO reports shareholder approval on 28 September. The CMA invited comments on 27 October. Completion is not established.",
-      "regulatory": "CMA invitation to comment recorded 27 October; the target reported shareholder approval and expected H1 2027 closing subject to remaining conditions.",
+      "fact": "Prologis announced a recommended offer for SEGRO in August 2026; SEGRO reports shareholder approval on 28 September. The CMA comment period ran from 27 October to 10 November; its formal inquiry had not launched at the recorded review. Completion is not established.",
+      "regulatory": "The CMA comment period closed on 10 November 2026. Its timetable lists the formal launch and Phase 1 deadline as to be confirmed. The target reported shareholder approval and expected H1 2027 closing subject to remaining conditions.",
       "analysis": "The published procedural milestone identifies regulatory risk, not a completed or prohibited transaction. Transaction economics require separate issuer or party evidence.",
       "legalWork": "Assess logistics property market definition, customer alternatives and geographic overlap; avoid equating pre-notification with formal inquiry.",
       "watch": "Subsequent CMA decision or formal start.",
@@ -11710,7 +11742,7 @@
       "jurisdiction": "UK",
       "category": "Transactions",
       "title": "AkzoNobel / Axalta",
-      "eventDate": "2026-11-25",
+      "eventDate": "2026-12-14",
       "announcedOn": "2025-11-18",
       "status": "Phase 1; undertakings under consideration",
       "sector": "Chemicals and coatings",
@@ -11725,12 +11757,12 @@
           "Axalta Coating Systems Ltd."
         ]
       ],
-      "fact": "On 25 November 2026 the CMA indicated that a proposed disposal of AkzoNobel's vehicle refinish coatings business across the EEA, UK and Switzerland might resolve UK competition concerns. The proposal is not an approval. The parties originally agreed an all-share combination in November 2025.",
+      "fact": "The CMA has until 27 January 2027 to decide whether to accept a proposed sale of AkzoNobel's vehicle refinish coatings business across the EEA, UK and Switzerland in place of a Phase 2 investigation. It can extend that to 25 March for special reasons. The proposal is not an approval. The parties originally agreed an all-share combination in November 2025.",
       "analysis": "A multinational remedy must preserve the divested business as a viable competitive constraint. The commercial diligence question is whether separation of intellectual property, supply contracts and personnel alters the original synergy case. The proposed remedy creates a transaction-design problem beyond the initial competition analysis. The relevant divestment perimeter must be capable of maintaining effective competition after separation, not simply transferring a collection of assets. Brands, formulation rights, manufacturing access, technical support, distribution arrangements and customer relationships may be commercially interdependent. The parties may therefore need to identify transitional dependencies and test the prospective purchaser's ability to operate the business. The geographic scope of the proposed disposal is wider than the UK competition concern; that does not establish clearance in another jurisdiction. The original all-share structure also requires a distinct valuation analysis. Exchange ratios determine relative equity ownership under the announced assumptions; enterprise value includes a capital-structure dimension and cannot be used as the cash consideration paid to either set of shareholders. Share price changes can alter the economic value of the exchanged equity even where the ratio is fixed. Any later amendment, dividend adjustment or change to the regulatory remedy may affect shareholder economics and the synergy case. No assertion is made here that such changes have occurred beyond the documented proposal.",
-      "watch": "Track CMA consultation, purchaser assessment, final undertakings and completion conditions.",
+      "watch": "CMA consultation and purchaser assessment, then the 27 January 2027 decision date and completion conditions.",
       "structure": "All-stock merger of equals under the announced Dutch holding company structure; exchange terms stated at signing.",
       "financing": "The original announcement described share consideration and a conditional special cash dividend; current funding, adjustments and actual leverage have not been reconciled.",
-      "regulatory": "CMA Phase 1 concerns relate to vehicle refinish coatings in the UK. The regulator is considering the offered divestment and will consult; binding acceptance and UK clearance remain outstanding.",
+      "regulatory": "CMA Phase 1 concerns relate to vehicle refinish coatings in the UK. The regulator has until 27 January 2027, extendable to 25 March, to accept the offered divestment or refer to Phase 2. An upfront buyer condition applies; binding acceptance and UK clearance remain outstanding.",
       "values": [
         {
           "label": "Combined company enterprise value at announcement (not target price)",
@@ -11759,9 +11791,14 @@
         {
           "name": "SEC — merger agreement summary",
           "url": "https://www.sec.gov/Archives/edgar/data/1616862/000119312525285356/d45746d425.htm"
+        },
+        {
+          "name": "CMA decision that undertakings might be accepted, published 14 December 2026",
+          "url": "https://assets.publishing.service.gov.uk/media/6b1fd34db13e8be19e32d14c/Full_text_decision_AkzoNobelAxalta.pdf"
         }
       ],
       "factSources": [
+        "https://assets.publishing.service.gov.uk/media/6b1fd34db13e8be19e32d14c/Full_text_decision_AkzoNobelAxalta.pdf",
         "https://www.gov.uk/cma-cases/akzonobel-slash-axalta-merger-inquiry",
         "https://www.gov.uk/government/news/cma-considers-remedies-to-resolve-coatings-merger-concerns",
         "https://newsroom.axalta.com/posts/pressreleases/akzonobel-and-axalta-to-combine-in-all-stock",
@@ -11792,13 +11829,18 @@
           "date": "2026-11-25",
           "event": "CMA to consider undertakings offered",
           "source": "https://www.gov.uk/government/news/cma-considers-remedies-to-resolve-coatings-merger-concerns"
+        },
+        {
+          "date": "2026-12-14",
+          "event": "CMA published its decision that the undertakings might be accepted",
+          "source": "https://assets.publishing.service.gov.uk/media/6b1fd34db13e8be19e32d14c/Full_text_decision_AkzoNobelAxalta.pdf"
         }
       ],
       "legalWork": "Map regulatory remedies, standalone viability, asset separation and approval conditions; check the latest amended transaction documents and share exchange terms.",
       "interview": "Why can divestment of a viable business be more effective than a promise not to raise prices?",
-      "verifiedOn": "2026-11-25",
+      "verifiedOn": "2026-12-28",
       "research": {
-        "reviewedOn": "2026-11-25",
+        "reviewedOn": "2026-12-28",
         "claims": [
           {
             "heading": "Transaction perimeter and initial valuation",
@@ -11854,6 +11896,18 @@
                 "url": "https://newsroom.axalta.com/posts/pressreleases/akzonobel-and-axalta-to-combine-in-all-stock",
                 "publisher": "AkzoNobel and Axalta",
                 "locator": "Advisors"
+              }
+            ],
+            "qualification": "documented"
+          },
+          {
+            "heading": "Remedy timetable",
+            "text": "The CMA decision sets 27 January 2027 as the date by which it must decide whether to accept undertakings, with a possible extension to 25 March 2027. The offer includes an upfront buyer condition.",
+            "evidence": [
+              {
+                "url": "https://assets.publishing.service.gov.uk/media/6b1fd34db13e8be19e32d14c/Full_text_decision_AkzoNobelAxalta.pdf",
+                "publisher": "CMA",
+                "locator": "Upfront Buyer Condition and paragraph 33"
               }
             ],
             "qualification": "documented"
@@ -11923,6 +11977,11 @@
             "title": "CMA remedy announcement",
             "url": "https://www.gov.uk/government/news/cma-considers-remedies-to-resolve-coatings-merger-concerns",
             "purpose": "Proposed divestment and next steps"
+          },
+          {
+            "title": "CMA decision that undertakings might be accepted, published 14 December 2026",
+            "url": "https://assets.publishing.service.gov.uk/media/6b1fd34db13e8be19e32d14c/Full_text_decision_AkzoNobelAxalta.pdf",
+            "purpose": "Divestment package, upfront buyer condition and decision timetable"
           }
         ],
         "openQuestions": [
@@ -11934,6 +11993,11 @@
           "mccormick-unilever",
           "carlsberg-britvic"
         ]
+      },
+      "deadline": {
+        "date": "2027-01-27",
+        "label": "CMA decision on whether to accept undertakings (extendable)",
+        "source": "https://assets.publishing.service.gov.uk/media/6b1fd34db13e8be19e32d14c/Full_text_decision_AkzoNobelAxalta.pdf"
       }
     },
     {
