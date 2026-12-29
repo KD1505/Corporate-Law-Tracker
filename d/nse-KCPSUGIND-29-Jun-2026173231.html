@@ -37,7 +37,7 @@ h2{font-family:Georgia,serif;font-weight:600;font-size:20px;margin:30px 0 10px}
 .meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 18px;font-size:12.5px;color:var(--ink2)}
 .pill{display:inline-block;font:600 11px/1 -apple-system,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:#fff;background:var(--accent);padding:4px 8px;border-radius:4px}
 .tag{color:var(--ink3)}.ok{color:var(--clt-positive,#24543d);font-weight:600}.rep{color:var(--clt-warning,#745518);font-weight:600}
-.lead{font-size:16px;color:#33373d;margin:0 0 18px}
+.lead{font-size:16px;color:var(--ink);margin:0 0 18px}
 .why{border-left:3px solid var(--accent);padding:6px 0 6px 15px;margin:0 0 20px;background:var(--soft);border-radius:0 6px 6px 0}
 .why b{display:block;font:600 10px/1 sans-serif;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin-bottom:6px;padding-top:6px}
 .why span{display:block;padding-bottom:8px;padding-right:12px;color:#3a3f47;font-size:14.5px}
@@ -45,16 +45,24 @@ h2{font-family:Georgia,serif;font-weight:600;font-size:20px;margin:30px 0 10px}
 .kv b{color:var(--ink3);font-weight:600;display:inline-block;min-width:120px}
 .chips span{display:inline-block;font-size:12px;color:var(--ink2);background:#fff;border:1px solid var(--line);border-radius:20px;padding:3px 11px;margin:0 6px 6px 0}
 ul.links{list-style:none;padding:0;margin:0}ul.links li{padding:7px 0;border-bottom:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:0 0 18px}caption{text-align:left;font-size:13px;color:var(--ink3);padding:0 0 6px}th,td{text-align:left;vertical-align:top;padding:9px 12px 9px 0;border-bottom:1px solid var(--line)}th{font-weight:600}
 a{color:var(--accent)}a.card{text-decoration:none;color:inherit;display:block}
 a.card:hover .ct{text-decoration:underline}
-.ct{font-weight:600;color:var(--ink)}.cs{font-size:12.5px;color:var(--ink3)}
+.ct{display:block;font-weight:600;color:var(--ink);line-height:1.45}.cs{display:block;font-size:13px;color:var(--ink3);margin-top:3px}
+body{overflow-wrap:anywhere}ul.links li{content-visibility:auto;contain-intrinsic-size:auto 58px}
+.finder{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;margin:0 0 8px}.finder label{font-size:13px;font-weight:600;grid-column:1/-1}
+.finder input,.finder select{font:inherit;min-height:44px;padding:8px 12px;border:1px solid var(--clt-control,#75847f);border-radius:6px;background:#fff;color:var(--ink);min-width:0;width:100%}
+.found{font-size:13px;color:var(--ink3);margin:0 0 12px}.more{font:inherit;font-weight:600;min-height:44px;padding:8px 18px;margin-top:18px;border:1px solid var(--clt-control,#75847f);border-radius:6px;background:#fff;color:var(--accent);cursor:pointer}
+.topnav{display:flex;flex-wrap:wrap;gap:4px 18px;margin-left:auto;font-size:13px}.topnav a{color:var(--ink2);text-decoration:none;padding:4px 0}.topnav a:hover{text-decoration:underline}
+@media(max-width:620px){header.top{flex-wrap:wrap}.topnav{margin-left:0;flex-basis:100%}.finder{grid-template-columns:minmax(0,1fr)}.kv b{display:block}}
+@media print{header.top,.crumbs,.cta,footer,.finder{display:none}body{background:#fff}}
 .cta{display:inline-block;margin:22px 0 0;background:var(--accent);color:#fff;text-decoration:none;padding:11px 20px;border-radius:6px;font-weight:600;font-size:14px}
 footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);font-size:12px;color:var(--ink3)}
 footer a{color:var(--ink2);text-decoration:none}
 
 header.top{border-top:3px solid var(--clt-brand,#16243f);padding-top:12px}.brand,h1,h2{color:var(--clt-brand,#16243f)}
-</style></head><body><a class="skiplink" href="#content">Skip to main content</a><div class="wrap">
-<header class="top" role="banner"><img src="/brand/icon.svg" alt="" width="28" height="28"><a class="brand" href="/india.html">CorpLawTracker · India</a><a href="/" style="margin-left:auto;font-size:13px">UK edition</a></header>
+</style><script defer src="/shared/analytics.js?v=1"></script></head><body><a class="skiplink" href="#content">Skip to main content</a><div class="wrap">
+<header class="top" role="banner"><img src="/brand/icon.svg" alt="" width="28" height="28"><a class="brand" href="/india.html">CorpLawTracker · India</a><nav class="topnav" aria-label="India edition"><a href="/india.html">Dashboard</a><a href="/deals.html">Deals</a><a href="/firms.html">Law firms</a><a href="/academy.html">Academy</a><a href="/">UK edition</a></nav></header>
 <nav class="crumbs" aria-label="Breadcrumb"><a href="/india.html">India home</a> / <a href="/deals.html">Deals</a> / KCP Sugar and Industries: Regulation 29(2) SEBI Takeover…</nav>
 <main id="content" tabindex="-1">
 
@@ -71,14 +79,14 @@ header.top{border-top:3px solid var(--clt-brand,#16243f);padding-top:12px}.brand
 
 </div>
 
-<div class="chips"><span>[object Object]</span><span>[object Object]</span><span>[object Object]</span><span>[object Object]</span><span>[object Object]</span><span>[object Object]</span><span>[object Object]</span><span>[object Object]</span></div>
+<h2>Law to check</h2><ul class="links"><li><b>SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011, Regulation 29(2)</b><span class="cs">central; mandatory disclosure trigger for substantial share acquisitions, parties must disclose within 2 business days of the transaction or crossing of threshold</span></li><li><b>SEBI Takeover Regulations, 2011, Chapter III (Regulation 3 onwards)</b><span class="cs">central; open offer requirement where acquisition reaches 25% or more; applicability depends on acquirer intent and shareholding</span></li><li><b>Companies Act, 2013, Section 149 (substantial shareholder notification)</b><span class="cs">central; interlocking requirement; substantial shareholders (&gt;5%) must file declaration with company and stock exchange</span></li><li><b>SEBI Regulations, 2015 (Listing Obligations and Disclosure Requirements), Regulation 30 &amp; 31</b><span class="cs">central; continuous disclosure of material events and shareholding patterns; board meetings must note any acquisition trigger</span></li><li><b>SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011, Regulation 10 (Open Offer)</b><span class="cs">central if acquisition &gt;= 25%; prescribes price band (26-week volume-weighted average or higher), timing, and process for open offer</span></li><li><b>FEMA Regulations, 1999 &amp; Consolidated FDI Policy (MeitY/DPIIT)</b><span class="cs">applicable if acquirer is a non-resident Indian or foreign entity; foreign investment in sugar sector may face sectoral restrictions</span></li><li><b>Competition Act, 2010, Section 5 (CCI review for combinations)</b><span class="cs">applicable if combined turnover / assets cross CCI thresholds; sugar and related industrial assets may trigger merger notification requirement</span></li><li><b>Insolvency and Bankruptcy Code, 2016 (if IBC context)</b><span class="cs">review if acquisition follows or is in parallel with any insolvency proceeding; statutory time limits and stakeholder approval requirements apply</span></li></ul><p class="cs">General review points, not legal advice. Check the current text against the facts of the matter.</p>
 <h2>Source coverage and evidentiary limitations</h2><p><b>Substantive source-linked record:</b> At least one specific regulator/exchange filing is linked. Individual deal assertions still require checking against the underlying filing.</p>
 
 <h3>Documentation gaps to verify</h3><ul class="links"><li>Public monetary consideration is not established.</li><li>No independently attributed legal advisers in the stored sources.</li><li>Exact closing and control-transfer documents</li><li>Regulatory approvals, if applicable</li><li>Material SPA covenants and conditions precedent</li></ul>
 
 
 <h2>Sources</h2><ul class="links"><li><a href="https://nsearchives.nseindia.com/corporate/KCPSUGIND_29062026173159_NSEBSEsd.pdf" rel="nofollow">NSE Archives</a> · official</li></ul>
-<a class="cta" href="/india.html#/deal/nse-KCPSUGIND-29-Jun-2026173231">Open in the live tracker →</a>
+<a class="cta" href="/india.html#/deal/nse-KCPSUGIND-29-Jun-2026173231">Open in the dashboard</a>
 <p style="font-size:13px;margin-top:14px"><a href="mailto:corrections@corplawtracker.com?subject=Source%20or%20factual%20correction%3A%20nse-KCPSUGIND-29-Jun-2026173231&body=Deal%3A%20https%3A%2F%2Fwww.corplawtracker.com%2Fd%2Fnse-KCPSUGIND-29-Jun-2026173231.html%0APlease%20describe%20the%20correction%20and%20attach%20or%20link%20the%20primary%20evidence%3A">Report a factual error on this record</a></p>
 <h2>Related deals</h2><ul class="links"><li><a class="card" href="/d/dsk-legal-jsa-synapse-lexstart-act-on-creme-castle-series-a-fundraise.html"><span class="ct">DSK Legal, JSA, Synapse, LexStart act on Creme Castle Series A fundraise</span><span class="cs">22 Dec 2026 · $5 mn</span></a></li><li><a class="card" href="/d/dsk-legal-trilegal-jsa-phoenix-legal-aretha-legal-act-on-farmart-35-million-series-c-fundraise.html"><span class="ct">DSK Legal, Trilegal, JSA, Phoenix Legal, Aretha Legal act on FarMart $35 million Series C fundraise</span><span class="cs">8 Dec 2026 · $35 mn</span></a></li><li><a class="card" href="/d/elp-advises-slk-group-on-signing-of-hotels-pullman-bengaluru-airport-ibis-bengaluru-airport.html"><span class="ct">ELP advises SLK Group on signing of hotels Pullman Bengaluru Airport, ibis Bengaluru Airport</span><span class="cs">7 Dec 2026</span></a></li><li><a class="card" href="/d/trilegal-cms-induslaw-act-on-foodlink-360-crore-ipo.html"><span class="ct">Trilegal, CMS INDUSLAW act on Foodlink ₹360 crore IPO</span><span class="cs">4 Dec 2026 · ₹360 cr</span></a></li><li><a class="card" href="/d/samara-norwest-jointly-acquire-controlling-stake-in-dp-chocolates-for-650-crore-jsa-sam-advise.html"><span class="ct">Samara, Norwest jointly acquire controlling stake in DP Chocolates for ₹650 crore; JSA, SAM advise</span><span class="cs">4 Dec 2026 · ₹650 cr</span></a></li><li><a class="card" href="/d/dmd-advocates-ey-law-ireland-advise-carbery-group-on-strategic-investment-in-bayfield-food-ingredients.html"><span class="ct">DMD Advocates, EY Law Ireland advise Carbery Group on strategic investment in Bayfield Food Ingredients</span><span class="cs">3 Dec 2026</span></a></li></ul>
 

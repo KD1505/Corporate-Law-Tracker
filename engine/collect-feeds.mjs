@@ -1,5 +1,5 @@
 // Read the exchange feeds once and merge the result into an inbox directory.
-// Run through the Indian business day by .github/workflows/india-feeds.yml.
+// NOT scheduled. Do not schedule it until NSE and BSE permit it: see engine/README.md.
 // No AI, no page building, no writes outside the given directory.
 //   node engine/collect-feeds.mjs <inbox-dir>
 import fs from "node:fs";

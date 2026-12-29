@@ -112,7 +112,7 @@ h2{font-family:Georgia,serif;font-weight:600;font-size:20px;margin:30px 0 10px}
 .meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 18px;font-size:12.5px;color:var(--ink2)}
 .pill{display:inline-block;font:600 11px/1 -apple-system,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:#fff;background:var(--accent);padding:4px 8px;border-radius:4px}
 .tag{color:var(--ink3)}.ok{color:var(--clt-positive,#24543d);font-weight:600}.rep{color:var(--clt-warning,#745518);font-weight:600}
-.lead{font-size:16px;color:#33373d;margin:0 0 18px}
+.lead{font-size:16px;color:var(--ink);margin:0 0 18px}
 .why{border-left:3px solid var(--accent);padding:6px 0 6px 15px;margin:0 0 20px;background:var(--soft);border-radius:0 6px 6px 0}
 .why b{display:block;font:600 10px/1 sans-serif;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin-bottom:6px;padding-top:6px}
 .why span{display:block;padding-bottom:8px;padding-right:12px;color:#3a3f47;font-size:14.5px}
@@ -120,16 +120,24 @@ h2{font-family:Georgia,serif;font-weight:600;font-size:20px;margin:30px 0 10px}
 .kv b{color:var(--ink3);font-weight:600;display:inline-block;min-width:120px}
 .chips span{display:inline-block;font-size:12px;color:var(--ink2);background:#fff;border:1px solid var(--line);border-radius:20px;padding:3px 11px;margin:0 6px 6px 0}
 ul.links{list-style:none;padding:0;margin:0}ul.links li{padding:7px 0;border-bottom:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:0 0 18px}caption{text-align:left;font-size:13px;color:var(--ink3);padding:0 0 6px}th,td{text-align:left;vertical-align:top;padding:9px 12px 9px 0;border-bottom:1px solid var(--line)}th{font-weight:600}
 a{color:var(--accent)}a.card{text-decoration:none;color:inherit;display:block}
 a.card:hover .ct{text-decoration:underline}
-.ct{font-weight:600;color:var(--ink)}.cs{font-size:12.5px;color:var(--ink3)}
+.ct{display:block;font-weight:600;color:var(--ink);line-height:1.45}.cs{display:block;font-size:13px;color:var(--ink3);margin-top:3px}
+body{overflow-wrap:anywhere}ul.links li{content-visibility:auto;contain-intrinsic-size:auto 58px}
+.finder{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;margin:0 0 8px}.finder label{font-size:13px;font-weight:600;grid-column:1/-1}
+.finder input,.finder select{font:inherit;min-height:44px;padding:8px 12px;border:1px solid var(--clt-control,#75847f);border-radius:6px;background:#fff;color:var(--ink);min-width:0;width:100%}
+.found{font-size:13px;color:var(--ink3);margin:0 0 12px}.more{font:inherit;font-weight:600;min-height:44px;padding:8px 18px;margin-top:18px;border:1px solid var(--clt-control,#75847f);border-radius:6px;background:#fff;color:var(--accent);cursor:pointer}
+.topnav{display:flex;flex-wrap:wrap;gap:4px 18px;margin-left:auto;font-size:13px}.topnav a{color:var(--ink2);text-decoration:none;padding:4px 0}.topnav a:hover{text-decoration:underline}
+@media(max-width:620px){header.top{flex-wrap:wrap}.topnav{margin-left:0;flex-basis:100%}.finder{grid-template-columns:minmax(0,1fr)}.kv b{display:block}}
+@media print{header.top,.crumbs,.cta,footer,.finder{display:none}body{background:#fff}}
 .cta{display:inline-block;margin:22px 0 0;background:var(--accent);color:#fff;text-decoration:none;padding:11px 20px;border-radius:6px;font-weight:600;font-size:14px}
 footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);font-size:12px;color:var(--ink3)}
 footer a{color:var(--ink2);text-decoration:none}
 
 header.top{border-top:3px solid var(--clt-brand,#16243f);padding-top:12px}.brand,h1,h2{color:var(--clt-brand,#16243f)}
 </style><script defer src="/shared/analytics.js?v=1"></script></head><body><a class="skiplink" href="#content">Skip to main content</a><div class="wrap">
-<header class="top" role="banner"><img src="/brand/icon.svg" alt="" width="28" height="28"><a class="brand" href="/india.html">CorpLawTracker · India</a><a href="/" style="margin-left:auto;font-size:13px">UK edition</a></header>
+<header class="top" role="banner"><img src="/brand/icon.svg" alt="" width="28" height="28"><a class="brand" href="/india.html">CorpLawTracker · India</a><nav class="topnav" aria-label="India edition"><a href="/india.html">Dashboard</a><a href="/deals.html">Deals</a><a href="/firms.html">Law firms</a><a href="/academy.html">Academy</a><a href="/">UK edition</a></nav></header>
 ${crumbs?`<nav class="crumbs" aria-label="Breadcrumb">${crumbs}</nav>`:""}
 <main id="content" tabindex="-1">
 ${body}
@@ -205,14 +213,14 @@ ${d.sector?`<div><b>Sector</b>${esc(d.sector)}</div>`:""}
 ${d.value&&d.value!=="—"?`<div><b>Value</b>${esc(d.value)}</div>`:""}
 </div>
 ${cltCuratedFacts(d)}
-${(d.framework&&d.framework.length)?`<div class="chips">${d.framework.map(f=>`<span>${esc(f)}</span>`).join("")}</div>`:""}
+${(d.framework&&d.framework.length)?`<h2>Law to check</h2><ul class="links">${d.framework.map(f=>typeof f==="string"?{ref:f}:f).filter(f=>f&&f.ref).map(f=>`<li><b>${esc(f.ref)}</b>${f.note?`<span class="cs">${esc(f.note)}</span>`:""}</li>`).join("")}</ul><p class="cs">General review points, not legal advice. Check the current text against the facts of the matter.</p>`:""}
 ${d.evidenceDossier && !d.transaction ? `<h2>Source coverage and evidentiary limitations</h2><p><b>${esc(d.evidenceDossier.depth)}:</b> ${esc(d.evidenceDossier.coverageStatement)}</p>
 ${d.evidenceDossier.facts?.length ? `<h3>Evidence-linked findings</h3><ul class="links">${d.evidenceDossier.facts.map(f=>`<li><b>${esc(f.label || "Documented fact")}</b>: ${esc(f.fact)} <a href="${esc(f.sourceUrl)}" rel="nofollow">Source</a> ${f.status?`(${esc(f.status)})`:""}</li>`).join("")}</ul>` : ""}
 ${d.evidenceDossier.gaps?.length ? `<h3>Documentation gaps to verify</h3><ul class="links">${d.evidenceDossier.gaps.map(g=>`<li>${esc(g)}</li>`).join("")}</ul>` : ""}` : ""}
 ${(d.editorialCautions||[]).length?`<h2>Editorial cautions</h2><ul class="links">${d.editorialCautions.map(c=>`<li>${esc(c)}</li>`).join("")}</ul>`:""}
 ${(d.possibleRelatedFilings||[]).length?`<h2>Possibly related filings</h2><p><b>Research lead, not a verified single transaction:</b> ${esc(d.relatedDisclosureCaution)}</p><ul class="links">${d.possibleRelatedFilings.map(f=>`<li><a href="/d/${encodeURIComponent(f.id)}.html">${esc(f.headline)}</a> · ${esc(f.time||"")}</li>`).join("")}</ul>`:""}
 ${(d.sources&&d.sources.length)?`<h2>Sources</h2><ul class="links">${d.sources.map(s=>`<li><a href="${esc(s.url)}" rel="nofollow">${esc(s.name)}</a>${s.official?" · official":""}</li>`).join("")}</ul>`:""}
-<a class="cta" href="/india.html#/deal/${encodeURIComponent(d.id)}">Open in the live tracker →</a>
+<a class="cta" href="/india.html#/deal/${encodeURIComponent(d.id)}">Open in the dashboard</a>
 <p style="font-size:13px;margin-top:14px"><a href="mailto:corrections@corplawtracker.com?subject=${encodeURIComponent("Source or factual correction: "+d.id)}&body=${encodeURIComponent("Deal: "+canonical+"\nPlease describe the correction and attach or link the primary evidence:")}">Report a factual error on this record</a></p>
 ${rel.length?`<h2>Related deals</h2><ul class="links">${rel.map(r=>`<li><a class="card" href="${dealPath(r)}"><span class="ct">${esc(r.headline)}</span><span class="cs">${esc(r.time||"")}${r.value&&r.value!=="—"?" · "+esc(r.value):""}</span></a></li>`).join("")}</ul>`:""}
 `;
@@ -233,7 +241,7 @@ function firmPage(name, deals, rank, total) {
 <p class="lead">Corporate transactions and mandates on which ${esc(name)} has been named counsel, recorded in the India edition. Source quality varies; a reported mandate is not necessarily document-reviewed. Coverage is selective and not a measure of firm quality or market share.</p>
 <h2>Tracked mandates</h2>
 <ul class="links">${list.map(d=>`<li><a class="card" href="${dealPath(d)}"><span class="ct">${esc(d.headline)}</span><span class="cs">${esc(d.time||"")}${d.value&&d.value!=="—"?" · "+esc(d.value):""}${d.sector?" · "+esc(d.sector):""}</span></a></li>`).join("")}</ul>
-<a class="cta" href="/india.html#/firm/${encodeURIComponent(name)}">Open in the live tracker →</a>
+<a class="cta" href="/india.html#/firm/${encodeURIComponent(name)}">Open in the dashboard</a>
 `;
   const jsonld = { "@context":"https://schema.org", "@type":"Organization", name, url:canonical,
     description:`${name} - ${deals.length} corporate-law mandates tracked by CorpLawTracker.` };
@@ -244,23 +252,35 @@ function firmPage(name, deals, rank, total) {
 }
 
 /* ---- hub pages ---- */
+/* Search over a long static list. Without JavaScript the whole list stays visible. */
+const finder=(label,options)=>`<form class="finder" role="search" hidden><label for="find">${label}</label><input id="find" type="search" autocomplete="off" placeholder="Company, law firm or words from the title">${options.length?`<select id="kind" aria-label="Filter by type"><option value="">All types</option>${options.map(o=>`<option>${esc(o)}</option>`).join("")}</select>`:""}</form><p class="found" role="status"></p>`;
+const finderScript=`<script>(function(){var f=document.querySelector(".finder");if(!f)return;f.hidden=false;f.onsubmit=function(e){e.preventDefault()};
+var q=document.getElementById("find"),k=document.getElementById("kind"),s=document.querySelector(".found"),rows=[].slice.call(document.querySelectorAll("#list>li")),step=100,limit=step;
+function n(t){return t.toLowerCase().replace(/\\s*&\\s*/g," and ").replace(/\\s+/g," ")}
+var text=rows.map(function(r){return n(r.textContent)}),b=document.createElement("button");b.type="button";b.className="more";document.getElementById("list").after(b);
+var p=new URLSearchParams(location.search);q.value=p.get("q")||"";if(k&&p.get("type"))k.value=p.get("type");if(k&&k.selectedIndex<0)k.selectedIndex=0;
+function run(){var w=q.value.trim().split(/\\s+/).map(n).filter(Boolean),t=k?k.value:"",hits=0;rows.forEach(function(r,i){var ok=(!t||r.dataset.k===t)&&w.every(function(x){return text[i].indexOf(x)>=0});if(ok)hits++;r.hidden=!ok||hits>limit});
+var left=Math.max(0,hits-limit);b.hidden=!left;b.textContent="Show more ("+left.toLocaleString("en-GB")+" remaining)";s.textContent=hits?hits.toLocaleString("en-GB")+(hits===1?" record":" records"):"No records match. Try fewer words.";
+var u=new URLSearchParams();if(q.value.trim())u.set("q",q.value.trim());if(t)u.set("type",t);history.replaceState(null,"",location.pathname+(u.toString()?"?"+u:""))}
+var d;q.oninput=function(){clearTimeout(d);d=setTimeout(function(){limit=step;run()},120)};if(k)k.onchange=function(){limit=step;run()};b.onclick=function(){var from=limit;limit+=step;run();var v=rows.filter(function(r){return !r.hidden})[from];if(v)v.querySelector("a").focus()};run()})()</script>`;
 function dealsIndex(all) {
-  const body = `<h1>Corporate transaction intelligence</h1><p class="lead">${all.length} curated-or-source-linked transaction candidates, with precise evidence labels; <a href="/filings.html">routine disclosures and low-information records are in the separate filing archive</a>. Not all facts are independently reviewed.</p>
-<ul class="links">${all.map(d=>`<li><a class="card" href="${dealPath(d)}"><span class="ct">${esc(d.headline)}</span><span class="cs">${esc(TYPE[d.type]||d.type||"")} · ${esc(d.time||"")}${d.value&&d.value!=="—"?" · "+esc(d.value):""}</span></a></li>`).join("")}</ul>`;
+  const body = `<h1>Corporate transaction intelligence</h1><p class="lead">${all.length.toLocaleString("en-GB")} source-linked Indian transaction records, newest first. Most have not been checked by an editor. Routine notices are in the <a href="/filings.html">disclosure archive</a>.</p>
+${finder("Search transactions",[...new Set(all.map(d=>TYPE[d.type]||d.type||""))].filter(Boolean).sort())}
+<ul class="links" id="list">${all.map(d=>`<li data-k="${esc(TYPE[d.type]||d.type||"")}"><a class="card" href="${dealPath(d)}"><span class="ct">${esc(d.headline)}</span><span class="cs">${[TYPE[d.type]||d.type,d.time,d.value&&d.value!=="—"?d.value:"",dealFirms(d).slice(0,4).join(", ")].filter(Boolean).map(esc).join(" · ")}</span></a></li>`).join("")}</ul>${finderScript}`;
   return page({ title:"All tracked deals | CorpLawTracker", desc:`${all.length} source-linked Indian corporate transaction records, evidence-labelled.`,
     canonical:`${SITE}/deals.html`, crumbs:`<a href="/india.html">India home</a> / Deals`, body });
 }
 function filingsIndex(records) {
  const list=records.slice().sort((a,b)=>pdate(b.time)-pdate(a.time));
- const body=`<h1>Disclosure archive</h1><p class="lead">${list.length} compliance filings or insufficiently described announcements withheld from the substantive transaction feed. These are not established economic deals; original-source links are retained for research.</p><ul class="links">${list.map(d=>`<li><a class="card" href="${dealPath(d)}"><span class="ct">${esc(d.headline)}</span><span class="cs">${esc(d.time||"")} · ${esc(d.quality.reason)}</span></a></li>`).join("")}</ul>`;
+ const body=`<h1>Disclosure archive</h1><p class="lead">${list.length.toLocaleString("en-GB")} routine filings and announcements with too little detail to count as a transaction. They are kept so you can trace the original document.</p>${finder("Search disclosures",[])}<ul class="links" id="list">${list.map(d=>`<li><a class="card" href="${dealPath(d)}"><span class="ct">${esc(d.headline)}</span><span class="cs">${esc(d.time||"")} · ${esc(d.quality.reason)}</span></a></li>`).join("")}</ul>${finderScript}`;
  return page({title:"Corporate disclosure archive | CorpLawTracker",desc:"Unverified or routine exchange disclosures kept separate from transaction intelligence.",canonical:`${SITE}/filings.html`,crumbs:`<a href="/india.html">India home</a> / Disclosure archive`,body});
 }
 function changesPage(events) {
  const list=events.slice(0,100);
  const body='<h1>What changed in the research database?</h1>'
   +'<p class="lead">This log covers new and revised <b>CorpLawTracker records</b>. A changed record does not, by itself, prove a newly completed transaction or regulatory decision.</p>'
-  +(list.length?'<ul class="links">'+list.map(x=>'<li><b>'+esc(x.date.slice(0,10))+'</b> · <a href="'+dealPath(x)+'">'+esc(x.headline)+'</a>'
-    +'<div style="font-size:12px;color:#777">'+x.changes.map(esc).join("; ")+'</div></li>').join('')+'</ul>':
+  +(list.length?'<ul class="links">'+list.map(x=>'<li><b>'+esc(new Date(x.date).toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric",timeZone:"UTC"}))+'</b> · <a href="'+dealPath(x)+'">'+esc(x.headline)+'</a>'
+    +'<div class="cs">'+x.changes.map(esc).join("; ")+'</div></li>').join('')+'</ul>':
    '<p>No material database-field changes have yet been recorded. The log begins when an earlier generated index is available for comparison.</p>');
  return page({title:"Research database updates | CorpLawTracker",
  desc:"Transparent chronological record of newly published and materially revised transaction intelligence records.",
@@ -269,7 +289,7 @@ function changesPage(events) {
 
 function firmsIndex(firms) {
   const body = `<h1>Law firms</h1><p class="lead">${firms.length} firms named as counsel in the tracked Indian corpus, ordered by observed mandate count. This is not a market-share or quality ranking.</p>
-<ul class="links">${firms.map((f,i)=>`<li><a class="card" href="${firmPath(f.name)}"><span class="ct">${esc(f.name)}</span><span class="cs">${f.deals.length} observed mandates</span></a></li>`).join("")}</ul>`;
+${finder("Search law firms",[])}<ul class="links" id="list">${firms.map((f,i)=>`<li><a class="card" href="${firmPath(f.name)}"><span class="ct">${esc(f.name)}</span><span class="cs">${f.deals.length} observed mandate${f.deals.length===1?"":"s"}</span></a></li>`).join("")}</ul>${finderScript}`;
   return page({ title:"Law firms - observed mandates | CorpLawTracker", desc:`${firms.length} Indian corporate law firms with observed mandates in the tracked corpus.`,
     canonical:`${SITE}/firms.html`, crumbs:`<a href="/india.html">India home</a> / Firms`, body });
 }
@@ -282,15 +302,15 @@ function homeSnapshot(all) {
   // the static /d/ pages haven't been committed yet. Crawlers reach the static deal pages
   // via sitemap.xml and the /deals.html hub instead. This makes india.html safe to deploy
   // on its own - it can never produce a 404.
-  const items = latest.map(d=>`<article style="padding:14px 0;border-bottom:1px solid #e9e5db">
-<a href="/india.html#/deal/${encodeURIComponent(d.id)}" style="text-decoration:none;color:#1c1b17"><h3 style="font:600 17px/1.3 Georgia,serif;margin:0 0 5px">${esc(d.headline)}</h3></a>
-<div style="font-size:12px;color:#8e897c;margin-bottom:6px">${esc(TYPE[d.type]||d.type||"")} · ${esc(d.time||"")}${d.value&&d.value!=="—"?" · "+esc(d.value):""}${dealFirms(d).length?" · "+esc(dealFirms(d).slice(0,2).join(", ")):""}</div>
-<p style="font-size:13.5px;color:#41454c;margin:0">${esc(clamp(d.implication||d.sum||d.detail,220))}</p></article>`).join("");
+  const items = latest.map(d=>`<article style="padding:14px 0;border-bottom:1px solid var(--clt-line,#dce3e2)">
+<a href="/india.html#/deal/${encodeURIComponent(d.id)}" style="text-decoration:none;color:var(--clt-ink,#26353f)"><h3 style="font:600 17px/1.3 Georgia,serif;margin:0 0 5px">${esc(d.headline)}</h3></a>
+<div style="font-size:13px;color:var(--clt-muted,#53656e);margin-bottom:6px">${esc(TYPE[d.type]||d.type||"")} · ${esc(d.time||"")}${d.value&&d.value!=="—"?" · "+esc(d.value):""}${dealFirms(d).length?" · "+esc(dealFirms(d).slice(0,2).join(", ")):""}</div>
+<p style="font-size:14px;color:var(--clt-ink,#26353f);margin:0">${esc(clamp(d.implication||d.sum||d.detail,220))}</p></article>`).join("");
   const jsonld = { "@context":"https://schema.org", "@type":"ItemList", name:"Latest Indian corporate deals | CorpLawTracker",
     itemListElement: latest.map((d,i)=>({ "@type":"ListItem", position:i+1, url:`${SITE}${dealPath(d)}`, name:strip(d.headline) })) };
   return `<!--PRERENDER-START--><section id="seo-snapshot" style="max-width:820px;margin:0 auto;padding:16px 4px">
 <h1 style="font:600 22px/1.25 Georgia,serif;margin:0 0 4px">Source-linked corporate transaction intelligence for India</h1>
-<p style="color:#57534a;font-size:14px;margin:0 0 6px">Important transactions, named counsel where disclosed, and the evidence behind each claim. <a href="/deals.html">Transactions</a> · <a href="/filings.html">Disclosure archive</a> · <a href="/firms.html">Law firms</a>.</p>
+<p style="color:var(--clt-muted,#53656e);font-size:14px;margin:0 0 6px">Important transactions, named counsel where disclosed, and the evidence behind each claim. <a href="/deals.html">Transactions</a> · <a href="/filings.html">Disclosure archive</a> · <a href="/firms.html">Law firms</a>.</p>
 ${items}
 <script type="application/ld+json">${JSON.stringify(jsonld)}</script></section>
 <!-- Keep the source-linked snapshot visible until the live app replaces it. --><!--PRERENDER-END-->`;
@@ -314,7 +334,6 @@ function govPage(slug,title,desc,body){
 function governancePages(all, firms, updated){
   const verified = all.filter(d=>d.quality?.reviewed).length;
   const official = all.filter(d=>d.quality?.directOfficialFiling).length;
-  const pctv = all.length?Math.round(verified/all.length*100):0;
   const pcto = all.length?Math.round(official/all.length*100):0;
   const dates = all.map(d=>pdate(d.time)).filter(d=>+d>0).sort((a,b)=>a-b);
   const range = dates.length?`${dates[0].toDateString().slice(4)} - ${dates[dates.length-1].toDateString().slice(4)}`:"—";
@@ -339,14 +358,14 @@ function governancePages(all, firms, updated){
   govPage("methodology","Methodology & verification standards",
     "How items reach CorpLawTracker, what each verification label asserts, coverage scope and known gaps.",
     `<p class="lead">Our evidence tiers explain source coverage, not a guarantee that every fact has been manually audited.</p>
-     <h2>What CorpLawTracker is</h2><p>A decision engine, not a clippings file. Items are machine-collected nightly, verified against primary filings where they exist, and labelled honestly when they don't.</p>
+     <h2>What CorpLawTracker is</h2><p>A research database of Indian corporate transactions and regulation. Records are collected automatically each night from legal press and exchange feeds. Most have not been checked by an editor, and each one shows the evidence behind it.</p>
      <h2>Pipeline &amp; cadence</h2><p>An automated pipeline ingests Indian corporate-law trade press and regulator feeds nightly, deduplicates, structures each item, and links it to the statutes engaged. The "last run" date is the date of the last successful pipeline run. There is no intraday updating.</p>
      <h2>Document-reviewed case study</h2><p>An editor has independently cross-checked transaction-specific materials and recorded limitations; review is dated. This status never follows merely from a successful URL response.</p>
      <h2>Official filing linked</h2><p>At least one transaction-specific official filing URL is recorded. This is <b>not</b> a fact-by-fact validation of the summary. Source availability is separately monitored.</p>
      <h2>Reported</h2><p>Sourced to credible trade press but a specific primary filing has not yet been matched. Treat as press-level reliability and open the source before relying on it.</p>
      <h2>OFFICIAL filing link</h2><p>The source points to a specific government, exchange, regulator or court disclosure; generic portals are excluded from corroboration. We verify claim-level accuracy separately.</p>
      <h2>Coverage &amp; known gaps</h2>
-     <p>Corpus at last build: <b>${all.length.toLocaleString()}</b> transaction records · <b>${pctv}%</b> document-reviewed · <b>${pcto}%</b> carrying a specific official link · <b>${firms.length}</b> firms with attributed mandates · date range ${esc(range)}.</p>
+     <p>Corpus at last build: <b>${all.length.toLocaleString()}</b> transaction records · <b>${verified}</b> document-reviewed · <b>${pcto}%</b> carrying a specific official link · <b>${firms.length}</b> firms with attributed mandates · date range ${esc(range)}.</p>
      <p><b>Known gaps, stated plainly:</b> coverage is drawn from trade press and regulator feeds, so <b>firms that do not publicise mandates are systematically undercounted</b>. Private transactions with no filing obligation and no press release will not appear at all. Counsel attribution reflects what the source states; where a source names only one side, only that side is recorded. Exchange filings are ingested above a materiality threshold, so routine disclosures may be omitted.</p>
      <h2>Editorial responsibility</h2><p>Editor: <b>${esc(EDITOR)}</b>. Errors: <a href="/corrections.html">corrections policy</a>.</p>
      <h2>Limits</h2><p>Research and current-awareness only - <b>not legal advice</b>. Always read the primary filing and the current text of the law before advising.</p>`),
@@ -361,21 +380,21 @@ function governancePages(all, firms, updated){
      <thead><tr><th scope="col">Date</th><th scope="col">Item</th><th scope="col">What was wrong</th><th scope="col">What it now says</th></tr></thead>
      <tbody><tr><td colspan="4">No corrections have been published yet. This log will record every one.</td></tr></tbody></table>`),
 
-  govPage("coverage","Coverage &amp; method",
+  govPage("coverage","Coverage & method",
     "What CorpLawTracker covers, how much is verified, and where the known gaps are.",
     `<p class="lead">Live coverage statistics, and an honest account of what is missing.</p>
      <h2>Corpus</h2>
      <table><caption>Coverage at last build</caption>
      <tbody>
      <tr><th scope="row">Items tracked</th><td>${all.length.toLocaleString()}</td></tr>
-     <tr><th scope="row">Document-reviewed case studies</th><td>${verified.toLocaleString()} (${pctv}%)</td></tr>
+     <tr><th scope="row">Document-reviewed case studies</th><td>${verified.toLocaleString("en-GB")}</td></tr>
      <tr><th scope="row">Transaction-specific official document link</th><td>${official.toLocaleString()} (${pcto}%)</td></tr>
      <tr><th scope="row">Routine/low-information disclosures kept outside deal feed</th><td>${filingArchive.length.toLocaleString()}</td></tr>
      <tr><th scope="row">Firms with attributed mandates</th><td>${firms.length}</td></tr>
      <tr><th scope="row">Date range</th><td>${esc(range)}</td></tr>
      <tr><th scope="row">Last successful run</th><td>${esc(updated)}</td></tr>
      </tbody></table>
-     <h2>Sources monitored</h2><p>Collected automatically: the public announcement feeds of NSE and BSE, notifications from the RBI, circulars, regulations and consultation papers from SEBI, and Bar & Bench trade reporting. <b>CCI, IBBI, MCA and NCLT are not monitored as feeds</b>; their documents appear only where a matter led us to them. We read only feeds that publishers offer to automated readers. If one refuses us, we show the gap below.</p>
+     <h2>Sources monitored</h2><p>Collected automatically: the public announcement feeds of NSE and BSE, notifications from the RBI, circulars, regulations and consultation papers from SEBI, and Bar & Bench trade reporting. <b>CCI, IBBI, MCA and NCLT are not monitored as feeds</b>; their documents appear only where a matter led us to them. We read each exchange feed when the site is rebuilt, normally once a night. The feeds list only the current day, so <b>most exchange announcements are not collected at present</b>. The tables below show what was read.</p>
      ${sourceTables()}
      <h2>Known gaps</h2>
      <p>These are real and we would rather state them than have you discover them:</p>
@@ -678,7 +697,7 @@ else console.warn("prerender: PRERENDER markers not found in india.html - homepa
    token on every run ties the URL to the deploy, so a new build is always
    picked up immediately and an unchanged one still caches normally. */
 const stamp = new Date().toISOString().replace(/[-:TZ.]/g,"").slice(0,14) + "-" + all.length;
-const vre = /(fetch\(f\+"\?v=)[^"]*(")/;
+const vre = /(fetch(?:Bounded)?\(f\+"\?v=)[^"]*(")/;
 if (vre.test(idx)) {
   const next = idx.replace(vre, `$1${stamp}$2`);
   if (next !== idx) { idx = next; idxChanged = true; }

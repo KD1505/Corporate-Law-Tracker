@@ -37,7 +37,7 @@ h2{font-family:Georgia,serif;font-weight:600;font-size:20px;margin:30px 0 10px}
 .meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 18px;font-size:12.5px;color:var(--ink2)}
 .pill{display:inline-block;font:600 11px/1 -apple-system,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:#fff;background:var(--accent);padding:4px 8px;border-radius:4px}
 .tag{color:var(--ink3)}.ok{color:var(--clt-positive,#24543d);font-weight:600}.rep{color:var(--clt-warning,#745518);font-weight:600}
-.lead{font-size:16px;color:#33373d;margin:0 0 18px}
+.lead{font-size:16px;color:var(--ink);margin:0 0 18px}
 .why{border-left:3px solid var(--accent);padding:6px 0 6px 15px;margin:0 0 20px;background:var(--soft);border-radius:0 6px 6px 0}
 .why b{display:block;font:600 10px/1 sans-serif;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin-bottom:6px;padding-top:6px}
 .why span{display:block;padding-bottom:8px;padding-right:12px;color:#3a3f47;font-size:14.5px}
@@ -45,16 +45,24 @@ h2{font-family:Georgia,serif;font-weight:600;font-size:20px;margin:30px 0 10px}
 .kv b{color:var(--ink3);font-weight:600;display:inline-block;min-width:120px}
 .chips span{display:inline-block;font-size:12px;color:var(--ink2);background:#fff;border:1px solid var(--line);border-radius:20px;padding:3px 11px;margin:0 6px 6px 0}
 ul.links{list-style:none;padding:0;margin:0}ul.links li{padding:7px 0;border-bottom:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:0 0 18px}caption{text-align:left;font-size:13px;color:var(--ink3);padding:0 0 6px}th,td{text-align:left;vertical-align:top;padding:9px 12px 9px 0;border-bottom:1px solid var(--line)}th{font-weight:600}
 a{color:var(--accent)}a.card{text-decoration:none;color:inherit;display:block}
 a.card:hover .ct{text-decoration:underline}
-.ct{font-weight:600;color:var(--ink)}.cs{font-size:12.5px;color:var(--ink3)}
+.ct{display:block;font-weight:600;color:var(--ink);line-height:1.45}.cs{display:block;font-size:13px;color:var(--ink3);margin-top:3px}
+body{overflow-wrap:anywhere}ul.links li{content-visibility:auto;contain-intrinsic-size:auto 58px}
+.finder{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;margin:0 0 8px}.finder label{font-size:13px;font-weight:600;grid-column:1/-1}
+.finder input,.finder select{font:inherit;min-height:44px;padding:8px 12px;border:1px solid var(--clt-control,#75847f);border-radius:6px;background:#fff;color:var(--ink);min-width:0;width:100%}
+.found{font-size:13px;color:var(--ink3);margin:0 0 12px}.more{font:inherit;font-weight:600;min-height:44px;padding:8px 18px;margin-top:18px;border:1px solid var(--clt-control,#75847f);border-radius:6px;background:#fff;color:var(--accent);cursor:pointer}
+.topnav{display:flex;flex-wrap:wrap;gap:4px 18px;margin-left:auto;font-size:13px}.topnav a{color:var(--ink2);text-decoration:none;padding:4px 0}.topnav a:hover{text-decoration:underline}
+@media(max-width:620px){header.top{flex-wrap:wrap}.topnav{margin-left:0;flex-basis:100%}.finder{grid-template-columns:minmax(0,1fr)}.kv b{display:block}}
+@media print{header.top,.crumbs,.cta,footer,.finder{display:none}body{background:#fff}}
 .cta{display:inline-block;margin:22px 0 0;background:var(--accent);color:#fff;text-decoration:none;padding:11px 20px;border-radius:6px;font-weight:600;font-size:14px}
 footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);font-size:12px;color:var(--ink3)}
 footer a{color:var(--ink2);text-decoration:none}
 
 header.top{border-top:3px solid var(--clt-brand,#16243f);padding-top:12px}.brand,h1,h2{color:var(--clt-brand,#16243f)}
-</style></head><body><a class="skiplink" href="#content">Skip to main content</a><div class="wrap">
-<header class="top" role="banner"><img src="/brand/icon.svg" alt="" width="28" height="28"><a class="brand" href="/india.html">CorpLawTracker · India</a><a href="/" style="margin-left:auto;font-size:13px">UK edition</a></header>
+</style><script defer src="/shared/analytics.js?v=1"></script></head><body><a class="skiplink" href="#content">Skip to main content</a><div class="wrap">
+<header class="top" role="banner"><img src="/brand/icon.svg" alt="" width="28" height="28"><a class="brand" href="/india.html">CorpLawTracker · India</a><nav class="topnav" aria-label="India edition"><a href="/india.html">Dashboard</a><a href="/deals.html">Deals</a><a href="/firms.html">Law firms</a><a href="/academy.html">Academy</a><a href="/">UK edition</a></nav></header>
 <nav class="crumbs" aria-label="Breadcrumb"><a href="/india.html">India home</a> / <a href="/deals.html">Deals</a> / DPSC Limited: Corporate Insolvency Resolution Process –…</nav>
 <main id="content" tabindex="-1">
 
@@ -71,14 +79,14 @@ header.top{border-top:3px solid var(--clt-brand,#16243f);padding-top:12px}.brand
 
 </div>
 
-<div class="chips"><span>[object Object]</span><span>[object Object]</span><span>[object Object]</span><span>[object Object]</span><span>[object Object]</span><span>[object Object]</span><span>[object Object]</span><span>[object Object]</span></div>
+<h2>Law to check</h2><ul class="links"><li><b>Insolvency and Bankruptcy Code, 2016 § 12</b><span class="cs">central - governs CIRP duration (180 days + max 90-day extension), CoC formation, and resolution plan approval threshold (66% by value of financial debt)</span></li><li><b>Insolvency and Bankruptcy Code, 2016 § 30</b><span class="cs">central - defines Committee of Creditors composition, voting rights, and decision-making quorum (≥50% by value of financial debt)</span></li><li><b>Insolvency and Bankruptcy Code, 2016 § 31</b><span class="cs">central - sets out resolution plan evaluation criteria, condition precedents, and approval requirements</span></li><li><b>SEBI LODR, 2015 Regulation 30</b><span class="cs">central - mandates immediate disclosure by listed entities of material corporate governance events; CIRP proceedings are considered material</span></li><li><b>Insolvency and Bankruptcy Board of India (IBBI) Regulations, 2016 (Rules &amp; Regulations)</b><span class="cs">amended - governs insolvency professional conduct, CoC meetings, and reporting; last substantially amended 2024</span></li><li><b>National Company Law Tribunal (NCLT) Rules, 2016</b><span class="cs">central - procedural framework for CIRP petitions, tribunal jurisdiction, and adjudication of disputes between CoC and resolution professional</span></li><li><b>Electricity Act, 2003 § 139</b><span class="cs">applicable - sets tariff and regulatory obligations for power utilities; relevant if IPCL holds power generation/distribution licenses subject to regulator approval in resolution</span></li><li><b>SEBI LODR, 2015 Regulation 30(5)</b><span class="cs">amended - requires post-facto disclosure within one day for material information not disclosed during the meeting; this intimation is post-facto, triggering this requirement</span></li></ul><p class="cs">General review points, not legal advice. Check the current text against the facts of the matter.</p>
 <h2>Source coverage and evidentiary limitations</h2><p><b>Substantive source-linked record:</b> At least one specific regulator/exchange filing is linked. Individual deal assertions still require checking against the underlying filing.</p>
 
 <h3>Documentation gaps to verify</h3><ul class="links"><li>Public monetary consideration is not established.</li><li>No independently attributed legal advisers in the stored sources.</li><li>Latest tribunal order and effective date</li><li>Approved plan and implementation</li><li>Creditor recoveries and any appeal</li></ul>
 
 
 <h2>Sources</h2><ul class="links"><li><a href="https://nsearchives.nseindia.com/corporate/DPSCLTD_17082026134553_IntimationofOutcomeof4thCoCMeetingunderReg30ofLODR17082026.pdf" rel="nofollow">NSE Corporate Archives</a> · official</li></ul>
-<a class="cta" href="/india.html#/deal/nse-DPSCLTD-17-Aug-2026134614">Open in the live tracker →</a>
+<a class="cta" href="/india.html#/deal/nse-DPSCLTD-17-Aug-2026134614">Open in the dashboard</a>
 <p style="font-size:13px;margin-top:14px"><a href="mailto:corrections@corplawtracker.com?subject=Source%20or%20factual%20correction%3A%20nse-DPSCLTD-17-Aug-2026134614&body=Deal%3A%20https%3A%2F%2Fwww.corplawtracker.com%2Fd%2Fnse-DPSCLTD-17-Aug-2026134614.html%0APlease%20describe%20the%20correction%20and%20attach%20or%20link%20the%20primary%20evidence%3A">Report a factual error on this record</a></p>
 <h2>Related deals</h2><ul class="links"><li><a class="card" href="/d/bharucha-kanga-co-act-on-swaraj-green-power-and-fuel-1100-crore-proposed-ipo.html"><span class="ct">Bharucha, Kanga &amp; Co act on Swaraj Green Power and Fuel ₹1,100 crore proposed IPO</span><span class="cs">24 Dec 2026 · ₹1,100 cr</span></a></li><li><a class="card" href="/d/cyril-amarchand-mangaldas-jsa-khaitan-co-act-on-atomberg-1329-crore-ipo.html"><span class="ct">Cyril Amarchand Mangaldas, JSA, Khaitan &amp; Co act on Atomberg ₹1,329 crore IPO</span><span class="cs">22 Dec 2026 · ₹1,329 cr</span></a></li><li><a class="card" href="/d/cms-induslaw-advises-nabard-on-securing-200-million-financing-from-aiib.html"><span class="ct">CMS INDUSLAW advises NABARD on securing $200 million financing from AIIB</span><span class="cs">22 Dec 2026 · $200 mn</span></a></li><li><a class="card" href="/d/saraf-and-partners-advises-august-energy-on-securing-25-million-investment-from-pidg.html"><span class="ct">Saraf and Partners advises August Energy on securing $25 million investment from PIDG</span><span class="cs">17 Dec 2026 · $25 mn</span></a></li><li><a class="card" href="/d/luthra-advises-consortium-of-lenders-on-1891-crore-financing-for-hybrid-renewable-energy-project-in-karnataka.html"><span class="ct">Luthra advises consortium of lenders on ₹1,891 crore financing for hybrid renewable energy project in Karnataka</span><span class="cs">16 Dec 2026 · ₹1,891 cr</span></a></li><li><a class="card" href="/d/NSE-rss-75f7c6bff500df7b5ada90.html"><span class="ct">Power Grid Corporation of India Limited: Acquisition (including agreement to acquire)</span><span class="cs">16 Dec 2026</span></a></li></ul>
 

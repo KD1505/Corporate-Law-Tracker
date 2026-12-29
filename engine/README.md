@@ -43,8 +43,14 @@ rather than 4-5 specific corroborating article URLs (that discovery needs paid w
 ## Exchange feeds
 
 NSE and BSE each publish an RSS feed of announcements that covers one Indian calendar day and restarts at midnight IST.
-`.github/workflows/india-feeds.yml` reads both through the day and keeps possible deals from the last 14 days on the `india-feed-inbox` branch.
-The nightly build reads that inbox. `data/source-health.json` records every day's coverage, including the hours that were not collected.
+The build reads each feed once, usually after the restart, so most days are incomplete. `data/source-health.json` records how far each day was read.
+
+`collect-feeds.mjs` can read the feeds through the day, but it is not scheduled and must stay that way until the owner has permission or a licence:
+
+- NSE's terms of use (clauses 8 and 9) prohibit automated collection and reuse without written permission. They do not mention its RSS feeds.
+- BSE's website terms have not been found. BSE sells corporate announcements as a data product.
+- SEBI's website policy does not mention automated reading. It asks for permission by email before its material is reproduced.
+- RBI allows accurate, acknowledged reproduction, but asks for permission before a site links to its inner pages.
 
 - `feeds.mjs`: the permitted feeds, retries, receipts and day coverage. RBI and SEBI feeds are listed here too.
 - `filing-facts.mjs`: what one filing can support, such as its value, stage and headline. It runs at ingestion and again at publication.

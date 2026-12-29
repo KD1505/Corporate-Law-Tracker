@@ -1,7 +1,40 @@
 {
-  "generatedAt": "2026-12-29T02:15:29.401Z",
+  "generatedAt": "2026-12-29T02:16:20.993Z",
   "algorithm": "material-change-only-v1",
   "updates": [
+    {
+      "id": "academy-2026-12-29-0-rbi-13802",
+      "sourceId": "rbi-13802",
+      "date": "2026-12-29",
+      "category": "FEMA / FDI",
+      "headline": "Reserve Bank of India (Rural Co-operative Banks - Governance) Second Amendment Directions, 2026",
+      "why": "This development changes or illustrates a transaction issue in FEMA / FDI.",
+      "interviewPrompt": "State the route/cap/pricing/reporting issue, then explain which approval, filing or SPA condition it changes.",
+      "source": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13802&Mode=0",
+      "sourceName": "RBI"
+    },
+    {
+      "id": "academy-2026-12-29-1-rbi-13801",
+      "sourceId": "rbi-13801",
+      "date": "2026-12-29",
+      "category": "FEMA / FDI",
+      "headline": "Reserve Bank of India (Urban Co-operative Banks - Governance) Second Amendment Directions, 2026",
+      "why": "This development changes or illustrates a transaction issue in FEMA / FDI.",
+      "interviewPrompt": "State the route/cap/pricing/reporting issue, then explain which approval, filing or SPA condition it changes.",
+      "source": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13801&Mode=0",
+      "sourceName": "RBI"
+    },
+    {
+      "id": "academy-2026-12-29-2-rbi-13800",
+      "sourceId": "rbi-13800",
+      "date": "2026-12-29",
+      "category": "FEMA / FDI",
+      "headline": "Reserve Bank of India (All India Financial Institutions - Miscellaneous) Amendment Directions, 2026",
+      "why": "This development changes or illustrates a transaction issue in FEMA / FDI.",
+      "interviewPrompt": "State the route/cap/pricing/reporting issue, then explain which approval, filing or SPA condition it changes.",
+      "source": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13800&Mode=0",
+      "sourceName": "RBI"
+    },
     {
       "id": "academy-2026-12-29-0-rbi-13805",
       "sourceId": "rbi-13805",
@@ -408,39 +441,6 @@
       "interviewPrompt": "State the route/cap/pricing/reporting issue, then explain which approval, filing or SPA condition it changes.",
       "source": "https://nsearchives.nseindia.in/corporate/DEVYANI_01122026201524_SEIntimation_FMP_SD.pdf",
       "sourceName": "NSE filing - Devyani International Limited"
-    },
-    {
-      "id": "academy-2026-12-01-2-nse-dabur-01-dec-2026094853",
-      "sourceId": "nse-dabur-01-dec-2026094853",
-      "date": "1 Dec 2026",
-      "category": "FEMA / FDI",
-      "headline": "Dabur India Limited: Amalgamation/Merger",
-      "why": "Amalgamation/Merger - Update on Effective Date of the Scheme of Amalgamation between Sesa Care Private Limited and Dabur India Limited",
-      "interviewPrompt": "State the route/cap/pricing/reporting issue, then explain which approval, filing or SPA condition it changes.",
-      "source": "https://nsearchives.nseindia.in/corporate/DABURA_01122026094837_Scan.pdf",
-      "sourceName": "NSE filing - Dabur India Limited"
-    },
-    {
-      "id": "academy-2026-12-01-0-bse-rss-cda7fe8df15122cdc87252",
-      "sourceId": "bse-rss-cda7fe8df15122cdc87252",
-      "date": "1 Dec 2026",
-      "category": "Listed M&A / SEBI",
-      "headline": "Network 18 Media & Investments Ltd (532798)",
-      "why": "Network 18 Media & Investments Ltd (532798) - Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements) Regulaitons, 2015-Update on the Scheme of Amalgamation of News18 Marathi Private Limited (wholly -…",
-      "interviewPrompt": "Identify the SAST/LODR/PIT trigger, disclosure or open-offer consequence, and the timetable impact.",
-      "source": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/485e9c58-abd5-40a5-a7b2-c432811ef8d2.pdf",
-      "sourceName": "BSE RSS"
-    },
-    {
-      "id": "academy-2026-12-01-1-nse-rss-f8b1f3a901072e262ce242",
-      "sourceId": "nse-rss-f8b1f3a901072e262ce242",
-      "date": "1 Dec 2026",
-      "category": "Listed M&A / SEBI",
-      "headline": "Network18 Media & Investments Limited",
-      "why": "Network18 Media & Investments Limited - Disclosure under Regulation 30 of the SEBI (Listing Obligations and Disclosure Requirements)Regulations, 2015 Update on the Scheme of Amalgamation of News18 Marathi Private Limited (wholly-owned…",
-      "interviewPrompt": "Identify the SAST/LODR/PIT trigger, disclosure or open-offer consequence, and the timetable impact.",
-      "source": "https://nsearchives.nseindia.com/corporate/Shambhu_01122026130810_NW18_Scheme.pdf",
-      "sourceName": "NSE RSS"
     }
   ]
 }

@@ -228,15 +228,19 @@ const FRAMEWORK={
  "irfc-hyd-metro":FW.fin,"airtel-spectrum":FW.ruling,"pagani-residency":FW.outbound
 };
 function frameworkOf(d){return d.framework||FRAMEWORK[d.id]||[];}
-function commentaryOf(d){return (typeof COMMENTARY!=="undefined"?COMMENTARY.filter(c=>c.deal===d.id):[]);}
+// The collector sometimes attaches a general opinion column to a deal with placeholder text.
+// Only show commentary that says something specific about the matter.
+function commentaryOf(d){return (typeof COMMENTARY!=="undefined"?COMMENTARY.filter(c=>c.deal===d.id&&c.insight&&!/^Analysis touching this matter/i.test(c.insight)):[]);}
 function regItemsFor(d){return (typeof REGITEMS!=="undefined"?REGITEMS:[]).filter(r=>(r.deals&&r.deals.includes(d.id))||r.linkDeal===d.id);}
 
 /* ============================ STATE ============================ */
 let route={name:"feed"};
-let F={geo:"all",type:null,sector:"All Sectors",q:"",firm:"",firm2:"",city:"",stage:""};
+let F={geo:"all",type:null,sector:"All Sectors",q:"",firm:"",firm2:"",city:"",stage:"",ev:"",from:"",to:""};
 const $=id=>document.getElementById(id);
 function lsGet(k,fb){try{const v=JSON.parse(localStorage.getItem(k));return v===null||v===undefined?fb:v;}catch{return fb;}}
-function lsSet(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch{}}
+let _storageWarned=false;
+function lsSet(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true;}
+  catch{if(!_storageWarned&&/^clt_(starred|cmp|saved|practice)$/.test(k)){_storageWarned=true;toast("This browser is blocking storage, so saved items will be lost when you close the page");}return false;}}
 let starred=new Set(lsGet("clt_starred",[]));
 let cmp=new Set(lsGet("clt_cmp",[]));
 let density=lsGet("clt_density","compact");
@@ -245,7 +249,7 @@ function dealFirms(d){return d.firms.map(f=>f.name);}
 
 /* ============================ UTILITIES ============================ */
 function escA(s=""){return String(s).replace(/"/g,"&quot;");}
-function toast(msg){const t=$("toast");t.textContent=msg;t.classList.add("on");clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove("on"),1800);}
+function toast(msg){const t=$("toast");t.textContent=msg;t.classList.add("on");clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove("on"),Math.max(2200,String(msg).length*55));}
 function copyText(txt,msg){
   const done=()=>toast(msg||"Copied to clipboard");
   if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done,()=>{fallbackCopy(txt);done();});}
@@ -266,6 +270,11 @@ const TIP_REPORTED="Credible trade-press sourcing; specific primary filing not y
 const TIP_OFFICIAL="A specific official filing is linked; this is not full claim-level verification.";
 function trustBadge(d){return isVerified(d)?`<span class="real" title="${escA(TIP_VERIFIED)}">DOCUMENT REVIEWED</span>`:dealHasOfficial(d)?`<span class="real reported" title="${escA(TIP_OFFICIAL)}">FILING LINKED</span>`:`<span class="real reported" title="${escA(TIP_REPORTED)}">REPORTED</span>`;}
 function stripTags(s=""){return s.replace(/<[^>]+>/g,"").replace(/\s+/g," ").trim();}
+/* A press report is never a "primary filing": label each link by what it is. */
+function srcAction(d){const s=primarySrc(d);if(!s)return null;
+  return specificOfficial(s.url)?{url:s.url,read:"Read the official filing",open:"Open official filing",cite:"Official filing"}
+    :srcOfficial(s)?{url:s.url,read:"Open the official source page",open:"Open official source page",cite:"Official source page"}
+    :{url:s.url,read:"Read the source report",open:"Open source report",cite:"Source report"};}
 function primarySrc(d){const off=(d.sources||[]).find(s=>srcOfficial(s));return off||(d.sources&&d.sources[0])||null;}
 function confidenceMeter(d){
   const sources=(d.sources||[]),direct=sources.filter(s=>specificOfficial(s.url)).length;
