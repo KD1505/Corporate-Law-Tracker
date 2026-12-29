@@ -59,17 +59,6 @@ jobs:
         working-directory: engine
         run: npm run test:research
 
-      # Announcements gathered through the day by india-feeds.yml. Without it the build still
-      # reads each feed once and reports the missing days.
-      - name: Fetch the exchange feed inbox
-        run: |
-          mkdir -p "$RUNNER_TEMP/feed-inbox"
-          if git fetch --depth=1 origin india-feed-inbox; then
-            git show FETCH_HEAD:inbox.json > "$RUNNER_TEMP/feed-inbox/inbox.json"
-          else
-            echo "::warning::No exchange feed inbox yet."
-          fi
-
       - name: Run the pipeline
         working-directory: engine
         env:
@@ -82,7 +71,6 @@ jobs:
           CLT_AI_MAX: "50"        # max AI enrichments per nightly run (cost cap; marquee→web-search, rest→no search)
           # On code-change deploys skip the slow full link audit; nightly schedule retains it.
           CLT_LINKCHECK: ${{ github.event_name == 'push' && '0' || '1' }}
-          CLT_FEED_INBOX: ${{ runner.temp }}/feed-inbox/inbox.json
         run: npm run build
 
       - name: Enrich / refresh existing deals (AI, tiered)

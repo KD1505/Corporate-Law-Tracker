@@ -375,7 +375,7 @@ function governancePages(all, firms, updated){
      <tr><th scope="row">Date range</th><td>${esc(range)}</td></tr>
      <tr><th scope="row">Last successful run</th><td>${esc(updated)}</td></tr>
      </tbody></table>
-     <h2>Sources monitored</h2><p>Collected automatically: the public announcement feeds of NSE and BSE, notifications from the RBI, circulars, regulations and consultation papers from SEBI, and Bar & Bench trade reporting. <b>CCI, IBBI, MCA and NCLT are not monitored as feeds</b>; their documents appear only where a matter led us to them. We read only feeds that publishers offer to automated readers. If one refuses us, we show the gap below.</p>
+     <h2>Sources monitored</h2><p>Collected automatically: the public announcement feeds of NSE and BSE, notifications from the RBI, circulars, regulations and consultation papers from SEBI, and Bar & Bench trade reporting. <b>CCI, IBBI, MCA and NCLT are not monitored as feeds</b>; their documents appear only where a matter led us to them. We read each exchange feed when the site is rebuilt, normally once a night. The feeds list only the current day, so <b>most exchange announcements are not collected at present</b>. The tables below show what was read.</p>
      ${sourceTables()}
      <h2>Known gaps</h2>
      <p>These are real and we would rather state them than have you discover them:</p>
