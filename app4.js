@@ -1,8 +1,6 @@
-function dealUrl(id){return location.origin+location.pathname+"#/deal/"+encodeURIComponent(id);}
-function citeText(d){
-  const s=primarySrc(d);
-  return `"${plain(d.headline)}", CorpLawTracker, ${d.time} (${isVerified(d)?"Document-reviewed":dealHasOfficial(d)?"Official filing linked; full claim review pending":"Reported; review pending"}). ${s?`${srcAction(d).cite}: ${s.name}, ${s.url}. `:""}${dealUrl(d.id)} (accessed ${new Date().toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric"})}).`;
-}
+/* The static page is the address to share and cite: it works without scripts and in search. */
+function dealUrl(id){return location.origin+"/d/"+encodeURIComponent(id)+".html";}
+function citeText(d){return `CorpLawTracker, ‘${plain(d.headline)}’ (India edition, ${d.time}) <${dealUrl(d.id)}> accessed ${new Date().toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric"})}`;}
 function plain(s=""){const t=document.createElement("textarea");t.innerHTML=stripTags(String(s));return t.value;}
 function openMeth(){ovlOpen("meth");}
 
@@ -23,7 +21,7 @@ document.addEventListener("keydown",e=>{if(e.key!=="Tab")return;const o=document
    locally and shown so you can confirm the UX. The field name is "email". */
 const SUBSCRIBE_ENDPOINT = ""; // e.g. "https://formspree.io/f/xxxxxx" or a Beehiiv embed URL
 function briefCtaHtml(){
-  if(!SUBSCRIBE_ENDPOINT)return `<div class="brief-cta"><h4>Daily source-linked deal brief</h4><p>Subscribe to our working RSS feed. This brief is not sent by email.</p><a class="abtn primary" href="/brief.xml" target="_blank" rel="noopener">Open daily brief (RSS) ↗</a></div>`;
+  if(!SUBSCRIBE_ENDPOINT)return `<div class="brief-cta"><h4>Follow new deals</h4><p>Add the daily brief to any feed reader and each new record arrives with its source.</p><a class="abtn primary" href="/brief.xml" target="_blank" rel="noopener">Open the daily brief (RSS)</a></div>`;
   if(lsGet("clt_subscribed",false)){
     return `<div class="brief-cta"><div class="brief-ok"><span class="tick">✓</span><span>You're on the list - the next brief lands tomorrow morning. <a href="#" id="briefManage" style="color:var(--accent)">Use a different email</a></span></div></div>`;
   }
@@ -253,7 +251,7 @@ function dealCard(d){
 }
 function dealRow(d){
   const st=ST(d.stage);
-  const vr=!isVerified(d)&&dealHasOfficial(d)?`<span class="vr" style="color:var(--teal);font-weight:750;font-size:11px" title="${escA(TIP_OFFICIAL)}" role="img" aria-label="Official filing linked">§</span>`:isVerified(d)?`<span class="vr" style="color:var(--green);font-weight:750;font-size:11px" title="${escA(TIP_VERIFIED)}" role="img" aria-label="Document reviewed">✓</span>`:`<span class="vr" style="color:var(--amber);font-weight:750;font-size:11px" title="${escA(TIP_REPORTED)}" role="img" aria-label="Reported">◔</span>`;
+  const vr=!isVerified(d)&&dealHasOfficial(d)?`<span class="vr" style="color:var(--teal);font-weight:750;font-size:11px" title="${escA(TIP_OFFICIAL)}" role="img" aria-label="Official filing linked">§</span>`:isVerified(d)?`<span class="vr" style="color:var(--green);font-weight:750;font-size:11px" title="${escA(TIP_VERIFIED)}" role="img" aria-label="Document reviewed">✓</span>`:`<span class="vr" style="color:var(--amber);font-weight:750;font-size:11px" title="${escA(TIP_REPORTED)}" role="img" aria-label="Reported"></span>`;
   return `<div class="crow" data-deal="${d.id}" title="${escA(stripTags(impl(d)||d.sum||d.headline))}">
     ${typeBadge(d)}${vr}
     <span class="ch">${dealLink(d)}</span>
@@ -289,8 +287,8 @@ function upcomingDeadlines(){return REGITEMS.map(nextDeadline).filter(Boolean).s
 function deadlineStrip(){
   const dl=upcomingDeadlines();
   if(!dl.length)return "";
-  return `<div class="bandh"><h3>Action window · regulatory deadlines</h3><a class="more" href="#/regulatory">Open radar →</a></div>
-  <div class="dlstrip">${dl.map(x=>`<a class="dlitem" href="#/regulatory"><span class="dld">${x.date}</span><span class="dlt">${x.r.title}${x.label?" · "+x.label:""}</span></a>`).join("")}</div>`;
+  return `<div class="bandh dlonly"><h2>Regulatory deadlines</h2><a class="more" href="#/regulatory">All regulation</a></div>
+  <div class="dlstrip dlonly">${dl.map(x=>`<a class="dlitem" href="#/regulatory"><span class="dld">${x.date}</span><span class="dlt">${x.r.title}${x.label?" · "+x.label:""}</span></a>`).join("")}</div>`;
 }
 function priorityBand(){
   // recency-aware: the most IMPORTANT deals among the RECENT ones, so the latest
@@ -300,7 +298,7 @@ function priorityBand(){
   const pool=recent.length>=3?recent:DEALS;
   const ranked=pool.slice().sort((x,y)=>(IMPRANK[x.imp]??3)-(IMPRANK[y.imp]??3)||parseCr(y.value)-parseCr(x.value)||ts(y)-ts(x)).slice(0,3);
   if(!ranked.length)return "";
-  return `<div class="bandh"><h3>${pool===recent?"Key deals, last 30 days":"Key deals"}</h3><button type="button" class="more" data-sort="priority">Sort feed by priority →</button></div>
+  return `<div class="bandh"><h2>${pool===recent?"Key recent deals":"Key deals"}</h2><button type="button" class="more" data-sort="priority">Sort list by importance</button></div>
   <div class="prio">${ranked.map(d=>{const st=ST(d.stage);return `<div class="priocard" data-deal="${d.id}" style="border-left-color:${TY(d.type).c}">
     <div class="pbadges">${typeBadge(d)}${trustBadge(d)}${ageChip(d)}</div>
     <h3>${dealLink(d)}</h3>
@@ -359,13 +357,14 @@ function bindToolbar(list,label){
    Rendering 1,000+ rows in one innerHTML made every view switch and scroll
    janky. We now paint FEED_PAGE rows, then append more just before they
    scroll into view. */
-const FEED_PAGE=60;
+const PHONE=matchMedia("(max-width:780px)").matches; // phones load on request, so the page has an end
+const FEED_PAGE=PHONE?20:60;
 let _feedList=[],_feedFn=null,_feedCount=0,_feedObs=null;
 function feedHtml(list,fn,empty){_feedList=list;_feedFn=fn;_feedCount=Math.min(FEED_PAGE,list.length);
   return list.length?`<div class="feed">${list.slice(0,_feedCount).map(fn).join("")}</div>${feedMoreHtml()}`:`<div class="empty">${empty}</div>`;}
 function feedMoreHtml(){
   const left=_feedList.length-_feedCount;
-  return left>0?`<div class="feedmore" id="feedMore"><span class="fmspin"></span><button type="button" class="abtn fmtxt" onclick="feedAppend()">Show more (${left.toLocaleString("en-GB")} remaining)</button></div>`:"";
+  return left>0?`<div class="feedmore" id="feedMore">${PHONE?"":'<span class="fmspin"></span>'}<button type="button" class="abtn fmtxt" onclick="feedAppend()">Show more (${left.toLocaleString("en-GB")} remaining)</button></div>`:"";
 }
 function feedAppend(){
   if(_feedCount>=_feedList.length)return;
@@ -386,7 +385,7 @@ function feedAppend(){
 }
 function initFeedLazy(){
   if(_feedObs){_feedObs.disconnect();_feedObs=null;}
-  const s=document.getElementById("feedMore"); if(!s)return;
+  const s=document.getElementById("feedMore"); if(!s||PHONE)return;
   // #main scrolls by itself on desktop; on phones the page scrolls instead.
   const m=$("main"),root=m&&/auto|scroll/.test(getComputedStyle(m).overflowY)&&m.scrollHeight>m.clientHeight+4?m:null;
   try{
@@ -429,15 +428,15 @@ function renderFeed(title,list,sub){
   const body=feedHtml(sorted,density==="compact"?dealRow:dealCard,empty);
   const label=route.name==="watch"?"Watchlist":currentLabel();
   $("main").innerHTML=`
-    ${home?`<div class="coverage"><span class="cv-dot"></span><b>${(window.CLT_DATA&&window.CLT_DATA.UPDATED)||"Last data build not confirmed"}</b> · some recent NSE and BSE notices may be missing · <a href="/coverage.html">What is covered</a></div>`:""}
-    ${home?`<div class="stats" id="stats"></div>`:""}
+    ${home?`<div class="homehead"><h1>Indian corporate transactions</h1><p>${((window.CLT_DATA&&window.CLT_DATA.UPDATED)||"Date of last update not confirmed")}. Some recent NSE and BSE notices may be missing. <a href="/coverage.html">What is covered</a></p></div>`:""}
+    ${home?`<div class="stats strip" id="stats"></div>`:""}
     ${home?cltSinceLastVisit()+priorityBand()+deadlineStrip():""}
     <div class="vh"><h2>${title}</h2><span class="sub">${sub||(sorted.length.toLocaleString("en-GB")+(sorted.length===1?" record":" records"))}</span>${clear}</div>
     ${toolbarHtml(sorted,{save:anyFilterActive()&&route.name==="feed",sector:route.name==="feed",scope:route.name==="watch"?"watchlist":""})}
     ${route.name==="feed"&&F.q?searchAlso(F.q):""}
     ${body}
     ${home?briefCtaHtml():""}
-    <footer class="foot" role="contentinfo">CorpLawTracker · Source-linked Indian corporate transactions and regulation.<br>Headlines and research summaries link to original sources; verify primary filings before advising.<br><nav aria-label="About this site" class="footnav"><a href="/about.html">About</a> · <a href="/methodology.html">Methodology</a> · <a href="/coverage.html">Coverage</a> · <a href="/corrections.html">Corrections</a> · <a href="/contact.html">Contact</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a></nav></footer>`;
+    <footer class="foot" role="contentinfo">Not legal or financial advice. Check the linked source before you rely on a record.<nav aria-label="About this site" class="footnav"><a href="/about.html">About</a><a href="/methodology.html">Methodology</a><a href="/coverage.html">Coverage</a><a href="/corrections.html">Corrections</a><a href="/contact.html">Contact</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a></nav></footer>`;
   if(home)buildStats();
   bindCards();bindToolbar(list,label);
   $("main").querySelectorAll("[data-nav]").forEach(n=>n.onclick=()=>go({name:n.dataset.nav}));
