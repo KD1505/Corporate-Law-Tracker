@@ -28,6 +28,7 @@ import { groupPossibleRelatedFilings, pairCrossListed, foldRepeats } from "./tra
 import { sanitiseDeal, dossierCounts } from "./quality.mjs";
 import { CORRECTED_ON, CORRECTIONS as RECORD_CORRECTIONS } from "./corrections.mjs";
 import { renderSitemap } from "./sitemap.mjs";
+import { buildAcademy } from "./academy.mjs";
 import { mast, foot, mastHead, indiaSearch, ukSearch } from "./mast.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -672,6 +673,7 @@ function sourceTables() {
    +(days?`<table><caption>Exchange announcements held, by day</caption><thead><tr><th scope="col">Day</th>${ex.map(m=>`<th scope="col">${esc(m.source)}</th>`).join("")}</tr></thead><tbody>${days}</tbody></table><p>Each exchange feed lists one day and restarts at midnight. Anything filed after the time shown was not collected, so a quiet day here is not proof of a quiet market. The same data is available as a <a href="/data/source-health.json">source report</a>.</p>`:"");
 }
 
+fs.writeFileSync(path.join(ROOT,"data","academy-updates.json"),JSON.stringify(buildAcademy(all,DATA.REGITEMS),null,1)+"\n");
 const GOV = governancePages(all, firms, (DATA.UPDATED||"").replace(/^Updated\s+/,""));
 writeDataIndex(all, firms, DATA.UPDATED || "");
 try{fs.writeFileSync(path.join(ROOT,"changes.html"),changesPage(JSON.parse(fs.readFileSync(path.join(ROOT,"data","deal-changes.json"),"utf8")).events||[]));}catch(e){console.warn("changes hub failed: "+e.message);}
