@@ -4683,14 +4683,19 @@
           "source": "https://www.drax.com/news/drax-completes-transformational-548-million-acquisition-of-solar-and-wind-assets/"
         },
         {
-          "date": "2026-06-29",
-          "event": "Scheme document dated",
-          "source": "https://www.londonstockexchange.com/en/news/article/BSIF/scheme-of-arrangement-becomes-effective/17716705"
+          "date": "2026-07-24",
+          "event": "Shareholders approved the scheme and the Royal Court of Guernsey sanctioned it",
+          "source": "https://www.drax.com/wp-content/uploads/2026/10/BSIF-30-June-2026-accounts.pdf"
         },
         {
           "date": "2026-07-31",
           "event": "Acquisition effective",
           "source": "https://www.drax.com/investors/bsif-acquisition/"
+        },
+        {
+          "date": "2026-08-03",
+          "event": "Bluefield shares delisted",
+          "source": "https://www.drax.com/wp-content/uploads/2026/10/BSIF-30-June-2026-accounts.pdf"
         }
       ],
       "sources": [
@@ -4711,12 +4716,8 @@
           "url": "https://www.nortonrosefulbright.com/en-gb/news/15fb9249/norton-rose-fulbright-advises-bluefield-solar-income-fund"
         },
         {
-          "name": "BSIF issuer announcement — 31 July scheme effective",
-          "url": "https://www.londonstockexchange.com/en/news/article/BSIF/scheme-of-arrangement-becomes-effective/17716705"
-        },
-        {
-          "name": "Drax issuer announcement — November separate services acquisition and Rule 19.6(b) update",
-          "url": "https://www.lse.co.uk/rns/DRX/acquisition-of-bluefield-services-ltd-1o7abi4tld9xhqm.html"
+          "name": "Bluefield Solar Income Fund — report and accounts to 30 June 2026, published by Drax",
+          "url": "https://www.drax.com/wp-content/uploads/2026/10/BSIF-30-June-2026-accounts.pdf"
         },
         {
           "name": "Solar Power Portal — Bluefield Services report, 24 November 2026",
@@ -4736,7 +4737,7 @@
       "factSources": [
         "https://www.drax.com/news/drax-completes-transformational-548-million-acquisition-of-solar-and-wind-assets/",
         "https://www.drax.com/financial-news/trading-update-upgraded-outlook-for-2026-ebitda/",
-        "https://www.londonstockexchange.com/en/news/article/BSIF/scheme-of-arrangement-becomes-effective/17716705"
+        "https://www.drax.com/wp-content/uploads/2026/10/BSIF-30-June-2026-accounts.pdf"
       ],
       "advisers": [
         {
@@ -4767,7 +4768,7 @@
         "claims": [
           {
             "heading": "Structure and closing",
-            "text": "Drax and the target announcement establish an all-cash acquisition, with the Guernsey scheme effective on 31 July after shareholder and court stages.",
+            "text": "The fund's accounts record an all-cash acquisition at 92.574p per share. Shareholders approved the Guernsey scheme by special resolution and the Royal Court of Guernsey sanctioned it on 24 July 2026. It became effective on 31 July and the shares were delisted on 3 August.",
             "evidence": [
               {
                 "publisher": "Drax",
@@ -4775,9 +4776,9 @@
                 "locator": "31 July completion and 1 June agreement"
               },
               {
-                "publisher": "BSIF issuer announcement",
-                "url": "https://www.londonstockexchange.com/en/news/article/BSIF/scheme-of-arrangement-becomes-effective/17716705",
-                "locator": "31 July scheme effective"
+                "publisher": "Bluefield Solar Income Fund accounts",
+                "url": "https://www.drax.com/wp-content/uploads/2026/10/BSIF-30-June-2026-accounts.pdf",
+                "locator": "Directors' report and notes: price, approval, sanction, effectiveness and delisting"
               }
             ],
             "qualification": "documented"
@@ -4823,12 +4824,12 @@
           },
           {
             "heading": "Separate later deal",
-            "text": "November issuer notice describes the separate agreement for Bluefield Services at £9.15m in connection with post-offer intentions; it is not the fund acquisition consideration.",
+            "text": "Solar Power Portal reported in November that Drax had agreed separately to buy Bluefield Services for £9.15m. That price is not part of the consideration for the fund.",
             "evidence": [
               {
-                "publisher": "Drax issuer announcement",
-                "url": "https://www.lse.co.uk/rns/DRX/acquisition-of-bluefield-services-ltd-1o7abi4tld9xhqm.html",
-                "locator": "November separate services acquisition and Rule 19.6(b) update"
+                "publisher": "Solar Power Portal",
+                "url": "https://www.solarpowerportal.co.uk/solar-pv/drax-expands-solar-and-wind-operations-with-9-15-million-bluefield-acquisition",
+                "locator": "Report of the separate £9.15m services acquisition"
               }
             ],
             "qualification": "documented"
@@ -4889,19 +4890,19 @@
             "purpose": "Target mandate, headline value"
           },
           {
-            "title": "BSIF issuer announcement",
-            "url": "https://www.londonstockexchange.com/en/news/article/BSIF/scheme-of-arrangement-becomes-effective/17716705",
-            "purpose": "31 July scheme effective"
-          },
-          {
-            "title": "Drax issuer announcement",
-            "url": "https://www.lse.co.uk/rns/DRX/acquisition-of-bluefield-services-ltd-1o7abi4tld9xhqm.html",
-            "purpose": "November separate services acquisition and Rule 19.6(b) update"
+            "title": "Bluefield Solar Income Fund accounts",
+            "url": "https://www.drax.com/wp-content/uploads/2026/10/BSIF-30-June-2026-accounts.pdf",
+            "purpose": "Price per share and the dates of approval, sanction, effectiveness and delisting"
           },
           {
             "title": "Solar Power Portal report",
             "url": "https://www.solarpowerportal.co.uk/solar-pv/drax-expands-solar-and-wind-operations-with-9-15-million-bluefield-acquisition",
             "purpose": "Separate £9.15m services acquisition: conditions and timing"
+          },
+          {
+            "title": "Ogier mandate disclosure",
+            "url": "https://www.ogier.com/news-and-insights/deals/ogier-in-guernsey-advises-drax-group-plc-on-548-million-acquisition-of-lse-listed-bluefield-solar-income-fund/",
+            "purpose": "Guernsey advice to Drax and lead counsel named"
           }
         ],
         "openQuestions": [
@@ -11204,8 +11205,8 @@
       ],
       "sources": [
         {
-          "name": "HL issuer notice — 25 March delisting and 24 March effective date",
-          "url": "https://www.lse.co.uk/rns/de-listing-and-cancellation-of-trading-2a5rjzmp1h5wajb.html"
+          "name": "FX News Group — scheme effective, 24 March 2025",
+          "url": "https://fxnewsgroup.com/forex-news/retail-forex/scheme-of-arrangement-for-hargreaves-lansdown-acquisition-becomes-effective/"
         },
         {
           "name": "Nordic Capital — 25 March completion",
@@ -11226,6 +11227,10 @@
         {
           "name": "Linklaters: advises Platinum Ivy, 9 August 2024",
           "url": "https://www.linklaters.com/about-us/news-and-deals/deals/2024/august/linklaters-advises-platinum-ivy-on-the-5-4bn-takeover-of-hargreaves-lansdown"
+        },
+        {
+          "name": "Latham & Watkins — CVC mandate, 9 August 2024",
+          "url": "https://www.lw.com/en/news/latham-advises-cvc-capital-partners-on-its-offer-of-5-billion-for-hargreaves-lansdown"
         }
       ],
       "related": [
@@ -11234,16 +11239,16 @@
         "valuation"
       ],
       "structure": "Part 26 Companies Act 2006 scheme; eligible shareholders could elect Bidco loan notes ultimately exchangeable for Topco B ordinary shares, subject to implementation.",
-      "fact": "The consortium agreed a £5.443bn fully diluted cash offer including dividend on 9 August 2024. The Part 26 scheme became effective on 24 March 2025; listing and trading were cancelled on 25 March.",
+      "fact": "The consortium agreed a £5.443bn fully diluted cash offer including dividend on 9 August 2024. The Part 26 scheme became effective on 24 March 2025; the consortium announced completion the next day, when the listing was due to be cancelled.",
       "analysis": "The rollover election permits exposure to private ownership rather than cash exit, but unlisted shares have different liquidity and governance characteristics. A regulated investment platform's value depends on client assets, net flows, pricing and technology investment; sponsor strategy should be assessed against actual retention rather than forecasts.",
       "legalWork": "Review scheme conditions, rollover election restrictions, regulated entity change-of-control and post-delisting governance.",
       "interview": "Why would a shareholder elect rollover rather than cash, and what protections are lost after delisting?",
       "watch": "Post-acquisition client retention, platform investment and financial disclosures.",
-      "regulatory": "Offer was conditional on shareholder and regulatory approvals; the effective notice establishes completion but does not identify every approval separately.",
+      "regulatory": "Offer was conditional on shareholder and regulatory approvals; the sources read establish completion but do not identify every approval separately.",
       "financing": "Scheme Part II §7 identifies sponsor equity, passive co-investment and a £1.75bn interim senior term facility. Goldman Sachs confirmed sufficient cash availability. Commitment is not drawdown.",
       "factSources": [
         "https://data.fca.org.uk/artefacts/NSM/Portal/NI-000103868/NI-000103868.pdf",
-        "https://www.lse.co.uk/rns/de-listing-and-cancellation-of-trading-2a5rjzmp1h5wajb.html",
+        "https://fxnewsgroup.com/forex-news/retail-forex/scheme-of-arrangement-for-hargreaves-lansdown-acquisition-becomes-effective/",
         "https://www.nordiccapital.com/insights/press-releases/cvc-nordic-capital-and-adia-complete-acquisition-of-hargreaves-lansdown-to-accelerate-and-enhance-its-transformation-plan-and-deliver-on-its-growth-potential/"
       ],
       "values": [
@@ -11318,7 +11323,7 @@
           "firmId": "latham",
           "client": "CVC",
           "scope": "Legal adviser",
-          "source": "https://www.lse.co.uk/rns/de-listing-and-cancellation-of-trading-2a5rjzmp1h5wajb.html"
+          "source": "https://www.lw.com/en/news/latham-advises-cvc-capital-partners-on-its-offer-of-5-billion-for-hargreaves-lansdown"
         },
         {
           "firm": "Linklaters",
@@ -11342,12 +11347,12 @@
         {
           "date": "2025-03-24",
           "event": "Scheme effective",
-          "source": "https://www.lse.co.uk/rns/de-listing-and-cancellation-of-trading-2a5rjzmp1h5wajb.html"
+          "source": "https://fxnewsgroup.com/forex-news/retail-forex/scheme-of-arrangement-for-hargreaves-lansdown-acquisition-becomes-effective/"
         },
         {
           "date": "2025-03-25",
-          "event": "Listing and trading cancelled",
-          "source": "https://www.lse.co.uk/rns/de-listing-and-cancellation-of-trading-2a5rjzmp1h5wajb.html"
+          "event": "Consortium announced completion; listing had been due to be cancelled at 8am that day",
+          "source": "https://www.nordiccapital.com/insights/press-releases/cvc-nordic-capital-and-adia-complete-acquisition-of-hargreaves-lansdown-to-accelerate-and-enhance-its-transformation-plan-and-deliver-on-its-growth-potential/"
         }
       ],
       "verifiedOn": "2026-12-29",
@@ -11357,7 +11362,7 @@
         "claims": [
           {
             "heading": "Price and transaction form",
-            "text": "The final recommended acquisition valued the fully diluted share capital at about £5.4bn. Target counsel confirms the proposed scheme; subsequent issuer notice confirms effectiveness and delisting.",
+            "text": "The final recommended acquisition valued the fully diluted share capital at about £5.4bn. Target counsel confirms the proposed scheme; a report published on 24 March 2025 records that the scheme became effective that day, with cancellation of the listing expected at 8am on 25 March.",
             "evidence": [
               {
                 "publisher": "HL / Harp Bidco scheme document",
@@ -11370,9 +11375,9 @@
                 "locator": "Target counsel and approximate fully diluted value"
               },
               {
-                "publisher": "HL issuer notice",
-                "url": "https://www.lse.co.uk/rns/de-listing-and-cancellation-of-trading-2a5rjzmp1h5wajb.html",
-                "locator": "25 March delisting and 24 March effective date"
+                "publisher": "FX News Group",
+                "url": "https://fxnewsgroup.com/forex-news/retail-forex/scheme-of-arrangement-for-hargreaves-lansdown-acquisition-becomes-effective/",
+                "locator": "24 March effectiveness and planned cancellation of listing"
               }
             ],
             "qualification": "documented"
@@ -11391,7 +11396,7 @@
           },
           {
             "heading": "Mandates",
-            "text": "Kirkland describes consortium advice; Freshfields identifies target advice; the delisting notice names Latham for CVC.",
+            "text": "Kirkland describes consortium advice; Freshfields identifies target advice; Latham & Watkins' own announcement names CVC as its client.",
             "evidence": [
               {
                 "publisher": "Kirkland & Ellis",
@@ -11404,9 +11409,9 @@
                 "locator": "Target counsel and approximate fully diluted value"
               },
               {
-                "publisher": "HL issuer notice",
-                "url": "https://www.lse.co.uk/rns/de-listing-and-cancellation-of-trading-2a5rjzmp1h5wajb.html",
-                "locator": "25 March delisting and 24 March effective date"
+                "publisher": "Latham & Watkins",
+                "url": "https://www.lw.com/en/news/latham-advises-cvc-capital-partners-on-its-offer-of-5-billion-for-hargreaves-lansdown",
+                "locator": "CVC mandate announcement"
               }
             ],
             "qualification": "documented"
@@ -11419,11 +11424,6 @@
                 "publisher": "HL / Harp Bidco scheme document",
                 "url": "https://data.fca.org.uk/artefacts/NSM/Portal/NI-000103868/NI-000103868.pdf",
                 "locator": "6 September 2024; Part I §2, Part II §7, Part IX §15, Part X"
-              },
-              {
-                "publisher": "HL issuer notice",
-                "url": "https://www.lse.co.uk/rns/de-listing-and-cancellation-of-trading-2a5rjzmp1h5wajb.html",
-                "locator": "25 March delisting and 24 March effective date"
               }
             ],
             "qualification": "documented"
@@ -11486,9 +11486,9 @@
             "purpose": "6 September 2024; Part I §2, Part II §7, Part IX §15, Part X"
           },
           {
-            "title": "HL issuer notice",
-            "url": "https://www.lse.co.uk/rns/de-listing-and-cancellation-of-trading-2a5rjzmp1h5wajb.html",
-            "purpose": "25 March delisting and 24 March effective date"
+            "title": "FX News Group report",
+            "url": "https://fxnewsgroup.com/forex-news/retail-forex/scheme-of-arrangement-for-hargreaves-lansdown-acquisition-becomes-effective/",
+            "purpose": "Scheme effectiveness on 24 March 2025"
           },
           {
             "title": "Nordic Capital",
