@@ -72,3 +72,23 @@ export function pairCrossListed(records){
  }
  return pairs;
 }
+
+// A company often files one announcement several times in a day. Word-for-word repeats are
+// published once, on the earliest listed record, which cites every copy.
+export function foldRepeats(records){
+ const seen=new Map(),folded=[];
+ for(const d of records){
+  const ex=exchangeOf(d);if(!ex||!d.parties||d.quality?.kind!=="deal"||d.corrected)continue;
+  const label=String(d.headline).replace(/^.*?:\s*/,"").toLowerCase();
+  let text=String(d.detail||"").toLowerCase().replace(/\s+/g," ").trim();
+  if(text.startsWith(label+" - "))text=text.slice(label.length+3);
+  if(text.length<40)continue;
+  const k=[ex,companyKey(d.parties),d.time,text].join("|"),first=seen.get(k);
+  if(!first){seen.set(k,d);continue;}
+  const have=new Set((first.sources||[]).map(s=>s.url));
+  first.sources=[...(first.sources||[]),...(d.sources||[]).filter(s=>!have.has(s.url))];
+  d.quality={...d.quality,kind:"disclosure",reason:"Repeats the wording of another filing the same day, "+first.headline+"; published once"};
+  d.sameFilingAs=first.id;folded.push([first.id,d.id]);
+ }
+ return folded;
+}

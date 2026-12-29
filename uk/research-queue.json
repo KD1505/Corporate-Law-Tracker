@@ -1,5 +1,5 @@
 {
-  "attemptedAt": "2026-12-28T01:40:19.350Z",
+  "attemptedAt": "2026-12-29T04:00:02.745Z",
   "notice": "Unreviewed issuer-level filing and global counsel news leads; not verified deals, client attributions or evidence of UK relevance. Related dossier IDs are issuer watch links only. Failure retains last successful metadata.",
   "sources": [
     {
@@ -11,7 +11,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0001045609.json",
       "status": "ok",
-      "checkedAt": "2026-12-28T01:40:05.348Z",
+      "checkedAt": "2026-12-29T03:59:48.888Z",
       "items": [
         {
           "title": "8-K · Prologis, Inc.",
@@ -129,8 +129,15 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0000063754.json",
       "status": "ok",
-      "checkedAt": "2026-12-28T01:40:06.574Z",
+      "checkedAt": "2026-12-29T03:59:50.028Z",
       "items": [
+        {
+          "title": "8-K · MCCORMICK & CO INC",
+          "date": "2026-12-28",
+          "url": "https://www.sec.gov/Archives/edgar/data/63754/000199937126028632/mkcv_8k-122226.htm",
+          "accession": "0001999371-26-028632",
+          "items": "5.02"
+        },
         {
           "title": "S-4 · MCCORMICK & CO INC",
           "date": "2026-12-17",
@@ -228,13 +235,6 @@
           "url": "https://www.sec.gov/Archives/edgar/data/63754/000006375426000270/mkc-20260625.htm",
           "accession": "0000063754-26-000270",
           "items": "2.02,9.01"
-        },
-        {
-          "title": "425 · MCCORMICK & CO INC",
-          "date": "2026-06-02",
-          "url": "https://www.sec.gov/Archives/edgar/data/63754/000199937126011912/mkcv-425_060226.htm",
-          "accession": "0001999371-26-011912",
-          "items": ""
         }
       ]
     },
@@ -247,7 +247,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0000840489.json",
       "status": "ok",
-      "checkedAt": "2026-12-28T01:40:07.865Z",
+      "checkedAt": "2026-12-29T03:59:51.176Z",
       "items": [
         {
           "title": "8-K · FirstCash Holdings, Inc.",
@@ -365,7 +365,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0000839923.json",
       "status": "ok",
-      "checkedAt": "2026-12-28T01:40:08.990Z",
+      "checkedAt": "2026-12-29T03:59:52.312Z",
       "items": [
         {
           "title": "6-K · VODAFONE GROUP PUBLIC LTD CO",
@@ -483,7 +483,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0000051434.json",
       "status": "ok",
-      "checkedAt": "2026-12-28T01:40:10.271Z",
+      "checkedAt": "2026-12-29T03:59:53.444Z",
       "items": [
         {
           "title": "8-K · INTERNATIONAL PAPER CO /NEW/",
@@ -601,7 +601,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0000883241.json",
       "status": "ok",
-      "checkedAt": "2026-12-28T01:40:11.406Z",
+      "checkedAt": "2026-12-29T03:59:54.566Z",
       "items": [
         {
           "title": "10-K · SYNOPSYS INC",
@@ -719,7 +719,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0000789019.json",
       "status": "ok",
-      "checkedAt": "2026-12-28T01:40:12.525Z",
+      "checkedAt": "2026-12-29T03:59:55.687Z",
       "items": [
         {
           "title": "8-K · MICROSOFT CORP",
@@ -837,7 +837,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0001645590.json",
       "status": "ok",
-      "checkedAt": "2026-12-28T01:40:13.637Z",
+      "checkedAt": "2026-12-29T03:59:56.817Z",
       "items": [
         {
           "title": "10-K · Hewlett Packard Enterprise Co",
@@ -955,7 +955,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0000796343.json",
       "status": "ok",
-      "checkedAt": "2026-12-28T01:40:14.751Z",
+      "checkedAt": "2026-12-29T03:59:57.949Z",
       "items": [
         {
           "title": "8-K · ADOBE INC.",
@@ -1073,7 +1073,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0001730168.json",
       "status": "ok",
-      "checkedAt": "2026-12-28T01:40:15.865Z",
+      "checkedAt": "2026-12-29T03:59:59.072Z",
       "items": [
         {
           "title": "10-K · Broadcom Inc.",
@@ -1191,7 +1191,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0001579878.json",
       "status": "ok",
-      "checkedAt": "2026-12-28T01:40:16.978Z",
+      "checkedAt": "2026-12-29T04:00:00.227Z",
       "items": [
         {
           "title": "10-Q · Figma, Inc.",
@@ -1298,12 +1298,12 @@
       "name": "Clifford Chance news",
       "url": "https://www.cliffordchance.com/rss/rss-feed-news.xml",
       "status": "ok",
-      "checkedAt": "2026-12-28T01:40:18.250Z",
+      "checkedAt": "2026-12-29T04:00:01.645Z",
       "items": [
         {
           "title": "Clifford Chance advises Ingevity Corporation on the sale of its advanced polymer technologies business",
           "url": "https://www.cliffordchance.com/news/news/2026/12/clifford-chance-advises-ingevity-corporation-on-the-sale-of-its-advanced-polymer-technologies-business.html",
-          "date": "2026-12-24T13:08:51.000Z"
+          "date": "2026-12-24T20:20:34.000Z"
         },
         {
           "title": "Clifford Chance advises Emirates NBD on proposed acquisition of ICD's stake in Dubai Islamic Bank",
@@ -1382,7 +1382,7 @@
     {
       "id": "coop-southern",
       "title": "Co-operative Group / Southern Co-operative",
-      "reviewedOn": "2026-11-24",
+      "reviewedOn": "2026-12-29",
       "sourceLinks": 5,
       "findings": 4,
       "adviserAssociations": 0,
@@ -1398,23 +1398,24 @@
     {
       "id": "vivisol-airliquide",
       "title": "Vivisol / Air Liquide UK home oxygen business",
-      "reviewedOn": "2026-11-24",
-      "sourceLinks": 4,
+      "reviewedOn": "2026-12-23",
+      "sourceLinks": 5,
       "findings": 4,
       "adviserAssociations": 0,
       "priority": 3,
       "tasks": [
         "Check bidder, seller, financing and regulatory counsel disclosures",
         "Establish value basis or explicit non-disclosure",
-        "Purchase price, funding, transaction announcement date, named buyer/seller counsel and exact contractual consent terms not established. Company material corroborates buyer identity/business context only; trade reporting relies on CMA for the regulatory finding. Monitor 26 November undertakings and subsequent decision."
+        "Purchase price, funding, transaction announcement date, named buyer and seller counsel and exact contractual consent terms are not established. Company material corroborates buyer identity and business context only; trade reporting relies on the CMA for the regulatory finding.",
+        "The reviewed CMA page does not give commercial reasons for the abandonment or say whether undertakings were offered."
       ]
     },
     {
       "id": "akzonobel-axalta",
       "title": "AkzoNobel / Axalta",
-      "reviewedOn": "2026-11-25",
-      "sourceLinks": 4,
-      "findings": 4,
+      "reviewedOn": "2026-12-28",
+      "sourceLinks": 5,
+      "findings": 5,
       "adviserAssociations": 0,
       "priority": 2,
       "tasks": [
@@ -1427,7 +1428,7 @@
     {
       "id": "aab-kreston-reeves",
       "title": "AAB / Kreston Reeves",
-      "reviewedOn": "2026-11-24",
+      "reviewedOn": "2026-12-29",
       "sourceLinks": 4,
       "findings": 4,
       "adviserAssociations": 2,
@@ -1440,7 +1441,7 @@
     {
       "id": "abp-ifm",
       "title": "IFM Investors / Associated British Ports stakes",
-      "reviewedOn": "2026-11-24",
+      "reviewedOn": "2026-12-29",
       "sourceLinks": 2,
       "findings": 3,
       "adviserAssociations": 1,
@@ -1453,7 +1454,7 @@
     {
       "id": "boralex-wind2",
       "title": "Boralex / Wind2",
-      "reviewedOn": "2026-11-24",
+      "reviewedOn": "2026-12-29",
       "sourceLinks": 3,
       "findings": 4,
       "adviserAssociations": 1,
@@ -1466,22 +1467,22 @@
     {
       "id": "bridgepoint-complii",
       "title": "Bridgepoint / Complii",
-      "reviewedOn": "2026-11-25",
-      "sourceLinks": 3,
+      "reviewedOn": "2026-12-28",
+      "sourceLinks": 4,
       "findings": 4,
       "adviserAssociations": 1,
       "priority": 1,
       "tasks": [
         "Establish value basis or explicit non-disclosure",
         "Price, enterprise value, consideration, exact ownership and financing terms not established in reviewed primary extracts.",
-        "Completion conditions, approvals and completion date not established.",
+        "Specific approvals and the completion date are not established; Houlihan Lokey describes completion as expected in the coming months.",
         "Seller counsel, management equity terms and underlying agreements require further review."
       ]
     },
     {
       "id": "chesnara-metlife-uk",
       "title": "Chesnara / MetLife UK closed-book life business",
-      "reviewedOn": "2026-11-24",
+      "reviewedOn": "2026-12-29",
       "sourceLinks": 2,
       "findings": 4,
       "adviserAssociations": 1,
@@ -1495,7 +1496,7 @@
     {
       "id": "cinven-theramex",
       "title": "Cinven / Theramex",
-      "reviewedOn": "2026-11-24",
+      "reviewedOn": "2026-12-28",
       "sourceLinks": 4,
       "findings": 3,
       "adviserAssociations": 3,
@@ -1509,20 +1510,20 @@
     {
       "id": "goldman-celnor",
       "title": "Goldman Sachs Alternatives / Celnor Group",
-      "reviewedOn": "2026-11-24",
+      "reviewedOn": "2026-12-29",
       "sourceLinks": 4,
       "findings": 4,
       "adviserAssociations": 3,
       "priority": 1,
       "tasks": [
         "Establish value basis or explicit non-disclosure",
-        "Price, precise stake, leverage, rollover economics and closing date not established."
+        "Price, precise stake, leverage and rollover economics not established. Closing had not been announced at the recorded review."
       ]
     },
     {
       "id": "mari-atg",
       "title": "MARI / ATG Entertainment",
-      "reviewedOn": "2026-11-24",
+      "reviewedOn": "2026-12-25",
       "sourceLinks": 3,
       "findings": 4,
       "adviserAssociations": 2,
@@ -1537,35 +1538,35 @@
     {
       "id": "orbenovo-stellex-score",
       "title": "OrbeNovo Capital / Stellex Capital Management — Score Group",
-      "reviewedOn": "2026-11-25",
-      "sourceLinks": 3,
+      "reviewedOn": "2026-12-28",
+      "sourceLinks": 4,
       "findings": 4,
-      "adviserAssociations": 1,
+      "adviserAssociations": 2,
       "priority": 1,
       "tasks": [
         "Establish value basis or explicit non-disclosure",
         "Price, enterprise value, consideration, financing and stake percentages not established.",
-        "Exact seller entity chain, closing conditions and completion date require verification.",
-        "Buyer counsel and specialist adviser roles not established."
+        "Exact seller entity chain, specific approvals and completion date require verification.",
+        "Specialist adviser roles, and any separate counsel for OrbeNovo, not established."
       ]
     },
     {
       "id": "pai-elemis",
       "title": "PAI Partners / ELEMIS",
-      "reviewedOn": "2026-11-24",
+      "reviewedOn": "2026-12-28",
       "sourceLinks": 3,
       "findings": 4,
       "adviserAssociations": 3,
       "priority": 1,
       "tasks": [
         "Establish value basis or explicit non-disclosure",
-        "Price, EBITDA, debt terms, separation schedules and closing date not established."
+        "Price, EBITDA, debt terms and separation schedules not established. Closing had not been announced at the recorded review."
       ]
     },
     {
       "id": "tilleghem-saragossa",
       "title": "Tilleghem Capital / Saragossa",
-      "reviewedOn": "2026-11-24",
+      "reviewedOn": "2026-12-29",
       "sourceLinks": 4,
       "findings": 4,
       "adviserAssociations": 1,
@@ -1578,7 +1579,7 @@
     {
       "id": "abp-term-facility",
       "title": "Associated British Ports / £300m infrastructure facility",
-      "reviewedOn": "2026-11-24",
+      "reviewedOn": "2026-12-29",
       "sourceLinks": 2,
       "findings": 4,
       "adviserAssociations": 1,
@@ -1602,7 +1603,7 @@
     {
       "id": "athora-picg",
       "title": "Athora / Pension Insurance Corporation Group",
-      "reviewedOn": "2026-11-24",
+      "reviewedOn": "2026-12-29",
       "sourceLinks": 6,
       "findings": 4,
       "adviserAssociations": 2,
@@ -1652,7 +1653,7 @@
     {
       "id": "cary-consortium",
       "title": "Nordic Capital / CPP Investments / Ontario Teachers’ — Cary Group",
-      "reviewedOn": "2026-11-24",
+      "reviewedOn": "2026-12-29",
       "sourceLinks": 3,
       "findings": 4,
       "adviserAssociations": 2,
@@ -1664,7 +1665,7 @@
     {
       "id": "cip-noriker-kilmarnock",
       "title": "Copenhagen Infrastructure Partners / Noriker Kilmarnock South BESS",
-      "reviewedOn": "2026-11-24",
+      "reviewedOn": "2026-12-28",
       "sourceLinks": 3,
       "findings": 4,
       "adviserAssociations": 1,
@@ -1676,8 +1677,8 @@
     {
       "id": "drax-bluefield",
       "title": "Drax / Bluefield Solar Income Fund",
-      "reviewedOn": "2026-11-24",
-      "sourceLinks": 6,
+      "reviewedOn": "2026-12-29",
+      "sourceLinks": 7,
       "findings": 5,
       "adviserAssociations": 1,
       "priority": 0,
@@ -1700,15 +1701,15 @@
     {
       "id": "firstcash-ramsdens",
       "title": "FirstCash / Ramsdens",
-      "reviewedOn": "2026-11-24",
-      "sourceLinks": 5,
+      "reviewedOn": "2026-12-28",
+      "sourceLinks": 9,
       "findings": 5,
       "adviserAssociations": 3,
       "priority": 0,
       "tasks": [
-        "Current operative scheme conditions, shareholder votes and closing status need further verification.",
-        "The executed credit documentation and final funding draw have not been inspected.",
-        "CMA decision and any remedies remain outstanding at review date."
+        "Whether undertakings are offered by 31 December and accepted, or the merger is referred to Phase 2.",
+        "Current operative scheme conditions, shareholder votes and court sanction need further verification.",
+        "The executed credit documentation and final funding draw have not been inspected."
       ]
     },
     {
@@ -1726,7 +1727,7 @@
     {
       "id": "harp-hargreaves-lansdown",
       "title": "CVC / Nordic Capital / ADIA — Hargreaves Lansdown",
-      "reviewedOn": "2026-11-24",
+      "reviewedOn": "2026-12-29",
       "sourceLinks": 5,
       "findings": 6,
       "adviserAssociations": 3,
@@ -1750,9 +1751,9 @@
     {
       "id": "international-paper-ds-smith",
       "title": "International Paper / DS Smith",
-      "reviewedOn": "2026-11-24",
-      "sourceLinks": 8,
-      "findings": 4,
+      "reviewedOn": "2026-12-28",
+      "sourceLinks": 10,
+      "findings": 5,
       "adviserAssociations": 2,
       "priority": 0,
       "tasks": [
@@ -1762,7 +1763,7 @@
     {
       "id": "itm-gbe-equity",
       "title": "Great British Energy / ITM Power strategic equity investment",
-      "reviewedOn": "2026-11-24",
+      "reviewedOn": "2026-12-29",
       "sourceLinks": 5,
       "findings": 4,
       "adviserAssociations": 1,
@@ -1774,20 +1775,20 @@
     {
       "id": "leita-mobico",
       "title": "Leita Mobility / Mobico Group",
-      "reviewedOn": "2026-11-25",
-      "sourceLinks": 4,
+      "reviewedOn": "2026-12-29",
+      "sourceLinks": 5,
       "findings": 4,
       "adviserAssociations": 2,
       "priority": 0,
       "tasks": [
-        "The issuer publication notice has been inspected; the full scheme, detailed financing conditions and cash confirmation still require review.",
-        "Completion, regulatory approvals and detailed debt amounts remain unestablished in this review."
+        "The vote result rests on a press report; the full scheme, detailed financing conditions and cash confirmation still require review.",
+        "Court sanction, remaining regulatory approvals, completion and detailed debt amounts are not established."
       ]
     },
     {
       "id": "lseg-octus",
       "title": "LSEG / Octus",
-      "reviewedOn": "2026-11-24",
+      "reviewedOn": "2026-12-28",
       "sourceLinks": 6,
       "findings": 4,
       "adviserAssociations": 2,
@@ -1801,9 +1802,9 @@
     {
       "id": "mccormick-unilever",
       "title": "McCormick / Unilever Foods",
-      "reviewedOn": "2026-11-25",
-      "sourceLinks": 8,
-      "findings": 7,
+      "reviewedOn": "2026-12-27",
+      "sourceLinks": 9,
+      "findings": 8,
       "adviserAssociations": 3,
       "priority": 0,
       "tasks": [
@@ -1841,21 +1842,21 @@
     {
       "id": "nexfibre-substantial",
       "title": "nexfibre / Substantial",
-      "reviewedOn": "2026-11-24",
-      "sourceLinks": 5,
-      "findings": 4,
+      "reviewedOn": "2026-12-28",
+      "sourceLinks": 8,
+      "findings": 5,
       "adviserAssociations": 3,
       "priority": 0,
       "tasks": [
-        "Actual final clearance or remedy outcome",
+        "Whether nexfibre files for judicial review, and the applicable filing deadline",
         "Definitive financing terms and seller-side counsel",
-        "Completion dates and final consideration"
+        "Whether the parties have terminated the agreement, and any termination consequences"
       ]
     },
     {
       "id": "ocs-mitie",
       "title": "OCS / Mitie",
-      "reviewedOn": "2026-11-24",
+      "reviewedOn": "2026-12-28",
       "sourceLinks": 6,
       "findings": 5,
       "adviserAssociations": 1,
@@ -1868,7 +1869,7 @@
     {
       "id": "prologis-segro",
       "title": "Prologis / SEGRO",
-      "reviewedOn": "2026-11-24",
+      "reviewedOn": "2026-12-27",
       "sourceLinks": 6,
       "findings": 4,
       "adviserAssociations": 1,
@@ -1881,7 +1882,7 @@
     {
       "id": "rwe-kkr-vanguard",
       "title": "RWE / KKR — Vanguard offshore wind projects",
-      "reviewedOn": "2026-11-24",
+      "reviewedOn": "2026-12-29",
       "sourceLinks": 7,
       "findings": 4,
       "adviserAssociations": 1,
@@ -1895,7 +1896,7 @@
     {
       "id": "sky-itv",
       "title": "Sky / ITV Media and Entertainment",
-      "reviewedOn": "2026-11-24",
+      "reviewedOn": "2026-12-26",
       "sourceLinks": 6,
       "findings": 5,
       "adviserAssociations": 1,
@@ -1909,20 +1910,20 @@
     {
       "id": "softcat-gdt",
       "title": "Softcat / General Datatech",
-      "reviewedOn": "2026-11-24",
-      "sourceLinks": 4,
-      "findings": 3,
+      "reviewedOn": "2026-12-28",
+      "sourceLinks": 6,
+      "findings": 4,
       "adviserAssociations": 1,
       "priority": 0,
       "tasks": [
-        "Actual equity issue proceeds, drawdown, final price adjustments and closing not established by the reviewed accessible sources.",
+        "Actual equity issue proceeds, drawdown and final price adjustments not established by the reviewed accessible sources. Completion rests on press reports, not a reviewed issuer page.",
         "Seller counsel and individual facility terms not established."
       ]
     },
     {
       "id": "standard-chartered-dnn",
       "title": "Standard Chartered / US$200m digitally native notes",
-      "reviewedOn": "2026-11-24",
+      "reviewedOn": "2026-12-29",
       "sourceLinks": 2,
       "findings": 3,
       "adviserAssociations": 1,
@@ -1958,14 +1959,14 @@
     {
       "id": "vodafone-three",
       "title": "Vodafone UK / Three UK",
-      "reviewedOn": "2026-11-24",
+      "reviewedOn": "2026-12-29",
       "sourceLinks": 6,
       "findings": 4,
       "adviserAssociations": 1,
       "priority": 0,
       "tasks": [
         "Detailed debt covenants and shareholder agreement are not established.",
-        "Later purchase of the remaining 49% is a separate event; its settlement and ongoing remedy compliance require updated verification."
+        "Compliance with the network commitments requires reading the published annual progress report, which was not reviewed here."
       ]
     }
   ]

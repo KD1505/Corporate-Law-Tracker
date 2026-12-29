@@ -23,7 +23,7 @@ document.addEventListener("keydown",e=>{if(e.key!=="Tab")return;const o=document
    locally and shown so you can confirm the UX. The field name is "email". */
 const SUBSCRIBE_ENDPOINT = ""; // e.g. "https://formspree.io/f/xxxxxx" or a Beehiiv embed URL
 function briefCtaHtml(){
-  if(!SUBSCRIBE_ENDPOINT)return `<div class="brief-cta"><h4>Daily source-linked deal brief</h4><p>Subscribe to our working RSS feed. Email delivery is not enabled yet, and this site does not collect subscriptions until a provider is connected.</p><a class="abtn primary" href="/brief.xml" target="_blank" rel="noopener">Open daily brief (RSS) ↗</a></div>`;
+  if(!SUBSCRIBE_ENDPOINT)return `<div class="brief-cta"><h4>Daily source-linked deal brief</h4><p>Subscribe to our working RSS feed. This brief is not sent by email.</p><a class="abtn primary" href="/brief.xml" target="_blank" rel="noopener">Open daily brief (RSS) ↗</a></div>`;
   if(lsGet("clt_subscribed",false)){
     return `<div class="brief-cta"><div class="brief-ok"><span class="tick">✓</span><span>You're on the list - the next brief lands tomorrow morning. <a href="#" id="briefManage" style="color:var(--accent)">Use a different email</a></span></div></div>`;
   }
@@ -45,7 +45,7 @@ function bindBriefCta(){
 }
 function openSub(){
   const b=$("subBody");
-  if(!SUBSCRIBE_ENDPOINT){b.innerHTML=`<h3>Stay current with CorpLawTracker</h3><p>Use the live RSS brief to follow source-linked transactions. Email delivery is not set up yet; we will not simulate a subscription.</p><p><a href="/brief.xml" target="_blank" rel="noopener">Open daily deal brief (RSS) ↗</a></p>`;ovlOpen("sub");return;}
+  if(!SUBSCRIBE_ENDPOINT){b.innerHTML=`<h3>Stay current with CorpLawTracker</h3><p>Use the live RSS brief to follow source-linked transactions. This brief is not sent by email.</p><p><a href="/brief.xml" target="_blank" rel="noopener">Open daily deal brief (RSS) ↗</a></p>`;ovlOpen("sub");return;}
   if(lsGet("clt_subscribed",false)){
     b.innerHTML=`<div class="brief-ok" style="margin-top:6px"><span class="tick">✓</span><span>You're already subscribed - the next brief lands tomorrow morning.</span></div>`;
   }
@@ -53,7 +53,7 @@ function openSub(){
 }
 function isEmail(v){return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test((v||"").trim());}
 function submitEmail(value,btn,after){
-  if(!SUBSCRIBE_ENDPOINT){toast("Email delivery not yet available. Follow RSS instead.");return;}
+  if(!SUBSCRIBE_ENDPOINT){toast("This brief is not sent by email. Follow RSS instead.");return;}
   const email=(value||"").trim();
   if(!isEmail(email)){toast("Enter a valid email address.");return;}
   const orig=btn?btn.textContent:"";
@@ -300,12 +300,12 @@ function priorityBand(){
   const pool=recent.length>=3?recent:DEALS;
   const ranked=pool.slice().sort((x,y)=>(IMPRANK[x.imp]??3)-(IMPRANK[y.imp]??3)||parseCr(y.value)-parseCr(x.value)||ts(y)-ts(x)).slice(0,3);
   if(!ranked.length)return "";
-  return `<div class="bandh"><h3>What matters now</h3><button type="button" class="more" data-sort="priority">Sort feed by priority →</button></div>
-  <div class="prio">${ranked.map(d=>{const st=ST(d.stage);return `<div class="priocard" data-deal="${d.id}" style="border-left-color:${d.imp==="hi"?"var(--red)":TY(d.type).c}">
-    <div style="display:flex;align-items:center;gap:7px">${typeBadge(d)}${trustBadge(d)}${ageChip(d)}</div>
+  return `<div class="bandh"><h3>${pool===recent?"Key deals, last 30 days":"Key deals"}</h3><button type="button" class="more" data-sort="priority">Sort feed by priority →</button></div>
+  <div class="prio">${ranked.map(d=>{const st=ST(d.stage);return `<div class="priocard" data-deal="${d.id}" style="border-left-color:${TY(d.type).c}">
+    <div class="pbadges">${typeBadge(d)}${trustBadge(d)}${ageChip(d)}</div>
     <h3>${dealLink(d)}</h3>
     <div class="pw">${impl(d)?`<b style="color:var(--accent);font-weight:700">Why this matters</b> · ${stripTags(impl(d))}`:stripTags(d.sum)}</div>
-    <div class="pmeta">${d.value&&d.value!=="—"?`<b style="font-family:var(--mono);color:var(--green)">${d.value}</b> · `:""}${st.l} · ${d.sector}</div>
+    <div class="pmeta">${d.value&&d.value!=="—"?`<b>${d.value}</b> · `:""}${st.l} · ${d.sector}</div>
   </div>`;}).join("")}</div>`;
 }
 function sortListByPriority(list){return list.slice().sort((x,y)=>(IMPRANK[x.imp]??3)-(IMPRANK[y.imp]??3)||parseCr(y.value)-parseCr(x.value));}
@@ -429,8 +429,7 @@ function renderFeed(title,list,sub){
   const body=feedHtml(sorted,density==="compact"?dealRow:dealCard,empty);
   const label=route.name==="watch"?"Watchlist":currentLabel();
   $("main").innerHTML=`
-    ${home&&!lsGet("clt_orient_hidden",false)?`<div class="orient"><span><b style="color:var(--ink)">Source-linked corporate transaction research for India</b> - document coverage and editorial review vary by record.</span><button class="orientx" id="orientX" aria-label="Dismiss this">✕</button></div>`:""}
-    ${home?`<div class="coverage"><span class="cv-dot"></span><b>${(window.CLT_DATA&&window.CLT_DATA.UPDATED)||"Last data build not confirmed"}</b> · exchange feeds can be delayed or blocked · <a href="/coverage.html">Detailed source coverage</a></div>`:""}
+    ${home?`<div class="coverage"><span class="cv-dot"></span><b>${(window.CLT_DATA&&window.CLT_DATA.UPDATED)||"Last data build not confirmed"}</b> · some recent NSE and BSE notices may be missing · <a href="/coverage.html">What is covered</a></div>`:""}
     ${home?`<div class="stats" id="stats"></div>`:""}
     ${home?cltSinceLastVisit()+priorityBand()+deadlineStrip():""}
     <div class="vh"><h2>${title}</h2><span class="sub">${sub||(sorted.length.toLocaleString("en-GB")+(sorted.length===1?" record":" records"))}</span>${clear}</div>
@@ -443,7 +442,6 @@ function renderFeed(title,list,sub){
   bindCards();bindToolbar(list,label);
   $("main").querySelectorAll("[data-nav]").forEach(n=>n.onclick=()=>go({name:n.dataset.nav}));
   $("main").querySelectorAll("[data-sort]").forEach(n=>n.onclick=()=>{sortMode=n.dataset.sort;lsSet("clt_sort",sortMode);render();});
-  $("orientX")&&($("orientX").onclick=()=>{lsSet("clt_orient_hidden",true);render();});
   bindBriefCta();
   $("heroX")&&($("heroX").onclick=()=>{lsSet("clt_hero_hidden",true);render();toast("You can reread the pitch under Methodology");});
   $("heroGo")&&($("heroGo").onclick=()=>go({name:"foryou"}));
@@ -457,13 +455,15 @@ function renderFeed(title,list,sub){
 }
 
 /* ============================ FIRMS ============================ */
+/* What our own records show a firm doing; no view of its size, rank or quality. */
+function firmFocus(n){const c={};for(const d of DEALS)if(dealFirms(d).includes(n)){const l=TY(d.type).label;c[l]=(c[l]||0)+1;}const top=Object.entries(c).sort((a,b)=>b[1]-a[1]).slice(0,3).map(([l,k])=>l+" ("+k+")");return top.length?"In our records: "+top.join(", ")+".":"Named as counsel in published reports.";}
 function cntFirm(n){return DEALS.filter(d=>dealFirms(d).includes(n)).length;}
 function collectPartners(name){const set=new Map();
   DEALS.forEach(d=>d.firms.filter(f=>f.name===name).forEach(f=>(f.lead||[]).forEach(l=>set.set(l.n,l.role))));
   return [...set.entries()].map(([n,role])=>({n,role}));}
 function renderFirms(){
   const names=[...new Set([...Object.keys(FIRMS),...(window.CLT_FIRM_CATALOG||[]).map(f=>f.n)])].filter(n=>cntFirm(n)>0).sort((a,b)=>cntFirm(b)-cntFirm(a));
-  const cards=names.map(n=>{const f=FIRMS[n]||{city:"",type:"Legal practice",focus:"Named as counsel in published reports. We have not written a profile of this firm yet.",web:""};
+  const cards=names.map(n=>{const f=FIRMS[n]||{city:"",type:"Law firm",focus:firmFocus(n),web:""};
     return `<div class="fcard" data-firm="${encodeURIComponent(n)}">
       <div class="fnm"><a class="hl" href="#/firm/${encodeURIComponent(n)}">${n}</a></div><div class="fmeta">${[f.city,f.type].filter(Boolean).join(" · ")}</div>
       <div class="ffocus">${f.focus}</div>
@@ -475,7 +475,7 @@ function renderFirms(){
   $("main").querySelectorAll("[data-firm]").forEach(c=>c.onclick=e=>{if(!e.target.closest("a"))go({name:"firm",id:decodeURIComponent(c.dataset.firm)});});
 }
 function renderFirm(name){
-  const f=FIRMS[name]||(firmKnown(name)?{city:"",type:"external legal practice",focus:"Named as counsel in published reports. We have not written a profile of this firm yet.",web:""}:null); if(!f){go({name:"firms"});return;}
+  const f=FIRMS[name]||(firmKnown(name)?{city:"",type:"law firm",focus:firmFocus(name),web:""}:null); if(!f){go({name:"firms"});return;}
   const list=sortList(DEALS.filter(d=>dealFirms(d).includes(name)));
   const partners=collectPartners(name);
   const pchips=partners.length?`<div class="pchips">${partners.map(p=>`<span class="pchip">${p.n}${p.role?` <span class="pr">· ${p.role}</span>`:""}</span>`).join("")}</div>`:"";

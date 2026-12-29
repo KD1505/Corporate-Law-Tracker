@@ -24,9 +24,11 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { attachEvidenceDossier } from "./deal-evidence.mjs";
-import { groupPossibleRelatedFilings, pairCrossListed } from "./transaction-threads.mjs";
+import { groupPossibleRelatedFilings, pairCrossListed, foldRepeats } from "./transaction-threads.mjs";
 import { sanitiseDeal, dossierCounts } from "./quality.mjs";
+import { CORRECTED_ON, CORRECTIONS as RECORD_CORRECTIONS } from "./corrections.mjs";
 import { renderSitemap } from "./sitemap.mjs";
+import { mast, foot, mastHead, indiaSearch, ukSearch } from "./mast.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 // Location-robust: find the repo root by locating data.js, whether this file
@@ -72,7 +74,8 @@ const firmPath = n => `/firm/${slug(n)}.html`;
 const dealFirms = d => [...new Set((d.firms||[]).map(f=>f.name).filter(Boolean))];
 
 /* ---- shared shell ---- */
-function page({ title, desc, canonical, jsonld, body, crumbs, noindex }) {
+const navSection = u => /\/(d\/|deals\.html)/.test(u) ? "Deals" : /\/firms?[/.]/.test(u) ? "Law firms" : /\/filings\.html/.test(u) ? "Filings" : /\/changes\.html/.test(u) ? "Research changes" : "";
+function page({ title, desc, canonical, jsonld, body, crumbs, noindex, edition="in" }) {
   return `<!doctype html><html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)}</title>
@@ -92,12 +95,11 @@ function page({ title, desc, canonical, jsonld, body, crumbs, noindex }) {
 <meta name="twitter:image" content="${SITE}/brand/share.png">
 <link rel="icon" type="image/png" sizes="96x96" href="/brand/favicon.png">
 ${jsonld?`<script type="application/ld+json">${JSON.stringify(jsonld)}</script>`:""}
-<link rel="stylesheet" href="/shared/tokens.css?v=2">
+<link rel="stylesheet" href="/shared/tokens.css?v=3">
 <style>
 :root{--ink:var(--clt-ink,#26353f);--ink2:var(--clt-muted,#53656e);--ink3:var(--clt-muted,#53656e);--line:var(--clt-line,#dce3e2);--accent:var(--clt-accent,#225c57);--soft:var(--clt-selected,#eaf2ef);--bg:var(--clt-paper,#f6f7f6)}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 var(--clt-sans,system-ui,sans-serif)}
-.wrap{max-width:820px;margin:0 auto;padding:22px 20px 60px}
-header.top{display:flex;align-items:center;gap:10px;padding:6px 0 18px;border-bottom:1px solid var(--line);margin-bottom:22px}
+.wrap{max-width:960px;margin:0 auto;padding:28px 32px 20px}@media(max-width:780px){.wrap{padding:20px 16px 12px}}
 .mark{width:26px;height:26px;background:var(--accent);border-radius:6px;flex:none}
 .brand{font-weight:700;letter-spacing:-.01em;color:var(--accent);text-decoration:none;font-size:16px}
 .brand span{color:var(--ink3);font-weight:500}
@@ -107,8 +109,8 @@ header.top{display:flex;align-items:center;gap:10px;padding:6px 0 18px;border-bo
 main:focus{outline:none}
 :focus-visible{outline:3px solid var(--clt-focus,#916217);outline-offset:2px;border-radius:3px}
 .crumbs a{color:var(--ink2);text-decoration:none}
-h1{font-family:Georgia,serif;font-weight:600;font-size:27px;line-height:1.25;letter-spacing:-.01em;margin:0 0 12px}
-h2{font-family:Georgia,serif;font-weight:600;font-size:20px;margin:30px 0 10px}
+h1{font-family:var(--clt-serif);font-weight:450;font-size:clamp(28px,3.4vw,36px);line-height:1.18;letter-spacing:-.015em;margin:0 0 14px}
+h2{font-family:var(--clt-serif);font-weight:500;font-size:22px;margin:30px 0 10px}
 .meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 18px;font-size:12.5px;color:var(--ink2)}
 .pill{display:inline-block;font:600 11px/1 -apple-system,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:#fff;background:var(--accent);padding:4px 8px;border-radius:4px}
 .tag{color:var(--ink3)}.ok{color:var(--clt-positive,#24543d);font-weight:600}.rep{color:var(--clt-warning,#745518);font-weight:600}
@@ -128,23 +130,20 @@ body{overflow-wrap:anywhere}ul.links li{content-visibility:auto;contain-intrinsi
 .finder{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;margin:0 0 8px}.finder label{font-size:13px;font-weight:600;grid-column:1/-1}
 .finder input,.finder select{font:inherit;min-height:44px;padding:8px 12px;border:1px solid var(--clt-control,#75847f);border-radius:6px;background:#fff;color:var(--ink);min-width:0;width:100%}
 .found{font-size:13px;color:var(--ink3);margin:0 0 12px}.more{font:inherit;font-weight:600;min-height:44px;padding:8px 18px;margin-top:18px;border:1px solid var(--clt-control,#75847f);border-radius:6px;background:#fff;color:var(--accent);cursor:pointer}
-.topnav{display:flex;flex-wrap:wrap;gap:4px 18px;margin-left:auto;font-size:13px}.topnav a{color:var(--ink2);text-decoration:none;padding:4px 0}.topnav a:hover{text-decoration:underline}
-@media(max-width:620px){header.top{flex-wrap:wrap}.topnav{margin-left:0;flex-basis:100%}.finder{grid-template-columns:minmax(0,1fr)}.kv b{display:block}}
-@media print{header.top,.crumbs,.cta,footer,.finder{display:none}body{background:#fff}}
+@media(max-width:620px){.finder{grid-template-columns:minmax(0,1fr)}.kv b{display:block}}
+@media print{.crumbs,.cta,footer,.finder{display:none}body{background:#fff}}
+.wrap:has(.record){max-width:1180px}.record{display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:40px;align-items:start}.record-main>h2:first-child{margin-top:0}.glance{position:sticky;top:calc(var(--mast-height,105px) + 16px);background:#fff;border:1px solid var(--clt-card-line,#cbd5d8);border-top:3px solid var(--clt-brand,#16243f);border-radius:7px;padding:16px 18px;box-shadow:var(--clt-card-shadow)}.glance h2{margin:0 0 6px;font-size:20px}.glance dl{margin:0}.glance dl>div{padding:9px 0;border-top:1px solid var(--line)}.glance dt{font-size:12px;font-weight:600;color:var(--ink3)}.glance dd{margin:0;font-size:14px;font-weight:600}.glance small{font-weight:400;color:var(--ink3)}.glance .cta{display:block;margin:10px 0 0;text-align:center}.glance p{font-size:12.5px;margin:12px 0 0;color:var(--ink3)}
+.cta.plain{background:#fff;color:var(--accent);border:1px solid var(--clt-control,#75847f)}.limits{margin:26px 0;border-block:1px solid var(--line);padding:12px 0}.limits summary{cursor:pointer;font-weight:600;min-height:28px}.limits ul{padding-left:20px;margin:0}.limits li{margin:4px 0}
+@media(max-width:860px){.record{display:flex;flex-direction:column;align-items:stretch;gap:20px}.glance{position:static;order:-1}.glance dl{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}}
 .cta{display:inline-block;margin:22px 0 0;background:var(--accent);color:#fff;text-decoration:none;padding:11px 20px;border-radius:6px;font-weight:600;font-size:14px}
-footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);font-size:12px;color:var(--ink3)}
-footer a{color:var(--ink2);text-decoration:none}
 
-header.top{border-top:3px solid var(--clt-brand,#16243f);padding-top:12px}.brand,h1,h2{color:var(--clt-brand,#16243f)}
-</style><script defer src="/shared/analytics.js?v=1"></script></head><body><a class="skiplink" href="#content">Skip to main content</a><div class="wrap">
-<header class="top" role="banner"><img src="/brand/icon.svg" alt="" width="28" height="28"><a class="brand" href="/india.html">CorpLawTracker · India</a><nav class="topnav" aria-label="India edition"><a href="/india.html">Dashboard</a><a href="/deals.html">Deals</a><a href="/firms.html">Law firms</a><a href="/academy.html">Academy</a><a href="/">UK edition</a></nav></header>
+h1,h2{color:var(--clt-brand,#16243f)}
+</style><script defer src="/shared/analytics.js?v=1"></script>${mastHead}</head><body><a class="skiplink" href="#content">Skip to main content</a>${mast({edition,current:edition==="in"?navSection(canonical):"",search:edition==="in"?indiaSearch:ukSearch})}<div class="wrap">
 ${crumbs?`<nav class="crumbs" aria-label="Breadcrumb">${crumbs}</nav>`:""}
 <main id="content" tabindex="-1">
 ${body}
 </main>
-<footer role="contentinfo"><b>CorpLawTracker</b> - legal and commercial intelligence for India and the United Kingdom. Research and current-awareness only - not legal advice. Read the primary filing and the current text of the law before advising.<br>
-<a href="/india.html">India home</a> · <a href="/deals.html">Deals</a> · <a href="/filings.html">Disclosure archive</a> · <a href="/changes.html">Research changes</a> · <a href="/brief.xml">Brief RSS</a> · <a href="/firms.html">Firms</a> · <a href="/methodology.html">Methodology</a> · <a href="/coverage.html">Coverage</a> · <a href="/corrections.html">Corrections</a> · <a href="/about.html">About</a> · <a href="/contact.html">Contact</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a></footer>
-</div></body></html>`;
+</div>${foot(edition)}</body></html>`;
 }
 
 /* ---- deal page ---- */
@@ -193,36 +192,42 @@ function cltCuratedFacts(d) {
    </section>`;
 }
 
+/* Related records share counsel first, then sector and deal type; each one says why it is listed. */
+function relatedTo(d, all, firms) {
+  const out=[];
+  for (const x of all) { if (x.id===d.id || x.quality?.kind!=="deal") continue;
+    const shared=dealFirms(x).filter(f=>firms.includes(f)), sector=!!d.sector&&x.sector===d.sector, type=!!d.type&&x.type===d.type;
+    if (!(shared.length || (sector&&type))) continue;
+    out.push({x, s:Math.min(shared.length,2)*3+(sector?2:0)+(type?2:0), t:+pdate(x.time), why:[shared.length?"also "+shared.slice(0,2).join(" and "):"",sector?"same sector":"",type?"same deal type":""].filter(Boolean).join(", ")}); }
+  return out.sort((a,b)=>b.s-a.s||b.t-a.t).slice(0,6);
+}
+
 function dealPage(d, all) {
   const firms = dealFirms(d);
   const why = clamp(d.implication, 600);
-  const rel = all.filter(x => x.id!==d.id && (x.sector===d.sector || dealFirms(x).some(f=>firms.includes(f)))).slice(0,6);
-  const verified = d.quality?.reviewed ? `<span class="ok">Document-reviewed case study</span>` : d.quality?.directOfficialFiling ? `<span class="ok">Official filing linked · facts not fully audited</span>` : `<span class="rep">Reported source</span>`;
+  const rel = relatedTo(d, all, firms);
+  const verified = d.quality?.reviewed ? `<span class="ok">Reviewed against the documents</span>` : d.quality?.directOfficialFiling ? `<span class="ok">Official filing linked</span>` : `<span class="rep">Reported by the legal press</span>`;
+  const known = v => v && v !== "—", first = (d.sources||[]).find(s=>s.official) || (d.sources||[])[0];
+  const glance = [["Type",esc(TYPE[d.type]||d.type||"Deal")],known(d.value)?["Value",esc(d.value)]:null,STAGE[d.stage]?["Stage",esc(STAGE[d.stage])]:null,d.time?["Date",esc(d.time)]:null,d.sector?["Sector",esc(d.sector)]:null,
+    firms.length?["Counsel named",firms.map(f=>`<a href="${firmPath(f)}">${esc(f)}</a>`).join(", ")]:null,["Evidence",verified]].filter(Boolean);
   const canonical = `${SITE}${dealPath(d)}`;
   const body = `
 <h1>${esc(d.headline)}</h1>
 ${d.quality?.kind!=="deal"?`<p class="lead"><b>Disclosure archive · not counted as a separate transaction.</b> ${esc(d.quality?.reason||"Requires further research")}</p>`:""}
-<div class="meta"><span class="pill">${esc(TYPE[d.type]||d.type||"Deal")}</span>
-<span class="tag">${esc(d.time||"")}</span>${d.value&&d.value!=="—"?`<span class="tag">· ${esc(d.value)}</span>`:""}
-${d.stage&&STAGE[d.stage]?`<span class="tag">· ${esc(STAGE[d.stage])}</span>`:""}<span>· ${verified}</span></div>
 <p class="lead">${esc(clamp(d.detail||d.sum,700))}</p>
+<div class="record"><div class="record-main">
 ${why?`<div class="why"><b>Why it matters</b><span>${esc(why)}</span></div>`:""}
-<div class="kv">
-${firms.length?`<div><b>Counsel</b>${firms.map(f=>`<a href="${firmPath(f)}">${esc(f)}</a>`).join(", ")}</div>`:""}
-${d.sector?`<div><b>Sector</b>${esc(d.sector)}</div>`:""}
-${d.value&&d.value!=="—"?`<div><b>Value</b>${esc(d.value)}</div>`:""}
-</div>
 ${cltCuratedFacts(d)}
 ${(d.framework&&d.framework.length)?`<h2>Law to check</h2><ul class="links">${d.framework.map(f=>typeof f==="string"?{ref:f}:f).filter(f=>f&&f.ref).map(f=>`<li><b>${esc(f.ref)}</b>${f.note?`<span class="cs">${esc(f.note)}</span>`:""}</li>`).join("")}</ul><p class="cs">General review points, not legal advice. Check the current text against the facts of the matter.</p>`:""}
-${d.evidenceDossier && !d.transaction ? `<h2>Source coverage and evidentiary limitations</h2><p><b>${esc(d.evidenceDossier.depth)}:</b> ${esc(d.evidenceDossier.coverageStatement)}</p>
-${d.evidenceDossier.facts?.length ? `<h3>Evidence-linked findings</h3><ul class="links">${d.evidenceDossier.facts.map(f=>`<li><b>${esc(f.label || "Documented fact")}</b>: ${esc(f.fact)} <a href="${esc(f.sourceUrl)}" rel="nofollow">Source</a> ${f.status?`(${esc(f.status)})`:""}</li>`).join("")}</ul>` : ""}
-${d.evidenceDossier.gaps?.length ? `<h3>Documentation gaps to verify</h3><ul class="links">${d.evidenceDossier.gaps.map(g=>`<li>${esc(g)}</li>`).join("")}</ul>` : ""}` : ""}
-${(d.editorialCautions||[]).length?`<h2>Editorial cautions</h2><ul class="links">${d.editorialCautions.map(c=>`<li>${esc(c)}</li>`).join("")}</ul>`:""}
+${d.evidenceDossier?.facts?.length && !d.transaction ? `<h2>What the documents show</h2><ul class="links">${d.evidenceDossier.facts.map(f=>`<li><b>${esc(f.label || "Documented fact")}</b>: ${esc(f.fact)} <a href="${esc(f.sourceUrl)}" rel="nofollow">Source</a> ${f.status?`(${esc(f.status)})`:""}</li>`).join("")}</ul>` : ""}
+${(d.editorialCautions||[]).length?`<h2>Points to note</h2><ul class="links">${d.editorialCautions.map(c=>`<li>${esc(c)}</li>`).join("")}</ul>`:""}
 ${(d.possibleRelatedFilings||[]).length?`<h2>Possibly related filings</h2><p><b>Research lead, not a verified single transaction:</b> ${esc(d.relatedDisclosureCaution)}</p><ul class="links">${d.possibleRelatedFilings.map(f=>`<li><a href="/d/${encodeURIComponent(f.id)}.html">${esc(f.headline)}</a> · ${esc(f.time||"")}</li>`).join("")}</ul>`:""}
 ${(d.sources&&d.sources.length)?`<h2>Sources</h2><ul class="links">${d.sources.map(s=>`<li><a href="${esc(s.url)}" rel="nofollow">${esc(s.name)}</a>${s.official?" · official":""}</li>`).join("")}</ul>`:""}
-<a class="cta" href="/india.html#/deal/${encodeURIComponent(d.id)}">Open in the dashboard</a>
-<p style="font-size:13px;margin-top:14px"><a href="mailto:corrections@corplawtracker.com?subject=${encodeURIComponent("Source or factual correction: "+d.id)}&body=${encodeURIComponent("Deal: "+canonical+"\nPlease describe the correction and attach or link the primary evidence:")}">Report a factual error on this record</a></p>
-${rel.length?`<h2>Related deals</h2><ul class="links">${rel.map(r=>`<li><a class="card" href="${dealPath(r)}"><span class="ct">${esc(r.headline)}</span><span class="cs">${esc(r.time||"")}${r.value&&r.value!=="—"?" · "+esc(r.value):""}</span></a></li>`).join("")}</ul>`:""}
+${d.evidenceDossier && !d.transaction ? `<details class="limits"><summary>What this record does not confirm</summary><p>${esc(d.evidenceDossier.coverageStatement)}</p>${d.evidenceDossier.gaps?.length ? `<ul>${d.evidenceDossier.gaps.map(g=>`<li>${esc(g)}</li>`).join("")}</ul>` : ""}</details>` : ""}
+${rel.length?`<h2>Related deals</h2><ul class="links">${rel.map(({x:r,why:w})=>`<li><a class="card" href="${dealPath(r)}"><span class="ct">${esc(r.headline)}</span><span class="cs">${esc(r.time||"")}${known(r.value)?" · "+esc(r.value):""} · ${esc(w)}</span></a></li>`).join("")}</ul>`:""}
+</div><aside class="glance" aria-labelledby="glance-title"><h2 id="glance-title">Key facts</h2><dl>${glance.map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join("")}</dl>
+${first?`<a class="cta" href="${esc(first.url)}" rel="nofollow">${first.official?"Read the official filing":"Read the source"}</a>`:""}<a class="cta plain" href="/india.html#/deal/${encodeURIComponent(d.id)}">Save or compare in the dashboard</a>
+<p><a href="${EMAIL_LIVE?`mailto:corrections@corplawtracker.com?subject=${encodeURIComponent("Source or factual correction: "+d.id)}&body=${encodeURIComponent("Deal: "+canonical+"\nPlease describe the correction and attach or link the primary evidence:")}`:esc(issueLink("Correction: "+d.id,"Page: "+canonical+"\nWhat is wrong:\nLink to the primary document:"))}" rel="noopener noreferrer">Report a factual error on this record</a>${EMAIL_LIVE?"":" (public form on GitHub)"}</p></aside></div>
 `;
   const jsonld = { "@context":"https://schema.org", "@type":"NewsArticle", headline: strip(d.headline),
     datePublished: pdate(d.time).toISOString().slice(0,10), description: clamp(d.sum||d.detail,300), url: canonical,
@@ -232,16 +237,16 @@ ${rel.length?`<h2>Related deals</h2><ul class="links">${rel.map(r=>`<li><a class
 }
 
 /* ---- firm page ---- */
+const tally = (list, show=esc) => { const n=new Map(); for (const v of list) if (v) n.set(v,(n.get(v)||0)+1); return [...n].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).slice(0,5).map(([v,c])=>`${show(v)} <small>${c}</small>`).join("<br>"); };
 function firmPage(name, deals, rank, total) {
   const list = deals.slice().sort((a,b)=>pdate(b.time)-pdate(a.time));
   const canonical = `${SITE}${firmPath(name)}`;
   const body = `
 <h1>${esc(name)}</h1>
-<div class="meta"><span class="pill">Law firm</span><span class="tag">${deals.length} deals tracked</span><span class="tag">· observed corpus, not market share</span></div>
-<p class="lead">Corporate transactions and mandates on which ${esc(name)} has been named counsel, recorded in the India edition. Source quality varies; a reported mandate is not necessarily document-reviewed. Coverage is selective and not a measure of firm quality or market share.</p>
-<h2>Tracked mandates</h2>
+<p class="lead">${deals.length===1?"One deal":deals.length+" deals"} in the India edition ${deals.length===1?"names":"name"} ${esc(name)} as counsel. Coverage is selective, so this is not a ranking or a measure of market share.</p>
+<div class="record"><div class="record-main"><h2>Mandates</h2>
 <ul class="links">${list.map(d=>`<li><a class="card" href="${dealPath(d)}"><span class="ct">${esc(d.headline)}</span><span class="cs">${esc(d.time||"")}${d.value&&d.value!=="—"?" · "+esc(d.value):""}${d.sector?" · "+esc(d.sector):""}</span></a></li>`).join("")}</ul>
-<a class="cta" href="/india.html#/firm/${encodeURIComponent(name)}">Open in the dashboard</a>
+</div><aside class="glance" aria-labelledby="glance-title"><h2 id="glance-title">At a glance</h2><dl>${[["Deal types",tally(deals.map(x=>TYPE[x.type]||x.type))],["Sectors",tally(deals.map(x=>x.sector))],["Most often alongside",tally(deals.flatMap(x=>dealFirms(x).filter(f=>f!==name)),f=>`<a href="${firmPath(f)}">${esc(f)}</a>`)]].filter(r=>r[1]).map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join("")}</dl><a class="cta plain" href="/india.html#/firm/${encodeURIComponent(name)}">Open in the dashboard</a></aside></div>
 `;
   const jsonld = { "@context":"https://schema.org", "@type":"Organization", name, url:canonical,
     description:`${name} - ${deals.length} corporate-law mandates tracked by CorpLawTracker.` };
@@ -322,12 +327,23 @@ ${items}
    error, and what happens to their email - without asking anyone. These are
    generated so they are crawlable, not trapped in a modal. */
 const EDITOR = "Kush Desai";                       // named, accountable editor
+/* The domain has no mail (MX) record, checked 29 Dec 2026, so these addresses cannot receive
+   mail. Set EMAIL_LIVE to true once a test message to each address has arrived. */
+const EMAIL_LIVE = false;
+const ISSUE = "https://github.com/KD1505/Corporate-Law-Tracker/issues/new";
+const issueLink = (title,body) => `${ISSUE}?title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
+const PUBLIC_FORM = `<a href="${issueLink("Correction: ","Page address:\nWhat is wrong:\nLink to the primary document:").replace(/&/g,"&amp;")}" rel="noopener noreferrer">public correction form on GitHub</a>`;
+const mailNote = EMAIL_LIVE ? "" : `<p><b>Our email addresses are not receiving messages yet.</b> Until they are, please use the ${PUBLIC_FORM}. It needs a free GitHub account and anyone can read it, so leave out personal or confidential information.</p>`;
 const CONTACT = "editor@corplawtracker.com";
 const CORRECTIONS = "corrections@corplawtracker.com";
+const correctionRows = () => Object.entries(RECORD_CORRECTIONS).map(([id, c]) => {
+  const d = publishedRecords.find(x => x.id === id);
+  return d ? `<tr><td>${esc(CORRECTED_ON)}</td><td><a href="${dealPath(d)}">${esc(d.headline)}</a></td><td>${esc(c.wrong)}</td><td>${esc(strip(c.sum))} <a href="${esc(c.source.url)}" rel="nofollow">Source</a></td></tr>` : "";
+}).join("");
 
 function govPage(slug,title,desc,body){
   return { slug, html: page({ title:`${title} | CorpLawTracker`, desc,
-    canonical:`${SITE}/${slug}.html`, crumbs:`<a href="/india.html">India home</a> / ${esc(title)}`,
+    canonical:`${SITE}/${slug}.html`, edition:/^(about|contact|corrections|terms|privacy)$/.test(slug)?"uk":"in", crumbs:/^(about|contact|corrections|terms|privacy)$/.test(slug)?`<a href="/">Home</a> / ${esc(title)}`:`<a href="/india.html">India home</a> / ${esc(title)}`,
     body:`<h1>${esc(title)}</h1>${body}` }) };
 }
 
@@ -350,7 +366,7 @@ function governancePages(all, firms, updated){
 
   govPage("contact","Contact",
     "How to reach CorpLawTracker, including corrections and editorial queries.",
-    `<p class="lead">For editorial enquiries and corrections, use the addresses below. Email delivery and response times have not been independently verified, and no confidential client information should be submitted.</p>
+    `<p class="lead">For editorial enquiries and corrections, use the addresses below. Please do not send confidential client information.</p>${mailNote}
      <h2>Editorial and general</h2><p><a href="mailto:${CONTACT}">${CONTACT}</a> - include a clear question and supporting public link.</p>
      <h2>Corrections</h2><p><a href="mailto:${CORRECTIONS}">${CORRECTIONS}</a> - please include the item URL and the primary document. See the <a href="/corrections.html">corrections policy</a>.</p>
      <h2>Editor</h2><p>${esc(EDITOR)}</p>`),
@@ -362,6 +378,7 @@ function governancePages(all, firms, updated){
      <h2>Pipeline &amp; cadence</h2><p>An automated pipeline ingests Indian corporate-law trade press and regulator feeds nightly, deduplicates, structures each item, and links it to the statutes engaged. The "last run" date is the date of the last successful pipeline run. There is no intraday updating.</p>
      <h2>Document-reviewed case study</h2><p>An editor has independently cross-checked transaction-specific materials and recorded limitations; review is dated. This status never follows merely from a successful URL response.</p>
      <h2>Official filing linked</h2><p>At least one transaction-specific official filing URL is recorded. This is <b>not</b> a fact-by-fact validation of the summary. Source availability is separately monitored.</p>
+     <h2>Summaries of exchange filings</h2><p>Many exchange records were summarised by software from the title of a filing, not from the document. Those records say so. We do not publish legal commentary or lists of statutes on them, and a notice that only names a type of event is kept in the <a href="/filings.html">disclosure archive</a> rather than counted as a deal.</p>
      <h2>Reported</h2><p>Sourced to credible trade press but a specific primary filing has not yet been matched. Treat as press-level reliability and open the source before relying on it.</p>
      <h2>OFFICIAL filing link</h2><p>The source points to a specific government, exchange, regulator or court disclosure; generic portals are excluded from corroboration. We verify claim-level accuracy separately.</p>
      <h2>Coverage &amp; known gaps</h2>
@@ -373,12 +390,12 @@ function governancePages(all, firms, updated){
   govPage("corrections","Corrections",
     "CorpLawTracker's corrections policy and public corrections log. We do not silently edit.",
     `<p class="lead">We get things wrong. When we do, we fix the record and say so.</p>
-     <p>Email <a href="mailto:${CORRECTIONS}">${CORRECTIONS}</a> with the item URL and the primary document. Please provide the original document and a concise explanation. Corrections are reviewed against available public evidence; no fixed turnaround is guaranteed.</p>
-     <p>Editor-confirmed substantive corrections should be reflected in the public log below. Automated research-record changes are separately recorded in <a href="/changes.html">Research changes</a>. These are different from corrections to factual errors.</p>
+     <p>Email <a href="mailto:${CORRECTIONS}">${CORRECTIONS}</a> with the item URL and the primary document. Please provide the original document and a concise explanation. Corrections are reviewed against available public evidence; no fixed turnaround is guaranteed.</p>${mailNote}
+     <p>Substantive corrections made against a named document are recorded in the public log below. Automated research-record changes are separately recorded in <a href="/changes.html">Research changes</a>. These are different from corrections to factual errors.</p>
      <h2>Corrections log</h2>
      <table><caption>Published corrections</caption>
      <thead><tr><th scope="col">Date</th><th scope="col">Item</th><th scope="col">What was wrong</th><th scope="col">What it now says</th></tr></thead>
-     <tbody><tr><td colspan="4">No corrections have been published yet. This log will record every one.</td></tr></tbody></table>`),
+     <tbody>${correctionRows()}</tbody></table>`),
 
   govPage("coverage","Coverage & method",
     "What CorpLawTracker covers, how much is verified, and where the known gaps are.",
@@ -416,18 +433,21 @@ function governancePages(all, firms, updated){
      <h2>Why, and on what basis</h2><p>To operate and secure the public site, understand which pages are useful, and respond to correspondence you initiate. Visit counting is off when your browser sends a Global Privacy Control or Do Not Track signal, or when you turn it off above. That choice is stored in your browser. No email brief subscription is currently active.</p>
      <h2>Who processes it</h2><p>Our hosting provider (Vercel) processes requests to serve the website and provides the page-view counts. If you email us, the email services used to transmit and receive that message may also process it.</p>
      <h2>How long we keep it</h2><p>Browser-stored preferences remain until you clear the site's stored data. Hosting logs are subject to the hosting provider's applicable retention arrangements. We have not published a fixed retention period for editorial correspondence.</p>
-     <h2>Your rights</h2><p>You can contact us about access to, correction of or deletion of personal data, subject to applicable law. You can remove local preferences by clearing this site's stored data in your browser. Email <a href="mailto:${CONTACT}">${CONTACT}</a>.</p>
+     <h2>Your rights</h2><p>You can contact us about access to, correction of or deletion of personal data, subject to applicable law. You can remove local preferences by clearing this site's stored data in your browser. Email <a href="mailto:${CONTACT}">${CONTACT}</a>.</p>${mailNote}
      <h2>International transfers</h2><p>Hosting and correspondence services may process data outside your country.</p>
      <h2>Grievances</h2><p>Email <a href="mailto:${CONTACT}">${CONTACT}</a> with your enquiry. Response times are not guaranteed.</p>`),
 
   govPage("terms","Terms of use",
     "Terms on which CorpLawTracker is made available, including limitation of reliance.",
-    `<p class="lead">Please read these before relying on anything here.</p>
-     <h2>Not legal advice</h2><p>CorpLawTracker is a research and current-awareness tool. Nothing on it is legal advice, and no lawyer–client relationship arises from using it. <b>Always read the primary filing and the current text of the law before advising.</b></p>
-     <h2>No warranty of accuracy</h2><p>We work hard to be accurate and we publish our methodology and our corrections. We do not warrant that every item is complete or error-free. Verification labels describe our evidence, not a guarantee.</p>
-     <h2>Sources and third-party content</h2><p>Headlines and short extracts are shown to identify and link to the underlying source, with attribution. Rights in third-party material remain with their owners. If you believe material has been used improperly, email <a href="mailto:${CONTACT}">${CONTACT}</a> and we will address it promptly.</p>
-     <h2>Acceptable use</h2><p>Do not scrape the site at a rate that degrades it for others, and do not redistribute the corpus wholesale as your own product.</p>
-     <h2>Changes</h2><p>These terms may change; the current version is always at this URL.</p>`)
+    `<p class="lead">These terms cover the UK desk, the careers area and the India edition. By using the site you agree to them.</p>
+     <h2>What the site is</h2><p>CorpLawTracker is a research, current-awareness and study tool. It is free to use at present. If a paid service is introduced, its price and terms will be shown before you buy, and nothing you use now will be charged for without your agreement.</p>
+     <h2>Not legal, financial or careers advice</h2><p>Nothing here is advice, and using the site does not create a lawyer and client relationship. <b>Read the primary document and the current law before you act.</b> Listings and deadlines are set by employers and can change, so confirm them on the employer’s own page before you apply.</p>
+     <h2>Accuracy</h2><p>We link facts to their sources and publish <a href="/corrections.html">corrections</a>. We do not promise that every record is complete, current or free from error. Labels such as “reported” describe the evidence we hold; they are not a guarantee.</p>
+     <h2>What you may do</h2><p>You may read, print, download and quote reasonable extracts for study, teaching, journalism and professional work, with a link to the page. Do not republish the database as your own product, or copy it automatically at a rate that slows the site for others.</p>
+     <h2>Other people’s material</h2><p>Headlines and short extracts identify and link to the original source. Rights in that material stay with its owners. To raise a concern, use the <a href="/contact.html">contact page</a>.</p>
+     <h2>Information you save</h2><p>Saved deals, searches, notes and applications stay in your browser. Clearing browser data deletes them, so export anything you need to keep. See the <a href="/privacy.html">privacy notice</a>.</p>
+     <h2>Our responsibility to you</h2><p>The site is provided as it is. We are not responsible for loss caused by relying on it without checking the source. Nothing in these terms limits liability that cannot be limited by law, or your rights as a consumer.</p>
+     <h2>Changes</h2><p>We may update these terms. The current version is always on this page.</p>`)
   ];
 }
 
@@ -511,6 +531,11 @@ function writeDataIndex(all, firms, updated){
     fs.writeFileSync(path.join(ddir, `${d.id}.json`), JSON.stringify(d));
     wrote++;
   }
+  // A record moved to the archive keeps its address, so its file must not keep the old text.
+  for (const d of filingArchive) {
+    const file = path.join(ddir, `${d.id}.json`);
+    if (fs.existsSync(file)) fs.writeFileSync(file, JSON.stringify(d));
+  }
   console.log(`  data/deals/: ${wrote} per-deal records`);
   const kb = (fs.statSync(out).size / 1024).toFixed(0);
   const srcKb = (fs.statSync(path.join(ROOT, "data.js")).size / 1024).toFixed(0);
@@ -522,6 +547,7 @@ function writeDataIndex(all, firms, updated){
 const DATA = loadData();
 const sanitised = (DATA.DEALS||[]).map(sanitiseDeal);
 pairCrossListed(sanitised);
+foldRepeats(sanitised);
 const publishedRecords = sanitised.map(attachEvidenceDossier);
 const filingArchive = publishedRecords.filter(d=>d.quality.kind!=="deal");
 const auditStats = dossierCounts(publishedRecords);
