@@ -412,3 +412,4 @@ html[data-clt-pending] .quiz details{display:none}
 .register.briefings tbody th{font:450 19px/1.35 var(--serif);width:58%}.register.briefings th p{font:400 14px/1.55 var(--sans,var(--clt-sans));color:var(--ink);margin:6px 0 0}
 .single-briefing .entry h3{display:none}.prev-next{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:28px 0 0}.prev-next a{display:block;padding:14px 16px;border:1px solid var(--line);border-radius:8px;background:#fff;text-decoration:none;font-weight:600}.prev-next a:hover{border-color:var(--navy)}.prev-next small{display:block;font-weight:500;color:var(--muted)}.prev-next a:last-child:not(:first-child){text-align:right}
 @media(max-width:767px){.alongside li{grid-template-columns:1fr}.prev-next{grid-template-columns:1fr}.prev-next a:last-child:not(:first-child){text-align:left}.register.briefings tbody th{width:auto}}
+#transactions.is-preview .deal :is(.values,.evidence,.dossier,.learn){display:none}
