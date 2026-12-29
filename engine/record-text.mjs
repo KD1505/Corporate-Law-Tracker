@@ -20,9 +20,9 @@ export function cleanText(d) {
 
 const COMMENTARY = /\b(?:indicat(?:es|ing)|signal(?:s|ling|ing)?|suggest(?:s|ing)?|impl(?:y|ies|ying)|likely|presumably|appears?|may|might|could|would|should|must|typically|commonly|generally|usually|necessitat\w+|requir(?:es|ing) (?:review|cross|verif|examination)|(?:to|must|should) be (?:verified|confirmed|extracted|reviewed)|cross-referenc\w+|marks|statutory (?:precursor|resolution process)|which triggers|remains? confidential|rights issues (?:are|preserve)|feature permits|mandated under|rather than an? |critical|mandatory (?:step|governance)|tier-ii|potentially|positioned itself|or positioned|condition precedent|triggering|thereby|allows? (?:existing|qualified|the company)|(?:is|are) governed by|under the (?:IBC|Insolvency and Bankruptcy Code)[^.]{0,20}, (?:the|a)|have been vested|next (?:stage|step)s?)\b/i;
 const TAIL = /,\s*(?:(?:thereby|potentially|formally)\s+)?(?:signall?ing|indicating|marking|positioning|triggering|reflecting|suggesting|demonstrating|implying|necessitating|underscoring|highlighting|evidencing)\b[^.]*?(?=<\/b>|\.(?:\s|$|<)|$)/gi;
-const sentences = (s) => String(s || "").split(/(?<=[.!?](?:<\/b>)?)\s+(?=[A-Z<"“₹])/)
+export const sentences = (s) => String(s || "").split(/(?<=[.!?](?:<\/b>)?)\s+(?=[A-Z<"“₹])/)
   // Abbreviations are not sentence ends.
-  .reduce((a, x) => (a.length && /\b(?:Ltd|Pvt|Rs|Reg|Regs|No|Nos|Dr|Mr|Mrs|Ms|M\/s|Co|St|vs|w\.e\.f|i\.e|e\.g|Inc|Sec|Dt)\.$/.test(a[a.length - 1]) ? [...a.slice(0, -1), a[a.length - 1] + " " + x] : [...a, x]), []);
+  .reduce((a, x) => (a.length && /\b(?:Ltd|Pvt|Pte|Corp|A\.G|L\.P|Rs|Reg|Regs|No|Nos|Dr|Mr|Mrs|Ms|M\/s|Co|St|vs|w\.e\.f|i\.e|e\.g|Inc|Sec|Dt)\.$/.test(a[a.length - 1]) ? [...a.slice(0, -1), a[a.length - 1] + " " + x] : [...a, x]), []);
 export function factualText(s) {
   return sentences(s).map((x) => x.replace(TAIL, "")).filter((x) => !COMMENTARY.test(x)).join(" ").trim();
 }

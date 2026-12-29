@@ -22,6 +22,7 @@ on:
       - "engine/filing-facts.mjs"
       - "engine/record-text.mjs"
       - "engine/corrections.mjs"
+      - "engine/press-text.mjs"
       - "engine/package.json"
   schedule:
     - cron: "30 17 * * *"   # nightly 11:00 PM IST — ingest + enrich new deals
