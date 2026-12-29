@@ -9,7 +9,8 @@ export default [
  outcomes:["Turn an exchange ratio into a price and back again","Find the point at which a cash alternative becomes the better choice","Explain what a fixed ratio does to the risk each side takes"],
  facts:[
   ["The share offer","0.0920 new Prologis shares for each SEGRO share","Prologis announcement, August 2026","https://ir.prologis.com/news-events/press-releases/detail/1049/prologis-announces-recommended-acquisition-of-segro-plc"],
-  ["The headline value","1,031.7p per SEGRO share, or about £14.0bn","SEGRO announcement summary","https://www.investegate.co.uk/announcement/rns/segro--sgro/recommended-combination/9702353"],
+  ["The headline value","About £14bn for the whole company","Linklaters, adviser to Prologis","https://www.linklaters.com/about-us/news-and-deals/deals/2026/august/linklaters-advises-prologis-on-its-recommended-offer-for-segro-plc"],
+  ["The fixed price","1,031.7p per SEGRO share, used to set the cash alternative","Prologis announcement, August 2026","https://ir.prologis.com/news-events/press-releases/detail/1049/prologis-announces-recommended-acquisition-of-segro-plc"],
   ["The partial cash alternative","258p in cash and 0.0690 new Prologis shares, with a cap of about £3.5bn on the total cash","Prologis announcement, August 2026","https://ir.prologis.com/news-events/press-releases/detail/1049/prologis-announces-recommended-acquisition-of-segro-plc"],
   ["The vote","SEGRO’s shareholders approved the scheme on 28 September 2026","SEGRO trading update","https://www.segro.com/en/investors/financial-results-centre/q3-trading-update"],
   ["Funding","£3.6bn of unsecured term loan commitments","Prologis quarterly filing, September 2026","https://ir.prologis.com/financials/sec-filings/content/0001193125-26-436160/pld-20260930.htm"],
@@ -20,18 +21,18 @@ export default [
   {h:"What the cash alternative adds",p:["A partial cash alternative lets a holder swap part of the uncertain value for a certain amount. The SEGRO terms replace a quarter of the shares (0.0230 of the 0.0920) with a fixed 258p.","The cash is limited. The announcement says that elections above the basic entitlement are scaled back if the total exceeds the cap. A holder who wants more cash than their basic share can ask for it, but cannot rely on getting it."]},
   {h:"The legal frame",p:["The deal is a scheme, so the court meeting test in section 899 of the Companies Act 2006 applies: a majority in number representing 75% in value of those voting. The explanatory statement must explain the effect of the arrangement and any material interests of the directors (section 897).","Does a choice between shares and cash split the members into separate classes? Usually the question is whether their **rights** are so different that they cannot sensibly consult together. If every holder is offered the same choice, a different personal preference is not a different right."]}],
  worked:{h:"Worked example: 10,000 SEGRO shares",
-  p:["We use the published ratio and headline price only. We ignore tax, dealing costs and dividends. “P” is the price of one Prologis share in pence."],
+  p:["We use the published ratio and the fixed price of 1,031.7p only. We ignore tax, dealing costs and dividends. “P” is the price of one Prologis share in pence."],
   steps:[
-   ["Find the Prologis price behind the headline.","1,031.7 ÷ 0.0920 = about **11,214p**, or £112.14 for each Prologis share."],
+   ["Find the Prologis price implied by the fixed price.","1,031.7 ÷ 0.0920 = about **11,214p**, or £112.14 for each Prologis share."],
    ["Value the all-share choice.","10,000 × 0.0920 = 920 Prologis shares. At £112.14 they are worth about £103,170."],
-   ["Value the mixed choice.","10,000 × £2.58 = £25,800 in cash, plus 690 shares worth about £77,377. The total is about £103,177. At the headline price the two are almost the same, which is how the terms were designed."],
+   ["Value the mixed choice.","10,000 × £2.58 = £25,800 in cash, plus 690 shares worth about £77,377. The total is about £103,177. At this price the two are almost the same, because the cash part was set at a quarter of the fixed price."],
    ["Move the price down by 10%.","P is about 10,093p. All shares: 0.0920 × 10,093 = **928.5p**. Mixed: 258 + (0.0690 × 10,093) = **954.4p**. The mixed choice is ahead by about 26p a share."],
    ["Move it up by 10%.","P is about 12,336p. All shares: **1,134.9p**. Mixed: **1,109.2p**. Now the shares are ahead by about 26p."],
    ["Find the break-even.","The choices are equal when 0.0230 × P = 258, so P = about **11,217p**. Below that, the cash helps. Above it, the cash costs you."]],
   conclusion:"The cash alternative does not make the offer better or worse on day one. It gives the holder a cushion against a fall, paid for by giving up a quarter of any rise. The right choice depends on what the holder needs, and not on which number looks bigger."},
- mistake:["Adding figures that measure different things","Prologis described the deal as worth about $18.8bn and the UK announcement says about £14.0bn. Those are the same offer in two currencies, not two prices. Prologis also has a £3.6bn loan commitment. That is a source of funds. Do not add it to the value of the offer."],
+ mistake:["Adding figures that measure different things","Prologis described the deal as worth about $18.8bn and its lawyers describe a £14bn offer. Those are the same offer in two currencies, not two prices. Prologis also has a £3.6bn loan commitment. That is a source of funds. Do not add it to the value of the offer."],
  law:[ca(897,"explanatory statement"),ca(899,"court meeting test")],
- limits:"We did not read the full Rule 2.7 announcement or scheme document. The Prologis share price is worked out from the ratio and the headline value, and is not a quoted price."
+ limits:"We did not read the full Rule 2.7 announcement or scheme document. The Prologis share price is worked out from the ratio and the fixed price, and is not a quoted price."
 },
 {
  id:"squeeze-out",deal:"ep-ids-royal-mail",area:"Public M&A",level:"Intermediate",

@@ -17,3 +17,8 @@ test("the section 58 order lapses unless approved by the date shown",()=>{const 
 test("share figures recompute",()=>{const offer=958293475-264138365;assert.equal(offer,694155110);assert.equal(Math.round(offer*.9),624739599);assert.equal((503071725/offer*100).toFixed(2),"72.47");assert.equal(((503071725+264138365)/958293475*100).toFixed(2),"80.06");
  const against=.1457*40.02;assert.equal(against.toFixed(2),"5.83");assert.equal(((.25*40.02-against)/.75).toFixed(2),"5.57");
  const p=1031.7/.092;assert.equal(Math.round(p),11214);assert.deepEqual([.9,1.1].map(k=>[(.092*p*k).toFixed(1),(258+.069*p*k).toFixed(1)]),[["928.5","954.4"],["1134.9","1109.2"]]);assert.equal(Math.round(258/.023),11217)});
+
+test("lessons do not cite stock exchange news pages or copies of them",()=>{
+ const pages=JSON.stringify(lessons);
+ assert.doesNotMatch(pages,/londonstockexchange\.com|investegate\.co\.uk|lse\.co\.uk/i);
+});
