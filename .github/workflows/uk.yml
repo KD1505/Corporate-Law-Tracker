@@ -28,7 +28,10 @@ jobs:
       - run: node --test engine/uk/commercial/source-check-register.test.mjs && node engine/uk/commercial/source-check-register.mjs
       - run: node --test engine/uk/commercial/source-rights.test.mjs && node engine/uk/commercial/source-rights.mjs > /tmp/uk-source-rights.json
       - run: node --test engine/uk/commercial/editorial-triage.test.mjs && node engine/uk/commercial/editorial-triage.mjs > /tmp/uk-editorial-triage.json
+      - run: python3 -m pip install --quiet --break-system-packages python-docx==1.2.0 openpyxl==3.1.5
       - name: Practice Lab regression suites
+        env:
+          REQUIRE_NATIVE_PACK: '1'
         run: node --test engine/uk/careers/practice-lab/*.test.mjs
       - run: npm install --no-save --package-lock=false playwright-core@1.51.1 axe-core@4.10.3
       - run: node engine/uk/browser-test.mjs

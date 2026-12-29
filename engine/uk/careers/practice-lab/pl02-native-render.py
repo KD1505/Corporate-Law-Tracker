@@ -41,9 +41,19 @@ def render(data, target):
         if i:
             d.add_page_break()
         else:
-            blocks(d, data["candidate"]["intro"])
+            d.add_heading("Fleet management services agreement", level=1)
+            d.add_paragraph("Parties: Alder Vale Automotive Ltd (Customer) and Meridian Vector Fleet "
+                            "Systems Ltd (Supplier). Draft of 30 November 2026. Unsigned.")
+            d.add_paragraph("Original fictional training material. Not legal advice.")
         blocks(d, page)
     d.save(candidate / "agreement.docx")
+    d = doc()
+    d.add_heading("Client brief and evidence pack", level=1)
+    d.add_paragraph(data["brief"])
+    for item in data["evidence"]:
+        d.add_heading(item["id"] + " \u00b7 " + item["title"], level=2)
+        d.add_paragraph(item["text"])
+    d.save(candidate / "evidence.docx")
     w = Workbook()
     s = w.active
     s.title = "Clause review"
@@ -59,6 +69,10 @@ def render(data, target):
         s.column_dimensions[col].width = width
     for cell in s[1]:
         cell.font = Font(bold=True)
+    for line in s.iter_rows(min_row=2):
+        for cell in line:
+            cell.alignment = Alignment(wrap_text=True, vertical="top")
+            cell.number_format = "@"
     w.save(candidate / "review.xlsx")
     d = doc()
     d.add_heading("Editorial reference — unreviewed draft", 0)
@@ -79,10 +93,14 @@ def render(data, target):
     s.column_dimensions["B"].width = 12
     s.column_dimensions["C"].width = 100
     w.save(editorial / "reference.xlsx")
-    manifest = {"revision": data["revision"], "release": False,
-                "independentReview": False, "paginationVerified": False,
-                "files": {str(p.relative_to(target)): hashlib.sha256(p.read_bytes()).hexdigest()
-                          for p in sorted(target.glob("*/*"))}}
+    roles = {"candidate": "candidate", "editorial": "reference"}
+    manifest = {"schema": 1, "project": "PL-02", "revision": data["revision"],
+                "source": data["source"], "commit": data["commit"],
+                "evidenceIds": [item["id"] for item in data["evidence"]],
+                "release": False, "independentReview": False, "paginationVerified": False,
+                "artefacts": [{"path": p.relative_to(target).as_posix(), "role": roles[p.parent.name],
+                               "sha256": hashlib.sha256(p.read_bytes()).hexdigest()}
+                              for p in sorted(target.glob("*/*"))]}
     (target / "manifest.json").write_text(json.dumps(manifest, indent=2), encoding="utf8")
     return manifest
 
