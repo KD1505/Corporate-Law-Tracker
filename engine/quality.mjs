@@ -2,7 +2,9 @@
 // This module is applied deterministically to EVERY historical and incoming record
 // at publication time; source items are not erased when removed from the deal feed.
 import { scoreDeal } from "./score.mjs";
-import { isHoldingDisclosure, restateFiling } from "./filing-facts.mjs";
+import { isHoldingDisclosure, isHoldingNotice, restateFiling } from "./filing-facts.mjs";
+import { cleanText, isHousekeeping, namesOnlyItsLabel, withoutCommentary } from "./record-text.mjs";
+import { correct } from "./corrections.mjs";
 
 const VERIFIED_FIRMS = [
  "Cyril Amarchand Mangaldas","Shardul Amarchand Mangaldas","Khaitan & Co",
@@ -78,23 +80,29 @@ export function cleanCounsel(firms=[]) {
  }
  return {accepted,quarantined};
 }
-const GENERIC_URL = /\/stock-share-price\/|\/get-quotes\/|\/content\/RSS\/|\/rss-feed\/?$|\/sitemap\/|\/corporates\/ann\.html|\/companies-listing\/corporate-filings|\/combination\/orders\/?$|\/public-issues\.html\/?$|\/sebiweb\/home\/|\/BS_ViewMasDirections\.aspx|\/AllReleasem\.aspx|\/order-judgement-date-wise\/?$|\/en\/orders\/?$|\/corporates\/?$|\/corporate\/?$|\/legal\/regulations\/?$/i;
+const GENERIC_URL = /\/stock-share-price\/|\/get-quotes\/|\/content\/RSS\/|\/rss-feed\/?$|\/sitemap\/|\/corporates\/ann\.html|\/companies-listing\/corporate-filings|\/combination\/orders\/?$|\/public-issues\.html\/?$|\/sebiweb\/home\/|\/BS_ViewMasDirections\.aspx|\/AllReleasem\.aspx|\/order-judgement-date-wise\/?$|\/en\/orders\/?$|\/corporates\/?$|\/corporate\/?$|\/legal\/regulations(?:\.html)?\/?$|\/issuers\/?$|\/corporates\/(?:annindex|ann|corporate_announcements|ShowAnnouncements)\.(?:html|aspx)|\/issuers\/companyfacts\.aspx|\/investor(?:s|-relations)\/?$/i;
+// A source described by what it might hold was never opened.
+const GUESSED = /\b(?:(?:likely|expected|believed) to (?:contain|carry|host|report|include|provide)|(?:may|might|would|should) (?:contain|provide|report|carry|host|include|confirm|also)|(?:concurrent|parallel) (?:coverage|disclosure) if|if (?:concurrent coverage )?available|pending (?:BSE|NSE|a)? ?search|specific URL pending|typically hosts)\b/i;
 const OFFICIAL_HOST = /(^|\.)(?:sebi\.gov\.in|rbi\.org\.in|cci\.gov\.in|ibbi\.gov\.in|mca\.gov\.in|bseindia\.com|nseindia\.(?:com|in)|nclt\.gov\.in|nclat\.gov\.in|sci\.gov\.in|pib\.gov\.in|gov\.in|nic\.in)$/i;
 export function classifySource(url) {
  try {
   const u=new URL(url);
   if(!/^https?:$/.test(u.protocol))return "invalid";
   const host=u.hostname.toLowerCase().replace(/^www\./,"");
+  if(!u.pathname||/^\/(?:en\/?)?$/.test(u.pathname)||GENERIC_URL.test(u.pathname))return "portal"; // a home or index page evidences nothing
   if(!OFFICIAL_HOST.test(host))return "secondary";
-  if(!u.pathname||u.pathname==="/"||GENERIC_URL.test(u.pathname))return "portal";
   return "official-filing-link";  // URL not yet fetched: claim-level validation is separate
  }catch {return "invalid";}
 }
-function sourceList(sources=[]) {
+// The text of a statute explains the rules; it says nothing about whether a deal happened.
+const LAW_TEXT = /\b(?:Regulations?|Acts?|Code|Rules|Directions?|Guidelines?)\b[^|]{0,60}(?:19|20)\d\d|\b(?:LODR|SAST|ICDR|SCAT)\b|\b(?:19|20)\d\d\b[^|]{0,20}\bRegulations?\b/i;
+const DEAL_DOC = /nsearchives|archives\.nseindia|xml-data|commondocs|\/filings\//i;
+const isLawText=s=>LAW_TEXT.test(s.name||"")&&classifySource(s.url)!=="secondary"&&!DEAL_DOC.test(s.url);
+function sourceList(sources=[],exchangeRecord=false) {
  const seen=new Set(),specific=[],portals=[],invalid=[];
  for(const source of Array.isArray(sources)?sources:[]) {
    if(!source||!source.url)continue;
-   const url=String(source.url).trim().split("#")[0],kind=classifySource(url);
+   const url=String(source.url).trim().split("#")[0],base=classifySource(url),kind=base!=="invalid"&&(GUESSED.test(source.blurb||"")||/\(expected\)/i.test(source.name||"")||exchangeRecord&&isLawText(source))?"portal":base;
    if(seen.has(url))continue;seen.add(url);
    const tagged={...source,url,official:kind==="official-filing-link",sourceKind:kind};
    (kind==="portal"?portals:kind==="invalid"?invalid:specific).push(tagged);
@@ -103,7 +111,7 @@ function sourceList(sources=[]) {
 }
 // A routine filing is not itself a transaction. These filters are intentionally
 // narrow; ambiguous records are visible in a separate archive, never destroyed.
-const ROUTINE_TITLE = /\b(?:monitoring agency report|general updates|copy of newspaper publication|newspaper publication|intimation of (?:board|committee) meeting|scrutinizer(?:'s)? report|trading window closure|regulation 74\(5\)|regulation 31\(4\)|shareholding pattern|book closure|outcome of board meeting|quarterly compliance certificate)\b/i;
+const ROUTINE_TITLE = /\b(?:monitoring agency report|general updates|copy of newspaper publication|newspaper publication|intimation of (?:board|committee) meeting|scrutinizer(?:'s)? report|trading window closure|regulation 74\(5\)|regulation 31\(4\)|shareholding pattern|book closure|outcome of board meeting|quarterly compliance certificate|news verification|suspension of trading)\b/i;
 const THIN_HEADLINE = /:\s*(?:updates|others|press release|acquisition|general update|corporate announcement)$/i;
 const REG31 = /\bregulation\s*31\s*\(\s*4\s*\)/i;
 export function recordQuality(d) {
@@ -130,9 +138,11 @@ export function recordQuality(d) {
      && !/\b(?:executed a (?:share|business|loan)|completed (?:its|the) acquisition|signed (?:a|the) (?:share purchase|definitive)|allotted [0-9,]+ shares|scheme (?:of|for) (?:amalgamation|merger)|approved resolution plan)\b/i.test(body))
    return {kind:"needs-research",reason:"Broad exchange update lacks a specific evidenced economic transaction or closing"};
  if(ROUTINE_TITLE.test(headline)||REG31.test(body))return {kind:"disclosure",reason:"Routine compliance/disclosure, not proof of a new economic transaction"};
+ if(isHousekeeping(d))return {kind:"disclosure",reason:"Compliance notice filed under a transaction category"};
+ if(namesOnlyItsLabel(d))return {kind:"needs-research",reason:"The filing notice names a type of event but gives no details of it"};
  if(THIN_HEADLINE.test(headline) && body.length<210)
   return {kind:"needs-research",reason:"Generic filing headline without material transaction facts"};
- if(/^(nse|bse)-/i.test(d.id||"")&&isHoldingDisclosure(headline+". "+body))
+ if(/^(nse|bse)-/i.test(d.id||"")&&!d.corrected&&(isHoldingDisclosure(headline+". "+body)||isHoldingNotice(headline,body)))
   return {kind:"disclosure",reason:"Takeover-code notice of a holding, not evidence of a separate transaction"};
  if(/disclosure under sebi takeover regulations/i.test(headline)&&!/open offer|share purchase|acqui(?:red|sition|re|ring)|transaction|sale of\b/i.test(body))
   return {kind:"disclosure",reason:"Ownership disclosure is not automatically M&A"};
@@ -149,9 +159,11 @@ function evidenceStage(d,q) {
  return stage;
 }
 export function sanitiseDeal(record) {
- const d=restateFiling(record);
- const firm=cleanCounsel(d.firms||[]),sources=sourceList(d.sources||[]),docs=sourceList((d.docs||[]).map(x=>({name:x.label,url:x.url})));
- const q=recordQuality(d);
+ // Quality rules read the record's full stored text; commentary is dropped afterwards.
+ const full=restateFiling(cleanText(record)),d=withoutCommentary(correct(full));
+ const firm=cleanCounsel(d.firms||[]),machine=/^(nse|bse)-/i.test(d.id||""),sources=sourceList(d.sources||[],machine),docs=sourceList((d.docs||[]).map(x=>({name:x.label,url:x.url})),machine);
+ let q=recordQuality(d===full?d:{...full,headline:d.headline});
+ if(q.kind==="deal"&&!sources.specific.length&&!docs.specific.length&&!d.editoriallyReviewed)q={kind:"needs-research",reason:"No source document is linked to this record"};
  // Historical curated verified flags are *not* discarded, but the public badge
  // distinguishes editorial review from merely having a linked filing.
  const direct=[...sources.specific,...docs.specific].some(s=>s.sourceKind==="official-filing-link");

@@ -79,6 +79,13 @@ export function isHoldingDisclosure(text = "") {
     && !/open offer|public announcement|letter of offer|share purchase agreement/i.test(text);
 }
 
+// The same notices as paraphrased by a model, which rarely keeps the exchange's wording.
+export function isHoldingNotice(headline = "", body = "") {
+  return !/open offer|letter of offer/i.test(headline)
+    && /takeover|\bSAST\b|substantial acquisition|\breg/i.test(headline)
+    && /\bReg(?:ulation|\.)?s?\s*(?:10\s*\(\s*[567]\s*\)|29\s*\(\s*[123]\s*\)|31\s*\(\s*[1245]\s*\))/i.test(headline + ". " + body);
+}
+
 const EVENTS = [
   ["Open offer", /\bopen offer\b/i],
   ["Scheme of arrangement", /\bscheme of (?:arrangement|amalgamation|merger|demerger)\b|composite scheme|\bamalgamation\b/i],
