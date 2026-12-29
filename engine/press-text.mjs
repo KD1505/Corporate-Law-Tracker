@@ -116,12 +116,13 @@ export function restatePress(d, matcher) {
   const out = { ...d }, detail = plain(d.detail);
   const written = !!d.implication || /<b>/.test(d.sum || ""); // a summary in our own words, not the report's
   const first = [...detail.matchAll(matcher.advised)][0]?.index ?? -1;
-  let lead = sentences(first > 40 ? detail.slice(0, first) : detail)[0] || "";
+  let lead = sentences(first > 40 ? detail.slice(0, first) : detail)[0]?.trim() || "";
   if (lead.length > 330) lead = lead.slice(0, 329).replace(/\s+\S*$/, "") + "…";
   if (!written && lead.length > 40) { out.detail = lead; out.sum = lead; }
   const basis = written ? plain(d.sum) : lead;
   const stage = pressStage(d.stage, basis, plain(d.headline));
   if (stage !== d.stage) { out.stage = stage; out.restated = [...(d.restated || []), "stage"]; }
+  if (d.type === "bank" && /\bacquisition of\b|\bacquires?\b/i.test(d.headline) && /\bhas acquired\b/i.test(basis) && !/financ|loan|debt|debenture|\bNCDs?\b|sanction/i.test(d.headline)) out.type = "ma";
   const fix = VALUE_FIXES[d.id];
   if (fix) { out.value = fix.value; out.restated = [...(out.restated || []), "value"]; if (fix.note) out.editorialCautions = [...(d.editorialCautions || []), fix.note]; }
 
@@ -133,7 +134,7 @@ export function restatePress(d, matcher) {
     if (have.has(name)) continue;
     have.add(name);
     const unknown = !e.side || /^see source/i.test(e.side);
-    firms.push({ ...e, name, side: unknown ? (found.get(name) ? "for " + found.get(name) : "client not stated") : e.side });
+    firms.push({ ...e, note: e.lead?.length || e.team?.length ? e.note : undefined, name, side: unknown ? (found.get(name) ? "for " + found.get(name) : "client not stated") : e.side });
   }
   for (const [name, who] of found) if (!have.has(name)) firms.push({ name, side: who ? "for " + who : "client not stated", lead: [], team: [] });
   out.firms = firms;
