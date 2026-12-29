@@ -1,0 +1,30 @@
+name: Feed probe (temporary)
+on:
+  push:
+    branches: ["claude/project-thread-3n9mja"]
+    paths: [".github/workflows/feed-probe.yml"]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: One request per published feed, openly identified as a feed reader
+        run: |
+          for u in \
+            https://nsearchives.nseindia.com/content/RSS/Online_announcements.xml \
+            https://www.bseindia.com/data/xml/announcements.xml \
+            https://www.sebi.gov.in/sebirss.xml \
+            https://rbi.org.in/notifications_rss.xml \
+            https://rbi.org.in/pressreleases_rss.xml \
+            "https://www.rbi.org.in/Scripts/Rss.aspx" \
+            "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3" ; do
+            echo "=== $u"
+            curl -sSL --max-time 40 -A "IndiaFilingsFeedReader/1.0" -H "Accept: application/rss+xml, application/xml, text/xml" \
+              -o body -D head -w 'status=%{http_code} type=%{content_type} bytes=%{size_download} final=%{url_effective} t=%{time_total}\n' "$u" || true
+            grep -iE '^(last-modified|etag|cache-control|date):' head | tail -4
+            echo "items=$(grep -oi '<item[ >]' body | wc -l)"
+            grep -oiE '<(pubDate|lastBuildDate)>[^<]*' body | sed -n '1,3p;$p'
+            head -c 900 body | tr '\n' ' '; echo; sleep 2
+          done
