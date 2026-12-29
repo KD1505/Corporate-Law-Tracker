@@ -37,7 +37,7 @@ h2{font-family:Georgia,serif;font-weight:600;font-size:20px;margin:30px 0 10px}
 .meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 18px;font-size:12.5px;color:var(--ink2)}
 .pill{display:inline-block;font:600 11px/1 -apple-system,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:#fff;background:var(--accent);padding:4px 8px;border-radius:4px}
 .tag{color:var(--ink3)}.ok{color:var(--clt-positive,#24543d);font-weight:600}.rep{color:var(--clt-warning,#745518);font-weight:600}
-.lead{font-size:16px;color:#33373d;margin:0 0 18px}
+.lead{font-size:16px;color:var(--ink);margin:0 0 18px}
 .why{border-left:3px solid var(--accent);padding:6px 0 6px 15px;margin:0 0 20px;background:var(--soft);border-radius:0 6px 6px 0}
 .why b{display:block;font:600 10px/1 sans-serif;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin-bottom:6px;padding-top:6px}
 .why span{display:block;padding-bottom:8px;padding-right:12px;color:#3a3f47;font-size:14.5px}
@@ -45,16 +45,24 @@ h2{font-family:Georgia,serif;font-weight:600;font-size:20px;margin:30px 0 10px}
 .kv b{color:var(--ink3);font-weight:600;display:inline-block;min-width:120px}
 .chips span{display:inline-block;font-size:12px;color:var(--ink2);background:#fff;border:1px solid var(--line);border-radius:20px;padding:3px 11px;margin:0 6px 6px 0}
 ul.links{list-style:none;padding:0;margin:0}ul.links li{padding:7px 0;border-bottom:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:0 0 18px}caption{text-align:left;font-size:13px;color:var(--ink3);padding:0 0 6px}th,td{text-align:left;vertical-align:top;padding:9px 12px 9px 0;border-bottom:1px solid var(--line)}th{font-weight:600}
 a{color:var(--accent)}a.card{text-decoration:none;color:inherit;display:block}
 a.card:hover .ct{text-decoration:underline}
-.ct{font-weight:600;color:var(--ink)}.cs{font-size:12.5px;color:var(--ink3)}
+.ct{display:block;font-weight:600;color:var(--ink);line-height:1.45}.cs{display:block;font-size:13px;color:var(--ink3);margin-top:3px}
+body{overflow-wrap:anywhere}ul.links li{content-visibility:auto;contain-intrinsic-size:auto 58px}
+.finder{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;margin:0 0 8px}.finder label{font-size:13px;font-weight:600;grid-column:1/-1}
+.finder input,.finder select{font:inherit;min-height:44px;padding:8px 12px;border:1px solid var(--clt-control,#75847f);border-radius:6px;background:#fff;color:var(--ink);min-width:0;width:100%}
+.found{font-size:13px;color:var(--ink3);margin:0 0 12px}.more{font:inherit;font-weight:600;min-height:44px;padding:8px 18px;margin-top:18px;border:1px solid var(--clt-control,#75847f);border-radius:6px;background:#fff;color:var(--accent);cursor:pointer}
+.topnav{display:flex;flex-wrap:wrap;gap:4px 18px;margin-left:auto;font-size:13px}.topnav a{color:var(--ink2);text-decoration:none;padding:4px 0}.topnav a:hover{text-decoration:underline}
+@media(max-width:620px){header.top{flex-wrap:wrap}.topnav{margin-left:0;flex-basis:100%}.finder{grid-template-columns:minmax(0,1fr)}.kv b{display:block}}
+@media print{header.top,.crumbs,.cta,footer,.finder{display:none}body{background:#fff}}
 .cta{display:inline-block;margin:22px 0 0;background:var(--accent);color:#fff;text-decoration:none;padding:11px 20px;border-radius:6px;font-weight:600;font-size:14px}
 footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);font-size:12px;color:var(--ink3)}
 footer a{color:var(--ink2);text-decoration:none}
 
 header.top{border-top:3px solid var(--clt-brand,#16243f);padding-top:12px}.brand,h1,h2{color:var(--clt-brand,#16243f)}
-</style></head><body><a class="skiplink" href="#content">Skip to main content</a><div class="wrap">
-<header class="top" role="banner"><img src="/brand/icon.svg" alt="" width="28" height="28"><a class="brand" href="/india.html">CorpLawTracker · India</a><a href="/" style="margin-left:auto;font-size:13px">UK edition</a></header>
+</style><script defer src="/shared/analytics.js?v=1"></script></head><body><a class="skiplink" href="#content">Skip to main content</a><div class="wrap">
+<header class="top" role="banner"><img src="/brand/icon.svg" alt="" width="28" height="28"><a class="brand" href="/india.html">CorpLawTracker · India</a><nav class="topnav" aria-label="India edition"><a href="/india.html">Dashboard</a><a href="/deals.html">Deals</a><a href="/firms.html">Law firms</a><a href="/academy.html">Academy</a><a href="/">UK edition</a></nav></header>
 <nav class="crumbs" aria-label="Breadcrumb"><a href="/india.html">India home</a> / <a href="/deals.html">Deals</a> / HEG Limited: Change in Management Following Composite…</nav>
 <main id="content" tabindex="-1">
 
@@ -71,14 +79,14 @@ header.top{border-top:3px solid var(--clt-brand,#16243f);padding-top:12px}.brand
 
 </div>
 
-<div class="chips"><span>[object Object]</span><span>[object Object]</span><span>[object Object]</span><span>[object Object]</span><span>[object Object]</span><span>[object Object]</span><span>[object Object]</span></div>
+<h2>Law to check</h2><ul class="links"><li><b>Companies Act 2013, §391–394</b><span class="cs">central; governs scheme of arrangement approval by NCLT and sanctioning; composite schemes involve multiple entities and require detailed restructuring plan</span></li><li><b>NCLT Rules 2016, Part VII</b><span class="cs">central; procedural framework for filing, approval, and sanctioning of schemes of arrangement by National Company Law Tribunal</span></li><li><b>SEBI Listing Regulations 2015, Regulation 30</b><span class="cs">central; mandatory disclosure of material events including change in key management personnel and changes in composition of board/senior management on stock exchange</span></li><li><b>BSE/NSE Listing Agreement (As applicable)</b><span class="cs">central; requires immediate notification to exchange of cessation of senior management within stipulated timeline</span></li><li><b>Income Tax Act 1961, §2(47), §47</b><span class="cs">amended; scheme of arrangement transfers may qualify for capital gains exemption under §47 if conditions met; key for employment transfer tax treatment</span></li><li><b>Companies Act 2013, §2(49A), §394A</b><span class="cs">central; definition and framework for 'composite scheme of arrangement' involving multiple companies; requires satisfaction of all statutory conditions pre-effectiveness</span></li><li><b>Industrial Disputes Act 1947, §25O, §25P</b><span class="cs">related; protects employee interests on change of employment consequent to scheme; employer must ensure continuity of service benefits and comply with standing orders</span></li></ul><p class="cs">General review points, not legal advice. Check the current text against the facts of the matter.</p>
 <h2>Source coverage and evidentiary limitations</h2><p><b>Substantive source-linked record:</b> At least one specific regulator/exchange filing is linked. Individual deal assertions still require checking against the underlying filing.</p>
 
 <h3>Documentation gaps to verify</h3><ul class="links"><li>Public monetary consideration is not established.</li><li>No independently attributed legal advisers in the stored sources.</li><li>Exact closing and control-transfer documents</li><li>Regulatory approvals, if applicable</li><li>Material SPA covenants and conditions precedent</li></ul>
 
 
 <h2>Sources</h2><ul class="links"><li><a href="https://nsearchives.nseindia.com/corporate/HEG_24082026191652_FinalOutcome24082026.pdf" rel="nofollow">NSE Corporate Filing Archive – HEG Limited Management Disclosure</a> · official</li><li><a href="https://www.barandbench.com/" rel="nofollow">Bar &amp; Bench Corporate Law Coverage</a></li></ul>
-<a class="cta" href="/india.html#/deal/nse-HEG-24-Aug-2026191705">Open in the live tracker →</a>
+<a class="cta" href="/india.html#/deal/nse-HEG-24-Aug-2026191705">Open in the dashboard</a>
 <p style="font-size:13px;margin-top:14px"><a href="mailto:corrections@corplawtracker.com?subject=Source%20or%20factual%20correction%3A%20nse-HEG-24-Aug-2026191705&body=Deal%3A%20https%3A%2F%2Fwww.corplawtracker.com%2Fd%2Fnse-HEG-24-Aug-2026191705.html%0APlease%20describe%20the%20correction%20and%20attach%20or%20link%20the%20primary%20evidence%3A">Report a factual error on this record</a></p>
 <h2>Related deals</h2><ul class="links"><li><a class="card" href="/d/khaitan-co-jsa-hogan-lovells-cadwalader-act-on-lalbaba-engineering-967-crore-ipo.html"><span class="ct">Khaitan &amp; Co, JSA, Hogan Lovells Cadwalader act on Lalbaba Engineering ₹967 crore IPO</span><span class="cs">19 Dec 2026 · ₹967 cr</span></a></li><li><a class="card" href="/d/nse-TATASTEEL-17-Dec-2026195844.html"><span class="ct">Tata Steel Limited: Scheme of Arrangement</span><span class="cs">17 Dec 2026</span></a></li><li><a class="card" href="/d/nse-TATASTEEL-17-Dec-2026195131.html"><span class="ct">Tata Steel Limited: Amalgamation/Merger</span><span class="cs">17 Dec 2026</span></a></li><li><a class="card" href="/d/nse-AMBUJACEM-17-Dec-2026184753.html"><span class="ct">Ambuja Cements Limited: Scheme of Arrangement</span><span class="cs">17 Dec 2026</span></a></li><li><a class="card" href="/d/nse-ORIENTCEM-17-Dec-2026183936.html"><span class="ct">Orient Cement Limited: Scheme of Arrangement</span><span class="cs">17 Dec 2026</span></a></li><li><a class="card" href="/d/nse-JSWSTEEL-16-Dec-2026200501.html"><span class="ct">JSW Steel Limited: Record Date</span><span class="cs">16 Dec 2026</span></a></li></ul>
 

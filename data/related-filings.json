@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-29T01:19:59.926Z",
+  "updatedAt": "2026-12-29T02:21:36.960Z",
   "candidates": [
+    {
+      "company": "Health X Platform Limited",
+      "category": "Scheme of arrangement",
+      "windowStart": "25 Dec 2026",
+      "windowEnd": "25 Dec 2026",
+      "ids": [
+        "NSE-rss-1aeb6838951cb5d0af0080",
+        "BSE-rss-320a8b48488038aca65d1a"
+      ],
+      "note": "Potentially related public announcements. Grouped by company, disclosure label and date proximity only; may represent distinct transactions or obligations."
+    },
     {
       "company": "Ambuja Cements Limited",
       "category": "Scheme of Arrangement",
@@ -31,7 +42,32 @@
       "windowEnd": "15 Dec 2026",
       "ids": [
         "nse-CAMLINFINE-15-Dec-2026192108",
-        "nse-CAMLINFINE-15-Dec-2026183722"
+        "nse-CAMLINFINE-15-Dec-2026183722",
+        "NSE-rss-f4a2393a63b52faaf38eec",
+        "NSE-rss-845d92f59fcbace54cfa79"
+      ],
+      "note": "Potentially related public announcements. Grouped by company, disclosure label and date proximity only; may represent distinct transactions or obligations."
+    },
+    {
+      "company": "Kesoram Industries Limited",
+      "category": "Scheme of Arrangement",
+      "windowStart": "16 Dec 2026",
+      "windowEnd": "16 Dec 2026",
+      "ids": [
+        "nse-KESORAMIND-16-Dec-2026130715",
+        "NSE-rss-b62ef30acd1456b26f7e84",
+        "BSE-rss-53d31c87d629f6698109bb"
+      ],
+      "note": "Potentially related public announcements. Grouped by company, disclosure label and date proximity only; may represent distinct transactions or obligations."
+    },
+    {
+      "company": "SKY GOLD AND DIAMONDS LIMITED",
+      "category": "Rights issue",
+      "windowStart": "15 Dec 2026",
+      "windowEnd": "16 Dec 2026",
+      "ids": [
+        "NSE-rss-ebdfbf015c5d709856b527",
+        "NSE-rss-0b7368932e14d6fbc26a42"
       ],
       "note": "Potentially related public announcements. Grouped by company, disclosure label and date proximity only; may represent distinct transactions or obligations."
     },
@@ -45,6 +81,17 @@
         "nse-TRIVENI-03-Aug-2026144231",
         "nse-TRIVENI-16-Sep-2026132135",
         "nse-TRIVENI-09-Oct-2026133643"
+      ],
+      "note": "Potentially related public announcements. Grouped by company, disclosure label and date proximity only; may represent distinct transactions or obligations."
+    },
+    {
+      "company": "Mirza International Limited",
+      "category": "Scheme of Arrangement",
+      "windowStart": "11 Dec 2026",
+      "windowEnd": "11 Dec 2026",
+      "ids": [
+        "nse-MIRZAINT-11-Dec-2026120958",
+        "NSE-rss-0078fbb450a5831bfa4acf"
       ],
       "note": "Potentially related public announcements. Grouped by company, disclosure label and date proximity only; may represent distinct transactions or obligations."
     },
@@ -68,6 +115,68 @@
       "ids": [
         "nse-ASTRAMICRO-29-Oct-2026164321",
         "nse-ASTRAMICRO-09-Dec-2026163438"
+      ],
+      "note": "Potentially related public announcements. Grouped by company, disclosure label and date proximity only; may represent distinct transactions or obligations."
+    },
+    {
+      "company": "Bhagyanagar India Limited",
+      "category": "Scheme of arrangement",
+      "windowStart": "19 Nov 2026",
+      "windowEnd": "10 Dec 2026",
+      "ids": [
+        "NSE-rss-920f8c032d59fbe120b510",
+        "NSE-rss-947343828bbf2ba9f906d6"
+      ],
+      "note": "Potentially related public announcements. Grouped by company, disclosure label and date proximity only; may represent distinct transactions or obligations."
+    },
+    {
+      "company": "Devyani International Ltd",
+      "category": "Scheme of arrangement",
+      "windowStart": "30 Nov 2026",
+      "windowEnd": "1 Dec 2026",
+      "ids": [
+        "nse-DEVYANI-30-Nov-2026230036",
+        "BSE-rss-67c35f302f2355e4236962"
+      ],
+      "note": "Potentially related public announcements. Grouped by company, disclosure label and date proximity only; may represent distinct transactions or obligations."
+    },
+    {
+      "company": "The Ramco Cements Ltd",
+      "category": "Scheme of arrangement",
+      "windowStart": "1 Dec 2026",
+      "windowEnd": "1 Dec 2026",
+      "ids": [
+        "BSE-rss-9a4b6bd32475f6e5800c8b",
+        "BSE-rss-21e3b62dff031840b259f9",
+        "BSE-rss-ee91d177e2fbcf2c78ae93",
+        "BSE-rss-e4d0d4db6f49fa1cb13b27",
+        "BSE-rss-463a5c1d314d53cb740fd8",
+        "BSE-rss-8eceefba07ab156f53577b",
+        "BSE-rss-b0bb909e2b6abe28b86ced",
+        "BSE-rss-b6d81cfd3f27d7f76d25f0",
+        "BSE-rss-5bda453e214c5e2c5a6a01"
+      ],
+      "note": "Potentially related public announcements. Grouped by company, disclosure label and date proximity only; may represent distinct transactions or obligations."
+    },
+    {
+      "company": "Kalpataru Limited",
+      "category": "Scheme of Arrangement",
+      "windowStart": "24 Nov 2026",
+      "windowEnd": "24 Nov 2026",
+      "ids": [
+        "NSE-rss-3bde51824082579db670bc",
+        "BSE-rss-d64d5315df4f455625ff6b"
+      ],
+      "note": "Potentially related public announcements. Grouped by company, disclosure label and date proximity only; may represent distinct transactions or obligations."
+    },
+    {
+      "company": "Suvidhaa Infoserve Limited",
+      "category": "Rights Issue",
+      "windowStart": "29 Oct 2026",
+      "windowEnd": "19 Nov 2026",
+      "ids": [
+        "nse-SUVIDHAA-29-Oct-2026215004",
+        "NSE-rss-e60aed1622e1a4d04ad85d"
       ],
       "note": "Potentially related public announcements. Grouped by company, disclosure label and date proximity only; may represent distinct transactions or obligations."
     },

@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-29T01:19:59.991Z",
+  "generatedAt": "2026-12-29T02:21:37.003Z",
   "sourceCheckAt": "2026-12-29",
-  "flaggedURLs": 219,
-  "queuedURLs": 219,
+  "flaggedURLs": 197,
+  "queuedURLs": 197,
   "note": "Historical automated 404/410 observations require independent reconfirmation, especially on regulator websites.",
   "items": [
     {
@@ -12,30 +12,6 @@
         "nse-AEGISLOG-18-Aug-2026171520"
       ],
       "maxPriority": 63
-    },
-    {
-      "url": "https://www.sebi.gov.in/sebi_data/attachdocs/1704103968_MasterCircular2015Regulations_CFD_01012024.pdf",
-      "httpStatus": 404,
-      "affectedRecords": [
-        "nse-BHARATGEAR-04-Jun-2026173124"
-      ],
-      "maxPriority": 61
-    },
-    {
-      "url": "https://www.rcfltd.com/en",
-      "httpStatus": 404,
-      "affectedRecords": [
-        "nse-RCF-28-Feb-2026131917"
-      ],
-      "maxPriority": 61
-    },
-    {
-      "url": "https://www.sebi.gov.in/legal/regulations/dec-2014/securities-and-exchange-board-of-india-listing-obligations-and-disclosure-requirements-regulations-2015_38041.html",
-      "httpStatus": 404,
-      "affectedRecords": [
-        "nse-SAMPANN-27-Feb-2026142831"
-      ],
-      "maxPriority": 61
     },
     {
       "url": "https://www.bseindia.com/xml-data/corpfiling/ - (filed with BSE/NSE per Regulation 30 LODR)",
@@ -126,14 +102,6 @@
         "mahindra-mahindra-sells-trucks-and-buses-division-to-sml-mahindra-for-525-crore-khaitan-co-azb-advise"
       ],
       "maxPriority": 45
-    },
-    {
-      "url": "https://www.sebi.gov.in/regulations/",
-      "httpStatus": 404,
-      "affectedRecords": [
-        "nse-BASF-24-Jun-2026184729"
-      ],
-      "maxPriority": 43
     },
     {
       "url": "https://www.sebi.gov.in/sebi_data/attachdocs/1636372176934_SEBI_INCS_Regulations_2021.pdf",
@@ -296,22 +264,6 @@
       "maxPriority": 33
     },
     {
-      "url": "https://www.sebi.gov.in/rules/takeover-code.html",
-      "httpStatus": 404,
-      "affectedRecords": [
-        "nse-CHOLAFIN-01-Jul-2026115059"
-      ],
-      "maxPriority": 33
-    },
-    {
-      "url": "https://www.nseindia.com/corporates/content/corporate_disclosures.htm",
-      "httpStatus": 404,
-      "affectedRecords": [
-        "nse-CHOLAFIN-01-Jul-2026115059"
-      ],
-      "maxPriority": 33
-    },
-    {
       "url": "https://www.sebi.gov.in/legal/regulations/substantial-acquisition-shares-and-takeovers-regulations-2011",
       "httpStatus": 404,
       "affectedRecords": [
@@ -384,23 +336,6 @@
       "maxPriority": 33
     },
     {
-      "url": "https://www.sebi.gov.in/legal/regulations/jan-2011/substantial-acquisition-of-shares-and-takeovers-regulations-2011_34786.html",
-      "httpStatus": 404,
-      "affectedRecords": [
-        "nse-TIMETECHNO-23-Jun-2026190828",
-        "nse-TIMETECHNO-23-Jun-2026190828"
-      ],
-      "maxPriority": 33
-    },
-    {
-      "url": "https://www.bseindia.com/stockinfo/stockpricequote.aspx?scripcode=505520",
-      "httpStatus": 404,
-      "affectedRecords": [
-        "nse-TIMETECHNO-23-Jun-2026190828"
-      ],
-      "maxPriority": 33
-    },
-    {
       "url": "https://www.sebi.gov.in/legal/regulations/feb-2015/securities-and-exchange-board-of-india-listing-obligations-and-disclosure-requirements-regulations-2015_38041.html",
       "httpStatus": 404,
       "affectedRecords": [
@@ -429,30 +364,6 @@
       "httpStatus": 404,
       "affectedRecords": [
         "nse-SUNFLAG-19-Jun-2026124453"
-      ],
-      "maxPriority": 33
-    },
-    {
-      "url": "https://www.sebi.gov.in/sebi_data/regs/SEBI-Takeover-Code-2011-Nov2018.pdf",
-      "httpStatus": 404,
-      "affectedRecords": [
-        "nse-VASWANI-19-Jun-2026174529"
-      ],
-      "maxPriority": 33
-    },
-    {
-      "url": "https://www.nseindia.com/corporates/content/corporate_polcies.htm",
-      "httpStatus": 404,
-      "affectedRecords": [
-        "nse-VASWANI-19-Jun-2026174529"
-      ],
-      "maxPriority": 33
-    },
-    {
-      "url": "https://www.sebi.gov.in/sebi_data/regs/SEBI-LODR-2015-Amended.pdf",
-      "httpStatus": 404,
-      "affectedRecords": [
-        "nse-VASWANI-19-Jun-2026174529"
       ],
       "maxPriority": 33
     },
@@ -493,22 +404,6 @@
       "httpStatus": 404,
       "affectedRecords": [
         "nse-JSWENERGY-18-Jun-2026214940"
-      ],
-      "maxPriority": 33
-    },
-    {
-      "url": "https://www.nseindia.com/corporates/content/company_master_info.jsp?company=TVSELECT",
-      "httpStatus": 404,
-      "affectedRecords": [
-        "nse-TVSELECT-19-Jun-2026125436"
-      ],
-      "maxPriority": 33
-    },
-    {
-      "url": "https://www.sebi.gov.in/legal/takeovers",
-      "httpStatus": 404,
-      "affectedRecords": [
-        "nse-TVSELECT-19-Jun-2026125436"
       ],
       "maxPriority": 33
     },
@@ -619,14 +514,6 @@
       "maxPriority": 29
     },
     {
-      "url": "https://www.sebi.gov.in/legal/regulations/nov-2015/substantial-acquisition-of-shares-and-takeovers-regulations-2011_35835.html",
-      "httpStatus": 404,
-      "affectedRecords": [
-        "nse-HMAAGRO-12-Aug-2026223844"
-      ],
-      "maxPriority": 29
-    },
-    {
       "url": "https://www.sebi.gov.in/legal/regulations/dec-2014/listing-obligations-and-disclosure-requirements-regulations-2015_37372.html",
       "httpStatus": 404,
       "affectedRecords": [
@@ -647,14 +534,6 @@
       "httpStatus": 404,
       "affectedRecords": [
         "nse-SAMMAANCAP-03-Jul-2026192435"
-      ],
-      "maxPriority": 29
-    },
-    {
-      "url": "https://www.sebi.gov.in/legal/regulations/dec-2011/substantial-acquisition-of-shares-and-takeovers-regulations-2011_28268.html",
-      "httpStatus": 404,
-      "affectedRecords": [
-        "nse-NRBBEARING-29-Jun-2026113736"
       ],
       "maxPriority": 29
     },
@@ -691,26 +570,10 @@
       "maxPriority": 29
     },
     {
-      "url": "https://www.sebi.gov.in/sebi_data/attachdocs/1593519914_SEBI_SAST_2011.pdf",
-      "httpStatus": 404,
-      "affectedRecords": [
-        "nse-BANKINDIA-22-Jun-2026110754"
-      ],
-      "maxPriority": 29
-    },
-    {
       "url": "https://www.sebi.gov.in/legal/regulations/nov-2011/securities-and-exchange-board-of-india-substantial-acquisition-of-shares-and-takeovers-regulations-2011_42557.html",
       "httpStatus": 404,
       "affectedRecords": [
         "nse-KOTYARK-22-Jun-2026160335"
-      ],
-      "maxPriority": 29
-    },
-    {
-      "url": "https://www.sebi.gov.in/legal/regulations/dec-2011/securities-and-exchange-board-of-india-substantial-acquisition-of-shares-and-takeovers-regulations-2011_35408.html",
-      "httpStatus": 404,
-      "affectedRecords": [
-        "nse-RAJOOENG-19-Jun-2026144016"
       ],
       "maxPriority": 29
     },
@@ -739,10 +602,34 @@
       "maxPriority": 29
     },
     {
+      "url": "https://www.sebi.gov.in/sebi_data/attachdocs/1704103968_MasterCircular2015Regulations_CFD_01012024.pdf",
+      "httpStatus": 404,
+      "affectedRecords": [
+        "nse-BHARATGEAR-04-Jun-2026173124"
+      ],
+      "maxPriority": 29
+    },
+    {
       "url": "https://www.sebi.gov.in/sebiweb/rest/SEC_DATA_PRODUCT/doc_1600850460227.pdf",
       "httpStatus": 404,
       "affectedRecords": [
         "nse-GENESYS-28-May-2026141811"
+      ],
+      "maxPriority": 29
+    },
+    {
+      "url": "https://www.rcfltd.com/en",
+      "httpStatus": 404,
+      "affectedRecords": [
+        "nse-RCF-28-Feb-2026131917"
+      ],
+      "maxPriority": 29
+    },
+    {
+      "url": "https://www.sebi.gov.in/legal/regulations/dec-2014/securities-and-exchange-board-of-india-listing-obligations-and-disclosure-requirements-regulations-2015_38041.html",
+      "httpStatus": 404,
+      "affectedRecords": [
+        "nse-SAMPANN-27-Feb-2026142831"
       ],
       "maxPriority": 29
     },
@@ -827,14 +714,6 @@
       "maxPriority": 21
     },
     {
-      "url": "https://www.sebi.gov.in/sebi_data/regulation/Takeover_Final_1104_Jun2011.pdf",
-      "httpStatus": 404,
-      "affectedRecords": [
-        "nse-BHARATRAS-24-Aug-2026182730"
-      ],
-      "maxPriority": 21
-    },
-    {
       "url": "https://www.nseindia.com/corporates/listscrip.jsp?symbol=KPIGREEN",
       "httpStatus": 404,
       "affectedRecords": [
@@ -887,15 +766,6 @@
       "httpStatus": 404,
       "affectedRecords": [
         "nse-GATECHDVR-21-Aug-2026144542"
-      ],
-      "maxPriority": 21
-    },
-    {
-      "url": "https://www.sebi.gov.in/legal/regulations/nov-2011/substantial-acquisition-of-shares-and-takeovers-regulations-2011_34969.html",
-      "httpStatus": 404,
-      "affectedRecords": [
-        "nse-GPIL-19-Aug-2026185110",
-        "nse-GPIL-19-Aug-2026185110"
       ],
       "maxPriority": 21
     },
@@ -1174,6 +1044,14 @@
       "maxPriority": 21
     },
     {
+      "url": "https://www.sebi.gov.in/regulations/",
+      "httpStatus": 404,
+      "affectedRecords": [
+        "nse-BASF-24-Jun-2026184729"
+      ],
+      "maxPriority": 21
+    },
+    {
       "url": "https://www.livelaw.in/news/schemes-of-arrangement",
       "httpStatus": 404,
       "affectedRecords": [
@@ -1226,30 +1104,6 @@
       "httpStatus": 404,
       "affectedRecords": [
         "nse-RUSHIL-19-Jun-2026145903"
-      ],
-      "maxPriority": 21
-    },
-    {
-      "url": "https://www.sebi.gov.in/legal/regulations/jan-2011/securities-and-exchange-board-of-india-substantial-acquisition-of-shares-and-takeovers-regulations-2011_33410.html",
-      "httpStatus": 404,
-      "affectedRecords": [
-        "nse-CAMPUS-19-Jun-2026190002"
-      ],
-      "maxPriority": 21
-    },
-    {
-      "url": "https://www.nseindia.com/corporate/login.jsp?bypasslogin=yes&companyname=Campus%20Activewear%20Limited",
-      "httpStatus": 404,
-      "affectedRecords": [
-        "nse-CAMPUS-19-Jun-2026190002"
-      ],
-      "maxPriority": 21
-    },
-    {
-      "url": "https://www.sebi.gov.in/legal/regulations/may-2011/substantial-acquisition-of-shares-and-takeovers-regulations-2011_40436.html",
-      "httpStatus": 404,
-      "affectedRecords": [
-        "nse-CAMPUS-19-Jun-2026190002"
       ],
       "maxPriority": 21
     },
@@ -1318,14 +1172,6 @@
       "maxPriority": 21
     },
     {
-      "url": "https://www.sebi.gov.in/legal/regulations/dec-2011/securities-and-exchange-board-of-india-substantial-acquisition-of-shares-and-takeovers-regulations-2011_35177.html",
-      "httpStatus": 404,
-      "affectedRecords": [
-        "nse-GUJALKALI-16-Jun-2026183844"
-      ],
-      "maxPriority": 21
-    },
-    {
       "url": "https://www.sebi.gov.in/legal/regulations/jan-2018/securities-and-exchange-board-of-india-substantial-acquisition-of-shares-and-takeovers-regulations-2011_41107.html",
       "httpStatus": 404,
       "affectedRecords": [
@@ -1348,14 +1194,6 @@
         "nse-NEUEON-25-Jun-2026175411"
       ],
       "maxPriority": 21
-    },
-    {
-      "url": "https://www.sebi.gov.in/legal/regulations/nov-1994/securities-and-exchange-board-of-india-substantial-acquisition-of-shares-and-takeovers-regulations-2011_32830.html",
-      "httpStatus": 404,
-      "affectedRecords": [
-        "nse-JKIPL-24-Aug-2026160749"
-      ],
-      "maxPriority": 17
     },
     {
       "url": "https://nsearchives.nseindia.com/corporate/DPSCLTD_24082026213702_Intimationofpostponementof5thCOCMeetingtoSE24082026.pdf",
@@ -1560,14 +1398,6 @@
       "maxPriority": 17
     },
     {
-      "url": "https://www.sebi.gov.in/legal/regulations/feb-2011/securities-and-exchange-board-of-india-substantial-acquisition-of-shares-and-takeovers-regulations-2011_42905.html",
-      "httpStatus": 404,
-      "affectedRecords": [
-        "nse-AHLEAST-24-Jun-2026114859"
-      ],
-      "maxPriority": 17
-    },
-    {
       "url": "https://ibbi.gov.in/cases",
       "httpStatus": 404,
       "affectedRecords": [
@@ -1625,26 +1455,10 @@
       "maxPriority": 17
     },
     {
-      "url": "https://www.sebi.gov.in/legal/regulations/jun-2011/substantial-acquisition-of-shares-and-takeovers-regulations-2011_24854.html",
-      "httpStatus": 404,
-      "affectedRecords": [
-        "nse-KCPSUGIND-19-Jun-2026171133"
-      ],
-      "maxPriority": 17
-    },
-    {
       "url": "https://nseindia.com/company-search",
       "httpStatus": 404,
       "affectedRecords": [
         "nse-LLOYDSENT-19-Jun-2026155602"
-      ],
-      "maxPriority": 17
-    },
-    {
-      "url": "https://www.sebi.gov.in/sebi_data/commondocs//files/PDF/SEBI_SAST_Regulations_2011.pdf",
-      "httpStatus": 404,
-      "affectedRecords": [
-        "nse-DIVGIITTS-19-Jun-2026151811"
       ],
       "maxPriority": 17
     },
@@ -1733,6 +1547,14 @@
       "httpStatus": 404,
       "affectedRecords": [
         "BSE-rss-6c377a40ca7dc119f36aa9"
+      ],
+      "maxPriority": 13
+    },
+    {
+      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/67279787-dc97-4c52-a095-dd6618b3c450.pdf",
+      "httpStatus": 404,
+      "affectedRecords": [
+        "BSE-rss-ef29c31e358e7b0fd23eea"
       ],
       "maxPriority": 13
     },

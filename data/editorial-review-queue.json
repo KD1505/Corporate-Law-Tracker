@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T01:19:59.958Z",
-  "totalExceptions": 1567,
+  "generatedAt": "2026-12-29T02:21:36.985Z",
+  "totalExceptions": 1573,
   "queued": 500,
   "note": "A bounded editor review queue, not a claim that all flagged entries have been manually checked.",
   "items": [
@@ -197,16 +197,6 @@
       ]
     },
     {
-      "id": "tta-linklaters-advise-federal-bank-on-establishment-of-us-500000000-mtn-programme",
-      "headline": "TT&A, Linklaters advise Federal Bank on establishment of US$ 500,000,000 MTN Programme",
-      "kind": "deal",
-      "importance": "hi",
-      "score": 60,
-      "reasons": [
-        "High-impact record without a matched specific official filing"
-      ]
-    },
-    {
       "id": "khaitan-co-assists-niif-on-setting-up-19000-crore-infrastructure-fund",
       "headline": "Khaitan & Co assists NIIF on setting up ₹19,000 crore infrastructure fund",
       "kind": "deal",
@@ -357,6 +347,16 @@
       ]
     },
     {
+      "id": "khaitan-co-advises-on-vedantas-demerger-into-4-entities",
+      "headline": "<b>Khaitan & Co advises on Vedanta's landmark four-way demerger-one of India's largest corporate restructurings with ₹3.50 lakh crore enterprise value-creating four independent listed pure-play entities across aluminium, power, oil & gas, and steel.</b>",
+      "kind": "deal",
+      "importance": "hi",
+      "score": 58,
+      "reasons": [
+        "High-impact record without a matched specific official filing"
+      ]
+    },
+    {
       "id": "coal-india-ofs",
       "headline": "Khaitan advises President of India on ₹5,549 cr Coal India share sale",
       "kind": "deal",
@@ -477,16 +477,6 @@
       ]
     },
     {
-      "id": "nse-BASF-24-Jun-2026184729",
-      "headline": "BASF SE acquires remaining stake in BASF India via NCLT-convened delisting; shareholders approve scheme at 86.5% threshold",
-      "kind": "deal",
-      "importance": "md",
-      "score": 43,
-      "reasons": [
-        "Unverified purported legal adviser: Not disclosed in primary source"
-      ]
-    },
-    {
       "id": "nse-SAMMAANCAP-05-Mar-2026133659",
       "headline": "Sammaan Capital Limited allots ₹280 cr in secured NCDs across two series",
       "kind": "deal",
@@ -534,16 +524,6 @@
       "score": 33,
       "reasons": [
         "Unverified purported legal adviser: —"
-      ]
-    },
-    {
-      "id": "nse-TVSELECT-19-Jun-2026125436",
-      "headline": "TVS Electronics: Substantial Acquisition Disclosure under SEBI Takeover Code",
-      "kind": "deal",
-      "importance": "md",
-      "score": 33,
-      "reasons": [
-        "Unverified purported legal adviser: —, —"
       ]
     },
     {
@@ -659,16 +639,6 @@
     {
       "id": "nse-APOLLOHOSP-24-Jun-2026205805",
       "headline": "Apollo Hospitals Enterprise Limited: Scheme of Arrangement filed with NCLT",
-      "kind": "deal",
-      "importance": "lo",
-      "score": 29,
-      "reasons": [
-        "Unverified purported legal adviser: —"
-      ]
-    },
-    {
-      "id": "nse-RAJOOENG-19-Jun-2026144016",
-      "headline": "Rajoo Engineers: Kishor Nanalal Doshi files SEBI Regulation 31 disclosure on substantial share acquisition",
       "kind": "deal",
       "importance": "lo",
       "score": 29,
@@ -819,16 +789,6 @@
     {
       "id": "nse-OLAELEC-16-Mar-2026173847",
       "headline": "Ola Electric Mobility Limited: News Verification",
-      "kind": "deal",
-      "importance": "lo",
-      "score": 25,
-      "reasons": [
-        "No published source attached"
-      ]
-    },
-    {
-      "id": "nse-ABREL-17-Apr-2026172003",
-      "headline": "Aditya Birla Real Estate Limited: News Verification",
       "kind": "deal",
       "importance": "lo",
       "score": 25,
@@ -1087,16 +1047,6 @@
       ]
     },
     {
-      "id": "nse-GPIL-19-Aug-2026185110",
-      "headline": "Godawari Power and Ispat Limited: SEBI Takeover Disclosure under Regulation 10(6)",
-      "kind": "deal",
-      "importance": "lo",
-      "score": 21,
-      "reasons": [
-        "Unverified purported legal adviser: —"
-      ]
-    },
-    {
       "id": "nse-UGROCAP-18-Aug-2026193528",
       "headline": "Ugro Capital Limited files Scheme of Amalgamation; merger details to regulatory disclosure",
       "kind": "deal",
@@ -1314,6 +1264,16 @@
       "score": 21,
       "reasons": [
         "Unverified purported legal adviser: Gretex Corporate Services Limited"
+      ]
+    },
+    {
+      "id": "nse-BASF-24-Jun-2026184729",
+      "headline": "BASF SE acquires remaining stake in BASF India via NCLT-convened delisting; shareholders approve scheme at 86.5% threshold",
+      "kind": "deal",
+      "importance": "lo",
+      "score": 21,
+      "reasons": [
+        "Unverified purported legal adviser: Not disclosed in primary source"
       ]
     },
     {
@@ -1757,16 +1717,6 @@
       ]
     },
     {
-      "id": "nse-AHLEAST-24-Jun-2026114859",
-      "headline": "Arun Kumar Saraf Files Substantial Acquisition Disclosure for Asian Hotels (East) Limited",
-      "kind": "deal",
-      "importance": "lo",
-      "score": 17,
-      "reasons": [
-        "Unverified purported legal adviser: —"
-      ]
-    },
-    {
       "id": "nse-RCOM-24-Jun-2026161148",
       "headline": "Reliance Communications initiates Corporate Insolvency Resolution Process",
       "kind": "deal",
@@ -1859,16 +1809,6 @@
     {
       "id": "nse-INDOTHAI-19-Jun-2026175307",
       "headline": "Indo Thai Securities shareholder meeting convened under NCLT scheme of arrangement",
-      "kind": "deal",
-      "importance": "lo",
-      "score": 17,
-      "reasons": [
-        "Unverified purported legal adviser: —"
-      ]
-    },
-    {
-      "id": "nse-DIVGIITTS-19-Jun-2026151811",
-      "headline": "Divgi Torqtransfer Systems Limited: Substantial Acquisition Disclosure under SEBI Regulation 31(4)",
       "kind": "deal",
       "importance": "lo",
       "score": 17,
@@ -3277,6 +3217,16 @@
       ]
     },
     {
+      "id": "nse-ABREL-17-Apr-2026172003",
+      "headline": "Aditya Birla Real Estate Limited: News Verification",
+      "kind": "deal",
+      "importance": "lo",
+      "score": 3,
+      "reasons": [
+        "No published source attached"
+      ]
+    },
+    {
       "id": "255-million-in-legal-fees-the-law-firms-behind-spacexs-75-billion-ipo",
       "headline": "SpaceX completes $75 billion IPO at $135/share, valued at ~$1.78 trillion; Gibson Dunn lead counsel",
       "kind": "needs-research",
@@ -3327,36 +3277,6 @@
       ]
     },
     {
-      "id": "nse-SAMMAANCAP-25-Sep-2026125305",
-      "headline": "Sammaan Capital Limited: Updates",
-      "kind": "needs-research",
-      "importance": "md",
-      "score": 45,
-      "reasons": [
-        "Broad exchange update lacks a specific evidenced economic transaction or closing"
-      ]
-    },
-    {
-      "id": "nse-CDSL-28-Jul-2026185351",
-      "headline": "Central Depository Services (India) Limited: Updates",
-      "kind": "needs-research",
-      "importance": "md",
-      "score": 45,
-      "reasons": [
-        "Broad exchange update lacks a specific evidenced economic transaction or closing"
-      ]
-    },
-    {
-      "id": "nse-SAMMAANCAP-03-Jul-2026121605",
-      "headline": "Sammaan Capital Limited: Updates",
-      "kind": "needs-research",
-      "importance": "md",
-      "score": 45,
-      "reasons": [
-        "Broad exchange update lacks a specific evidenced economic transaction or closing"
-      ]
-    },
-    {
       "id": "nse-PRESTIGE-26-Mar-2026192220",
       "headline": "Prestige Estates Projects Limited: Press Release",
       "kind": "needs-research",
@@ -3397,16 +3317,6 @@
       ]
     },
     {
-      "id": "nse-JMFINANCIL-04-Nov-2026175444",
-      "headline": "JM Financial Limited: Press Release",
-      "kind": "needs-research",
-      "importance": "md",
-      "score": 35,
-      "reasons": [
-        "Broad exchange update lacks a specific evidenced economic transaction or closing"
-      ]
-    },
-    {
       "id": "nse-PIRAMALFIN-31-Aug-2026073110",
       "headline": "Piramal Finance Limited: Press Release",
       "kind": "needs-research",
@@ -3437,16 +3347,6 @@
       ]
     },
     {
-      "id": "nse-MANINFRA-29-Apr-2026103059",
-      "headline": "Man Infraconstruction Limited: Press Release",
-      "kind": "needs-research",
-      "importance": "md",
-      "score": 35,
-      "reasons": [
-        "Broad exchange update lacks a specific evidenced economic transaction or closing"
-      ]
-    },
-    {
       "id": "nse-HCC-24-Apr-2026091510",
       "headline": "Hindustan Construction Company Limited: Press Release",
       "kind": "needs-research",
@@ -3462,16 +3362,6 @@
       "kind": "needs-research",
       "importance": "md",
       "score": 35,
-      "reasons": [
-        "Broad exchange update lacks a specific evidenced economic transaction or closing"
-      ]
-    },
-    {
-      "id": "nse-SIGMAADV-26-Oct-2026193822",
-      "headline": "SIGMA ADVANCED SYSTEMS LIMITED: Press Release",
-      "kind": "needs-research",
-      "importance": "md",
-      "score": 34,
       "reasons": [
         "Broad exchange update lacks a specific evidenced economic transaction or closing"
       ]
@@ -3637,6 +3527,16 @@
       ]
     },
     {
+      "id": "nse-TVSELECT-19-Jun-2026125436",
+      "headline": "TVS Electronics: Substantial Acquisition Disclosure under SEBI Takeover Code",
+      "kind": "disclosure",
+      "importance": "md",
+      "score": 33,
+      "reasons": [
+        "Unverified purported legal adviser: —, —"
+      ]
+    },
+    {
       "id": "nse-XTGLOBAL-19-Jun-2026124014",
       "headline": "Ramarao Atchuta Mullapudi files substantial acquisition disclosure under SEBI Takeover Regulations",
       "kind": "disclosure",
@@ -3787,6 +3687,16 @@
       ]
     },
     {
+      "id": "nse-RAJOOENG-19-Jun-2026144016",
+      "headline": "Rajoo Engineers: Kishor Nanalal Doshi files SEBI Regulation 31 disclosure on substantial share acquisition",
+      "kind": "disclosure",
+      "importance": "lo",
+      "score": 29,
+      "reasons": [
+        "Unverified purported legal adviser: —"
+      ]
+    },
+    {
       "id": "nse-CRAFTSMAN-19-Jun-2026142737",
       "headline": "SEBI Takeover Code Disclosure: Srinivasan Ravi files Regulation 31(4) disclosure with NSE",
       "kind": "disclosure",
@@ -3877,6 +3787,16 @@
       ]
     },
     {
+      "id": "nse-SIGMAADV-26-Oct-2026193822",
+      "headline": "SIGMA ADVANCED SYSTEMS LIMITED: Press Release",
+      "kind": "needs-research",
+      "importance": "lo",
+      "score": 25,
+      "reasons": [
+        "Broad exchange update lacks a specific evidenced economic transaction or closing"
+      ]
+    },
+    {
       "id": "nse-RTNINDIA-06-Jul-2026115622",
       "headline": "Arbutus Consultancy LLP Files SEBI Takeover Disclosure for RattanIndia Enterprises",
       "kind": "disclosure",
@@ -3897,8 +3817,48 @@
       ]
     },
     {
-      "id": "nse-ADANIENT-11-Nov-2026201430",
-      "headline": "Adani Enterprises Limited: Acquisition",
+      "id": "nse-BELRISE-18-Dec-2026163543",
+      "headline": "Belrise Industries Limited: Press Release",
+      "kind": "needs-research",
+      "importance": "lo",
+      "score": 23,
+      "reasons": [
+        "Broad exchange update lacks a specific evidenced economic transaction or closing"
+      ]
+    },
+    {
+      "id": "nse-MGEL-17-Dec-2026125732",
+      "headline": "Mangalam Global Enterprise Limited: Press Release",
+      "kind": "needs-research",
+      "importance": "lo",
+      "score": 23,
+      "reasons": [
+        "Broad exchange update lacks a specific evidenced economic transaction or closing"
+      ]
+    },
+    {
+      "id": "nse-AJAXENGG-16-Dec-2026135428",
+      "headline": "Ajax Engineering Limited: Press Release",
+      "kind": "needs-research",
+      "importance": "lo",
+      "score": 23,
+      "reasons": [
+        "Broad exchange update lacks a specific evidenced economic transaction or closing"
+      ]
+    },
+    {
+      "id": "nse-PREMIERENE-16-Dec-2026095118",
+      "headline": "Premier Energies Limited: Press Release",
+      "kind": "needs-research",
+      "importance": "lo",
+      "score": 23,
+      "reasons": [
+        "Broad exchange update lacks a specific evidenced economic transaction or closing"
+      ]
+    },
+    {
+      "id": "nse-AEGISLOG-01-Dec-2026121320",
+      "headline": "Aegis Logistics Limited: Acquisition",
       "kind": "needs-research",
       "importance": "lo",
       "score": 23,
@@ -3907,13 +3867,23 @@
       ]
     },
     {
-      "id": "nse-SHREEJISPG-05-Nov-2026171012",
-      "headline": "Shreeji Shipping Global Limited: General Updates",
+      "id": "NSE-rss-2bd2505c0f8b77f6728189",
+      "headline": "Aegis Logistics Limited: Acquisition",
       "kind": "needs-research",
       "importance": "lo",
       "score": 23,
       "reasons": [
-        "Malformed extracted financial value; editorial review required"
+        "Generic filing headline without material transaction facts"
+      ]
+    },
+    {
+      "id": "nse-ADANIENT-11-Nov-2026201430",
+      "headline": "Adani Enterprises Limited: Acquisition",
+      "kind": "needs-research",
+      "importance": "lo",
+      "score": 23,
+      "reasons": [
+        "Generic filing headline without material transaction facts"
       ]
     },
     {
@@ -4307,13 +4277,13 @@
       ]
     },
     {
-      "id": "nse-PATELENG-23-Feb-2026155114",
-      "headline": "Patel Engineering Limited: Updates",
-      "kind": "needs-research",
+      "id": "nse-GPIL-19-Aug-2026185110",
+      "headline": "Godawari Power and Ispat Limited: SEBI Takeover Disclosure under Regulation 10(6)",
+      "kind": "disclosure",
       "importance": "lo",
-      "score": 22,
+      "score": 21,
       "reasons": [
-        "Broad exchange update lacks a specific evidenced economic transaction or closing"
+        "Unverified purported legal adviser: —"
       ]
     },
     {
@@ -5004,6 +4974,36 @@
       "score": 21,
       "reasons": [
         "Unverified purported legal adviser: —"
+      ]
+    },
+    {
+      "id": "nse-MHRIL-18-Jun-2026102815",
+      "headline": "M&M files SEBI Regulation 31(4) disclosure regarding substantial acquisition in MHRIL",
+      "kind": "disclosure",
+      "importance": "lo",
+      "score": 21,
+      "reasons": [
+        "Unverified purported legal adviser: —"
+      ]
+    },
+    {
+      "id": "nse-NHPC-14-Aug-2026164842",
+      "headline": "NHPC announces newspaper publication of JPCL amalgamation scheme hearing notice",
+      "kind": "disclosure",
+      "importance": "lo",
+      "score": 17,
+      "reasons": [
+        "Unverified purported legal adviser: —"
+      ]
+    },
+    {
+      "id": "nse-SWARAJ-22-Jun-2026143918",
+      "headline": "Mohammed Sabir Khan Triggers Substantial Acquisition Disclosure in Swaraj Suiting Limited",
+      "kind": "disclosure",
+      "importance": "lo",
+      "score": 17,
+      "reasons": [
+        "Unverified purported legal adviser: —, —"
       ]
     }
   ]
