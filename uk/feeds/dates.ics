@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:firstcash-ramsdens@corplawtracker.com
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:FirstCash / Ramsdens: Last day to offer undertakings in lieu of Pha
@@ -17,6 +17,20 @@ DESCRIPTION:Recorded from https://assets.publishing.service.gov.uk/media/6b
  295d25151adcdc01d0cbd7/FirstCash_Ramsdens_-_summary_of_phase_1_decision.pd
  f. Dates can move\, so check the source.
 URL:https://www.corplawtracker.com/uk/deals/firstcash-ramsdens.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:glenstone-alternative-income-reit@corplawtracker.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Glenstone / Alternative Income REIT: Glenstone's offer for Alternat
+ ive Income REIT closes at 1pm
+DESCRIPTION:Recorded from https://kalkine.co.uk/news/dividend-stocks/what-h
+ appens-next-at-alternative-income-reit-lseaire-key-london-dates-as-glensto
+ nes-offer-closes. Dates can move\, so check the source.
+URL:https://www.corplawtracker.com/uk/deals/glenstone-alternative-income-re
+ it.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -34,7 +48,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:icg-elixirr@corplawtracker.com
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:ICG / Elixirr International: Deadline for a firm offer or a stateme
@@ -47,7 +61,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:epiris-gamma@corplawtracker.com
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Epiris / Gamma Communications: Court sanction hearing
@@ -59,7 +73,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:altria-jt-imperial@corplawtracker.com
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Altria and Japan Tobacco / Imperial Brands: Bidders must make a fir
@@ -85,7 +99,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sprott-yellow-cake@corplawtracker.com
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Sprott Physical Uranium Trust / Yellow Cake: Deadline for a firm of
@@ -125,7 +139,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:irh-kenmare@corplawtracker.com
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:International Resources Holding / Kenmare Resources: IRH must annou
@@ -138,7 +152,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ocs-mitie@corplawtracker.com
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:OCS / Mitie: CMA Phase 1 decision deadline
@@ -149,7 +163,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:huayou-andrada@corplawtracker.com
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Huayou / Andrada Mining: Deadline for a firm offer or a statement o
@@ -173,7 +187,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:akzonobel-axalta@corplawtracker.com
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:AkzoNobel / Axalta: CMA decision on whether to accept undertakings 
@@ -186,7 +200,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mccormick-unilever@corplawtracker.com
-DTSTAMP:20261227T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:McCormick / Unilever Foods: CMA decision on whether to accept under
@@ -199,7 +213,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sky-itv@corplawtracker.com
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Sky / ITV Media and Entertainment: CMA and Ofcom reports due
