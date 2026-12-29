@@ -323,6 +323,81 @@
       "locator": "31 March 2026 mandate announcement heading",
       "note": "Firm's own disclosure identifies Unilever as client for the combination. No exclusivity, exact engagement terms or independent confirmation inferred.",
       "independentReview": false
+    },
+    {
+      "id": "ocs-mitie/deadline/current",
+      "snapshot": {
+        "statement": {
+          "date": "2027-01-20",
+          "label": "CMA Phase 1 decision deadline",
+          "source": "https://www.gov.uk/cma-cases/ocs-slash-mitie-merger-inquiry"
+        },
+        "qualification": "recorded-deadline",
+        "evidence": [
+          {
+            "url": "https://www.gov.uk/cma-cases/ocs-slash-mitie-merger-inquiry",
+            "publisher": null,
+            "locator": null
+          }
+        ]
+      },
+      "checkedOn": "2026-12-28",
+      "method": "AI-assisted public-source editorial check",
+      "outcome": "source-extract-support",
+      "source": "https://www.gov.uk/cma-cases/ocs-slash-mitie-merger-inquiry",
+      "locator": "Statutory timetable",
+      "note": "Phase 1 decision still due 20 January 2027.",
+      "independentReview": false
+    },
+    {
+      "id": "sky-itv/deadline/current",
+      "snapshot": {
+        "statement": {
+          "date": "2027-01-27",
+          "label": "CMA and Ofcom reports due",
+          "source": "https://www.gov.uk/cma-cases/sky-slash-itv-merger-inquiry"
+        },
+        "qualification": "recorded-deadline",
+        "evidence": [
+          {
+            "url": "https://www.gov.uk/cma-cases/sky-slash-itv-merger-inquiry",
+            "publisher": null,
+            "locator": null
+          }
+        ]
+      },
+      "checkedOn": "2026-12-26",
+      "method": "AI-assisted public-source editorial check",
+      "outcome": "source-extract-support",
+      "source": "https://www.gov.uk/cma-cases/sky-slash-itv-merger-inquiry",
+      "locator": "Statutory timetable",
+      "note": "CMA and Ofcom reports still due by 5pm on 27 January 2027.",
+      "independentReview": false
+    },
+    {
+      "id": "firstcash-ramsdens/deadline/current",
+      "snapshot": {
+        "statement": {
+          "date": "2026-12-31",
+          "label": "Last day to offer undertakings in lieu of Phase 2",
+          "source": "https://assets.publishing.service.gov.uk/media/6b295d25151adcdc01d0cbd7/FirstCash_Ramsdens_-_summary_of_phase_1_decision.pdf"
+        },
+        "qualification": "recorded-deadline",
+        "evidence": [
+          {
+            "url": "https://assets.publishing.service.gov.uk/media/6b295d25151adcdc01d0cbd7/FirstCash_Ramsdens_-_summary_of_phase_1_decision.pdf",
+            "publisher": null,
+            "locator": null
+          }
+        ]
+      },
+      "checkedOn": "2026-12-29",
+      "method": "AI-assisted public-source editorial check",
+      "outcome": "source-extract-support",
+      "source": "https://assets.publishing.service.gov.uk/media/6b295d25151adcdc01d0cbd7/FirstCash_Ramsdens_-_summary_of_phase_1_decision.pdf",
+      "locator": "Paragraphs 3 and 28",
+      "note": "Undertakings in lieu may be offered until 31 December 2026; otherwise the CMA will refer to Phase 2.",
+      "independentReview": false
     }
   ]
 }
