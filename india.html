@@ -1047,7 +1047,7 @@ body:not(.ready) :has(>.blk){visibility:hidden}
       .catch(function(){window.CLT_COMPANY_ALIASES=[];});});
 
   var code=Promise.all(PARTS.map(function(f){
-    return fetchBounded(f+"?v=20261229070452-1979").then(function(r){
+    return fetchBounded(f+"?v=20261229071849-1979").then(function(r){
       if(!r.ok) throw new Error(f+" -> HTTP "+r.status);
       return r.text();
     });
