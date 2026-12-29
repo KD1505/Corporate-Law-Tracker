@@ -1,7 +1,7 @@
 // The sign-up, confirmation and choices pages. render.mjs writes them only when email is open.
 import { OPEN, CHOICES, LIMITS } from "./config.mjs";
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-const script = '<script defer src="/uk/email.js?v=1"></script>';
+const script = '<link rel="stylesheet" href="/uk/email.css?v=1"><script defer src="/uk/email.js?v=1"></script>';
 const crumbs = here => `<nav class="dossier-breadcrumb" aria-label="Breadcrumb"><a href="/">UK</a> / ${here}</nav>`;
 const choices = `<fieldset><legend>Which emails would you like?</legend>${Object.entries(CHOICES).map(([k, [name, note]]) => `<label class="email-choice"><input type="checkbox" name="choices" value="${k}"><span><b>${esc(name)}</b><small>${esc(note)}</small></span></label>`).join("")}</fieldset><p id="email-follows" class="email-note" hidden></p>`;
 const targets = firms => `<div id="email-firms" hidden><label for="email-firm">Firms you are applying to (optional, up to ${LIMITS.firms})</label><select id="email-firm" name="firms" multiple size="6">${[...firms].sort((a, b) => a.name.localeCompare(b.name)).map(f => `<option value="${esc(f.id)}">${esc(f.name)}</option>`).join("")}</select></div>`;
