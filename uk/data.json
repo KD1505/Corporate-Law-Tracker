@@ -17243,6 +17243,18 @@
         {
           "name": "Law News: Weil and Ashurst Perkins Coie on the Ashtead Technology offer",
           "url": "https://www.lawnews.co.uk/sector-insights/mergers-aquisitions/ashtead-technology-ember-offer-weil-ashurst-perkins-coie/"
+        },
+        {
+          "name": "Ember: completion announcement, 16 December 2026",
+          "url": "https://ember-infra.com/e/ember-takes-private-ashtead-technology"
+        },
+        {
+          "name": "Kalkine Media: shareholder vote and timetable, December 2026",
+          "url": "https://kalkinemedia.com/uk/news/announcements/ashtead-technology-holdings-shareholders-greenlight-615p-cash-acquisition-by-ember-infrastructure-during-court-and-general-meetings"
+        },
+        {
+          "name": "MarketScreener: delisting, 17 December 2026",
+          "url": "https://www.marketscreener.com/news/ashtead-technology-delists-from-london-bourse-after-takeover-ce7850dcd088f222"
         }
       ],
       "factSources": [
@@ -17325,9 +17337,19 @@
           "source": "https://www.lw.com/en/news/2026/10/latham-advises-on-financing-for-embers-takeover-of-ashtead-technology"
         },
         {
+          "date": "2026-12-07",
+          "event": "Shareholders approve the scheme, with 88.34% by value and 77.14% by number at the court meeting",
+          "source": "https://kalkinemedia.com/uk/news/announcements/ashtead-technology-holdings-shareholders-greenlight-615p-cash-acquisition-by-ember-infrastructure-during-court-and-general-meetings"
+        },
+        {
           "date": "2026-12-16",
           "event": "Completion announced",
           "source": "https://www.oedigital.com/news/545126-ember-completes-800m-takeover-of-ashtead-technology"
+        },
+        {
+          "date": "2026-12-17",
+          "event": "Ashtead Technology leaves the London Stock Exchange",
+          "source": "https://www.marketscreener.com/news/ashtead-technology-delists-from-london-bourse-after-takeover-ce7850dcd088f222"
         }
       ],
       "evidenceScope": "We read four law firm or legal press pages and one trade press report. We could not open the offer announcement or scheme document on the companies' own sites, so the terms rest on those pages.",
@@ -17398,6 +17420,18 @@
               }
             ],
             "qualification": "party-position"
+          },
+          {
+            "heading": "The shareholder vote",
+            "qualification": "documented",
+            "text": "The court meeting on 7 December 2026 gave 88.34% support by value, above the 75% needed. By number, 27 holders voted for and 8 against. About 46% of the shares were voted.",
+            "evidence": [
+              {
+                "url": "https://kalkinemedia.com/uk/news/announcements/ashtead-technology-holdings-shareholders-greenlight-615p-cash-acquisition-by-ember-infrastructure-during-court-and-general-meetings",
+                "publisher": "Kalkine Media",
+                "locator": "Court meeting results"
+              }
+            ]
           }
         ],
         "workstreams": [
@@ -17446,7 +17480,7 @@
         "openQuestions": [
           "The size and terms of the acquisition financing were not disclosed in the pages read.",
           "The regulatory conditions were not described.",
-          "The exact date on which the scheme became effective was not stated."
+          "The timetable expected the scheme to take effect on 16 December, the day completion was announced, but no page read states the effective date itself."
         ],
         "relatedDeals": []
       },
@@ -17716,7 +17750,7 @@
       "watch": "Payment to Capricorn shareholders was expected by 28 December 2026. Next, watch Genel’s first combined production and reserves figures against its forecast of about 40,000 barrels of oil equivalent a day.",
       "interview": "How does a special dividend paid by the target change what the buyer funds and what it receives?",
       "financing": "Genel arranged an unsecured bridge facility of up to US$125m with The Mauritius Commercial Bank Limited to fund part of the July offer. The financing used at completion was not confirmed.",
-      "regulatory": "Linklaters referred to regulatory clearances without naming the authorities, and the deal has since completed. The FCA approved a change to Genel’s listing category from 14 December 2026.",
+      "regulatory": "The Egyptian Competition Authority cleared the deal on 7 September 2026, and a further Egyptian condition was then still open. On 19 November the parties said all regulatory conditions were satisfied. The FCA approved a change to Genel’s listing category from 14 December 2026.",
       "sources": [
         {
           "name": "Gibson Dunn: UK Public M&A, The Year in a Minute, December 2026",
@@ -17837,6 +17871,11 @@
           "date": "2026-08-18",
           "event": "Capricorn shareholders back Genel's first offer with 99.80% support",
           "source": "https://www.capricornenergy.com/media/isvibjky/announcement-results-of-shareholder-meetings-18-august-2026.pdf"
+        },
+        {
+          "date": "2026-09-07",
+          "event": "Egyptian Competition Authority clears the deal",
+          "source": "https://www.offshore-technology.com/news/genel-outbids-dno-436m-capricorn-energy/"
         },
         {
           "date": "2026-09-25",
@@ -17988,7 +18027,7 @@
           }
         ],
         "openQuestions": [
-          "Which regulators approved the deal? The November announcement refers to the conditions by paragraph number only.",
+          "Which Egyptian authority gave the final regulatory approval?",
           "How will Genel repay its bridge facility?"
         ],
         "relatedDeals": [
@@ -19559,11 +19598,11 @@
       ],
       "structure": "Recommended all-cash acquisition by a scheme of arrangement, made through an indirect wholly owned Volution subsidiary.",
       "fact": "The acquisition is agreed but was still pending in the latest pages found. Volution announced a cash offer of 115p per Titon share on 23 November 2026, worth about £14.3 million. Titon's board recommends it unanimously. Investors holding about 52.1% of the shares have given support, and completion is expected in the first quarter of 2027.",
-      "analysis": "This is a very small deal carrying the full cost of a public takeover. Volution still needs a shareholder vote and a court hearing to buy a £14.3 million company. The support already secured lowers the risk. Holders of about 52.1% of the shares have signed undertakings or a letter of intent, although a letter of intent does not legally bind the holder. An English scheme needs 75% by value of the votes cast, so this support helps but does not decide the vote. The company's finances explain the timing. Titon's cash fell from £3.5 million to £1.4 million in a year and its gross margin narrowed, even though revenue grew. A 32.9% premium gives holders certainty while the business still needs investment.",
+      "analysis": "This is a very small deal carrying the full cost of a public takeover. Volution still needs a shareholder vote and a court hearing to buy a £14.3 million company. The support already secured lowers the risk. Holders of about 52.1% of the shares have signed undertakings or a letter of intent, although a letter of intent does not legally bind the holder. An English scheme needs a majority in number of the holders voting, representing 75% by value of the votes cast, so this support helps but does not decide the vote. The company's finances explain the timing. Titon's cash fell from £3.5 million to £1.4 million in a year and its gross margin narrowed, even though revenue grew. A 32.9% premium gives holders certainty while the business still needs investment.",
       "legalWork": "Counsel would prepare the scheme document, court papers and undertakings to vote. They would also check the exact terms on which each supporting shareholder can withdraw.",
-      "watch": "Look for the results of the shareholder meetings and the court sanction hearing. The parties expect completion in the first quarter of 2027.",
+      "watch": "Shareholders meet on 8 January 2027. The court hearing is expected on 26 January and the scheme is expected to take effect on 1 February, with AIM trading ending the next day. These dates can change. The deal lapses if it is not effective by 23 August 2027, unless that date is extended.",
       "interview": "What is the difference between an irrevocable undertaking and a letter of intent, and why does it matter to a bidder?",
-      "regulatory": "The scheme needs shareholder approval and court sanction, along with other conditions. No merger control approval is named in the pages read.",
+      "regulatory": "The deal has a competition condition. Either the Competition and Markets Authority must confirm it has no further questions after reading a briefing paper, or it must decide not to refer the deal for an in-depth Phase 2 inquiry. The scheme also needs shareholder approval and court sanction. We found no report that the competition condition has been met.",
       "related": [
         "public-schemes",
         "valuation",
@@ -19585,6 +19624,10 @@
         {
           "name": "Titon: offer documents",
           "url": "https://www.titon.com/offer"
+        },
+        {
+          "name": "Titon scheme document, 14 December 2026",
+          "url": "https://www.titon.com/hubfs/Offer/151226/Project%20Purple%20Scheme%20Document%20CL_FINAL.pdf?hsLang=en"
         }
       ],
       "factSources": [
@@ -19638,10 +19681,10 @@
         {
           "date": "2026-12-14",
           "event": "Scheme document published",
-          "source": "https://www.titon.com/offer"
+          "source": "https://www.titon.com/hubfs/Offer/151226/Project%20Purple%20Scheme%20Document%20CL_FINAL.pdf?hsLang=en"
         }
       ],
-      "evidenceScope": "We read the firm offer announcement and the document list on Titon's site, and two news reports from the day of announcement. We did not read the scheme document.",
+      "evidenceScope": "We read the main parts of the firm offer announcement and scheme document on Titon's site, and two news reports from the day of announcement.",
       "research": {
         "reviewedOn": "2026-12-28",
         "claims": [
@@ -19714,6 +19757,23 @@
               }
             ],
             "qualification": "documented"
+          },
+          {
+            "heading": "Competition condition",
+            "qualification": "documented",
+            "text": "The offer depends on the Competition and Markets Authority raising no further questions after a briefing paper, or deciding against a Phase 2 reference. A briefing paper is a short informal submission used when the parties think a full merger notice is not needed.",
+            "evidence": [
+              {
+                "url": "https://www.titon.com/hubfs/Offer/2.7%20Announcement.pdf?hsLang=en",
+                "publisher": "Volution and Titon",
+                "locator": "Appendix 1, condition 3(a)"
+              },
+              {
+                "url": "https://www.titon.com/hubfs/Offer/151226/Project%20Purple%20Scheme%20Document%20CL_FINAL.pdf?hsLang=en",
+                "publisher": "Titon",
+                "locator": "Conditions"
+              }
+            ]
           }
         ],
         "workstreams": [
@@ -19744,6 +19804,11 @@
         ],
         "documents": [
           {
+            "title": "Titon scheme document, 14 December 2026",
+            "url": "https://www.titon.com/hubfs/Offer/151226/Project%20Purple%20Scheme%20Document%20CL_FINAL.pdf?hsLang=en",
+            "purpose": "Meeting, court and long stop dates"
+          },
+          {
             "title": "Volution firm offer announcement for Titon, 23 November 2026",
             "url": "https://www.titon.com/hubfs/Offer/2.7%20Announcement.pdf?hsLang=en",
             "purpose": "The terms of the offer in the parties’ own words"
@@ -19760,11 +19825,16 @@
           }
         ],
         "openQuestions": [
-          "When will the shareholder meetings and the court hearing take place? We have not read the scheme document published on 14 December 2026."
+          "Has the Competition and Markets Authority responded to the briefing paper?"
         ],
         "relatedDeals": []
       },
-      "financing": "Volution will use committed financing facilities and will not issue new shares."
+      "financing": "Volution will use committed financing facilities and will not issue new shares.",
+      "deadline": {
+        "date": "2027-01-08",
+        "label": "Titon shareholder meetings (10am and 10.15am)",
+        "source": "https://www.titon.com/hubfs/Offer/151226/Project%20Purple%20Scheme%20Document%20CL_FINAL.pdf?hsLang=en"
+      }
     },
     {
       "id": "icg-elixirr",
@@ -20604,8 +20674,13 @@
           },
           {
             "heading": "Large holders supported it early",
-            "text": "Undertakings and letters of intent covered about 43.8% of the shares before the announcement. AJ Bell reported support of 45%.",
+            "text": "Holders of 45.2% of the shares supported the offer when it was announced. Binding undertakings covered about 23.9% and non-binding letters of intent about 21.3%. Kalkine later put the total at about 43.8%.",
             "evidence": [
+              {
+                "url": "https://ir.eleco.com/wp-content/uploads/2026/09/2.7-Announcement.pdf",
+                "publisher": "Accel-KKR and Eleco",
+                "locator": "Irrevocable undertakings and letters of intent"
+              },
               {
                 "url": "https://kalkine.co.uk/news/technology/how-the-235p-cash-takeover-ended-trading-in-eleco-lseelco",
                 "publisher": "Kalkine",
@@ -20956,10 +21031,10 @@
       "category": "Transactions",
       "dealType": "Public M&A",
       "title": "Bentley Park / Time Finance",
-      "eventDate": "2026-12-16",
+      "eventDate": "2026-12-15",
       "announcedOn": "2026-08-17",
       "verifiedOn": "2026-12-29",
-      "status": "Completed 16 December 2026",
+      "status": "Completed; scheme became effective 15 December 2026",
       "sector": "Financial services: business lending",
       "parties": [
         [
@@ -20972,12 +21047,12 @@
         ]
       ],
       "structure": "Recommended cash acquisition of an AIM-listed lender through a court-sanctioned scheme of arrangement.",
-      "fact": "Bentley Park, the parent of Ultimate Finance, completed its takeover of Time Finance on 16 December 2026. Shareholders were offered 59.1p a share in cash, which valued Time Finance at about £55.1m. That was 13% above the previous closing price. The two lenders to small businesses have combined net loans of nearly £700m.",
+      "fact": "Bentley Park, the parent of Ultimate Finance, completed its takeover of Time Finance on 15 December 2026, when the court-approved scheme took effect. Shareholders were offered 59.1p a share in cash, which valued Time Finance at about £55.1m. That was 13% above the previous closing price. The two lenders to small businesses have combined net loans of nearly £700m.",
       "analysis": "This is a merger of two specialist lenders in the form of a public takeover. A 13% premium is low for a UK bid, but holders of about 47% of the shares supported the offer, which left little room for others to demand more. The reason to combine is scale. A larger lender can often borrow more cheaply, and its cost of money decides its profit. That makes Time Finance's own funding agreements the key documents, because banks that fund a lender usually have a say when its owner changes. The other gate was regulatory. A buyer needs approval from the Financial Conduct Authority before it takes control of a regulated firm, and completing without it is an offence. The parties had to line up that approval, the vote and the court hearing in the right order.",
       "legalWork": "Lawyers ran the scheme, applied for change of control approval, reviewed the target's funding lines, and prepared the court sanction hearing.",
       "watch": "The deal has completed. Look for how the two lending businesses are combined, and whether the Time Finance brand is kept.",
       "interview": "You advise a buyer of a regulated lender. Which approvals and consents must be in place before the court hearing?",
-      "regulatory": "Target counsel said the deal needed customary approvals, including from the Financial Conduct Authority. The pages read confirm completion but do not give the date of that approval.",
+      "regulatory": "The Financial Conduct Authority condition was announced as satisfied on 27 November 2026. The court sanctioned the scheme on 9 December and it took effect on 15 December.",
       "related": [
         "finance",
         "public-schemes",
@@ -21003,6 +21078,18 @@
         {
           "name": "Bentley Park firm offer announcement for Time Finance, 17 August 2026",
           "url": "https://investors.timefinance.com/announcements/w55qG2-bentley-park-uk-ld-recommended-cash-acquisition-of-time-finance-plc"
+        },
+        {
+          "name": "DirectorsTalk: scheme becomes effective, 15 December 2026",
+          "url": "https://www.directorstalkinterviews.com/bentley-park-completes-acquisition-of-time-finance/4121271883"
+        },
+        {
+          "name": "Private Credit Europe: FCA clears the takeover, 29 November 2026",
+          "url": "https://www.privatecrediteurope.com/article/fca-clears-bentley-park-ultimate-finance-55m-time-finance-takeover"
+        },
+        {
+          "name": "Investing.com: shareholder vote, 1 October 2026",
+          "url": "https://www.investing.com/news/company-news/time-finance-shareholders-approve-bentley-park-acquisition-93CH-4927253"
         }
       ],
       "factSources": [
@@ -21055,24 +21142,44 @@
           "source": "https://www.ajbell.co.uk/news/articles/time-finance-accepts-gbp55-million-takeover-bid-ultimate-finance"
         },
         {
+          "date": "2026-10-01",
+          "event": "Shareholders approve the scheme, with 90.47% support at the court meeting",
+          "source": "https://www.investing.com/news/company-news/time-finance-shareholders-approve-bentley-park-acquisition-93CH-4927253"
+        },
+        {
+          "date": "2026-11-27",
+          "event": "Companies announce that the Financial Conduct Authority condition is satisfied",
+          "source": "https://www.privatecrediteurope.com/article/fca-clears-bentley-park-ultimate-finance-55m-time-finance-takeover"
+        },
+        {
           "date": "2026-12-09",
           "event": "Press reports that the court has sanctioned the scheme",
           "source": "https://www.asktraders.com/analysis/time-finance-wins-court-approval-for-59-1p-bentley-park-takeover/"
         },
         {
+          "date": "2026-12-15",
+          "event": "Scheme becomes effective and the acquisition completes",
+          "source": "https://www.directorstalkinterviews.com/bentley-park-completes-acquisition-of-time-finance/4121271883"
+        },
+        {
           "date": "2026-12-16",
-          "event": "Bentley Park completes the acquisition",
-          "source": "https://www.abfjournal.com/ultimate-finance-parent-company-bentley-park-acquires-time-finance/"
+          "event": "AIM trading in Time Finance shares due to be cancelled",
+          "source": "https://www.directorstalkinterviews.com/bentley-park-completes-acquisition-of-time-finance/4121271883"
         }
       ],
-      "evidenceScope": "We read the firm offer announcement on Time Finance's own site, target counsel's page and three press reports. We did not read the scheme document.",
+      "evidenceScope": "We read the firm offer announcement on Time Finance's own site, target counsel's page and six press reports. We did not read the scheme document.",
       "research": {
         "reviewedOn": "2026-12-28",
         "claims": [
           {
             "heading": "Completion",
-            "text": "Bentley Park completed the acquisition on 16 December 2026.",
+            "text": "The scheme became effective and the acquisition completed on 15 December 2026. The shares were due to leave AIM the next morning.",
             "evidence": [
+              {
+                "url": "https://www.directorstalkinterviews.com/bentley-park-completes-acquisition-of-time-finance/4121271883",
+                "publisher": "DirectorsTalk",
+                "locator": "Scheme effective announcement"
+              },
               {
                 "url": "https://www.abfjournal.com/ultimate-finance-parent-company-bentley-park-acquires-time-finance/",
                 "publisher": "ABF Journal",
@@ -21179,8 +21286,7 @@
           }
         ],
         "openQuestions": [
-          "When did the Financial Conduct Authority approve the change of control?",
-          "What was the shareholder vote?"
+          "Will the Time Finance name be kept?"
         ],
         "relatedDeals": [
           "helios-cab-payments"
