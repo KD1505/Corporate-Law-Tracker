@@ -10,7 +10,7 @@ test("a press record publishes one sentence, not the article, and keeps the advi
   firms:[{name:"Trilegal",side:"See source for role"}]}));
  assert.equal(d.detail,"Acme Pte. Ltd. has acquired 100% of Beta Private Limited from its founders in Mumbai.");
  assert.equal(d.stage,"completed");
- assert.deepEqual(d.firms.map(f=>[f.name,f.side]),[["Trilegal","for Acme"],["Dua Associates","for sellers"]]);
+ assert.deepEqual(d.firms.map(f=>[f.name,f.side]),[["Trilegal","for Acme"],["Dua Associates","for the sellers"]]);
 });
 test("a firm named only in the headline is listed without a guessed client",()=>{
  const m=firmMatcher(["Trilegal"]);
