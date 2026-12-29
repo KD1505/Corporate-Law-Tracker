@@ -23,7 +23,7 @@ document.addEventListener("keydown",e=>{if(e.key!=="Tab")return;const o=document
    locally and shown so you can confirm the UX. The field name is "email". */
 const SUBSCRIBE_ENDPOINT = ""; // e.g. "https://formspree.io/f/xxxxxx" or a Beehiiv embed URL
 function briefCtaHtml(){
-  if(!SUBSCRIBE_ENDPOINT)return `<div class="brief-cta"><h4>Daily source-linked deal brief</h4><p>Subscribe to our working RSS feed. Email delivery is not enabled yet, and this site does not collect subscriptions until a provider is connected.</p><a class="abtn primary" href="/brief.xml" target="_blank" rel="noopener">Open daily brief (RSS) ↗</a></div>`;
+  if(!SUBSCRIBE_ENDPOINT)return `<div class="brief-cta"><h4>Daily source-linked deal brief</h4><p>Subscribe to our working RSS feed. This brief is not sent by email.</p><a class="abtn primary" href="/brief.xml" target="_blank" rel="noopener">Open daily brief (RSS) ↗</a></div>`;
   if(lsGet("clt_subscribed",false)){
     return `<div class="brief-cta"><div class="brief-ok"><span class="tick">✓</span><span>You're on the list - the next brief lands tomorrow morning. <a href="#" id="briefManage" style="color:var(--accent)">Use a different email</a></span></div></div>`;
   }
@@ -45,7 +45,7 @@ function bindBriefCta(){
 }
 function openSub(){
   const b=$("subBody");
-  if(!SUBSCRIBE_ENDPOINT){b.innerHTML=`<h3>Stay current with CorpLawTracker</h3><p>Use the live RSS brief to follow source-linked transactions. Email delivery is not set up yet; we will not simulate a subscription.</p><p><a href="/brief.xml" target="_blank" rel="noopener">Open daily deal brief (RSS) ↗</a></p>`;ovlOpen("sub");return;}
+  if(!SUBSCRIBE_ENDPOINT){b.innerHTML=`<h3>Stay current with CorpLawTracker</h3><p>Use the live RSS brief to follow source-linked transactions. This brief is not sent by email.</p><p><a href="/brief.xml" target="_blank" rel="noopener">Open daily deal brief (RSS) ↗</a></p>`;ovlOpen("sub");return;}
   if(lsGet("clt_subscribed",false)){
     b.innerHTML=`<div class="brief-ok" style="margin-top:6px"><span class="tick">✓</span><span>You're already subscribed - the next brief lands tomorrow morning.</span></div>`;
   }
@@ -53,7 +53,7 @@ function openSub(){
 }
 function isEmail(v){return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test((v||"").trim());}
 function submitEmail(value,btn,after){
-  if(!SUBSCRIBE_ENDPOINT){toast("Email delivery not yet available. Follow RSS instead.");return;}
+  if(!SUBSCRIBE_ENDPOINT){toast("This brief is not sent by email. Follow RSS instead.");return;}
   const email=(value||"").trim();
   if(!isEmail(email)){toast("Enter a valid email address.");return;}
   const orig=btn?btn.textContent:"";
