@@ -132,6 +132,9 @@ body{overflow-wrap:anywhere}ul.links li{content-visibility:auto;contain-intrinsi
 .found{font-size:13px;color:var(--ink3);margin:0 0 12px}.more{font:inherit;font-weight:600;min-height:44px;padding:8px 18px;margin-top:18px;border:1px solid var(--clt-control,#75847f);border-radius:6px;background:#fff;color:var(--accent);cursor:pointer}
 @media(max-width:620px){.finder{grid-template-columns:minmax(0,1fr)}.kv b{display:block}}
 @media print{.crumbs,.cta,footer,.finder{display:none}body{background:#fff}}
+.wrap:has(.record){max-width:1180px}.record{display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:40px;align-items:start}.record-main>h2:first-child{margin-top:0}.glance{position:sticky;top:calc(var(--mast-height,105px) + 16px);background:#fff;border:1px solid var(--clt-card-line,#cbd5d8);border-top:3px solid var(--clt-brand,#16243f);border-radius:7px;padding:16px 18px;box-shadow:var(--clt-card-shadow)}.glance h2{margin:0 0 6px;font-size:20px}.glance dl{margin:0}.glance dl>div{padding:9px 0;border-top:1px solid var(--line)}.glance dt{font-size:12px;font-weight:600;color:var(--ink3)}.glance dd{margin:0;font-size:14px;font-weight:600}.glance small{font-weight:400;color:var(--ink3)}.glance .cta{display:block;margin:10px 0 0;text-align:center}.glance p{font-size:12.5px;margin:12px 0 0;color:var(--ink3)}
+.cta.plain{background:#fff;color:var(--accent);border:1px solid var(--clt-control,#75847f)}.limits{margin:26px 0;border-block:1px solid var(--line);padding:12px 0}.limits summary{cursor:pointer;font-weight:600;min-height:28px}.limits ul{padding-left:20px;margin:0}.limits li{margin:4px 0}
+@media(max-width:860px){.record{display:flex;flex-direction:column;align-items:stretch;gap:20px}.glance{position:static;order:-1}.glance dl{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}}
 .cta{display:inline-block;margin:22px 0 0;background:var(--accent);color:#fff;text-decoration:none;padding:11px 20px;border-radius:6px;font-weight:600;font-size:14px}
 
 h1,h2{color:var(--clt-brand,#16243f)}
@@ -189,36 +192,42 @@ function cltCuratedFacts(d) {
    </section>`;
 }
 
+/* Related records share counsel first, then sector and deal type; each one says why it is listed. */
+function relatedTo(d, all, firms) {
+  const out=[];
+  for (const x of all) { if (x.id===d.id || x.quality?.kind!=="deal") continue;
+    const shared=dealFirms(x).filter(f=>firms.includes(f)), sector=!!d.sector&&x.sector===d.sector, type=!!d.type&&x.type===d.type;
+    if (!(shared.length || (sector&&type))) continue;
+    out.push({x, s:Math.min(shared.length,2)*3+(sector?2:0)+(type?2:0), t:+pdate(x.time), why:[shared.length?"also "+shared.slice(0,2).join(" and "):"",sector?"same sector":"",type?"same deal type":""].filter(Boolean).join(", ")}); }
+  return out.sort((a,b)=>b.s-a.s||b.t-a.t).slice(0,6);
+}
+
 function dealPage(d, all) {
   const firms = dealFirms(d);
   const why = clamp(d.implication, 600);
-  const rel = all.filter(x => x.id!==d.id && (x.sector===d.sector || dealFirms(x).some(f=>firms.includes(f)))).slice(0,6);
-  const verified = d.quality?.reviewed ? `<span class="ok">Document-reviewed case study</span>` : d.quality?.directOfficialFiling ? `<span class="ok">Official filing linked · facts not fully audited</span>` : `<span class="rep">Reported source</span>`;
+  const rel = relatedTo(d, all, firms);
+  const verified = d.quality?.reviewed ? `<span class="ok">Reviewed against the documents</span>` : d.quality?.directOfficialFiling ? `<span class="ok">Official filing linked</span>` : `<span class="rep">Reported by the legal press</span>`;
+  const known = v => v && v !== "—", first = (d.sources||[]).find(s=>s.official) || (d.sources||[])[0];
+  const glance = [["Type",esc(TYPE[d.type]||d.type||"Deal")],known(d.value)?["Value",esc(d.value)]:null,STAGE[d.stage]?["Stage",esc(STAGE[d.stage])]:null,d.time?["Date",esc(d.time)]:null,d.sector?["Sector",esc(d.sector)]:null,
+    firms.length?["Counsel named",firms.map(f=>`<a href="${firmPath(f)}">${esc(f)}</a>`).join(", ")]:null,["Evidence",verified]].filter(Boolean);
   const canonical = `${SITE}${dealPath(d)}`;
   const body = `
 <h1>${esc(d.headline)}</h1>
 ${d.quality?.kind!=="deal"?`<p class="lead"><b>Disclosure archive · not counted as a separate transaction.</b> ${esc(d.quality?.reason||"Requires further research")}</p>`:""}
-<div class="meta"><span class="pill">${esc(TYPE[d.type]||d.type||"Deal")}</span>
-<span class="tag">${esc(d.time||"")}</span>${d.value&&d.value!=="—"?`<span class="tag">· ${esc(d.value)}</span>`:""}
-${d.stage&&STAGE[d.stage]?`<span class="tag">· ${esc(STAGE[d.stage])}</span>`:""}<span>· ${verified}</span></div>
 <p class="lead">${esc(clamp(d.detail||d.sum,700))}</p>
+<div class="record"><div class="record-main">
 ${why?`<div class="why"><b>Why it matters</b><span>${esc(why)}</span></div>`:""}
-<div class="kv">
-${firms.length?`<div><b>Counsel</b>${firms.map(f=>`<a href="${firmPath(f)}">${esc(f)}</a>`).join(", ")}</div>`:""}
-${d.sector?`<div><b>Sector</b>${esc(d.sector)}</div>`:""}
-${d.value&&d.value!=="—"?`<div><b>Value</b>${esc(d.value)}</div>`:""}
-</div>
 ${cltCuratedFacts(d)}
 ${(d.framework&&d.framework.length)?`<h2>Law to check</h2><ul class="links">${d.framework.map(f=>typeof f==="string"?{ref:f}:f).filter(f=>f&&f.ref).map(f=>`<li><b>${esc(f.ref)}</b>${f.note?`<span class="cs">${esc(f.note)}</span>`:""}</li>`).join("")}</ul><p class="cs">General review points, not legal advice. Check the current text against the facts of the matter.</p>`:""}
-${d.evidenceDossier && !d.transaction ? `<h2>Source coverage and evidentiary limitations</h2><p><b>${esc(d.evidenceDossier.depth)}:</b> ${esc(d.evidenceDossier.coverageStatement)}</p>
-${d.evidenceDossier.facts?.length ? `<h3>Evidence-linked findings</h3><ul class="links">${d.evidenceDossier.facts.map(f=>`<li><b>${esc(f.label || "Documented fact")}</b>: ${esc(f.fact)} <a href="${esc(f.sourceUrl)}" rel="nofollow">Source</a> ${f.status?`(${esc(f.status)})`:""}</li>`).join("")}</ul>` : ""}
-${d.evidenceDossier.gaps?.length ? `<h3>Documentation gaps to verify</h3><ul class="links">${d.evidenceDossier.gaps.map(g=>`<li>${esc(g)}</li>`).join("")}</ul>` : ""}` : ""}
-${(d.editorialCautions||[]).length?`<h2>Editorial cautions</h2><ul class="links">${d.editorialCautions.map(c=>`<li>${esc(c)}</li>`).join("")}</ul>`:""}
+${d.evidenceDossier?.facts?.length && !d.transaction ? `<h2>What the documents show</h2><ul class="links">${d.evidenceDossier.facts.map(f=>`<li><b>${esc(f.label || "Documented fact")}</b>: ${esc(f.fact)} <a href="${esc(f.sourceUrl)}" rel="nofollow">Source</a> ${f.status?`(${esc(f.status)})`:""}</li>`).join("")}</ul>` : ""}
+${(d.editorialCautions||[]).length?`<h2>Points to note</h2><ul class="links">${d.editorialCautions.map(c=>`<li>${esc(c)}</li>`).join("")}</ul>`:""}
 ${(d.possibleRelatedFilings||[]).length?`<h2>Possibly related filings</h2><p><b>Research lead, not a verified single transaction:</b> ${esc(d.relatedDisclosureCaution)}</p><ul class="links">${d.possibleRelatedFilings.map(f=>`<li><a href="/d/${encodeURIComponent(f.id)}.html">${esc(f.headline)}</a> · ${esc(f.time||"")}</li>`).join("")}</ul>`:""}
 ${(d.sources&&d.sources.length)?`<h2>Sources</h2><ul class="links">${d.sources.map(s=>`<li><a href="${esc(s.url)}" rel="nofollow">${esc(s.name)}</a>${s.official?" · official":""}</li>`).join("")}</ul>`:""}
-<a class="cta" href="/india.html#/deal/${encodeURIComponent(d.id)}">Open in the dashboard</a>
-<p style="font-size:13px;margin-top:14px"><a href="${EMAIL_LIVE?`mailto:corrections@corplawtracker.com?subject=${encodeURIComponent("Source or factual correction: "+d.id)}&body=${encodeURIComponent("Deal: "+canonical+"\nPlease describe the correction and attach or link the primary evidence:")}`:esc(issueLink("Correction: "+d.id,"Page: "+canonical+"\nWhat is wrong:\nLink to the primary document:"))}" rel="noopener noreferrer">Report a factual error on this record</a>${EMAIL_LIVE?"":" (public form on GitHub)"}</p>
-${rel.length?`<h2>Related deals</h2><ul class="links">${rel.map(r=>`<li><a class="card" href="${dealPath(r)}"><span class="ct">${esc(r.headline)}</span><span class="cs">${esc(r.time||"")}${r.value&&r.value!=="—"?" · "+esc(r.value):""}</span></a></li>`).join("")}</ul>`:""}
+${d.evidenceDossier && !d.transaction ? `<details class="limits"><summary>What this record does not confirm</summary><p>${esc(d.evidenceDossier.coverageStatement)}</p>${d.evidenceDossier.gaps?.length ? `<ul>${d.evidenceDossier.gaps.map(g=>`<li>${esc(g)}</li>`).join("")}</ul>` : ""}</details>` : ""}
+${rel.length?`<h2>Related deals</h2><ul class="links">${rel.map(({x:r,why:w})=>`<li><a class="card" href="${dealPath(r)}"><span class="ct">${esc(r.headline)}</span><span class="cs">${esc(r.time||"")}${known(r.value)?" · "+esc(r.value):""} · ${esc(w)}</span></a></li>`).join("")}</ul>`:""}
+</div><aside class="glance" aria-labelledby="glance-title"><h2 id="glance-title">Key facts</h2><dl>${glance.map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join("")}</dl>
+${first?`<a class="cta" href="${esc(first.url)}" rel="nofollow">${first.official?"Read the official filing":"Read the source"}</a>`:""}<a class="cta plain" href="/india.html#/deal/${encodeURIComponent(d.id)}">Save or compare in the dashboard</a>
+<p><a href="${EMAIL_LIVE?`mailto:corrections@corplawtracker.com?subject=${encodeURIComponent("Source or factual correction: "+d.id)}&body=${encodeURIComponent("Deal: "+canonical+"\nPlease describe the correction and attach or link the primary evidence:")}`:esc(issueLink("Correction: "+d.id,"Page: "+canonical+"\nWhat is wrong:\nLink to the primary document:"))}" rel="noopener noreferrer">Report a factual error on this record</a>${EMAIL_LIVE?"":" (public form on GitHub)"}</p></aside></div>
 `;
   const jsonld = { "@context":"https://schema.org", "@type":"NewsArticle", headline: strip(d.headline),
     datePublished: pdate(d.time).toISOString().slice(0,10), description: clamp(d.sum||d.detail,300), url: canonical,
@@ -228,16 +237,16 @@ ${rel.length?`<h2>Related deals</h2><ul class="links">${rel.map(r=>`<li><a class
 }
 
 /* ---- firm page ---- */
+const tally = (list, show=esc) => { const n=new Map(); for (const v of list) if (v) n.set(v,(n.get(v)||0)+1); return [...n].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).slice(0,5).map(([v,c])=>`${show(v)} <small>${c}</small>`).join("<br>"); };
 function firmPage(name, deals, rank, total) {
   const list = deals.slice().sort((a,b)=>pdate(b.time)-pdate(a.time));
   const canonical = `${SITE}${firmPath(name)}`;
   const body = `
 <h1>${esc(name)}</h1>
-<div class="meta"><span class="pill">Law firm</span><span class="tag">${deals.length} deals tracked</span><span class="tag">· observed corpus, not market share</span></div>
-<p class="lead">Corporate transactions and mandates on which ${esc(name)} has been named counsel, recorded in the India edition. Source quality varies; a reported mandate is not necessarily document-reviewed. Coverage is selective and not a measure of firm quality or market share.</p>
-<h2>Tracked mandates</h2>
+<p class="lead">${deals.length===1?"One deal":deals.length+" deals"} in the India edition ${deals.length===1?"names":"name"} ${esc(name)} as counsel. Coverage is selective, so this is not a ranking or a measure of market share.</p>
+<div class="record"><div class="record-main"><h2>Mandates</h2>
 <ul class="links">${list.map(d=>`<li><a class="card" href="${dealPath(d)}"><span class="ct">${esc(d.headline)}</span><span class="cs">${esc(d.time||"")}${d.value&&d.value!=="—"?" · "+esc(d.value):""}${d.sector?" · "+esc(d.sector):""}</span></a></li>`).join("")}</ul>
-<a class="cta" href="/india.html#/firm/${encodeURIComponent(name)}">Open in the dashboard</a>
+</div><aside class="glance" aria-labelledby="glance-title"><h2 id="glance-title">At a glance</h2><dl>${[["Deal types",tally(deals.map(x=>TYPE[x.type]||x.type))],["Sectors",tally(deals.map(x=>x.sector))],["Most often alongside",tally(deals.flatMap(x=>dealFirms(x).filter(f=>f!==name)),f=>`<a href="${firmPath(f)}">${esc(f)}</a>`)]].filter(r=>r[1]).map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join("")}</dl><a class="cta plain" href="/india.html#/firm/${encodeURIComponent(name)}">Open in the dashboard</a></aside></div>
 `;
   const jsonld = { "@context":"https://schema.org", "@type":"Organization", name, url:canonical,
     description:`${name} - ${deals.length} corporate-law mandates tracked by CorpLawTracker.` };
