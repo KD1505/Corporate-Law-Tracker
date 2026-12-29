@@ -49,7 +49,8 @@ try {
   }
   // Optional: the private packs on this machine, to check long text. Nothing is saved to the repository.
   for (const pack of real) {
-    await dev.service.savePack(pack); await dev.service.grant('private@example.com'); await dev.service.requestLink('private@example.com');
+    const reader = `${pack.firm.id}@example.com`; // One address may ask for only five links an hour.
+    await dev.service.savePack(pack); await dev.service.grant(reader); await dev.service.requestLink(reader);
     const page = await browser.newPage({ viewport: { width: 390, height: 844 } }); await page.goto(dev.mailer.sent.at(-1).url); await page.click('main button'); await page.waitForURL(/library/);
     await page.goto(`${dev.origin}/pass/pack/${pack.firm.id}`); assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), pack.firm.name); await page.close();
   }
