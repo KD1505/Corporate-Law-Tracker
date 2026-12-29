@@ -300,12 +300,12 @@ function priorityBand(){
   const pool=recent.length>=3?recent:DEALS;
   const ranked=pool.slice().sort((x,y)=>(IMPRANK[x.imp]??3)-(IMPRANK[y.imp]??3)||parseCr(y.value)-parseCr(x.value)||ts(y)-ts(x)).slice(0,3);
   if(!ranked.length)return "";
-  return `<div class="bandh"><h3>What matters now</h3><button type="button" class="more" data-sort="priority">Sort feed by priority →</button></div>
-  <div class="prio">${ranked.map(d=>{const st=ST(d.stage);return `<div class="priocard" data-deal="${d.id}" style="border-left-color:${d.imp==="hi"?"var(--red)":TY(d.type).c}">
-    <div style="display:flex;align-items:center;gap:7px">${typeBadge(d)}${trustBadge(d)}${ageChip(d)}</div>
+  return `<div class="bandh"><h3>${pool===recent?"Key deals, last 30 days":"Key deals"}</h3><button type="button" class="more" data-sort="priority">Sort feed by priority →</button></div>
+  <div class="prio">${ranked.map(d=>{const st=ST(d.stage);return `<div class="priocard" data-deal="${d.id}" style="border-left-color:${TY(d.type).c}">
+    <div class="pbadges">${typeBadge(d)}${trustBadge(d)}${ageChip(d)}</div>
     <h3>${dealLink(d)}</h3>
     <div class="pw">${impl(d)?`<b style="color:var(--accent);font-weight:700">Why this matters</b> · ${stripTags(impl(d))}`:stripTags(d.sum)}</div>
-    <div class="pmeta">${d.value&&d.value!=="—"?`<b style="font-family:var(--mono);color:var(--green)">${d.value}</b> · `:""}${st.l} · ${d.sector}</div>
+    <div class="pmeta">${d.value&&d.value!=="—"?`<b>${d.value}</b> · `:""}${st.l} · ${d.sector}</div>
   </div>`;}).join("")}</div>`;
 }
 function sortListByPriority(list){return list.slice().sort((x,y)=>(IMPRANK[x.imp]??3)-(IMPRANK[y.imp]??3)||parseCr(y.value)-parseCr(x.value));}
@@ -457,13 +457,15 @@ function renderFeed(title,list,sub){
 }
 
 /* ============================ FIRMS ============================ */
+/* What our own records show a firm doing; no view of its size, rank or quality. */
+function firmFocus(n){const c={};for(const d of DEALS)if(dealFirms(d).includes(n)){const l=TY(d.type).label;c[l]=(c[l]||0)+1;}const top=Object.entries(c).sort((a,b)=>b[1]-a[1]).slice(0,3).map(([l,k])=>l+" ("+k+")");return top.length?"In our records: "+top.join(", ")+".":"Named as counsel in published reports.";}
 function cntFirm(n){return DEALS.filter(d=>dealFirms(d).includes(n)).length;}
 function collectPartners(name){const set=new Map();
   DEALS.forEach(d=>d.firms.filter(f=>f.name===name).forEach(f=>(f.lead||[]).forEach(l=>set.set(l.n,l.role))));
   return [...set.entries()].map(([n,role])=>({n,role}));}
 function renderFirms(){
   const names=[...new Set([...Object.keys(FIRMS),...(window.CLT_FIRM_CATALOG||[]).map(f=>f.n)])].filter(n=>cntFirm(n)>0).sort((a,b)=>cntFirm(b)-cntFirm(a));
-  const cards=names.map(n=>{const f=FIRMS[n]||{city:"",type:"Legal practice",focus:"Named as counsel in published reports. We have not written a profile of this firm yet.",web:""};
+  const cards=names.map(n=>{const f=FIRMS[n]||{city:"",type:"Law firm",focus:firmFocus(n),web:""};
     return `<div class="fcard" data-firm="${encodeURIComponent(n)}">
       <div class="fnm"><a class="hl" href="#/firm/${encodeURIComponent(n)}">${n}</a></div><div class="fmeta">${[f.city,f.type].filter(Boolean).join(" · ")}</div>
       <div class="ffocus">${f.focus}</div>
@@ -475,7 +477,7 @@ function renderFirms(){
   $("main").querySelectorAll("[data-firm]").forEach(c=>c.onclick=e=>{if(!e.target.closest("a"))go({name:"firm",id:decodeURIComponent(c.dataset.firm)});});
 }
 function renderFirm(name){
-  const f=FIRMS[name]||(firmKnown(name)?{city:"",type:"external legal practice",focus:"Named as counsel in published reports. We have not written a profile of this firm yet.",web:""}:null); if(!f){go({name:"firms"});return;}
+  const f=FIRMS[name]||(firmKnown(name)?{city:"",type:"law firm",focus:firmFocus(name),web:""}:null); if(!f){go({name:"firms"});return;}
   const list=sortList(DEALS.filter(d=>dealFirms(d).includes(name)));
   const partners=collectPartners(name);
   const pchips=partners.length?`<div class="pchips">${partners.map(p=>`<span class="pchip">${p.n}${p.role?` <span class="pr">· ${p.role}</span>`:""}</span>`).join("")}</div>`:"";

@@ -1,13 +1,13 @@
 /* ============================ STATS ============================ */
 function buildStats(){
   // Each figure opens the records it counts.
-  const verified=DEALS.filter(d=>isVerified(d)),official=DEALS.filter(d=>dealHasOfficial(d));
+  const firmsNamed=new Set(DEALS.flatMap(d=>dealFirms(d)).filter(firmKnown)).size,official=DEALS.filter(d=>dealHasOfficial(d));
   const counsel=DEALS.filter(d=>(d.firms||[]).some(f=>firmKnown(f.name)));
   const groups=[
    {n:DEALS.length,l:"Transaction records",d:"updated nightly · all sources linked",h:"#/"},
    {n:official.length,l:"Official filing linked",d:`${share(official.length)} link to a specific exchange or regulator document`,h:"#/?ev=filing"},
    {n:counsel.length,l:"Counsel named",d:`${share(counsel.length)} name at least one law firm`,h:"#/analytics"},
-   {n:verified.length,l:"Document-reviewed",d:"checked by an editor against the underlying documents",h:"#/?ev=reviewed"}
+   {n:firmsNamed,l:"Law firms named",d:"with the records behind each one",h:"#/firms"}
   ];
   $("stats").innerHTML=groups.map(g=>`<a class="stat" href="${g.h}"><span class="n">${g.n.toLocaleString("en-GB")}</span><span class="l">${g.l}</span><span class="d">${g.d}</span></a>`).join("");
 }

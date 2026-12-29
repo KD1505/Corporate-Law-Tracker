@@ -92,7 +92,7 @@ function page({ title, desc, canonical, jsonld, body, crumbs, noindex }) {
 <meta name="twitter:image" content="${SITE}/brand/share.png">
 <link rel="icon" type="image/png" sizes="96x96" href="/brand/favicon.png">
 ${jsonld?`<script type="application/ld+json">${JSON.stringify(jsonld)}</script>`:""}
-<link rel="stylesheet" href="/shared/tokens.css?v=2">
+<link rel="stylesheet" href="/shared/tokens.css?v=3">
 <style>
 :root{--ink:var(--clt-ink,#26353f);--ink2:var(--clt-muted,#53656e);--ink3:var(--clt-muted,#53656e);--line:var(--clt-line,#dce3e2);--accent:var(--clt-accent,#225c57);--soft:var(--clt-selected,#eaf2ef);--bg:var(--clt-paper,#f6f7f6)}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 var(--clt-sans,system-ui,sans-serif)}
@@ -221,7 +221,7 @@ ${(d.editorialCautions||[]).length?`<h2>Editorial cautions</h2><ul class="links"
 ${(d.possibleRelatedFilings||[]).length?`<h2>Possibly related filings</h2><p><b>Research lead, not a verified single transaction:</b> ${esc(d.relatedDisclosureCaution)}</p><ul class="links">${d.possibleRelatedFilings.map(f=>`<li><a href="/d/${encodeURIComponent(f.id)}.html">${esc(f.headline)}</a> · ${esc(f.time||"")}</li>`).join("")}</ul>`:""}
 ${(d.sources&&d.sources.length)?`<h2>Sources</h2><ul class="links">${d.sources.map(s=>`<li><a href="${esc(s.url)}" rel="nofollow">${esc(s.name)}</a>${s.official?" · official":""}</li>`).join("")}</ul>`:""}
 <a class="cta" href="/india.html#/deal/${encodeURIComponent(d.id)}">Open in the dashboard</a>
-<p style="font-size:13px;margin-top:14px"><a href="mailto:corrections@corplawtracker.com?subject=${encodeURIComponent("Source or factual correction: "+d.id)}&body=${encodeURIComponent("Deal: "+canonical+"\nPlease describe the correction and attach or link the primary evidence:")}">Report a factual error on this record</a></p>
+<p style="font-size:13px;margin-top:14px"><a href="${EMAIL_LIVE?`mailto:corrections@corplawtracker.com?subject=${encodeURIComponent("Source or factual correction: "+d.id)}&body=${encodeURIComponent("Deal: "+canonical+"\nPlease describe the correction and attach or link the primary evidence:")}`:esc(issueLink("Correction: "+d.id,"Page: "+canonical+"\nWhat is wrong:\nLink to the primary document:"))}" rel="noopener noreferrer">Report a factual error on this record</a>${EMAIL_LIVE?"":" (public form on GitHub)"}</p>
 ${rel.length?`<h2>Related deals</h2><ul class="links">${rel.map(r=>`<li><a class="card" href="${dealPath(r)}"><span class="ct">${esc(r.headline)}</span><span class="cs">${esc(r.time||"")}${r.value&&r.value!=="—"?" · "+esc(r.value):""}</span></a></li>`).join("")}</ul>`:""}
 `;
   const jsonld = { "@context":"https://schema.org", "@type":"NewsArticle", headline: strip(d.headline),
@@ -322,6 +322,13 @@ ${items}
    error, and what happens to their email - without asking anyone. These are
    generated so they are crawlable, not trapped in a modal. */
 const EDITOR = "Kush Desai";                       // named, accountable editor
+/* The domain has no mail (MX) record, checked 29 Dec 2026, so these addresses cannot receive
+   mail. Set EMAIL_LIVE to true once a test message to each address has arrived. */
+const EMAIL_LIVE = false;
+const ISSUE = "https://github.com/KD1505/Corporate-Law-Tracker/issues/new";
+const issueLink = (title,body) => `${ISSUE}?title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
+const PUBLIC_FORM = `<a href="${issueLink("Correction: ","Page address:\nWhat is wrong:\nLink to the primary document:").replace(/&/g,"&amp;")}" rel="noopener noreferrer">public correction form on GitHub</a>`;
+const mailNote = EMAIL_LIVE ? "" : `<p><b>Our email addresses are not receiving messages yet.</b> Until they are, please use the ${PUBLIC_FORM}. It needs a free GitHub account and anyone can read it, so leave out personal or confidential information.</p>`;
 const CONTACT = "editor@corplawtracker.com";
 const CORRECTIONS = "corrections@corplawtracker.com";
 
@@ -350,7 +357,7 @@ function governancePages(all, firms, updated){
 
   govPage("contact","Contact",
     "How to reach CorpLawTracker, including corrections and editorial queries.",
-    `<p class="lead">For editorial enquiries and corrections, use the addresses below. Email delivery and response times have not been independently verified, and no confidential client information should be submitted.</p>
+    `<p class="lead">For editorial enquiries and corrections, use the addresses below. Please do not send confidential client information.</p>${mailNote}
      <h2>Editorial and general</h2><p><a href="mailto:${CONTACT}">${CONTACT}</a> - include a clear question and supporting public link.</p>
      <h2>Corrections</h2><p><a href="mailto:${CORRECTIONS}">${CORRECTIONS}</a> - please include the item URL and the primary document. See the <a href="/corrections.html">corrections policy</a>.</p>
      <h2>Editor</h2><p>${esc(EDITOR)}</p>`),
@@ -373,7 +380,7 @@ function governancePages(all, firms, updated){
   govPage("corrections","Corrections",
     "CorpLawTracker's corrections policy and public corrections log. We do not silently edit.",
     `<p class="lead">We get things wrong. When we do, we fix the record and say so.</p>
-     <p>Email <a href="mailto:${CORRECTIONS}">${CORRECTIONS}</a> with the item URL and the primary document. Please provide the original document and a concise explanation. Corrections are reviewed against available public evidence; no fixed turnaround is guaranteed.</p>
+     <p>Email <a href="mailto:${CORRECTIONS}">${CORRECTIONS}</a> with the item URL and the primary document. Please provide the original document and a concise explanation. Corrections are reviewed against available public evidence; no fixed turnaround is guaranteed.</p>${mailNote}
      <p>Editor-confirmed substantive corrections should be reflected in the public log below. Automated research-record changes are separately recorded in <a href="/changes.html">Research changes</a>. These are different from corrections to factual errors.</p>
      <h2>Corrections log</h2>
      <table><caption>Published corrections</caption>
@@ -416,7 +423,7 @@ function governancePages(all, firms, updated){
      <h2>Why, and on what basis</h2><p>To operate and secure the public site, understand which pages are useful, and respond to correspondence you initiate. Visit counting is off when your browser sends a Global Privacy Control or Do Not Track signal, or when you turn it off above. That choice is stored in your browser. No email brief subscription is currently active.</p>
      <h2>Who processes it</h2><p>Our hosting provider (Vercel) processes requests to serve the website and provides the page-view counts. If you email us, the email services used to transmit and receive that message may also process it.</p>
      <h2>How long we keep it</h2><p>Browser-stored preferences remain until you clear the site's stored data. Hosting logs are subject to the hosting provider's applicable retention arrangements. We have not published a fixed retention period for editorial correspondence.</p>
-     <h2>Your rights</h2><p>You can contact us about access to, correction of or deletion of personal data, subject to applicable law. You can remove local preferences by clearing this site's stored data in your browser. Email <a href="mailto:${CONTACT}">${CONTACT}</a>.</p>
+     <h2>Your rights</h2><p>You can contact us about access to, correction of or deletion of personal data, subject to applicable law. You can remove local preferences by clearing this site's stored data in your browser. Email <a href="mailto:${CONTACT}">${CONTACT}</a>.</p>${mailNote}
      <h2>International transfers</h2><p>Hosting and correspondence services may process data outside your country.</p>
      <h2>Grievances</h2><p>Email <a href="mailto:${CONTACT}">${CONTACT}</a> with your enquiry. Response times are not guaranteed.</p>`),
 
