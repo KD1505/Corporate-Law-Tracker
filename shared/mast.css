@@ -19,7 +19,7 @@ html[data-theme=dark] header.clt-mast{--m-bg:var(--surface,#17171b);--m-ink:var(
 .clt-mast .mast-search input:focus{background:#fff}
 .clt-mast .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .clt-mast .clt-nav{display:block;margin:0;padding:0;border-top:1px solid var(--m-line)}
-.clt-mast .clt-nav-in{display:flex;align-items:stretch;gap:4px 26px;min-height:41px}
+.clt-mast .clt-nav-in{position:relative;display:flex;align-items:stretch;gap:4px 26px;min-height:41px}
 .clt-mast .clt-nav a{display:inline-flex;align-items:center;min-height:41px;margin:0;padding:3px 0 0;border:0;border-bottom:3px solid transparent;border-radius:0;background:none;color:var(--m-soft);font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap}
 .clt-mast .clt-nav a:hover{color:var(--m-ink);border-bottom-color:var(--m-line)}
 .clt-mast .clt-nav a[aria-current]{color:var(--m-ink);border-bottom-color:var(--m-accent)}
