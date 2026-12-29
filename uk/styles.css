@@ -132,7 +132,7 @@ dt{font-weight:650;color:var(--muted);padding-right:12px}
 .timeline time{font-size:12px;font-weight:650;color:var(--muted)}
 .subtle{font-size:11px;color:var(--muted);font-weight:500}
 .evidence,.learn{font-size:12px;line-height:1.65;color:var(--muted);margin:8px 0}
-.evidence{border-top:1px solid var(--line);padding-top:10px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 14px}
+.evidence{border-top:1px solid var(--line);padding-top:10px;display:grid;grid-template-columns:minmax(0,1fr);gap:3px}
 .evidence>span{font-weight:650}
 .source-links{min-width:0}
 .permalink{font-size:12px}
@@ -224,7 +224,6 @@ footer{max-width:1500px;margin:auto;padding:20px 32px;border-top:1px solid var(-
  .values{grid-template-columns:repeat(auto-fit,minmax(115px,1fr))}.values strong{font-size:18px}
  .dossier summary{flex-wrap:wrap;gap:3px 9px;padding:10px 12px}.dossier-title{font-size:14px}.dossier-hint{flex:1;font-size:11px}
  .dossier-inner{padding:13px;font-size:14px}.timeline li{grid-template-columns:1fr;gap:2px}
- .evidence{grid-template-columns:1fr;gap:3px}
  .right{display:block;margin-top:22px}.right .rail-card{margin:12px 0}
  .analytics-grid,.compare-controls{grid-template-columns:1fr}
  .comparison th,.comparison td{padding:6px;font-size:12px}
