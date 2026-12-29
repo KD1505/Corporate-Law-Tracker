@@ -1,7 +1,18 @@
 {
-  "generatedAt": "2026-12-29T02:16:20.993Z",
+  "generatedAt": "2026-12-29T07:04:48.946Z",
   "algorithm": "material-change-only-v1",
   "updates": [
+    {
+      "id": "academy-2026-12-29-0-nse-rss-de63e6581405f48ec4b484",
+      "sourceId": "nse-rss-de63e6581405f48ec4b484",
+      "date": "29 Dec 2026",
+      "category": "Companies Act",
+      "headline": "DCM Shriram Limited: Acquisition (including agreement to acquire)",
+      "why": "DCM SHRIRAM LIMITED has informed the Exchange regarding Update-Acquisition/Scheme/Sale/Disposal-XBRL",
+      "interviewPrompt": "Identify the corporate approval/capital step, the document or filing affected, and the consequence of getting it wrong.",
+      "source": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_785_WebXMLFile_20261229_111833209.xml",
+      "sourceName": "NSE filing - DCM Shriram Limited"
+    },
     {
       "id": "academy-2026-12-29-0-rbi-13802",
       "sourceId": "rbi-13802",
@@ -430,17 +441,6 @@
       "interviewPrompt": "State the route/cap/pricing/reporting issue, then explain which approval, filing or SPA condition it changes.",
       "source": "https://nsearchives.nseindia.in/corporate/SAPPHIRE_01122026220935_NSE.pdf",
       "sourceName": "NSE filing - Sapphire Foods India Limited"
-    },
-    {
-      "id": "academy-2026-12-01-1-nse-devyani-01-dec-2026201623",
-      "sourceId": "nse-devyani-01-dec-2026201623",
-      "date": "1 Dec 2026",
-      "category": "FEMA / FDI",
-      "headline": "Devyani International Limited: General Updates",
-      "why": "General Updates - Devyani International Limited has informed the Exchange about filing of Joint First Motion Application in relation to the proposed Scheme of Arrangement amongst Sapphire Foods India Limited and Devyani International…",
-      "interviewPrompt": "State the route/cap/pricing/reporting issue, then explain which approval, filing or SPA condition it changes.",
-      "source": "https://nsearchives.nseindia.in/corporate/DEVYANI_01122026201524_SEIntimation_FMP_SD.pdf",
-      "sourceName": "NSE filing - Devyani International Limited"
     }
   ]
 }

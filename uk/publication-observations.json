@@ -2,19 +2,40 @@
   "schemaVersion": 1,
   "notice": "Periodic public-domain observations, not exact publication times, uptime, or independent accuracy. Baseline is not historical publication. Added/changed IDs were observed between successful samples; review-only timestamps are excluded from fingerprints. History retains 90 attempts; repository git history preserves prior snapshots.",
   "lastAttempt": {
-    "at": "2026-12-28T01:41:30.244Z",
+    "at": "2026-12-29T04:01:14.450Z",
     "outcome": "observed",
     "baseline": false,
     "count": 45,
-    "latestEvent": "2026-11-25",
-    "previousSuccessfulAt": "2026-12-27T01:03:14.039Z",
+    "latestEvent": "2026-12-22",
+    "previousSuccessfulAt": "2026-12-28T01:41:30.244Z",
     "repositoryParity": true,
     "added": [],
-    "changed": [],
+    "changed": [
+      "abp-ifm",
+      "akzonobel-axalta",
+      "bridgepoint-complii",
+      "cary-consortium",
+      "cinven-theramex",
+      "coop-southern",
+      "drax-bluefield",
+      "firstcash-ramsdens",
+      "goldman-celnor",
+      "international-paper-ds-smith",
+      "leita-mobico",
+      "mari-atg",
+      "mccormick-unilever",
+      "nexfibre-substantial",
+      "orbenovo-stellex-score",
+      "pai-elemis",
+      "prologis-segro",
+      "softcat-gdt",
+      "vivisol-airliquide",
+      "vodafone-three"
+    ],
     "removed": []
   },
   "lastSuccessful": {
-    "at": "2026-12-28T01:41:30.244Z",
+    "at": "2026-12-29T04:01:14.450Z",
     "transactions": {
       "aab-kreston-reeves": {
         "revision": "739378dfb8a4df0ce0f65be633fc46a87b87f8e4555990279cc26dd41e0f0c69",
@@ -22,7 +43,7 @@
         "announcedOn": "2026-02-09"
       },
       "abp-ifm": {
-        "revision": "ea604895c0fe3db24000a08cf65d6f963768a5fe2f769cbdce1c4e62e33c08b7",
+        "revision": "47f01c50ed7624fd1b9ca7f4c487e821d58be383e396d5b9cab2891a6c72bbde",
         "eventDate": "2026-10-28",
         "announcedOn": "2026-10-21"
       },
@@ -37,8 +58,8 @@
         "announcedOn": "2022-09-15"
       },
       "akzonobel-axalta": {
-        "revision": "a0a7dd529c1adc5b6630b133a81223c1b837f2b273d401fd2909bb439a70b7cd",
-        "eventDate": "2026-11-25",
+        "revision": "a8697221aa87dfa7af7ff6248b3d2cdd7f34ff939ed18f23ed8956f9e17ec892",
+        "eventDate": "2026-12-14",
         "announcedOn": "2025-11-18"
       },
       "athora-picg": {
@@ -57,7 +78,7 @@
         "announcedOn": "2026-10-27"
       },
       "bridgepoint-complii": {
-        "revision": "ae4bb16657a482beac5128061e2b2f8b388bba3ef4f79dca1318947b459a1af6",
+        "revision": "eae9d7e54e7c13f3917cb9d96fe1429714ea83bb4a5fc92f9b4a8fda953b0649",
         "eventDate": "2026-11-24",
         "announcedOn": "2026-11-24"
       },
@@ -72,7 +93,7 @@
         "announcedOn": null
       },
       "cary-consortium": {
-        "revision": "e0a408dd8d74dc081e7e0150584066945377fe3c0d110389bd1ae2f8abb190a6",
+        "revision": "a980b0271087c1c69ec9fd6da37a9c11d52f0a09cf7f62e5f2d5dcf95ab62737",
         "eventDate": "2026-11-17",
         "announcedOn": "2026-11-17"
       },
@@ -82,7 +103,7 @@
         "announcedOn": "2026-11-06"
       },
       "cinven-theramex": {
-        "revision": "dec8f0172798b2064ad7136487e92d272742163b8b34cd139c873b9a0eb6f2c3",
+        "revision": "0a10bfb527430234eab267268d09d57038b9a7d92c6117aadf6afbba2f868e40",
         "eventDate": "2026-11-03",
         "announcedOn": "2026-11-03"
       },
@@ -92,12 +113,12 @@
         "announcedOn": null
       },
       "coop-southern": {
-        "revision": "3f405caaeb08a92438c44220924f5e6258de94fa430f1b518059f528950438da",
+        "revision": "5af6cc3686705168271cda2f6f103810fcb7c260ba82b4dc10f726562ea125b1",
         "eventDate": "2026-11-05",
         "announcedOn": "2026-04-08"
       },
       "drax-bluefield": {
-        "revision": "6b9899510fbb028ba36adb97ebe0812e77619fdd75533b3687d53dd38e72a798",
+        "revision": "14ef8afdb631c9b120c3d708fcb6899679ffc5ea11e4a7ec10bdfe9b9331e5a3",
         "eventDate": "2026-07-31",
         "announcedOn": "2026-06-01"
       },
@@ -107,12 +128,12 @@
         "announcedOn": "2024-05-29"
       },
       "firstcash-ramsdens": {
-        "revision": "7b37b4c10339d7cc01cd9c5871dc26604d752db3ae4db2f46b54d509244b40db",
-        "eventDate": "2026-10-26",
+        "revision": "d27b3cca8ee254804452da0a422fb2e91bb1e2b1265381a0dcd7ca3a14e0a23d",
+        "eventDate": "2026-12-22",
         "announcedOn": "2026-06-23"
       },
       "goldman-celnor": {
-        "revision": "75a67a2ad82d6049fc9aab7645c52d0a9f1f4711ec6948de81800a525639f4fc",
+        "revision": "1cf69e2b5800bde6d887d0091776fb47574f42d9d748a39dea9c94dbf7f8d864",
         "eventDate": "2026-10-23",
         "announcedOn": "2026-10-23"
       },
@@ -132,8 +153,8 @@
         "announcedOn": "2024-01-09"
       },
       "international-paper-ds-smith": {
-        "revision": "3045f1d3b2420eb1a633791a0213e0cbbe33f15d0a95d21f52df4b142650237c",
-        "eventDate": "2025-01-31",
+        "revision": "f8136e9e1bf6fab5032d1901592a20c5479fdcd9e523e94ba24f8d69d27ab4a9",
+        "eventDate": "2026-12-07",
         "announcedOn": "2024-04-16"
       },
       "itm-gbe-equity": {
@@ -142,8 +163,8 @@
         "announcedOn": "2026-04-09"
       },
       "leita-mobico": {
-        "revision": "e98cd4c6a2d843ed66445169e8c50883860fc17f45106e3e589289b3e3048e49",
-        "eventDate": "2026-11-25",
+        "revision": "6636b2e8faef88d0ba8a979ba9b04ddb0279c6d1b506c0682f3a15ab61c6451e",
+        "eventDate": "2026-12-17",
         "announcedOn": "2026-10-29"
       },
       "lseg-octus": {
@@ -152,13 +173,13 @@
         "announcedOn": "2026-10-22"
       },
       "mari-atg": {
-        "revision": "d5f151752e4ea1a5f939b1f44d119c5338d56e22ce6121cad7c61e774eed2b54",
+        "revision": "1a7f750925832828d76696e223b953704667e0874f69144fbc80470210a34948",
         "eventDate": "2026-11-16",
         "announcedOn": "2026-08-11"
       },
       "mccormick-unilever": {
-        "revision": "0207894161b1952118144d9436717d0823c60dd9afd096e12367afc63669019e",
-        "eventDate": "2026-11-25",
+        "revision": "14b00ef312a6d152d60893f675028501eee6b9a72c05d306cdae669f0140f444",
+        "eventDate": "2026-12-15",
         "announcedOn": "2026-03-31"
       },
       "microsoft-activision": {
@@ -172,8 +193,8 @@
         "announcedOn": null
       },
       "nexfibre-substantial": {
-        "revision": "379e9e58017bbb0f04005f8bf40d87a4548ec5ebed34462fac97b75b85bf7240",
-        "eventDate": "2026-11-18",
+        "revision": "aa2cdd67ee7621183bb01e59d2abfafaeb980f355407c0966ee3afa3ae6729e0",
+        "eventDate": "2026-12-14",
         "announcedOn": "2026-02-18"
       },
       "ocs-mitie": {
@@ -182,17 +203,17 @@
         "announcedOn": "2026-07-21"
       },
       "orbenovo-stellex-score": {
-        "revision": "4d7bd470cb88570dbafb85aa5a71aaa420caed9452b28611ca9cb2cce7066f07",
+        "revision": "42b3ac9adecc5caa3b33de02d3be2ccc5486a1fcd46cb907a5a5904050aa60ef",
         "eventDate": "2026-11-23",
         "announcedOn": "2026-11-20"
       },
       "pai-elemis": {
-        "revision": "650faa3483a3a99b5e6989e686a625ab026773e56c31b060da36391a0627ee0a",
+        "revision": "99c08e83c767de4cee7ae13cdab355075388f5fb3ba3f9d21f24f4ec514b1965",
         "eventDate": "2026-11-04",
         "announcedOn": "2026-11-04"
       },
       "prologis-segro": {
-        "revision": "645bd98f4a665204c42c17a86c14cf44bddc463ec8f3221cb1b9376a554c3e3d",
+        "revision": "5227a16ec64d6894070d2003ea74a252ffb318c86e01868de499eabb8e2a0351",
         "eventDate": "2026-10-27",
         "announcedOn": "2026-08-03"
       },
@@ -207,8 +228,8 @@
         "announcedOn": "2026-07-06"
       },
       "softcat-gdt": {
-        "revision": "8820772fff6d63a4ba994556cce6e79a00d2e05388673ba5474897d6790e692c",
-        "eventDate": "2026-09-17",
+        "revision": "9367b6672434f76bd768674e0bc8fa2b6bd668bbcbcd270d319f20bf71faa296",
+        "eventDate": "2026-12-01",
         "announcedOn": "2026-09-17"
       },
       "standard-chartered-dnn": {
@@ -232,18 +253,18 @@
         "announcedOn": null
       },
       "vivisol-airliquide": {
-        "revision": "d41af031e2c49d35fbad908431f7e9cce0a7bcba1944287bba1f5ac638653569",
-        "eventDate": "2026-11-19",
+        "revision": "c58e90de5d7c827a96b84b623d8978e58e95fe7a1ca658442c6b7989dd83ec92",
+        "eventDate": "2026-12-02",
         "announcedOn": null
       },
       "vodafone-three": {
-        "revision": "75a5a19cb18853dc824f928ea3fbc10556d9bc8520cbd3cfe17624a72fc523b6",
-        "eventDate": "2025-05-31",
+        "revision": "e1e3469d239facd70f9ce96273860020d7d97f0f32e87500c8aadcad297094eb",
+        "eventDate": "2026-07-30",
         "announcedOn": "2023-06-14"
       }
     },
     "count": 45,
-    "latestEvent": "2026-11-25",
+    "latestEvent": "2026-12-22",
     "repositoryParity": true
   },
   "history": [
@@ -648,6 +669,39 @@
       "repositoryParity": true,
       "added": [],
       "changed": [],
+      "removed": []
+    },
+    {
+      "at": "2026-12-29T04:01:14.450Z",
+      "outcome": "observed",
+      "baseline": false,
+      "count": 45,
+      "latestEvent": "2026-12-22",
+      "previousSuccessfulAt": "2026-12-28T01:41:30.244Z",
+      "repositoryParity": true,
+      "added": [],
+      "changed": [
+        "abp-ifm",
+        "akzonobel-axalta",
+        "bridgepoint-complii",
+        "cary-consortium",
+        "cinven-theramex",
+        "coop-southern",
+        "drax-bluefield",
+        "firstcash-ramsdens",
+        "goldman-celnor",
+        "international-paper-ds-smith",
+        "leita-mobico",
+        "mari-atg",
+        "mccormick-unilever",
+        "nexfibre-substantial",
+        "orbenovo-stellex-score",
+        "pai-elemis",
+        "prologis-segro",
+        "softcat-gdt",
+        "vivisol-airliquide",
+        "vodafone-three"
+      ],
       "removed": []
     }
   ]
