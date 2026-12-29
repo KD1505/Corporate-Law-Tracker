@@ -1,6 +1,6 @@
 {
  "version": 1,
- "next": 89,
+ "next": 94,
  "entries": [
   {
    "n": 1,
@@ -1460,109 +1460,6 @@
    "base": null
   },
   {
-   "n": 61,
-   "on": "2026-12-29",
-   "id": "ocs-mitie",
-   "title": "OCS / Mitie",
-   "category": "Transactions",
-   "url": "/uk/deals/ocs-mitie.html",
-   "items": [
-    {
-     "type": "event",
-     "date": "2026-09-16",
-     "text": "Mitie shareholders approved the scheme with 99.7% of votes cast in favour",
-     "url": "https://www.mitie.com/wp-content/uploads/2026/11/Mitie-H1-FY27-Results.pdf"
-    },
-    {
-     "type": "event",
-     "date": "2026-10-19",
-     "text": "European Commission merger clearance received",
-     "url": "https://www.mitie.com/wp-content/uploads/2026/11/Mitie-H1-FY27-Results.pdf"
-    },
-    {
-     "type": "event",
-     "date": "2026-10-21",
-     "text": "UK national security condition satisfied",
-     "url": "https://www.mitie.com/wp-content/uploads/2026/11/Mitie-H1-FY27-Results.pdf"
-    },
-    {
-     "type": "adviser",
-     "firm": "weil",
-     "text": "Weil, Gotshal & Manges, advising OCS",
-     "url": "https://www.weil.com/articles/weil-advises-ocs-on-its-3-1-billion-recommended-acquisition-of-mitie-group-plc"
-    },
-    {
-     "type": "adviser",
-     "firm": "debevoise",
-     "text": "Debevoise & Plimpton, advising OCS",
-     "url": "https://www.debevoise.com/news/2026/07/debevoise-advises-ocs"
-    }
-   ],
-   "firms": [
-    "debevoise",
-    "linklaters",
-    "weil"
-   ],
-   "base": {
-    "title": "OCS / Mitie",
-    "category": "Transactions",
-    "eventDate": "2026-11-19",
-    "status": "Inquiry launched",
-    "deadline": [
-     "2027-01-20",
-     "CMA Phase 1 decision deadline",
-     "https://www.gov.uk/cma-cases/ocs-slash-mitie-merger-inquiry"
-    ],
-    "advisers": [
-     [
-      "linklaters",
-      "Linklaters",
-      "Mitie Group plc",
-      "https://www.linklaters.com/find-a-lawyer/daniel-cartwright"
-     ]
-    ],
-    "values": [
-     [
-      "Fully diluted acquisition value, including final dividend",
-      "Approximately £3.1bn",
-      "https://www.mitie.com/wp-content/uploads/2026/08/Project-Marlin_Scheme_Document.pdf"
-     ],
-     [
-      "Cash offer per share",
-      "218.5p",
-      "https://www.mitie.com/wp-content/uploads/2026/11/Mitie-H1-FY27-Results.pdf"
-     ],
-     [
-      "FY26 final dividend per share (paid separately)",
-      "3.1p",
-      "https://www.mitie.com/wp-content/uploads/2026/11/Mitie-H1-FY27-Results.pdf"
-     ]
-    ],
-    "timeline": [
-     [
-      "2026-07-21",
-      "Recommended acquisition agreed",
-      "https://www.mitie.com/investors/recommended-cash-offer-by-ocs-for-mitie/"
-     ],
-     [
-      "2026-09-15",
-      "CMA consultation opened",
-      "https://www.gov.uk/cma-cases/ocs-slash-mitie-merger-inquiry"
-     ],
-     [
-      "2026-11-18",
-      "Formal Phase 1 inquiry started",
-      "https://www.gov.uk/cma-cases/ocs-slash-mitie-merger-inquiry"
-     ],
-     [
-      "2026-11-19",
-      "Mitie reported approval progress and expected Q1 2027 completion",
-      "https://www.mitie.com/wp-content/uploads/2026/11/Mitie-H1-FY27-Results.pdf"
-     ]
-    ]
-   }
-  },
-  {
    "n": 62,
    "on": "2026-12-29",
    "id": "mccormick-unilever",
@@ -1894,99 +1791,6 @@
    }
   },
   {
-   "n": 66,
-   "on": "2026-12-29",
-   "id": "leita-mobico",
-   "title": "Leita Mobility / Mobico Group",
-   "category": "Transactions",
-   "url": "/uk/deals/leita-mobico.html",
-   "items": [
-    {
-     "type": "status",
-     "from": "Scheme document published; shareholder meetings scheduled",
-     "text": "Shareholders approved scheme; court sanction pending",
-     "url": ""
-    },
-    {
-     "type": "event",
-     "date": "2026-12-17",
-     "text": "Shareholder approval of the takeover reported",
-     "url": "https://www.thebusinessdesk.com/westmidlands/news/2120694-national-express-owner-mobico-moves-closer-to-308m-spanish-takeover-after-shareholder-vote"
-    },
-    {
-     "type": "date-cleared",
-     "from": "2026-12-17",
-     "text": "Court Meeting and General Meeting scheduled",
-     "url": ""
-    },
-    {
-     "type": "adviser",
-     "firm": "latham",
-     "text": "Latham & Watkins, advising Autobuses de León, CMC Group and Asterion",
-     "url": "https://www.lw.com/en/news/2026/10/latham-advises-cmc-group-and-asterion-industrial-partners-on-recommended-cash-offer-for-mobico-group"
-    }
-   ],
-   "firms": [
-    "clifford-chance",
-    "freshfields",
-    "latham"
-   ],
-   "base": {
-    "title": "Leita Mobility / Mobico Group",
-    "category": "Transactions",
-    "eventDate": "2026-11-25",
-    "status": "Scheme document published; shareholder meetings scheduled",
-    "deadline": [
-     "2026-12-17",
-     "Court Meeting and General Meeting scheduled",
-     "https://www.tradingview.com/news/reuters.com,2026-11-25:newsml_RSY5251Ea:0-reg-mobico-group-plc-publication-of-scheme-document/"
-    ],
-    "advisers": [
-     [
-      "freshfields",
-      "Freshfields",
-      "Mobico",
-      "https://www.freshfields.com/en/our-thinking/news/news-search/2026/10/freshfields-advises-mobico-on-its-recommended-acquisition-by-leita-mobility"
-     ],
-     [
-      "clifford-chance",
-      "Clifford Chance",
-      "Lenders",
-      "https://www.cliffordchance.com/news/news/2026/11/clifford-chance-advises-on-the-financing-of-cmc-group-and-asterion-industrial-partners-recommended-cash-offer-for-mobico-group.html"
-     ]
-    ],
-    "values": [
-     [
-      "Equity value",
-      "Approximately £308m",
-      "https://www.freshfields.com/en/our-thinking/news/news-search/2026/10/freshfields-advises-mobico-on-its-recommended-acquisition-by-leita-mobility"
-     ],
-     [
-      "Enterprise value",
-      "Approximately £2.3bn",
-      "https://www.freshfields.com/en/our-thinking/news/news-search/2026/10/freshfields-advises-mobico-on-its-recommended-acquisition-by-leita-mobility"
-     ],
-     [
-      "Offer per share",
-      "46p",
-      "https://www.freshfields.com/en/our-thinking/news/news-search/2026/10/freshfields-advises-mobico-on-its-recommended-acquisition-by-leita-mobility"
-     ]
-    ],
-    "timeline": [
-     [
-      "2026-10-29",
-      "Recommended cash acquisition agreed (issuer announcement date confirmed in 25 November notice)",
-      "https://www.tradingview.com/news/reuters.com,2026-11-25:newsml_RSY5251Ea:0-reg-mobico-group-plc-publication-of-scheme-document/"
-     ],
-     [
-      "2026-11-25",
-      "Issuer announces scheme publication and 17 December meetings",
-      "https://www.tradingview.com/news/reuters.com,2026-11-25:newsml_RSY5251Ea:0-reg-mobico-group-plc-publication-of-scheme-document/"
-     ]
-    ]
-   }
-  },
-  {
    "n": 67,
    "on": "2026-12-29",
    "id": "lseg-octus",
@@ -2092,97 +1896,6 @@
       "2026-08-21",
       "Issuer counsel disclosed issuance",
       "https://www.cliffordchance.com/news/news/2026/08/clifford-chance-advises-on-landmark-digitally-native-note-issuance-for-standard-chartered.html"
-     ]
-    ]
-   }
-  },
-  {
-   "n": 69,
-   "on": "2026-12-29",
-   "id": "drax-bluefield",
-   "title": "Drax / Bluefield Solar Income Fund",
-   "category": "Transactions",
-   "url": "/uk/deals/drax-bluefield.html",
-   "items": [
-    {
-     "type": "adviser",
-     "firm": "pinsent-masons",
-     "text": "Pinsent Masons, advising Drax Group plc",
-     "url": "https://www.ogier.com/news-and-insights/deals/ogier-in-guernsey-advises-drax-group-plc-on-548-million-acquisition-of-lse-listed-bluefield-solar-income-fund/"
-    },
-    {
-     "type": "adviser",
-     "firm": "ogier",
-     "text": "Ogier, advising Drax Group plc",
-     "url": "https://www.ogier.com/news-and-insights/deals/ogier-in-guernsey-advises-drax-group-plc-on-548-million-acquisition-of-lse-listed-bluefield-solar-income-fund/"
-    }
-   ],
-   "firms": [
-    "norton-rose-fulbright",
-    "ogier",
-    "pinsent-masons"
-   ],
-   "base": {
-    "title": "Drax / Bluefield Solar Income Fund",
-    "category": "Transactions",
-    "eventDate": "2026-07-31",
-    "status": "Completed",
-    "deadline": null,
-    "advisers": [
-     [
-      "norton-rose-fulbright",
-      "Norton Rose Fulbright",
-      "Bluefield Solar Income Fund",
-      "https://www.nortonrosefulbright.com/en-gb/news/15fb9249/norton-rose-fulbright-advises-bluefield-solar-income-fund"
-     ]
-    ],
-    "values": [
-     [
-      "Announced headline offer",
-      "£548m",
-      "https://www.drax.com/news/drax-completes-transformational-548-million-acquisition-of-solar-and-wind-assets/"
-     ],
-     [
-      "Consideration reported in trading update",
-      "£561m",
-      "https://www.drax.com/financial-news/trading-update-upgraded-outlook-for-2026-ebitda/"
-     ],
-     [
-      "Enterprise value reported in trading update",
-      "£1.082bn",
-      "https://www.drax.com/financial-news/trading-update-upgraded-outlook-for-2026-ebitda/"
-     ],
-     [
-      "Bridge facility drawn for acquisition and refinancing",
-      "£800m",
-      "https://www.drax.com/financial-news/trading-update-upgraded-outlook-for-2026-ebitda/"
-     ],
-     [
-      "Existing BSIF facilities repaid",
-      "£300m",
-      "https://www.drax.com/financial-news/trading-update-upgraded-outlook-for-2026-ebitda/"
-     ],
-     [
-      "Existing BSIF facilities retained",
-      "£200m",
-      "https://www.drax.com/financial-news/trading-update-upgraded-outlook-for-2026-ebitda/"
-     ]
-    ],
-    "timeline": [
-     [
-      "2026-06-01",
-      "Recommended offer announced",
-      "https://www.drax.com/news/drax-completes-transformational-548-million-acquisition-of-solar-and-wind-assets/"
-     ],
-     [
-      "2026-06-29",
-      "Scheme document dated",
-      "https://www.londonstockexchange.com/en/news/article/BSIF/scheme-of-arrangement-becomes-effective/17716705"
-     ],
-     [
-      "2026-07-31",
-      "Acquisition effective",
-      "https://www.drax.com/investors/bsif-acquisition/"
      ]
     ]
    }
@@ -2970,104 +2683,6 @@
    }
   },
   {
-   "n": 78,
-   "on": "2026-12-29",
-   "id": "harp-hargreaves-lansdown",
-   "title": "CVC / Nordic Capital / ADIA — Hargreaves Lansdown",
-   "category": "Transactions",
-   "url": "/uk/deals/harp-hargreaves-lansdown.html",
-   "items": [
-    {
-     "type": "adviser",
-     "firm": "linklaters",
-     "text": "Linklaters, advising Platinum Ivy (Abu Dhabi Investment Authority)",
-     "url": "https://www.linklaters.com/about-us/news-and-deals/deals/2024/august/linklaters-advises-platinum-ivy-on-the-5-4bn-takeover-of-hargreaves-lansdown"
-    }
-   ],
-   "firms": [
-    "freshfields",
-    "kirkland-ellis",
-    "latham",
-    "linklaters"
-   ],
-   "base": {
-    "title": "CVC / Nordic Capital / ADIA — Hargreaves Lansdown",
-    "category": "Transactions",
-    "eventDate": "2025-03-25",
-    "status": "Completed; delisted",
-    "deadline": null,
-    "advisers": [
-     [
-      "kirkland-ellis",
-      "Kirkland & Ellis",
-      "Consortium",
-      "https://www.kirkland.com/news/press-release/2024/08/kirkland-advises-consortium-of-cvc-pef-nc-and-adia-on-recommended-cash-acquisition-of-hl"
-     ],
-     [
-      "freshfields",
-      "Freshfields",
-      "Hargreaves Lansdown plc",
-      "https://www.freshfields.com/en/our-thinking/news/news-search/2024/08/freshfields-advises-hargreaves-lansdown-on-recommended-final-cash-acquisition-by-a-consortium-comprised-of-cvc-private-equity-funds-nordic-capital-xi-delta-scsp-acting-through-its-general-partner-nordic-capital-xi-delta-gp-sarl-and-platinum-ivy-b-201"
-     ],
-     [
-      "latham",
-      "Latham & Watkins",
-      "CVC",
-      "https://www.lse.co.uk/rns/de-listing-and-cancellation-of-trading-2a5rjzmp1h5wajb.html"
-     ]
-    ],
-    "values": [
-     [
-      "Fully diluted cash-offer equity value including dividend",
-      "Approx. £5.443bn",
-      "https://data.fca.org.uk/artefacts/NSM/Portal/NI-000103868/NI-000103868.pdf"
-     ],
-     [
-      "Cash consideration per share",
-      "1,110p",
-      "https://data.fca.org.uk/artefacts/NSM/Portal/NI-000103868/NI-000103868.pdf"
-     ],
-     [
-      "FY2024 dividend per share",
-      "30p",
-      "https://data.fca.org.uk/artefacts/NSM/Portal/NI-000103868/NI-000103868.pdf"
-     ],
-     [
-      "Interim senior term loan facility",
-      "£1.75bn",
-      "https://data.fca.org.uk/artefacts/NSM/Portal/NI-000103868/NI-000103868.pdf"
-     ],
-     [
-      "Estimated bidder transaction expenses",
-      "Approx. £123.4m",
-      "https://data.fca.org.uk/artefacts/NSM/Portal/NI-000103868/NI-000103868.pdf"
-     ]
-    ],
-    "timeline": [
-     [
-      "2024-08-09",
-      "Final recommended acquisition announced",
-      "https://data.fca.org.uk/artefacts/NSM/Portal/NI-000103868/NI-000103868.pdf"
-     ],
-     [
-      "2024-09-06",
-      "Scheme document published",
-      "https://data.fca.org.uk/artefacts/NSM/Portal/NI-000103868/NI-000103868.pdf"
-     ],
-     [
-      "2025-03-24",
-      "Scheme effective",
-      "https://www.lse.co.uk/rns/de-listing-and-cancellation-of-trading-2a5rjzmp1h5wajb.html"
-     ],
-     [
-      "2025-03-25",
-      "Listing and trading cancelled",
-      "https://www.lse.co.uk/rns/de-listing-and-cancellation-of-trading-2a5rjzmp1h5wajb.html"
-     ]
-    ]
-   }
-  },
-  {
    "n": 79,
    "on": "2026-12-29",
    "id": "ep-ids-royal-mail",
@@ -3456,6 +3071,507 @@
     "simmons-simmons"
    ],
    "base": null
+  },
+  {
+   "n": 89,
+   "on": "2026-12-29",
+   "id": "drax-bluefield",
+   "title": "Drax / Bluefield Solar Income Fund",
+   "category": "Transactions",
+   "url": "/uk/deals/drax-bluefield.html",
+   "items": [
+    {
+     "type": "event",
+     "date": "2026-07-24",
+     "text": "Shareholders approved the scheme and the Royal Court of Guernsey sanctioned it",
+     "url": "https://www.drax.com/wp-content/uploads/2026/10/BSIF-30-June-2026-accounts.pdf"
+    },
+    {
+     "type": "event",
+     "date": "2026-08-03",
+     "text": "Bluefield shares delisted",
+     "url": "https://www.drax.com/wp-content/uploads/2026/10/BSIF-30-June-2026-accounts.pdf"
+    },
+    {
+     "type": "adviser",
+     "firm": "pinsent-masons",
+     "text": "Pinsent Masons, advising Drax Group plc",
+     "url": "https://www.ogier.com/news-and-insights/deals/ogier-in-guernsey-advises-drax-group-plc-on-548-million-acquisition-of-lse-listed-bluefield-solar-income-fund/"
+    },
+    {
+     "type": "adviser",
+     "firm": "ogier",
+     "text": "Ogier, advising Drax Group plc",
+     "url": "https://www.ogier.com/news-and-insights/deals/ogier-in-guernsey-advises-drax-group-plc-on-548-million-acquisition-of-lse-listed-bluefield-solar-income-fund/"
+    }
+   ],
+   "firms": [
+    "norton-rose-fulbright",
+    "ogier",
+    "pinsent-masons"
+   ],
+   "base": {
+    "title": "Drax / Bluefield Solar Income Fund",
+    "category": "Transactions",
+    "eventDate": "2026-07-31",
+    "status": "Completed",
+    "deadline": null,
+    "advisers": [
+     [
+      "norton-rose-fulbright",
+      "Norton Rose Fulbright",
+      "Bluefield Solar Income Fund",
+      "https://www.nortonrosefulbright.com/en-gb/news/15fb9249/norton-rose-fulbright-advises-bluefield-solar-income-fund"
+     ]
+    ],
+    "values": [
+     [
+      "Announced headline offer",
+      "£548m",
+      "https://www.drax.com/news/drax-completes-transformational-548-million-acquisition-of-solar-and-wind-assets/"
+     ],
+     [
+      "Consideration reported in trading update",
+      "£561m",
+      "https://www.drax.com/financial-news/trading-update-upgraded-outlook-for-2026-ebitda/"
+     ],
+     [
+      "Enterprise value reported in trading update",
+      "£1.082bn",
+      "https://www.drax.com/financial-news/trading-update-upgraded-outlook-for-2026-ebitda/"
+     ],
+     [
+      "Bridge facility drawn for acquisition and refinancing",
+      "£800m",
+      "https://www.drax.com/financial-news/trading-update-upgraded-outlook-for-2026-ebitda/"
+     ],
+     [
+      "Existing BSIF facilities repaid",
+      "£300m",
+      "https://www.drax.com/financial-news/trading-update-upgraded-outlook-for-2026-ebitda/"
+     ],
+     [
+      "Existing BSIF facilities retained",
+      "£200m",
+      "https://www.drax.com/financial-news/trading-update-upgraded-outlook-for-2026-ebitda/"
+     ]
+    ],
+    "timeline": [
+     [
+      "2026-06-01",
+      "Recommended offer announced",
+      "https://www.drax.com/news/drax-completes-transformational-548-million-acquisition-of-solar-and-wind-assets/"
+     ],
+     [
+      "2026-06-29",
+      "Scheme document dated",
+      "https://www.londonstockexchange.com/en/news/article/BSIF/scheme-of-arrangement-becomes-effective/17716705"
+     ],
+     [
+      "2026-07-31",
+      "Acquisition effective",
+      "https://www.drax.com/investors/bsif-acquisition/"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 90,
+   "on": "2026-12-29",
+   "id": "harp-hargreaves-lansdown",
+   "title": "CVC / Nordic Capital / ADIA — Hargreaves Lansdown",
+   "category": "Transactions",
+   "url": "/uk/deals/harp-hargreaves-lansdown.html",
+   "items": [
+    {
+     "type": "event",
+     "date": "2025-03-25",
+     "text": "Consortium announced completion; listing had been due to be cancelled at 8am that day",
+     "url": "https://www.nordiccapital.com/insights/press-releases/cvc-nordic-capital-and-adia-complete-acquisition-of-hargreaves-lansdown-to-accelerate-and-enhance-its-transformation-plan-and-deliver-on-its-growth-potential/"
+    },
+    {
+     "type": "adviser",
+     "firm": "linklaters",
+     "text": "Linklaters, advising Platinum Ivy (Abu Dhabi Investment Authority)",
+     "url": "https://www.linklaters.com/about-us/news-and-deals/deals/2024/august/linklaters-advises-platinum-ivy-on-the-5-4bn-takeover-of-hargreaves-lansdown"
+    }
+   ],
+   "firms": [
+    "freshfields",
+    "kirkland-ellis",
+    "latham",
+    "linklaters"
+   ],
+   "base": {
+    "title": "CVC / Nordic Capital / ADIA — Hargreaves Lansdown",
+    "category": "Transactions",
+    "eventDate": "2025-03-25",
+    "status": "Completed; delisted",
+    "deadline": null,
+    "advisers": [
+     [
+      "kirkland-ellis",
+      "Kirkland & Ellis",
+      "Consortium",
+      "https://www.kirkland.com/news/press-release/2024/08/kirkland-advises-consortium-of-cvc-pef-nc-and-adia-on-recommended-cash-acquisition-of-hl"
+     ],
+     [
+      "freshfields",
+      "Freshfields",
+      "Hargreaves Lansdown plc",
+      "https://www.freshfields.com/en/our-thinking/news/news-search/2024/08/freshfields-advises-hargreaves-lansdown-on-recommended-final-cash-acquisition-by-a-consortium-comprised-of-cvc-private-equity-funds-nordic-capital-xi-delta-scsp-acting-through-its-general-partner-nordic-capital-xi-delta-gp-sarl-and-platinum-ivy-b-201"
+     ],
+     [
+      "latham",
+      "Latham & Watkins",
+      "CVC",
+      "https://www.lse.co.uk/rns/de-listing-and-cancellation-of-trading-2a5rjzmp1h5wajb.html"
+     ]
+    ],
+    "values": [
+     [
+      "Fully diluted cash-offer equity value including dividend",
+      "Approx. £5.443bn",
+      "https://data.fca.org.uk/artefacts/NSM/Portal/NI-000103868/NI-000103868.pdf"
+     ],
+     [
+      "Cash consideration per share",
+      "1,110p",
+      "https://data.fca.org.uk/artefacts/NSM/Portal/NI-000103868/NI-000103868.pdf"
+     ],
+     [
+      "FY2024 dividend per share",
+      "30p",
+      "https://data.fca.org.uk/artefacts/NSM/Portal/NI-000103868/NI-000103868.pdf"
+     ],
+     [
+      "Interim senior term loan facility",
+      "£1.75bn",
+      "https://data.fca.org.uk/artefacts/NSM/Portal/NI-000103868/NI-000103868.pdf"
+     ],
+     [
+      "Estimated bidder transaction expenses",
+      "Approx. £123.4m",
+      "https://data.fca.org.uk/artefacts/NSM/Portal/NI-000103868/NI-000103868.pdf"
+     ]
+    ],
+    "timeline": [
+     [
+      "2024-08-09",
+      "Final recommended acquisition announced",
+      "https://data.fca.org.uk/artefacts/NSM/Portal/NI-000103868/NI-000103868.pdf"
+     ],
+     [
+      "2024-09-06",
+      "Scheme document published",
+      "https://data.fca.org.uk/artefacts/NSM/Portal/NI-000103868/NI-000103868.pdf"
+     ],
+     [
+      "2025-03-24",
+      "Scheme effective",
+      "https://www.lse.co.uk/rns/de-listing-and-cancellation-of-trading-2a5rjzmp1h5wajb.html"
+     ],
+     [
+      "2025-03-25",
+      "Listing and trading cancelled",
+      "https://www.lse.co.uk/rns/de-listing-and-cancellation-of-trading-2a5rjzmp1h5wajb.html"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 91,
+   "on": "2026-12-29",
+   "id": "leita-mobico",
+   "title": "Leita Mobility / Mobico Group",
+   "category": "Transactions",
+   "url": "/uk/deals/leita-mobico.html",
+   "items": [
+    {
+     "type": "status",
+     "from": "Scheme document published; shareholder meetings scheduled",
+     "text": "Shareholders approved scheme; court sanction pending",
+     "url": ""
+    },
+    {
+     "type": "event",
+     "date": "2026-10-29",
+     "text": "Recommended cash offer announced",
+     "url": "https://kalkinemedia.com/uk/news/announcements/leita-mobility-proposes-ps308-million-cash-buyout-for-mobico-group-mcg-at-46p-per-share"
+    },
+    {
+     "type": "event",
+     "date": "2026-11-25",
+     "text": "Scheme document published; meetings set for 17 December",
+     "url": "https://kalkinemedia.com/uk/news/announcements/mobico-group-plc-releases-scheme-document-for-leita-mobility-limiteds-recommended-cash-takeover"
+    },
+    {
+     "type": "event",
+     "date": "2026-12-17",
+     "text": "Shareholder approval of the takeover reported",
+     "url": "https://www.thebusinessdesk.com/westmidlands/news/2120694-national-express-owner-mobico-moves-closer-to-308m-spanish-takeover-after-shareholder-vote"
+    },
+    {
+     "type": "date-cleared",
+     "from": "2026-12-17",
+     "text": "Court Meeting and General Meeting scheduled",
+     "url": ""
+    },
+    {
+     "type": "adviser",
+     "firm": "latham",
+     "text": "Latham & Watkins, advising Autobuses de León, CMC Group and Asterion",
+     "url": "https://www.lw.com/en/news/2026/10/latham-advises-cmc-group-and-asterion-industrial-partners-on-recommended-cash-offer-for-mobico-group"
+    }
+   ],
+   "firms": [
+    "clifford-chance",
+    "freshfields",
+    "latham"
+   ],
+   "base": {
+    "title": "Leita Mobility / Mobico Group",
+    "category": "Transactions",
+    "eventDate": "2026-11-25",
+    "status": "Scheme document published; shareholder meetings scheduled",
+    "deadline": [
+     "2026-12-17",
+     "Court Meeting and General Meeting scheduled",
+     "https://www.tradingview.com/news/reuters.com,2026-11-25:newsml_RSY5251Ea:0-reg-mobico-group-plc-publication-of-scheme-document/"
+    ],
+    "advisers": [
+     [
+      "freshfields",
+      "Freshfields",
+      "Mobico",
+      "https://www.freshfields.com/en/our-thinking/news/news-search/2026/10/freshfields-advises-mobico-on-its-recommended-acquisition-by-leita-mobility"
+     ],
+     [
+      "clifford-chance",
+      "Clifford Chance",
+      "Lenders",
+      "https://www.cliffordchance.com/news/news/2026/11/clifford-chance-advises-on-the-financing-of-cmc-group-and-asterion-industrial-partners-recommended-cash-offer-for-mobico-group.html"
+     ]
+    ],
+    "values": [
+     [
+      "Equity value",
+      "Approximately £308m",
+      "https://www.freshfields.com/en/our-thinking/news/news-search/2026/10/freshfields-advises-mobico-on-its-recommended-acquisition-by-leita-mobility"
+     ],
+     [
+      "Enterprise value",
+      "Approximately £2.3bn",
+      "https://www.freshfields.com/en/our-thinking/news/news-search/2026/10/freshfields-advises-mobico-on-its-recommended-acquisition-by-leita-mobility"
+     ],
+     [
+      "Offer per share",
+      "46p",
+      "https://www.freshfields.com/en/our-thinking/news/news-search/2026/10/freshfields-advises-mobico-on-its-recommended-acquisition-by-leita-mobility"
+     ]
+    ],
+    "timeline": [
+     [
+      "2026-10-29",
+      "Recommended cash acquisition agreed (issuer announcement date confirmed in 25 November notice)",
+      "https://www.tradingview.com/news/reuters.com,2026-11-25:newsml_RSY5251Ea:0-reg-mobico-group-plc-publication-of-scheme-document/"
+     ],
+     [
+      "2026-11-25",
+      "Issuer announces scheme publication and 17 December meetings",
+      "https://www.tradingview.com/news/reuters.com,2026-11-25:newsml_RSY5251Ea:0-reg-mobico-group-plc-publication-of-scheme-document/"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 92,
+   "on": "2026-12-29",
+   "id": "ocs-mitie",
+   "title": "OCS / Mitie",
+   "category": "Transactions",
+   "url": "/uk/deals/ocs-mitie.html",
+   "items": [
+    {
+     "type": "event",
+     "date": "2026-09-16",
+     "text": "Mitie shareholders approved the scheme with 99.7% of votes cast in favour",
+     "url": "https://www.mitie.com/wp-content/uploads/2026/11/Mitie-H1-FY27-Results.pdf"
+    },
+    {
+     "type": "event",
+     "date": "2026-10-19",
+     "text": "European Commission merger clearance received",
+     "url": "https://www.mitie.com/wp-content/uploads/2026/11/Mitie-H1-FY27-Results.pdf"
+    },
+    {
+     "type": "event",
+     "date": "2026-10-21",
+     "text": "UK national security condition satisfied",
+     "url": "https://www.mitie.com/wp-content/uploads/2026/11/Mitie-H1-FY27-Results.pdf"
+    },
+    {
+     "type": "adviser",
+     "firm": "weil",
+     "text": "Weil, Gotshal & Manges, advising OCS",
+     "url": "https://www.weil.com/articles/weil-advises-ocs-on-its-3-1-billion-recommended-acquisition-of-mitie-group-plc"
+    },
+    {
+     "type": "adviser",
+     "firm": "debevoise",
+     "text": "Debevoise & Plimpton, advising OCS",
+     "url": "https://www.debevoise.com/news/2026/07/debevoise-advises-ocs"
+    },
+    {
+     "type": "adviser",
+     "firm": "clifford-chance",
+     "text": "Clifford Chance, advising Lenders to OCS",
+     "url": "https://thedealmatter.com/deals/weil-linklaters-clifford-chance-devevoise-plimpton-act-on-mitie-group-acquisition-by-ocs/"
+    }
+   ],
+   "firms": [
+    "clifford-chance",
+    "debevoise",
+    "linklaters",
+    "weil"
+   ],
+   "base": {
+    "title": "OCS / Mitie",
+    "category": "Transactions",
+    "eventDate": "2026-11-19",
+    "status": "Inquiry launched",
+    "deadline": [
+     "2027-01-20",
+     "CMA Phase 1 decision deadline",
+     "https://www.gov.uk/cma-cases/ocs-slash-mitie-merger-inquiry"
+    ],
+    "advisers": [
+     [
+      "linklaters",
+      "Linklaters",
+      "Mitie Group plc",
+      "https://www.linklaters.com/find-a-lawyer/daniel-cartwright"
+     ]
+    ],
+    "values": [
+     [
+      "Fully diluted acquisition value, including final dividend",
+      "Approximately £3.1bn",
+      "https://www.mitie.com/wp-content/uploads/2026/08/Project-Marlin_Scheme_Document.pdf"
+     ],
+     [
+      "Cash offer per share",
+      "218.5p",
+      "https://www.mitie.com/wp-content/uploads/2026/11/Mitie-H1-FY27-Results.pdf"
+     ],
+     [
+      "FY26 final dividend per share (paid separately)",
+      "3.1p",
+      "https://www.mitie.com/wp-content/uploads/2026/11/Mitie-H1-FY27-Results.pdf"
+     ]
+    ],
+    "timeline": [
+     [
+      "2026-07-21",
+      "Recommended acquisition agreed",
+      "https://www.mitie.com/investors/recommended-cash-offer-by-ocs-for-mitie/"
+     ],
+     [
+      "2026-09-15",
+      "CMA consultation opened",
+      "https://www.gov.uk/cma-cases/ocs-slash-mitie-merger-inquiry"
+     ],
+     [
+      "2026-11-18",
+      "Formal Phase 1 inquiry started",
+      "https://www.gov.uk/cma-cases/ocs-slash-mitie-merger-inquiry"
+     ],
+     [
+      "2026-11-19",
+      "Mitie reported approval progress and expected Q1 2027 completion",
+      "https://www.mitie.com/wp-content/uploads/2026/11/Mitie-H1-FY27-Results.pdf"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 93,
+   "on": "2026-12-29",
+   "id": "greencore-bakkavor",
+   "title": "Greencore / Bakkavor",
+   "category": "Transactions",
+   "url": "/uk/deals/greencore-bakkavor.html",
+   "items": [
+    {
+     "type": "value",
+     "text": "Recommended offer value at announcement: Approximately £1.2bn",
+     "url": "https://www.slaughterandmay.com/recent-work/greencore-on-its-recommended-acquisition-of-bakkavor/"
+    },
+    {
+     "type": "value",
+     "text": "Cash per Bakkavor share, before the share element: 85p",
+     "url": "https://www.slaughterandmay.com/recent-work/greencore-on-its-recommended-acquisition-of-bakkavor/"
+    }
+   ],
+   "firms": [
+    "freshfields",
+    "slaughter-may"
+   ],
+   "base": {
+    "title": "Greencore / Bakkavor",
+    "category": "Transactions",
+    "eventDate": "2026-01-16",
+    "status": "Completed; CMA undertakings accepted",
+    "deadline": null,
+    "advisers": [
+     [
+      "slaughter-may",
+      "Slaughter and May",
+      "Greencore Group plc",
+      "https://www.slaughterandmay.com/recent-work/greencore-on-its-recommended-acquisition-of-bakkavor/"
+     ],
+     [
+      "freshfields",
+      "Freshfields",
+      "Bakkavor Group plc",
+      "https://www.freshfields.com/en/our-thinking/news/news-search/2025/05/freshfields-advises-bakkavor-on-its-recommended-acquisition-by-greencore"
+     ]
+    ],
+    "values": [
+     [
+      "Recommended offer headline value (target counsel disclosure)",
+      "Approximately £1.2bn",
+      "https://www.freshfields.com/en/find-a-lawyer/w/wade-kat"
+     ]
+    ],
+    "timeline": [
+     [
+      "2025-05-15",
+      "Recommended acquisition announced",
+      "https://www.slaughterandmay.com/recent-work/greencore-on-its-recommended-acquisition-of-bakkavor/"
+     ],
+     [
+      "2025-09-01",
+      "Formal inquiry commenced",
+      "https://www.gov.uk/cma-cases/greencore-slash-bakkavor-merger-inquiry"
+     ],
+     [
+      "2025-10-27",
+      "Competition concerns identified",
+      "https://www.gov.uk/cma-cases/greencore-slash-bakkavor-merger-inquiry"
+     ],
+     [
+      "2025-12-17",
+      "Undertakings accepted",
+      "https://www.gov.uk/cma-cases/greencore-slash-bakkavor-merger-inquiry"
+     ],
+     [
+      "2026-01-16",
+      "Acquisition completed",
+      "https://www.greencore.com/greencoregroup-plc-h1-interim-results-fy26/"
+     ]
+    ]
+   }
   }
  ],
  "state": {
@@ -4915,14 +5031,19 @@
      "https://www.drax.com/news/drax-completes-transformational-548-million-acquisition-of-solar-and-wind-assets/"
     ],
     [
-     "2026-06-29",
-     "Scheme document dated",
-     "https://www.londonstockexchange.com/en/news/article/BSIF/scheme-of-arrangement-becomes-effective/17716705"
+     "2026-07-24",
+     "Shareholders approved the scheme and the Royal Court of Guernsey sanctioned it",
+     "https://www.drax.com/wp-content/uploads/2026/10/BSIF-30-June-2026-accounts.pdf"
     ],
     [
      "2026-07-31",
      "Acquisition effective",
      "https://www.drax.com/investors/bsif-acquisition/"
+    ],
+    [
+     "2026-08-03",
+     "Bluefield shares delisted",
+     "https://www.drax.com/wp-content/uploads/2026/10/BSIF-30-June-2026-accounts.pdf"
     ]
    ]
   },
@@ -5293,22 +5414,22 @@
     [
      "Revised fully diluted value including permitted dividends",
      "Up to c.£232m",
-     "https://www.lse.co.uk/rns/final-recommended-cash-offer-evgpeb59alcpxqd.html"
+     "https://www.sec.gov/Archives/edgar/data/0000840489/000110465926084072/tm2620535d1_ex2-1.htm"
     ],
     [
      "Revised cash consideration in aggregate",
      "c.£229m",
-     "https://www.lse.co.uk/rns/final-recommended-cash-offer-evgpeb59alcpxqd.html"
+     "https://www.sec.gov/Archives/edgar/data/0000840489/000110465926084072/tm2620535d1_ex2-1.htm"
     ],
     [
      "Revised bid cash price per share",
      "675p",
-     "https://www.lse.co.uk/rns/final-recommended-cash-offer-evgpeb59alcpxqd.html"
+     "https://www.sec.gov/Archives/edgar/data/0000840489/000110465926084072/tm2620535d1_ex2-1.htm"
     ],
     [
      "Permitted dividend cap per share",
      "9p",
-     "https://www.lse.co.uk/rns/final-recommended-cash-offer-evgpeb59alcpxqd.html"
+     "https://www.sec.gov/Archives/edgar/data/0000840489/000110465926084072/tm2620535d1_ex2-1.htm"
     ],
     [
      "Initial announced fully diluted offer value (superseded)",
@@ -5318,7 +5439,7 @@
     [
      "July amended bridge facility ceiling",
      "Up to £239m",
-     "https://www.lse.co.uk/rns/final-recommended-cash-offer-evgpeb59alcpxqd.html"
+     "https://www.sec.gov/Archives/edgar/data/0000840489/000110465926084072/tm2620535d1_ex2-1.htm"
     ]
    ],
    "timeline": [
@@ -5330,7 +5451,7 @@
     [
      "2026-07-16",
      "Revised final offer announced with stated exceptions",
-     "https://www.lse.co.uk/rns/final-recommended-cash-offer-evgpeb59alcpxqd.html"
+     "https://www.sec.gov/Archives/edgar/data/0000840489/000110465926084072/tm2620535d1_ex2-1.htm"
     ],
     [
      "2026-08-10",
@@ -5582,9 +5703,14 @@
    ],
    "values": [
     [
-     "Recommended offer headline value (target counsel disclosure)",
+     "Recommended offer value at announcement",
      "Approximately £1.2bn",
-     "https://www.freshfields.com/en/find-a-lawyer/w/wade-kat"
+     "https://www.slaughterandmay.com/recent-work/greencore-on-its-recommended-acquisition-of-bakkavor/"
+    ],
+    [
+     "Cash per Bakkavor share, before the share element",
+     "85p",
+     "https://www.slaughterandmay.com/recent-work/greencore-on-its-recommended-acquisition-of-bakkavor/"
     ]
    ],
    "timeline": [
@@ -5638,7 +5764,7 @@
      "latham",
      "Latham & Watkins",
      "CVC",
-     "https://www.lse.co.uk/rns/de-listing-and-cancellation-of-trading-2a5rjzmp1h5wajb.html"
+     "https://www.lw.com/en/news/latham-advises-cvc-capital-partners-on-its-offer-of-5-billion-for-hargreaves-lansdown"
     ],
     [
      "linklaters",
@@ -5688,12 +5814,12 @@
     [
      "2025-03-24",
      "Scheme effective",
-     "https://www.lse.co.uk/rns/de-listing-and-cancellation-of-trading-2a5rjzmp1h5wajb.html"
+     "https://fxnewsgroup.com/forex-news/retail-forex/scheme-of-arrangement-for-hargreaves-lansdown-acquisition-becomes-effective/"
     ],
     [
      "2025-03-25",
-     "Listing and trading cancelled",
-     "https://www.lse.co.uk/rns/de-listing-and-cancellation-of-trading-2a5rjzmp1h5wajb.html"
+     "Consortium announced completion; listing had been due to be cancelled at 8am that day",
+     "https://www.nordiccapital.com/insights/press-releases/cvc-nordic-capital-and-adia-complete-acquisition-of-hargreaves-lansdown-to-accelerate-and-enhance-its-transformation-plan-and-deliver-on-its-growth-potential/"
     ]
    ]
   },
@@ -5762,7 +5888,11 @@
    "category": "Transactions",
    "eventDate": "2026-12-10",
    "status": "Offer unconditional; consortium at 65.6% on 10 December 2026; independent board opposed",
-   "deadline": null,
+   "deadline": [
+    "2026-12-29",
+    "Last day to accept the cash offer, as reported in November",
+    "https://www.ajbell.co.uk/news/articles/brief-helios-declares-cab-payments-takeover-offer-unconditional"
+   ],
    "advisers": [
     [
      "akin-gump",
@@ -6405,13 +6535,13 @@
    "timeline": [
     [
      "2026-10-29",
-     "Recommended cash acquisition agreed (issuer announcement date confirmed in 25 November notice)",
-     "https://www.tradingview.com/news/reuters.com,2026-11-25:newsml_RSY5251Ea:0-reg-mobico-group-plc-publication-of-scheme-document/"
+     "Recommended cash offer announced",
+     "https://kalkinemedia.com/uk/news/announcements/leita-mobility-proposes-ps308-million-cash-buyout-for-mobico-group-mcg-at-46p-per-share"
     ],
     [
      "2026-11-25",
-     "Issuer announces scheme publication and 17 December meetings",
-     "https://www.tradingview.com/news/reuters.com,2026-11-25:newsml_RSY5251Ea:0-reg-mobico-group-plc-publication-of-scheme-document/"
+     "Scheme document published; meetings set for 17 December",
+     "https://kalkinemedia.com/uk/news/announcements/mobico-group-plc-releases-scheme-document-for-leita-mobility-limiteds-recommended-cash-takeover"
     ],
     [
      "2026-12-17",
@@ -6897,7 +7027,7 @@
      "linklaters",
      "Linklaters",
      "Mitie Group plc",
-     "https://www.linklaters.com/find-a-lawyer/daniel-cartwright"
+     "https://www.mitie.com/wp-content/uploads/2026/10/Update-on-Regulatory-Conditions.pdf"
     ],
     [
      "weil",
@@ -6910,6 +7040,12 @@
      "Debevoise & Plimpton",
      "OCS",
      "https://www.debevoise.com/news/2026/07/debevoise-advises-ocs"
+    ],
+    [
+     "clifford-chance",
+     "Clifford Chance",
+     "Lenders to OCS",
+     "https://thedealmatter.com/deals/weil-linklaters-clifford-chance-devevoise-plimpton-act-on-mitie-group-acquisition-by-ocs/"
     ]
    ],
    "values": [

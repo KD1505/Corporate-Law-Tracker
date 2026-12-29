@@ -31,20 +31,20 @@
           "url": "https://www.mitie.com/wp-content/uploads/2026/11/Mitie-H1-FY27-Results.pdf"
         },
         {
-          "name": "Linklaters public mandate summary",
-          "url": "https://www.linklaters.com/about-us/news-and-deals/deals/2026/august/linklaters-advises-prologis-on-its-recommended-offer-for-segro-plc"
-        },
-        {
-          "name": "Linklaters corporate lawyer transaction experience",
-          "url": "https://www.linklaters.com/find-a-lawyer/daniel-cartwright"
-        },
-        {
           "name": "Weil bidder mandate, 21 July 2026",
           "url": "https://www.weil.com/articles/weil-advises-ocs-on-its-3-1-billion-recommended-acquisition-of-mitie-group-plc"
         },
         {
           "name": "Debevoise bidder mandate, 22 July 2026",
           "url": "https://www.debevoise.com/news/2026/07/debevoise-advises-ocs"
+        },
+        {
+          "name": "Mitie and OCS — regulatory conditions update, 21 October 2026",
+          "url": "https://www.mitie.com/wp-content/uploads/2026/10/Update-on-Regulatory-Conditions.pdf"
+        },
+        {
+          "name": "The Deal Matter — law firm roles (secondary)",
+          "url": "https://thedealmatter.com/deals/weil-linklaters-clifford-chance-devevoise-plimpton-act-on-mitie-group-acquisition-by-ocs/"
         }
       ],
       "related": [
@@ -148,8 +148,8 @@
           "firm": "Linklaters",
           "firmId": "linklaters",
           "client": "Mitie Group plc",
-          "scope": "Target-side public M&A (firm experience disclosure)",
-          "source": "https://www.linklaters.com/find-a-lawyer/daniel-cartwright"
+          "scope": "Recommended cash acquisition; target counsel",
+          "source": "https://www.mitie.com/wp-content/uploads/2026/10/Update-on-Regulatory-Conditions.pdf"
         },
         {
           "firm": "Weil, Gotshal & Manges",
@@ -164,6 +164,13 @@
           "client": "OCS",
           "scope": "Financing and competition",
           "source": "https://www.debevoise.com/news/2026/07/debevoise-advises-ocs"
+        },
+        {
+          "firm": "Clifford Chance",
+          "firmId": "clifford-chance",
+          "client": "Lenders to OCS",
+          "scope": "Acquisition financing (press report)",
+          "source": "https://thedealmatter.com/deals/weil-linklaters-clifford-chance-devevoise-plimpton-act-on-mitie-group-acquisition-by-ocs/"
         }
       ],
       "research": {
@@ -171,7 +178,7 @@
         "claims": [
           {
             "heading": "Scheme mechanics and consideration",
-            "text": "Mitie is incorporated in Scotland. The scheme document specifies a Scottish court-sanctioned Part 26 process, 218.5p per share payable by OCS plus a separate FY26 dividend of 3.1p. The published £3.1bn acquisition value includes the latter. Linklaters' experience disclosure independently identifies the £3.1bn recommended acquisition, but does not verify the individual components.",
+            "text": "Mitie is incorporated in Scotland. The scheme document specifies a Scottish court-sanctioned Part 26 process. OCS pays 218.5p per share, and Mitie paid a separate FY26 dividend of 3.1p on 27 August 2026. Together that is 221.6p, and the published value of about £3.1bn includes the dividend. The long stop date is 21 July 2027.",
             "qualification": "documented",
             "evidence": [
               {
@@ -180,9 +187,9 @@
                 "locator": "Part Two §2 and Part Seven §15.3 (printed p. 106)"
               },
               {
-                "url": "https://www.linklaters.com/find-a-lawyer/daniel-cartwright",
-                "publisher": "Linklaters",
-                "locator": "Transaction experience: headline acquisition value"
+                "publisher": "Weil, Gotshal & Manges",
+                "url": "https://www.weil.com/articles/weil-advises-ocs-on-its-3-1-billion-recommended-acquisition-of-mitie-group-plc",
+                "locator": "£3.1bn recommended acquisition"
               }
             ]
           },
@@ -212,17 +219,12 @@
           },
           {
             "heading": "Adviser attribution",
-            "text": "Linklaters lists the OCS/Mitie offer among its major public M&A mandates and a corporate lawyer's published experience specifies advice to Mitie. The latter provides the client-side attribution; the generic transaction list alone would not. On the bidder side, Weil discloses advice to OCS on the acquisition and Debevoise discloses advice to OCS on financing and competition.",
+            "text": "The parties' October update names Linklaters as legal adviser to Mitie and Weil as legal adviser to OCS. Debevoise says it advised OCS on financing and competition. A press report names Clifford Chance as counsel to the lenders.",
             "evidence": [
               {
-                "url": "https://www.linklaters.com/about-us/news-and-deals/deals/2026/august/linklaters-advises-prologis-on-its-recommended-offer-for-segro-plc",
-                "publisher": "Linklaters",
-                "locator": "Public M&A mandate list"
-              },
-              {
-                "url": "https://www.linklaters.com/find-a-lawyer/daniel-cartwright",
-                "publisher": "Linklaters",
-                "locator": "Named lawyer's client experience"
+                "publisher": "Mitie and OCS",
+                "url": "https://www.mitie.com/wp-content/uploads/2026/10/Update-on-Regulatory-Conditions.pdf",
+                "locator": "Legal advisers named in the notices"
               },
               {
                 "url": "https://www.weil.com/articles/weil-advises-ocs-on-its-3-1-billion-recommended-acquisition-of-mitie-group-plc",
@@ -233,13 +235,18 @@
                 "url": "https://www.debevoise.com/news/2026/07/debevoise-advises-ocs",
                 "publisher": "Debevoise & Plimpton",
                 "locator": "OCS mandate"
+              },
+              {
+                "publisher": "The Deal Matter",
+                "url": "https://thedealmatter.com/deals/weil-linklaters-clifford-chance-devevoise-plimpton-act-on-mitie-group-acquisition-by-ocs/",
+                "locator": "Law firm roles"
               }
             ],
             "qualification": "documented"
           },
           {
             "heading": "Funding documents and security",
-            "text": "Part Two §10 describes equity from CD&R funds and term loan financing. Lazard confirms available cash resources. Part Seven describes the interim facility guarantee structure and Scottish-law share pledge and assignation in security. The offer hub separately lists debt/equity commitment letters, interim loan agreement and amended commitment papers, and a clean-team agreement. Terms may have changed; the initial summary must be read with the amendments.",
+            "text": "Part Two §10 describes equity from CD&R funds and term loan financing. Lazard confirms available cash resources. Part Seven describes the interim facility guarantee structure and Scottish-law share pledge and assignation in security. The offer hub separately lists debt/equity commitment letters, interim loan agreement and amended commitment papers, and a clean-team agreement. Terms may have changed; the initial summary must be read with the amendments. The financing passages come from an earlier read of the scheme document and were not re-read on 29 December 2026.",
             "qualification": "documented",
             "evidence": [
               {
@@ -251,6 +258,23 @@
                 "url": "https://www.mitie.com/investors/recommended-cash-offer-by-ocs-for-mitie/",
                 "publisher": "Mitie",
                 "locator": "Offer related agreements and financing arrangement letters"
+              }
+            ]
+          },
+          {
+            "heading": "Interim dividend",
+            "qualification": "documented",
+            "text": "Mitie also declared an FY27 interim dividend of 1.3p, payable on 18 December 2026. The scheme document had allowed one of up to 1.3p if the deal had not taken effect by 19 November.",
+            "evidence": [
+              {
+                "url": "https://www.mitie.com/wp-content/uploads/2026/11/Mitie-H1-FY27-Results.pdf",
+                "publisher": "Mitie",
+                "locator": "Half-year results: dividend"
+              },
+              {
+                "url": "https://www.mitie.com/wp-content/uploads/2026/08/Project-Marlin_Scheme_Document.pdf",
+                "publisher": "Mitie",
+                "locator": "Permitted interim dividend"
               }
             ]
           }
@@ -283,6 +307,11 @@
         ],
         "documents": [
           {
+            "title": "Mitie and OCS — regulatory conditions update, 21 October 2026",
+            "url": "https://www.mitie.com/wp-content/uploads/2026/10/Update-on-Regulatory-Conditions.pdf",
+            "purpose": "European clearance and the legal advisers named"
+          },
+          {
             "title": "Mitie offer documents",
             "url": "https://www.mitie.com/investors/recommended-cash-offer-by-ocs-for-mitie/",
             "purpose": "Scheme, financing amendments and supporting materials"
@@ -293,18 +322,13 @@
             "purpose": "Phase 1 timetable"
           },
           {
-            "title": "Linklaters experience",
-            "url": "https://www.linklaters.com/find-a-lawyer/daniel-cartwright",
-            "purpose": "Target-side adviser attribution"
-          },
-          {
             "title": "August scheme document",
             "url": "https://www.mitie.com/wp-content/uploads/2026/08/Project-Marlin_Scheme_Document.pdf",
             "purpose": "Part Two: consideration, financing and voting; Part Three: conditions; Part Seven: facility and security disclosures"
           }
         ],
         "openQuestions": [
-          "Lending syndicate and lender counsel not yet established.",
+          "Which banks are lending, and on what final terms?",
           "Latest scheme amendment terms, detailed financing conditions and regulator outcomes require document inspection."
         ],
         "relatedDeals": [
@@ -2496,8 +2520,8 @@
           "url": "https://www.cliffordchance.com/news/news/2026/11/clifford-chance-advises-on-the-financing-of-cmc-group-and-asterion-industrial-partners-recommended-cash-offer-for-mobico-group.html"
         },
         {
-          "name": "Mobico RNS 5251E — scheme publication announcement (syndicated)",
-          "url": "https://www.tradingview.com/news/reuters.com,2026-11-25:newsml_RSY5251Ea:0-reg-mobico-group-plc-publication-of-scheme-document/"
+          "name": "Kalkine Media — report of the scheme document, 25 November 2026 (secondary)",
+          "url": "https://kalkinemedia.com/uk/news/announcements/mobico-group-plc-releases-scheme-document-for-leita-mobility-limiteds-recommended-cash-takeover"
         },
         {
           "name": "Mobico — offer document access and disclaimer",
@@ -2510,6 +2534,10 @@
         {
           "name": "Latham & Watkins bidder mandate, 30 October 2026",
           "url": "https://www.lw.com/en/news/2026/10/latham-advises-cmc-group-and-asterion-industrial-partners-on-recommended-cash-offer-for-mobico-group"
+        },
+        {
+          "name": "Kalkine Media — report of the 29 October offer (secondary)",
+          "url": "https://kalkinemedia.com/uk/news/announcements/leita-mobility-proposes-ps308-million-cash-buyout-for-mobico-group-mcg-at-46p-per-share"
         }
       ],
       "related": [
@@ -2561,13 +2589,13 @@
       "timeline": [
         {
           "date": "2026-10-29",
-          "event": "Recommended cash acquisition agreed (issuer announcement date confirmed in 25 November notice)",
-          "source": "https://www.tradingview.com/news/reuters.com,2026-11-25:newsml_RSY5251Ea:0-reg-mobico-group-plc-publication-of-scheme-document/"
+          "event": "Recommended cash offer announced",
+          "source": "https://kalkinemedia.com/uk/news/announcements/leita-mobility-proposes-ps308-million-cash-buyout-for-mobico-group-mcg-at-46p-per-share"
         },
         {
           "date": "2026-11-25",
-          "event": "Issuer announces scheme publication and 17 December meetings",
-          "source": "https://www.tradingview.com/news/reuters.com,2026-11-25:newsml_RSY5251Ea:0-reg-mobico-group-plc-publication-of-scheme-document/"
+          "event": "Scheme document published; meetings set for 17 December",
+          "source": "https://kalkinemedia.com/uk/news/announcements/mobico-group-plc-releases-scheme-document-for-leita-mobility-limiteds-recommended-cash-takeover"
         },
         {
           "date": "2026-12-17",
@@ -2582,7 +2610,7 @@
         "claims": [
           {
             "heading": "Bidder ownership and target perimeter",
-            "text": "Leita Mobility is an indirect wholly owned subsidiary of Autobuses de León. Freshfields identifies the joint ownership of that entity by the Cosmen family’s investment interests and an Asterion-managed fund; the family was already Mobico’s largest shareholder. Mobico is a diversified international transport operator, so the buyer-side ownership structure matters to the governance analysis.",
+            "text": "Leita Mobility is an indirect wholly owned subsidiary of Autobuses de León. Freshfields identifies the joint ownership of that entity by the Cosmen family’s investment interests and an Asterion-managed fund; the family was already Mobico’s largest shareholder. Mobico is a diversified international transport operator, so the buyer-side ownership structure matters to the governance analysis. A press report of the offer announcement puts the holdings in Autobuses de León at 50.1% for the CMC side and 49.9% for the Asterion fund, and says irrevocable undertakings covered about 26.4% of Mobico's shares, mainly from CMC Group.",
             "evidence": [
               {
                 "url": "https://www.freshfields.com/en/our-thinking/news/news-search/2026/10/freshfields-advises-mobico-on-its-recommended-acquisition-by-leita-mobility",
@@ -2593,13 +2621,18 @@
                 "url": "https://www.cliffordchance.com/news/news/2026/11/clifford-chance-advises-on-the-financing-of-cmc-group-and-asterion-industrial-partners-recommended-cash-offer-for-mobico-group.html",
                 "publisher": "Clifford Chance",
                 "locator": "Buyer consortium and target business"
+              },
+              {
+                "publisher": "Kalkine Media",
+                "url": "https://kalkinemedia.com/uk/news/announcements/leita-mobility-proposes-ps308-million-cash-buyout-for-mobico-group-mcg-at-46p-per-share",
+                "locator": "Bidder ownership and irrevocable undertakings"
               }
             ],
             "qualification": "documented"
           },
           {
             "heading": "Valuation distinction",
-            "text": "Both the target and lenders' counsel state approximately £308m equity value and approximately £2.3bn implied enterprise value. These are not interchangeable. Their difference of about £1.992bn is an arithmetic gap between headline measures, not verified net debt or a financing commitment.",
+            "text": "Both the target and lenders' counsel state approximately £308m equity value and approximately £2.3bn implied enterprise value. These are not interchangeable. Their difference of about £1.992bn is an arithmetic gap between headline measures, not verified net debt or a financing commitment. The 46p price was reported as a 55.1% premium to the 29.7p close on 20 October 2026, the last trading day before the offer period.",
             "evidence": [
               {
                 "url": "https://www.freshfields.com/en/our-thinking/news/news-search/2026/10/freshfields-advises-mobico-on-its-recommended-acquisition-by-leita-mobility",
@@ -2610,6 +2643,11 @@
                 "url": "https://www.cliffordchance.com/news/news/2026/11/clifford-chance-advises-on-the-financing-of-cmc-group-and-asterion-industrial-partners-recommended-cash-offer-for-mobico-group.html",
                 "publisher": "Clifford Chance",
                 "locator": "Equity and enterprise values"
+              },
+              {
+                "publisher": "Kalkine Media",
+                "url": "https://kalkinemedia.com/uk/news/announcements/leita-mobility-proposes-ps308-million-cash-buyout-for-mobico-group-mcg-at-46p-per-share",
+                "locator": "Premium and valuation"
               }
             ],
             "qualification": "documented"
@@ -2638,7 +2676,7 @@
           },
           {
             "heading": "Shareholder and court process",
-            "text": "The 25 November issuer release set the Court Meeting and General Meeting for 17 December. TheBusinessDesk reported that day that shareholders had approved the takeover, with 92.52% of votes cast at the general meeting in favour, and that court approval was still needed. Approval does not make the scheme effective. The separate Court Meeting figures are not recorded here.",
+            "text": "The scheme document published on 25 November set the Court Meeting and General Meeting for 17 December. TheBusinessDesk reported that day that shareholders had approved the takeover, with 92.52% of votes cast at the general meeting in favour, and that court approval was still needed. Approval does not make the scheme effective. The separate Court Meeting figures are not recorded here.",
             "evidence": [
               {
                 "url": "https://www.thebusinessdesk.com/westmidlands/news/2120694-national-express-owner-mobico-moves-closer-to-308m-spanish-takeover-after-shareholder-vote",
@@ -2646,9 +2684,9 @@
                 "locator": "17 December 2026 report"
               },
               {
-                "url": "https://www.tradingview.com/news/reuters.com,2026-11-25:newsml_RSY5251Ea:0-reg-mobico-group-plc-publication-of-scheme-document/",
-                "publisher": "Mobico (RNS 5251E)",
-                "locator": "Notices of the Court Meeting and General Meeting"
+                "url": "https://kalkinemedia.com/uk/news/announcements/mobico-group-plc-releases-scheme-document-for-leita-mobility-limiteds-recommended-cash-takeover",
+                "publisher": "Kalkine Media",
+                "locator": "Report of the meeting dates and expected timing"
               }
             ],
             "qualification": "documented"
@@ -2710,9 +2748,9 @@
             "purpose": "Independent lender-side confirmation of valuations and specialist workstreams"
           },
           {
-            "title": "Mobico RNS 5251E",
-            "url": "https://www.tradingview.com/news/reuters.com,2026-11-25:newsml_RSY5251Ea:0-reg-mobico-group-plc-publication-of-scheme-document/",
-            "purpose": "Issuer publication notice and meeting timetable"
+            "title": "Kalkine Media report on the scheme document",
+            "url": "https://kalkinemedia.com/uk/news/announcements/mobico-group-plc-releases-scheme-document-for-leita-mobility-limiteds-recommended-cash-takeover",
+            "purpose": "Meeting dates and expected timing"
           },
           {
             "title": "Mobico offer hub",
@@ -2737,11 +2775,11 @@
       "factSources": [
         "https://www.freshfields.com/en/our-thinking/news/news-search/2026/10/freshfields-advises-mobico-on-its-recommended-acquisition-by-leita-mobility",
         "https://www.cliffordchance.com/news/news/2026/11/clifford-chance-advises-on-the-financing-of-cmc-group-and-asterion-industrial-partners-recommended-cash-offer-for-mobico-group.html",
-        "https://www.tradingview.com/news/reuters.com,2026-11-25:newsml_RSY5251Ea:0-reg-mobico-group-plc-publication-of-scheme-document/",
+        "https://kalkinemedia.com/uk/news/announcements/mobico-group-plc-releases-scheme-document-for-leita-mobility-limiteds-recommended-cash-takeover",
         "https://www.mobicogroup.com/investors/important-disclaimer-offer",
         "https://www.thebusinessdesk.com/westmidlands/news/2120694-national-express-owner-mobico-moves-closer-to-308m-spanish-takeover-after-shareholder-vote"
       ],
-      "regulatory": "Part 26 scheme. Shareholder approval was reported on 17 December 2026. Court sanction remains outstanding, and the status of the other conditions was not checked against a scheme document. The 25 November issuer announcement anticipated effectiveness in the first half of 2027."
+      "regulatory": "Part 26 scheme. Shareholder approval was reported on 17 December 2026. Court sanction remains outstanding. The offer was also conditional on regulatory and antitrust clearances, whose current status was not found. A press report of the scheme document gave the first half of 2027 as the expected effective date."
     },
     {
       "jurisdiction": "UK",
@@ -4683,14 +4721,19 @@
           "source": "https://www.drax.com/news/drax-completes-transformational-548-million-acquisition-of-solar-and-wind-assets/"
         },
         {
-          "date": "2026-06-29",
-          "event": "Scheme document dated",
-          "source": "https://www.londonstockexchange.com/en/news/article/BSIF/scheme-of-arrangement-becomes-effective/17716705"
+          "date": "2026-07-24",
+          "event": "Shareholders approved the scheme and the Royal Court of Guernsey sanctioned it",
+          "source": "https://www.drax.com/wp-content/uploads/2026/10/BSIF-30-June-2026-accounts.pdf"
         },
         {
           "date": "2026-07-31",
           "event": "Acquisition effective",
           "source": "https://www.drax.com/investors/bsif-acquisition/"
+        },
+        {
+          "date": "2026-08-03",
+          "event": "Bluefield shares delisted",
+          "source": "https://www.drax.com/wp-content/uploads/2026/10/BSIF-30-June-2026-accounts.pdf"
         }
       ],
       "sources": [
@@ -4711,12 +4754,8 @@
           "url": "https://www.nortonrosefulbright.com/en-gb/news/15fb9249/norton-rose-fulbright-advises-bluefield-solar-income-fund"
         },
         {
-          "name": "BSIF issuer announcement — 31 July scheme effective",
-          "url": "https://www.londonstockexchange.com/en/news/article/BSIF/scheme-of-arrangement-becomes-effective/17716705"
-        },
-        {
-          "name": "Drax issuer announcement — November separate services acquisition and Rule 19.6(b) update",
-          "url": "https://www.lse.co.uk/rns/DRX/acquisition-of-bluefield-services-ltd-1o7abi4tld9xhqm.html"
+          "name": "Bluefield Solar Income Fund — report and accounts to 30 June 2026, published by Drax",
+          "url": "https://www.drax.com/wp-content/uploads/2026/10/BSIF-30-June-2026-accounts.pdf"
         },
         {
           "name": "Solar Power Portal — Bluefield Services report, 24 November 2026",
@@ -4736,7 +4775,7 @@
       "factSources": [
         "https://www.drax.com/news/drax-completes-transformational-548-million-acquisition-of-solar-and-wind-assets/",
         "https://www.drax.com/financial-news/trading-update-upgraded-outlook-for-2026-ebitda/",
-        "https://www.londonstockexchange.com/en/news/article/BSIF/scheme-of-arrangement-becomes-effective/17716705"
+        "https://www.drax.com/wp-content/uploads/2026/10/BSIF-30-June-2026-accounts.pdf"
       ],
       "advisers": [
         {
@@ -4767,7 +4806,7 @@
         "claims": [
           {
             "heading": "Structure and closing",
-            "text": "Drax and the target announcement establish an all-cash acquisition, with the Guernsey scheme effective on 31 July after shareholder and court stages.",
+            "text": "The fund's accounts record an all-cash acquisition at 92.574p per share. Shareholders approved the Guernsey scheme by special resolution and the Royal Court of Guernsey sanctioned it on 24 July 2026. It became effective on 31 July and the shares were delisted on 3 August.",
             "evidence": [
               {
                 "publisher": "Drax",
@@ -4775,9 +4814,9 @@
                 "locator": "31 July completion and 1 June agreement"
               },
               {
-                "publisher": "BSIF issuer announcement",
-                "url": "https://www.londonstockexchange.com/en/news/article/BSIF/scheme-of-arrangement-becomes-effective/17716705",
-                "locator": "31 July scheme effective"
+                "publisher": "Bluefield Solar Income Fund accounts",
+                "url": "https://www.drax.com/wp-content/uploads/2026/10/BSIF-30-June-2026-accounts.pdf",
+                "locator": "Directors' report and notes: price, approval, sanction, effectiveness and delisting"
               }
             ],
             "qualification": "documented"
@@ -4823,12 +4862,12 @@
           },
           {
             "heading": "Separate later deal",
-            "text": "November issuer notice describes the separate agreement for Bluefield Services at £9.15m in connection with post-offer intentions; it is not the fund acquisition consideration.",
+            "text": "Solar Power Portal reported in November that Drax had agreed separately to buy Bluefield Services for £9.15m. That price is not part of the consideration for the fund.",
             "evidence": [
               {
-                "publisher": "Drax issuer announcement",
-                "url": "https://www.lse.co.uk/rns/DRX/acquisition-of-bluefield-services-ltd-1o7abi4tld9xhqm.html",
-                "locator": "November separate services acquisition and Rule 19.6(b) update"
+                "publisher": "Solar Power Portal",
+                "url": "https://www.solarpowerportal.co.uk/solar-pv/drax-expands-solar-and-wind-operations-with-9-15-million-bluefield-acquisition",
+                "locator": "Report of the separate £9.15m services acquisition"
               }
             ],
             "qualification": "documented"
@@ -4889,19 +4928,19 @@
             "purpose": "Target mandate, headline value"
           },
           {
-            "title": "BSIF issuer announcement",
-            "url": "https://www.londonstockexchange.com/en/news/article/BSIF/scheme-of-arrangement-becomes-effective/17716705",
-            "purpose": "31 July scheme effective"
-          },
-          {
-            "title": "Drax issuer announcement",
-            "url": "https://www.lse.co.uk/rns/DRX/acquisition-of-bluefield-services-ltd-1o7abi4tld9xhqm.html",
-            "purpose": "November separate services acquisition and Rule 19.6(b) update"
+            "title": "Bluefield Solar Income Fund accounts",
+            "url": "https://www.drax.com/wp-content/uploads/2026/10/BSIF-30-June-2026-accounts.pdf",
+            "purpose": "Price per share and the dates of approval, sanction, effectiveness and delisting"
           },
           {
             "title": "Solar Power Portal report",
             "url": "https://www.solarpowerportal.co.uk/solar-pv/drax-expands-solar-and-wind-operations-with-9-15-million-bluefield-acquisition",
             "purpose": "Separate £9.15m services acquisition: conditions and timing"
+          },
+          {
+            "title": "Ogier mandate disclosure",
+            "url": "https://www.ogier.com/news-and-insights/deals/ogier-in-guernsey-advises-drax-group-plc-on-548-million-acquisition-of-lse-listed-bluefield-solar-income-fund/",
+            "purpose": "Guernsey advice to Drax and lead counsel named"
           }
         ],
         "openQuestions": [
@@ -5173,7 +5212,7 @@
         {
           "date": "2026-07-16",
           "event": "Revised final offer announced with stated exceptions",
-          "source": "https://www.lse.co.uk/rns/final-recommended-cash-offer-evgpeb59alcpxqd.html"
+          "source": "https://www.sec.gov/Archives/edgar/data/0000840489/000110465926084072/tm2620535d1_ex2-1.htm"
         },
         {
           "date": "2026-08-10",
@@ -5216,12 +5255,12 @@
           "url": "https://www.sec.gov/Archives/edgar/data/840489/000110465926076623/tm2618455d1_ex2-1.htm"
         },
         {
-          "name": "16 July revised offer, issuer announcement via RNS mirror",
-          "url": "https://www.lse.co.uk/rns/final-recommended-cash-offer-evgpeb59alcpxqd.html"
+          "name": "16 July revised final offer, SEC exhibit",
+          "url": "https://www.sec.gov/Archives/edgar/data/0000840489/000110465926084072/tm2620535d1_ex2-1.htm"
         },
         {
-          "name": "Subsequent financing update, issuer announcement via RNS mirror",
-          "url": "https://www.lse.co.uk/rns/RFX/update-on-financing-arrangements-40ieyskxea1gbs2.html"
+          "name": "FirstCash Form 8-K on its credit facility, 31 August 2026",
+          "url": "https://www.sec.gov/Archives/edgar/data/840489/000110465926103556/tm2624268d1_8k.htm"
         },
         {
           "name": "Gowling WLG mandate",
@@ -5258,7 +5297,7 @@
       "factSources": [
         "https://www.gov.uk/cma-cases/firstcash-slash-ramsdens-merger-inquiry",
         "https://assets.publishing.service.gov.uk/media/6b295d25151adcdc01d0cbd7/FirstCash_Ramsdens_-_summary_of_phase_1_decision.pdf",
-        "https://www.lse.co.uk/rns/final-recommended-cash-offer-evgpeb59alcpxqd.html",
+        "https://www.sec.gov/Archives/edgar/data/0000840489/000110465926084072/tm2620535d1_ex2-1.htm",
         "https://www.sec.gov/Archives/edgar/data/840489/000110465926076623/tm2618455d1_ex2-1.htm"
       ],
       "announcedOn": "2026-06-23",
@@ -5269,7 +5308,7 @@
           "numericAmount": 232000000,
           "currency": "GBP",
           "basis": "acquisition-value",
-          "source": "https://www.lse.co.uk/rns/final-recommended-cash-offer-evgpeb59alcpxqd.html",
+          "source": "https://www.sec.gov/Archives/edgar/data/0000840489/000110465926084072/tm2620535d1_ex2-1.htm",
           "unit": "currency",
           "disclosure": "approximate"
         },
@@ -5279,7 +5318,7 @@
           "numericAmount": 229000000,
           "currency": "GBP",
           "basis": "cash-component",
-          "source": "https://www.lse.co.uk/rns/final-recommended-cash-offer-evgpeb59alcpxqd.html",
+          "source": "https://www.sec.gov/Archives/edgar/data/0000840489/000110465926084072/tm2620535d1_ex2-1.htm",
           "unit": "currency",
           "disclosure": "approximate"
         },
@@ -5289,7 +5328,7 @@
           "numericAmount": 6.75,
           "currency": "GBP",
           "basis": "cash-per-share",
-          "source": "https://www.lse.co.uk/rns/final-recommended-cash-offer-evgpeb59alcpxqd.html",
+          "source": "https://www.sec.gov/Archives/edgar/data/0000840489/000110465926084072/tm2620535d1_ex2-1.htm",
           "unit": "currency-per-share",
           "disclosure": "stated"
         },
@@ -5299,7 +5338,7 @@
           "numericAmount": 0.09,
           "currency": "GBP",
           "basis": "dividend-per-share",
-          "source": "https://www.lse.co.uk/rns/final-recommended-cash-offer-evgpeb59alcpxqd.html",
+          "source": "https://www.sec.gov/Archives/edgar/data/0000840489/000110465926084072/tm2620535d1_ex2-1.htm",
           "unit": "currency-per-share",
           "disclosure": "stated"
         },
@@ -5319,7 +5358,7 @@
           "numericAmount": 239000000,
           "currency": "GBP",
           "basis": "financing-commitment",
-          "source": "https://www.lse.co.uk/rns/final-recommended-cash-offer-evgpeb59alcpxqd.html",
+          "source": "https://www.sec.gov/Archives/edgar/data/0000840489/000110465926084072/tm2620535d1_ex2-1.htm",
           "unit": "currency",
           "disclosure": "stated"
         }
@@ -5366,8 +5405,8 @@
                 "locator": "Initial mandate and valuation"
               },
               {
-                "url": "https://www.lse.co.uk/rns/final-recommended-cash-offer-evgpeb59alcpxqd.html",
-                "publisher": "FirstCash / Ramsdens",
+                "url": "https://www.sec.gov/Archives/edgar/data/0000840489/000110465926084072/tm2620535d1_ex2-1.htm",
+                "publisher": "FirstCash, SEC filing",
                 "locator": "Revised offer and Appendix II"
               }
             ],
@@ -5378,8 +5417,8 @@
             "text": "The revised announcement calculates a 49% premium for the 675p cash price to the 453p close on 22 June; including the permitted dividends it reports 51%. Its pre-IFRS 16 enterprise valuation is about £229m, distinct from the coincidentally similar aggregate cash payment. The disclosed net cash adjustment is measured at 31 March.",
             "evidence": [
               {
-                "url": "https://www.lse.co.uk/rns/final-recommended-cash-offer-evgpeb59alcpxqd.html",
-                "publisher": "FirstCash / Ramsdens",
+                "url": "https://www.sec.gov/Archives/edgar/data/0000840489/000110465926084072/tm2620535d1_ex2-1.htm",
+                "publisher": "FirstCash, SEC filing",
                 "locator": "Premiums and Appendix II valuation methodology"
               }
             ],
@@ -5387,17 +5426,17 @@
           },
           {
             "heading": "Financing evolution",
-            "text": "The July announcement describes a bridge credit agreement amended to provide up to £239m. A subsequent announcement envisages funding from FirstCash's unsecured US revolving facility and refers to a tenth amendment announced 31 August. It also anticipates fees and possible repayment of target indebtedness. The final funding mix or amount drawn has not been established.",
+            "text": "The 16 July announcement describes a bridge credit agreement, dated 23 June and amended that day, providing up to £239m. On 27 August FirstCash separately amended its unsecured US revolving credit facility, raising commitments from $700m to $1.055bn, extending maturity to August 2031 and allowing sterling borrowings. The filing on that amendment does not mention Ramsdens, so how the purchase will finally be funded, and any amount drawn, is not established here.",
             "evidence": [
               {
-                "url": "https://www.lse.co.uk/rns/final-recommended-cash-offer-evgpeb59alcpxqd.html",
-                "publisher": "FirstCash / Ramsdens",
+                "url": "https://www.sec.gov/Archives/edgar/data/0000840489/000110465926084072/tm2620535d1_ex2-1.htm",
+                "publisher": "FirstCash, SEC filing",
                 "locator": "Financing of the acquisition"
               },
               {
-                "url": "https://www.lse.co.uk/rns/RFX/update-on-financing-arrangements-40ieyskxea1gbs2.html",
-                "publisher": "FirstCash / Bidco",
-                "locator": "FirstCash RCF Agreement"
+                "url": "https://www.sec.gov/Archives/edgar/data/840489/000110465926103556/tm2624268d1_8k.htm",
+                "publisher": "FirstCash, SEC filing",
+                "locator": "Tenth amendment dated 27 August 2026"
               }
             ],
             "qualification": "documented"
@@ -5439,9 +5478,9 @@
                 "locator": "Client work announcement"
               },
               {
-                "url": "https://www.lse.co.uk/rns/RFX/update-on-financing-arrangements-40ieyskxea1gbs2.html",
-                "publisher": "FirstCash / Bidco",
-                "locator": "Bidder legal advisers"
+                "url": "https://www.sec.gov/Archives/edgar/data/0000840489/000110465926084072/tm2620535d1_ex2-1.htm",
+                "publisher": "FirstCash, SEC filing",
+                "locator": "Legal advisers to FirstCash, Bidco and Ramsdens"
               }
             ],
             "qualification": "documented"
@@ -5497,14 +5536,14 @@
             "purpose": "Initial terms and legal advisers"
           },
           {
-            "title": "16 July revised offer, issuer announcement via RNS mirror",
-            "url": "https://www.lse.co.uk/rns/final-recommended-cash-offer-evgpeb59alcpxqd.html",
+            "title": "16 July revised final offer, SEC exhibit",
+            "url": "https://www.sec.gov/Archives/edgar/data/0000840489/000110465926084072/tm2620535d1_ex2-1.htm",
             "purpose": "Revised price, financing and basis of calculations"
           },
           {
-            "title": "Subsequent financing update, issuer announcement via RNS mirror",
-            "url": "https://www.lse.co.uk/rns/RFX/update-on-financing-arrangements-40ieyskxea1gbs2.html",
-            "purpose": "Later RCF amendment disclosure"
+            "title": "FirstCash Form 8-K, 31 August 2026",
+            "url": "https://www.sec.gov/Archives/edgar/data/840489/000110465926103556/tm2624268d1_8k.htm",
+            "purpose": "Larger and extended revolving credit facility"
           },
           {
             "title": "CMA case",
@@ -5686,7 +5725,7 @@
         "claims": [
           {
             "heading": "Public offer and conditions",
-            "text": "The recommended combination provides 0.0920 Prologis shares for each SEGRO share, with a partial cash alternative. The bidder's announcement and the target's later trading update establish agreement and shareholder approval; the October CMA invitation does not establish regulatory clearance or completion.",
+            "text": "The recommended combination provides 0.0920 new Prologis shares for each SEGRO share. SEGRO holders can instead take part of the price in cash, up to about £3.5bn in total. The basic entitlement is 258p in cash plus 0.0690 Prologis shares, and requests above the cap are scaled back. SEGRO reports shareholder approval on 28 September. The October CMA invitation to comment does not establish clearance or completion.",
             "evidence": [
               {
                 "url": "https://ir.prologis.com/news-events/press-releases/detail/1049/prologis-announces-recommended-acquisition-of-segro-plc",
@@ -5756,6 +5795,23 @@
               }
             ],
             "qualification": "documented"
+          },
+          {
+            "heading": "Dividends and the bidder’s vote",
+            "qualification": "documented",
+            "text": "SEGRO shareholders can keep a 2026 interim dividend of up to 10.14p and a final dividend of up to 22.56p. Prologis says its own shareholders do not need to approve the deal, and it expects closing in the first half of 2027.",
+            "evidence": [
+              {
+                "url": "https://ir.prologis.com/news-events/press-releases/detail/1049/prologis-announces-recommended-acquisition-of-segro-plc",
+                "publisher": "Prologis",
+                "locator": "Terms and timing"
+              },
+              {
+                "url": "https://www.segro.com/en/investors/financial-results-centre/q3-trading-update",
+                "publisher": "SEGRO",
+                "locator": "Expected completion"
+              }
+            ]
           }
         ],
         "workstreams": [
@@ -6169,7 +6225,7 @@
           },
           {
             "heading": "Funding and conditions",
-            "text": "The scheme describes a bridge facility and the bidder advisers’ resources confirmation. Admission of the new shares and court sanction were conditions. The initial long-stop date was 31 December 2025, with a specified extension mechanism for Phase 2 review. The CMA in fact cleared the deal on 1 July 2025.",
+            "text": "The scheme describes a bridge facility and the bidder advisers’ resources confirmation. Admission of the new shares and court sanction were conditions. The initial long-stop date was 31 December 2025, extending to 27 October 2026 if there had been a Phase 2 reference. The CMA in fact cleared the deal on 1 July 2025. The bridge facility passage comes from an earlier read and was not re-read on 29 December 2026.",
             "evidence": [
               {
                 "url": "https://data.fca.org.uk/artefacts/NSM/Portal/NI-000112476/NI-000112476.pdf",
@@ -7067,7 +7123,7 @@
     {
       "jurisdiction": "UK",
       "category": "Transactions",
-      "verifiedOn": "2026-11-24",
+      "verifiedOn": "2026-12-29",
       "id": "greencore-bakkavor",
       "title": "Greencore / Bakkavor",
       "eventDate": "2026-01-16",
@@ -7155,14 +7211,24 @@
       ],
       "values": [
         {
-          "label": "Recommended offer headline value (target counsel disclosure)",
+          "label": "Recommended offer value at announcement",
           "amount": "Approximately £1.2bn",
           "numericAmount": 1200000000,
           "basis": "historical-offer-value",
-          "source": "https://www.freshfields.com/en/find-a-lawyer/w/wade-kat",
+          "source": "https://www.slaughterandmay.com/recent-work/greencore-on-its-recommended-acquisition-of-bakkavor/",
           "currency": "GBP",
           "unit": "currency",
           "disclosure": "approximate"
+        },
+        {
+          "label": "Cash per Bakkavor share, before the share element",
+          "amount": "85p",
+          "numericAmount": 0.85,
+          "basis": "cash-per-share",
+          "source": "https://www.slaughterandmay.com/recent-work/greencore-on-its-recommended-acquisition-of-bakkavor/",
+          "currency": "GBP",
+          "unit": "currency-per-share",
+          "disclosure": "stated"
         }
       ],
       "advisers": [
@@ -7182,7 +7248,7 @@
         }
       ],
       "research": {
-        "reviewedOn": "2026-11-24",
+        "reviewedOn": "2026-12-29",
         "claims": [
           {
             "heading": "Closing versus clearance",
@@ -7220,7 +7286,7 @@
           },
           {
             "heading": "Mandates and offer value",
-            "text": "Buyer and target counsel identify their respective clients. Freshfields describes an approximately £1.2bn recommended offer, not closing purchase accounting.",
+            "text": "Slaughter and May advised Greencore and Freshfields advised Bakkavor. Both describe an offer worth about £1.2bn. Each Bakkavor share carried 0.604 Greencore shares, 85p in cash and a contingent value right linked to a sale of Bakkavor’s US business.",
             "evidence": [
               {
                 "url": "https://www.slaughterandmay.com/recent-work/greencore-on-its-recommended-acquisition-of-bakkavor/",
@@ -7242,7 +7308,7 @@
           },
           {
             "heading": "Business context",
-            "text": "The firms describe convenience-food and fresh prepared-food businesses; Greencore reports combined operations following completion.",
+            "text": "The firms describe convenience-food and fresh prepared-food businesses; Greencore reports combined operations following completion. At its half-year results Greencore said it was on track for at least £80m of annual cost savings within three years of the deal.",
             "evidence": [
               {
                 "url": "https://www.slaughterandmay.com/recent-work/greencore-on-its-recommended-acquisition-of-bakkavor/",
@@ -7317,14 +7383,16 @@
           }
         ],
         "openQuestions": [
-          "Full scheme consideration, CVR, financing and final remedy implementation require further document-level research."
+          "Has the Bristol business been sold, and to whom?",
+          "Has the contingent value right paid anything?",
+          "How was the cash part financed?"
         ],
         "relatedDeals": [
           "carlsberg-britvic",
           "ocs-mitie"
         ]
       },
-      "evidenceScope": "Targeted public-source review; not a comprehensive independent verification of every claim or confidential term."
+      "evidenceScope": "We read the CMA case page, Greencore's half-year results and both law firms' announcements. We did not read the scheme document."
     },
     {
       "jurisdiction": "UK",
@@ -9443,10 +9511,6 @@
           "url": "https://www.burges-salmon.com/burges-salmon-advises-itm-power-plc-on-40m-strategic-equity-investment-by-great-british-energy/"
         },
         {
-          "name": "ITM Power RNS preliminary results — Share capital note and grant disclosure",
-          "url": "https://www.lse.co.uk/rns/ITM/preliminary-results-znn5zx1rujjli0z.html"
-        },
-        {
           "name": "ITM Power investor relations — 15 July holdings",
           "url": "https://itm-power.com/investors/shareholders"
         }
@@ -9470,7 +9534,7 @@
         "claims": [
           {
             "heading": "Equity versus grant",
-            "text": "April announced £40m equity and intended £46.5m grant; July confirmed award. Results record 71,994,240 shares issued on 9 April; investor page confirms GBE holding.",
+            "text": "ITM Power announced a £40m equity investment and an intended £46.5m grant on 9 April, and confirmed the grant award on 9 July. Its investor page, giving holdings as at 15 July 2026, shows Great British Energy with 71,994,240 ordinary shares, or 10.41% of the share capital.",
             "evidence": [
               {
                 "publisher": "ITM Power equity and grant announcement",
@@ -9481,11 +9545,6 @@
                 "publisher": "ITM Power grant award",
                 "url": "https://itm-power.com/news/award-of-pound46.5m-desnz-grant",
                 "locator": "9 July grant award"
-              },
-              {
-                "publisher": "ITM Power RNS preliminary results",
-                "url": "https://www.lse.co.uk/rns/ITM/preliminary-results-znn5zx1rujjli0z.html",
-                "locator": "Share capital note and grant disclosure"
               },
               {
                 "publisher": "ITM Power investor relations",
@@ -9497,7 +9556,7 @@
           },
           {
             "heading": "Subscription economics",
-            "text": "£40m divided by 71,994,240 implies about 55.56p per share. Grant funding is distinct from equity proceeds.",
+            "text": "£40m divided by the 71,994,240 shares shown for Great British Energy implies about 55.56p per share. That is this site's arithmetic, not a disclosed price. Grant funding is distinct from equity proceeds.",
             "evidence": [
               {
                 "publisher": "ITM Power equity and grant announcement",
@@ -9505,16 +9564,16 @@
                 "locator": "9 April equity and intended grant"
               },
               {
-                "publisher": "ITM Power RNS preliminary results",
-                "url": "https://www.lse.co.uk/rns/ITM/preliminary-results-znn5zx1rujjli0z.html",
-                "locator": "Share capital note and grant disclosure"
+                "publisher": "ITM Power investor relations",
+                "url": "https://itm-power.com/investors/shareholders",
+                "locator": "Great British Energy holding as at 15 July 2026"
               }
             ],
             "qualification": "documented"
           },
           {
             "heading": "Manufacturing purpose",
-            "text": "Package supports UK Chronos production. Results report grant drawdown as spend is incurred; award is not immediate cash receipt.",
+            "text": "The package supports UK production of the Chronos electrolyser. An award of grant is not the same as receipt of cash, and how much has been drawn was not established.",
             "evidence": [
               {
                 "publisher": "ITM Power equity and grant announcement",
@@ -9525,11 +9584,6 @@
                 "publisher": "ITM Power grant award",
                 "url": "https://itm-power.com/news/award-of-pound46.5m-desnz-grant",
                 "locator": "9 July grant award"
-              },
-              {
-                "publisher": "ITM Power RNS preliminary results",
-                "url": "https://www.lse.co.uk/rns/ITM/preliminary-results-znn5zx1rujjli0z.html",
-                "locator": "Share capital note and grant disclosure"
               }
             ],
             "qualification": "documented"
@@ -9588,11 +9642,6 @@
             "title": "ITM Power grant award",
             "url": "https://itm-power.com/news/award-of-pound46.5m-desnz-grant",
             "purpose": "9 July grant award"
-          },
-          {
-            "title": "ITM Power RNS preliminary results",
-            "url": "https://www.lse.co.uk/rns/ITM/preliminary-results-znn5zx1rujjli0z.html",
-            "purpose": "Share capital note and grant disclosure"
           },
           {
             "title": "ITM Power investor relations",
@@ -11204,8 +11253,8 @@
       ],
       "sources": [
         {
-          "name": "HL issuer notice — 25 March delisting and 24 March effective date",
-          "url": "https://www.lse.co.uk/rns/de-listing-and-cancellation-of-trading-2a5rjzmp1h5wajb.html"
+          "name": "FX News Group — scheme effective, 24 March 2025",
+          "url": "https://fxnewsgroup.com/forex-news/retail-forex/scheme-of-arrangement-for-hargreaves-lansdown-acquisition-becomes-effective/"
         },
         {
           "name": "Nordic Capital — 25 March completion",
@@ -11226,6 +11275,10 @@
         {
           "name": "Linklaters: advises Platinum Ivy, 9 August 2024",
           "url": "https://www.linklaters.com/about-us/news-and-deals/deals/2024/august/linklaters-advises-platinum-ivy-on-the-5-4bn-takeover-of-hargreaves-lansdown"
+        },
+        {
+          "name": "Latham & Watkins — CVC mandate, 9 August 2024",
+          "url": "https://www.lw.com/en/news/latham-advises-cvc-capital-partners-on-its-offer-of-5-billion-for-hargreaves-lansdown"
         }
       ],
       "related": [
@@ -11234,16 +11287,16 @@
         "valuation"
       ],
       "structure": "Part 26 Companies Act 2006 scheme; eligible shareholders could elect Bidco loan notes ultimately exchangeable for Topco B ordinary shares, subject to implementation.",
-      "fact": "The consortium agreed a £5.443bn fully diluted cash offer including dividend on 9 August 2024. The Part 26 scheme became effective on 24 March 2025; listing and trading were cancelled on 25 March.",
+      "fact": "The consortium agreed a £5.443bn fully diluted cash offer including dividend on 9 August 2024. The Part 26 scheme became effective on 24 March 2025; the consortium announced completion the next day, when the listing was due to be cancelled.",
       "analysis": "The rollover election permits exposure to private ownership rather than cash exit, but unlisted shares have different liquidity and governance characteristics. A regulated investment platform's value depends on client assets, net flows, pricing and technology investment; sponsor strategy should be assessed against actual retention rather than forecasts.",
       "legalWork": "Review scheme conditions, rollover election restrictions, regulated entity change-of-control and post-delisting governance.",
       "interview": "Why would a shareholder elect rollover rather than cash, and what protections are lost after delisting?",
       "watch": "Post-acquisition client retention, platform investment and financial disclosures.",
-      "regulatory": "Offer was conditional on shareholder and regulatory approvals; the effective notice establishes completion but does not identify every approval separately.",
+      "regulatory": "Offer was conditional on shareholder and regulatory approvals; the sources read establish completion but do not identify every approval separately.",
       "financing": "Scheme Part II §7 identifies sponsor equity, passive co-investment and a £1.75bn interim senior term facility. Goldman Sachs confirmed sufficient cash availability. Commitment is not drawdown.",
       "factSources": [
         "https://data.fca.org.uk/artefacts/NSM/Portal/NI-000103868/NI-000103868.pdf",
-        "https://www.lse.co.uk/rns/de-listing-and-cancellation-of-trading-2a5rjzmp1h5wajb.html",
+        "https://fxnewsgroup.com/forex-news/retail-forex/scheme-of-arrangement-for-hargreaves-lansdown-acquisition-becomes-effective/",
         "https://www.nordiccapital.com/insights/press-releases/cvc-nordic-capital-and-adia-complete-acquisition-of-hargreaves-lansdown-to-accelerate-and-enhance-its-transformation-plan-and-deliver-on-its-growth-potential/"
       ],
       "values": [
@@ -11318,7 +11371,7 @@
           "firmId": "latham",
           "client": "CVC",
           "scope": "Legal adviser",
-          "source": "https://www.lse.co.uk/rns/de-listing-and-cancellation-of-trading-2a5rjzmp1h5wajb.html"
+          "source": "https://www.lw.com/en/news/latham-advises-cvc-capital-partners-on-its-offer-of-5-billion-for-hargreaves-lansdown"
         },
         {
           "firm": "Linklaters",
@@ -11342,12 +11395,12 @@
         {
           "date": "2025-03-24",
           "event": "Scheme effective",
-          "source": "https://www.lse.co.uk/rns/de-listing-and-cancellation-of-trading-2a5rjzmp1h5wajb.html"
+          "source": "https://fxnewsgroup.com/forex-news/retail-forex/scheme-of-arrangement-for-hargreaves-lansdown-acquisition-becomes-effective/"
         },
         {
           "date": "2025-03-25",
-          "event": "Listing and trading cancelled",
-          "source": "https://www.lse.co.uk/rns/de-listing-and-cancellation-of-trading-2a5rjzmp1h5wajb.html"
+          "event": "Consortium announced completion; listing had been due to be cancelled at 8am that day",
+          "source": "https://www.nordiccapital.com/insights/press-releases/cvc-nordic-capital-and-adia-complete-acquisition-of-hargreaves-lansdown-to-accelerate-and-enhance-its-transformation-plan-and-deliver-on-its-growth-potential/"
         }
       ],
       "verifiedOn": "2026-12-29",
@@ -11357,7 +11410,7 @@
         "claims": [
           {
             "heading": "Price and transaction form",
-            "text": "The final recommended acquisition valued the fully diluted share capital at about £5.4bn. Target counsel confirms the proposed scheme; subsequent issuer notice confirms effectiveness and delisting.",
+            "text": "The final recommended acquisition valued the fully diluted share capital at about £5.4bn. Target counsel confirms the proposed scheme; a report published on 24 March 2025 records that the scheme became effective that day, with cancellation of the listing expected at 8am on 25 March.",
             "evidence": [
               {
                 "publisher": "HL / Harp Bidco scheme document",
@@ -11370,9 +11423,9 @@
                 "locator": "Target counsel and approximate fully diluted value"
               },
               {
-                "publisher": "HL issuer notice",
-                "url": "https://www.lse.co.uk/rns/de-listing-and-cancellation-of-trading-2a5rjzmp1h5wajb.html",
-                "locator": "25 March delisting and 24 March effective date"
+                "publisher": "FX News Group",
+                "url": "https://fxnewsgroup.com/forex-news/retail-forex/scheme-of-arrangement-for-hargreaves-lansdown-acquisition-becomes-effective/",
+                "locator": "24 March effectiveness and planned cancellation of listing"
               }
             ],
             "qualification": "documented"
@@ -11391,7 +11444,7 @@
           },
           {
             "heading": "Mandates",
-            "text": "Kirkland describes consortium advice; Freshfields identifies target advice; the delisting notice names Latham for CVC.",
+            "text": "Kirkland describes consortium advice; Freshfields identifies target advice; Latham & Watkins' own announcement names CVC as its client.",
             "evidence": [
               {
                 "publisher": "Kirkland & Ellis",
@@ -11404,9 +11457,9 @@
                 "locator": "Target counsel and approximate fully diluted value"
               },
               {
-                "publisher": "HL issuer notice",
-                "url": "https://www.lse.co.uk/rns/de-listing-and-cancellation-of-trading-2a5rjzmp1h5wajb.html",
-                "locator": "25 March delisting and 24 March effective date"
+                "publisher": "Latham & Watkins",
+                "url": "https://www.lw.com/en/news/latham-advises-cvc-capital-partners-on-its-offer-of-5-billion-for-hargreaves-lansdown",
+                "locator": "CVC mandate announcement"
               }
             ],
             "qualification": "documented"
@@ -11419,11 +11472,6 @@
                 "publisher": "HL / Harp Bidco scheme document",
                 "url": "https://data.fca.org.uk/artefacts/NSM/Portal/NI-000103868/NI-000103868.pdf",
                 "locator": "6 September 2024; Part I §2, Part II §7, Part IX §15, Part X"
-              },
-              {
-                "publisher": "HL issuer notice",
-                "url": "https://www.lse.co.uk/rns/de-listing-and-cancellation-of-trading-2a5rjzmp1h5wajb.html",
-                "locator": "25 March delisting and 24 March effective date"
               }
             ],
             "qualification": "documented"
@@ -11442,7 +11490,7 @@
           },
           {
             "heading": "Debt, fees and rollover",
-            "text": "The interim senior term facility is £1.75bn; bidder costs were estimated at £123.4m before tax, including £13.7m for legal advice. These are forecast expenses rather than actual consideration. The rollover alternative uses loan notes convertible into private equity on implementation.",
+            "text": "The interim senior term facility is £1.75bn; bidder costs were estimated at £123.4m before tax, including £13.7m for legal advice. These are forecast expenses rather than actual consideration. The rollover alternative uses loan notes convertible into private equity on implementation. These figures come from an earlier read of Parts II and IX of the scheme document and were not re-read on 29 December 2026.",
             "evidence": [
               {
                 "publisher": "HL / Harp Bidco scheme document",
@@ -11486,9 +11534,9 @@
             "purpose": "6 September 2024; Part I §2, Part II §7, Part IX §15, Part X"
           },
           {
-            "title": "HL issuer notice",
-            "url": "https://www.lse.co.uk/rns/de-listing-and-cancellation-of-trading-2a5rjzmp1h5wajb.html",
-            "purpose": "25 March delisting and 24 March effective date"
+            "title": "FX News Group report",
+            "url": "https://fxnewsgroup.com/forex-news/retail-forex/scheme-of-arrangement-for-hargreaves-lansdown-acquisition-becomes-effective/",
+            "purpose": "Scheme effectiveness on 24 March 2025"
           },
           {
             "title": "Nordic Capital",
@@ -11703,7 +11751,7 @@
         "claims": [
           {
             "heading": "Offer lifecycle",
-            "text": "The offer excludes VESA-controlled shares. Bidco declared it unconditional on 30 April; EP Group later confirmed the acquisition completed in 2025. Final settlement and compulsory acquisition dates require further review.",
+            "text": "The offer excludes shares controlled by VESA. Bidco declared it unconditional on 30 April 2025, when it counted about 80.06% of the shares: acceptances for about 52.49% and the shares it bought from VESA that day. The listing was to be cancelled no earlier than 2 June 2025, and Bidco said it would use compulsory purchase if it reached 90%. EP Group later listed the acquisition among those completed in 2025. The final settlement and compulsory purchase dates were not found.",
             "evidence": [
               {
                 "publisher": "EP UK Bidco offer document",
@@ -14190,7 +14238,7 @@
           },
           {
             "heading": "Nexora sold for less than that level",
-            "text": "The sale was agreed at an enterprise value of US$725m. An extra 42p a share is expected if it closes before the end of July.",
+            "text": "The sale to funds managed by One Equity Partners was agreed at an enterprise value of US$725m and was expected to complete at the start of March 2027. An extra 42p a share is expected if it closes before the end of July.",
             "evidence": [
               {
                 "url": "https://global.morningstar.com/en-gb/news/alliance-news/1791532022965654200/dcc-energy-sells-unit-for-over-usd700-million-as-kkr-buyout-looms",
@@ -18585,7 +18633,7 @@
       "fact": "The Helios consortium now controls CAB Payments, although the independent board opposed its offer. By 10 December 2026 it owned or had acceptances for about 65.6% of the shares. The offer became unconditional on 24 November at US$1.15 a share in cash, which values the company at about £221m or US$297m. The consortium plans to end the listing if it reaches 75%.",
       "analysis": "This case shows the power of a shareholder that already owns 45%. StoneX offered 110p a share, well above the roughly 83p value of Helios’s offer in November, but withdrew after Helios refused to support it. The board could call Helios’s price too low, yet it could not produce a rival sale without its largest shareholder. Helios then lowered its acceptance condition from 75% to 50%, so it could take control without persuading most other investors. That leaves the remaining shareholders with a difficult choice. They can accept a price their board calls unfair, or stay as a minority under a controlling owner that may later seek to end the listing. The unlisted alternative is capped, so it is not a complete answer. The legal lesson is that a rejected offer can still succeed if the bidder’s stake is large enough.",
       "legalWork": "Akin’s team for the consortium covered corporate, finance, antitrust, financial regulation and international trade. Counsel for the independent board would focus on its duties, its circular to shareholders and the conflict created by the Helios stake.",
-      "watch": "Look for the final acceptance level after the December closing dates. At 75% of voting rights the consortium intends to apply to end the listing and make CAB Payments a private company.",
+      "watch": "The cash offer was reported to close on 29 December 2026. Look for the final acceptance level. At 75% of voting rights the consortium intends to apply to end the listing and make CAB Payments a private company.",
       "interview": "What can an independent board do for minority shareholders when the largest shareholder is also the bidder?",
       "financing": "The pages read do not describe how the cash offer is funded.",
       "regulatory": "The March offer depended on approvals set out as pre-conditions. They covered the Dutch Central Bank, the Central Bank of Nigeria, the UK Prudential Regulation Authority and Financial Conduct Authority, US banking supervisors and the CEMAC Commission in Central Africa. The offer was declared unconditional on 24 November 2026, after the acceptance condition was lowered to 50%.",
@@ -18719,7 +18767,7 @@
           },
           {
             "heading": "Still short of the 75% needed to delist",
-            "text": "The consortium held or had acceptances for about 65.60% on 10 December 2026. It intends to end the listing if it reaches 75%.",
+            "text": "The consortium held or had acceptances for about 65.60% on 10 December 2026, of which it already owned about 56.46%. It intends to end the listing if it reaches 75%. The unlisted share alternative was due to close on 22 December.",
             "evidence": [
               {
                 "url": "https://thefintechtimes.com/payments/helios-consortium-secures-656-cab-payments-final-offer",
@@ -18845,6 +18893,11 @@
         "relatedDeals": [
           "peel-harworth"
         ]
+      },
+      "deadline": {
+        "date": "2026-12-29",
+        "label": "Last day to accept the cash offer, as reported in November",
+        "source": "https://www.ajbell.co.uk/news/articles/brief-helios-declares-cab-payments-takeover-offer-unconditional"
       }
     },
     {
