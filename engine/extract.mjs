@@ -7,6 +7,7 @@
 // lede as the summary, and keyword heuristics for classification.
 
 import { scoreDeal } from "./score.mjs";
+import { completionStated, filingValue } from "./filing-facts.mjs";
 
 const KNOWN_FIRMS = [
   "Cyril Amarchand Mangaldas","Shardul Amarchand Mangaldas","AZB & Partners","Khaitan & Co",
@@ -109,8 +110,10 @@ export function extractItem(item) {
   const type = item.dealType || matchRule(TYPE_RULES, hay, "ma");
   const sector = matchRule(SECTOR_RULES, hay, "Industrials");
   const geo = matchRule(GEO_RULES, hay, "other");
-  const stage = matchRule(STAGE_RULES, hay, isSpine ? "completed" : "announced");
-  const value = (item.value && item.value !== "—") ? item.value : extractValue(hay);
+  // A filing that mentions a deal is an announcement. "Completed" needs words of completion.
+  let stage = matchRule(STAGE_RULES, hay, "announced");
+  if (isSpine && stage === "completed" && !completionStated(hay)) stage = "announced";
+  const value = isSpine ? filingValue(body) : (item.value && item.value !== "—") ? item.value : extractValue(hay);
   const firms = extractFirms(hay);
   const date = new Date(item.published).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
   const official = officialLinks(type);

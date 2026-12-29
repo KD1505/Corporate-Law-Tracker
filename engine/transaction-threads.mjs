@@ -42,3 +42,33 @@ export function groupPossibleRelatedFilings(deals, maxDayGap=45){
  }
  return groups;
 }
+
+// Dual-listed companies file the same announcement on both exchanges. Publish it once, on
+// the NSE record (which states the subject), with the BSE document cited alongside. The BSE
+// page stays reachable in the disclosure archive.
+const exchangeOf=d=>/^nse-/i.test(d.id)?"NSE":/^bse-/i.test(d.id)?"BSE":"";
+const tokens=s=>new Set(String(s||"").toLowerCase().replace(/[^a-z0-9]+/g," ").split(" ")
+ .filter(w=>w.length>3&&!/^(?:limited|informed|exchange|regarding|about|regulations?|sebi|listing|obligations|disclosure|requirements|pursuant|read|with|schedule|company|this|that|have|from)$/.test(w)));
+function sameText(a,b){
+ const x=tokens(a),y=tokens(b),small=Math.min(x.size,y.size);if(small<3)return false;
+ let n=0;for(const w of x)if(y.has(w))n++;
+ return n/small>=0.6;
+}
+export function pairCrossListed(records){
+ const nse=new Map();
+ for(const d of records)if(exchangeOf(d)==="NSE"&&d.parties){
+  const k=companyKey(d.parties)+"|"+d.time;if(!nse.has(k))nse.set(k,[]);nse.get(k).push(d);
+ }
+ const pairs=[],used=new Set();
+ for(const b of records){
+  if(exchangeOf(b)!=="BSE"||!b.parties)continue;
+  const n=(nse.get(companyKey(b.parties)+"|"+b.time)||[]).find(x=>!used.has(x.id)&&x.type===b.type&&sameText(x.detail,b.detail));
+  if(!n)continue;
+  used.add(n.id);pairs.push([n.id,b.id]);
+  const have=new Set((n.sources||[]).map(s=>s.url));
+  n.sources=[...(n.sources||[]),...(b.sources||[]).filter(s=>!have.has(s.url))];
+  b.quality={...b.quality,kind:"disclosure",reason:"Same announcement as the NSE filing "+n.headline+"; published once"};
+  b.sameFilingAs=n.id;
+ }
+ return pairs;
+}
