@@ -120,6 +120,7 @@ h2{font-family:Georgia,serif;font-weight:600;font-size:20px;margin:30px 0 10px}
 .kv b{color:var(--ink3);font-weight:600;display:inline-block;min-width:120px}
 .chips span{display:inline-block;font-size:12px;color:var(--ink2);background:#fff;border:1px solid var(--line);border-radius:20px;padding:3px 11px;margin:0 6px 6px 0}
 ul.links{list-style:none;padding:0;margin:0}ul.links li{padding:7px 0;border-bottom:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:0 0 18px}caption{text-align:left;font-size:13px;color:var(--ink3);padding:0 0 6px}th,td{text-align:left;vertical-align:top;padding:9px 12px 9px 0;border-bottom:1px solid var(--line)}th{font-weight:600}
 a{color:var(--accent)}a.card{text-decoration:none;color:inherit;display:block}
 a.card:hover .ct{text-decoration:underline}
 .ct{display:block;font-weight:600;color:var(--ink);line-height:1.45}.cs{display:block;font-size:13px;color:var(--ink3);margin-top:3px}
@@ -301,15 +302,15 @@ function homeSnapshot(all) {
   // the static /d/ pages haven't been committed yet. Crawlers reach the static deal pages
   // via sitemap.xml and the /deals.html hub instead. This makes india.html safe to deploy
   // on its own - it can never produce a 404.
-  const items = latest.map(d=>`<article style="padding:14px 0;border-bottom:1px solid #e9e5db">
-<a href="/india.html#/deal/${encodeURIComponent(d.id)}" style="text-decoration:none;color:#1c1b17"><h3 style="font:600 17px/1.3 Georgia,serif;margin:0 0 5px">${esc(d.headline)}</h3></a>
-<div style="font-size:12px;color:#8e897c;margin-bottom:6px">${esc(TYPE[d.type]||d.type||"")} · ${esc(d.time||"")}${d.value&&d.value!=="—"?" · "+esc(d.value):""}${dealFirms(d).length?" · "+esc(dealFirms(d).slice(0,2).join(", ")):""}</div>
-<p style="font-size:13.5px;color:#41454c;margin:0">${esc(clamp(d.implication||d.sum||d.detail,220))}</p></article>`).join("");
+  const items = latest.map(d=>`<article style="padding:14px 0;border-bottom:1px solid var(--clt-line,#dce3e2)">
+<a href="/india.html#/deal/${encodeURIComponent(d.id)}" style="text-decoration:none;color:var(--clt-ink,#26353f)"><h3 style="font:600 17px/1.3 Georgia,serif;margin:0 0 5px">${esc(d.headline)}</h3></a>
+<div style="font-size:13px;color:var(--clt-muted,#53656e);margin-bottom:6px">${esc(TYPE[d.type]||d.type||"")} · ${esc(d.time||"")}${d.value&&d.value!=="—"?" · "+esc(d.value):""}${dealFirms(d).length?" · "+esc(dealFirms(d).slice(0,2).join(", ")):""}</div>
+<p style="font-size:14px;color:var(--clt-ink,#26353f);margin:0">${esc(clamp(d.implication||d.sum||d.detail,220))}</p></article>`).join("");
   const jsonld = { "@context":"https://schema.org", "@type":"ItemList", name:"Latest Indian corporate deals | CorpLawTracker",
     itemListElement: latest.map((d,i)=>({ "@type":"ListItem", position:i+1, url:`${SITE}${dealPath(d)}`, name:strip(d.headline) })) };
   return `<!--PRERENDER-START--><section id="seo-snapshot" style="max-width:820px;margin:0 auto;padding:16px 4px">
 <h1 style="font:600 22px/1.25 Georgia,serif;margin:0 0 4px">Source-linked corporate transaction intelligence for India</h1>
-<p style="color:#57534a;font-size:14px;margin:0 0 6px">Important transactions, named counsel where disclosed, and the evidence behind each claim. <a href="/deals.html">Transactions</a> · <a href="/filings.html">Disclosure archive</a> · <a href="/firms.html">Law firms</a>.</p>
+<p style="color:var(--clt-muted,#53656e);font-size:14px;margin:0 0 6px">Important transactions, named counsel where disclosed, and the evidence behind each claim. <a href="/deals.html">Transactions</a> · <a href="/filings.html">Disclosure archive</a> · <a href="/firms.html">Law firms</a>.</p>
 ${items}
 <script type="application/ld+json">${JSON.stringify(jsonld)}</script></section>
 <!-- Keep the source-linked snapshot visible until the live app replaces it. --><!--PRERENDER-END-->`;
@@ -679,7 +680,7 @@ else console.warn("prerender: PRERENDER markers not found in india.html - homepa
    token on every run ties the URL to the deploy, so a new build is always
    picked up immediately and an unchanged one still caches normally. */
 const stamp = new Date().toISOString().replace(/[-:TZ.]/g,"").slice(0,14) + "-" + all.length;
-const vre = /(fetch\(f\+"\?v=)[^"]*(")/;
+const vre = /(fetch(?:Bounded)?\(f\+"\?v=)[^"]*(")/;
 if (vre.test(idx)) {
   const next = idx.replace(vre, `$1${stamp}$2`);
   if (next !== idx) { idx = next; idxChanged = true; }

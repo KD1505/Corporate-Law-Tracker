@@ -1099,8 +1099,8 @@ html[data-theme="dark"] .clt-wordmark{content:url(/brand/wordmark-dark.svg)}
       const h=document.createElement("h2");h.textContent="Interactive research temporarily unavailable";h.style.cssText="font-size:18px;margin:0 0 8px";
       const p=document.createElement("p");p.textContent="The latest published snapshot remains available below. You can also use the source-linked archives while the interactive index recovers.";
       const button=document.createElement("button");button.type="button";button.textContent="Retry loading";button.style.cssText="padding:8px 12px;margin:8px 10px 8px 0;border:1px solid #75847f;border-radius:4px;background:white";button.onclick=()=>location.reload();
-      const deals=document.createElement("a");deals.href="/deals.html";deals.textContent="Transaction archive";
-      const filings=document.createElement("a");filings.href="/filings.html";filings.textContent="Disclosure archive";
+      const deals=document.createElement("a");deals.href="/deals.html";deals.textContent="Transaction archive";deals.style.textDecoration="underline";
+      const filings=document.createElement("a");filings.href="/filings.html";filings.textContent="Disclosure archive";filings.style.textDecoration="underline";
       box.append(h,p,button,deals,document.createTextNode(" · "),filings);m.prepend(box);
     }
   });
