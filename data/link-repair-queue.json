@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T02:33:30.577Z",
+  "generatedAt": "2026-12-29T07:04:49.772Z",
   "sourceCheckAt": "2026-12-29",
   "flaggedURLs": 65,
   "queuedURLs": 65,
@@ -96,6 +96,14 @@
       "maxPriority": 45
     },
     {
+      "url": "https://inc42.com/buzz/ev-components-manufacturer-matel-raises-%E2%82%B9130-cr-to-accelerate-r-d/",
+      "httpStatus": 404,
+      "affectedRecords": [
+        "khaitan-co-acts-on-matel-130-crore-series-b-fundraise"
+      ],
+      "maxPriority": 43
+    },
+    {
       "url": "https://www.barandbench.com/dealstreet/azb-partners-acts-on-paras-hospitals-1800-crore-proposed-ipo",
       "httpStatus": 404,
       "affectedRecords": [
@@ -128,14 +136,6 @@
         "oriental-hotels-merges-into-the-indian-hotel-company-cyril-amarchand-mangaldas-advises"
       ],
       "maxPriority": 36
-    },
-    {
-      "url": "https://inc42.com/buzz/ev-components-manufacturer-matel-raises-%E2%82%B9130-cr-to-accelerate-r-d/",
-      "httpStatus": 404,
-      "affectedRecords": [
-        "khaitan-co-acts-on-matel-130-crore-series-b-fundraise"
-      ],
-      "maxPriority": 35
     },
     {
       "url": "https://www.nseindia.com/corporates/listing_company_info/cActions.jsp?symbol=JSWENERGY",
