@@ -31,7 +31,7 @@
         "Only if the vacancy is permanent"
       ],
       "answer": 1,
-      "explanation": "A licence is a necessary organisational capability for many sponsorship routes, not an individual commitment."
+      "explanation": "A licence lets an employer sponsor workers; it does not commit it to sponsor a particular job. For the Skilled Worker route the job must also be in an eligible occupation and meet the salary rules, so check the current rules for the role."
     },
     {
       "id": "career-module-3",
@@ -277,17 +277,17 @@
       "id": "career-module-18",
       "title": "Qualifying experience",
       "pathway": "Career foundations",
-      "body": "For ordinary SQE candidates, QWE is assessed against SRA requirements and needs confirmation; a job title is not enough. Qualified lawyers have a different route.",
-      "exercise": "Maintain a non-confidential log of work, competencies and potential confirmer; verify eligibility with the SRA.",
+      "body": "For ordinary SQE candidates, QWE must meet the SRA’s requirements and be confirmed by a solicitor or COLP; a job title is not enough. They confirm the experience, not whether you are competent. Qualified lawyers have a different route.",
+      "exercise": "Maintain a non-confidential log of work, competencies and potential confirmer; check it against the SRA’s published QWE questions and speak early to a solicitor or COLP who could confirm it. The SRA does not advise on individual cases.",
       "scenario": "Does a virtual simulation automatically count as QWE?",
       "options": [
         "Yes",
-        "No, assess the regulatory requirements; a simulation is not automatically qualifying experience",
+        "No; it must be real experience of providing legal services",
         "Only if a certificate exists",
         "Yes if completed online"
       ],
       "answer": 1,
-      "explanation": "QWE depends on legal-services experience and regulatory confirmation, not a badge."
+      "explanation": "The SRA says simulated legal services do not count, with or without a certificate. QWE is two years’ full-time (or equivalent) real experience of providing legal services, in up to four organisations. A solicitor of England and Wales or a compliance officer for legal practice (COLP) must confirm it."
     },
     {
       "id": "career-module-19",
@@ -873,7 +873,7 @@
         "Bidder must withdraw"
       ],
       "answer": 0,
-      "explanation": "The two sources address separate conditions."
+      "explanation": "The accepted undertakings and court sanction are separate conditions; satisfying one does not satisfy the other."
     },
     {
       "id": "q-41",
@@ -1026,7 +1026,7 @@
       "scenario": "Buyer of fictional Atlas Ltd is reviewing three contracts.",
       "documents": "Customer A: 35% of sales; consent required on change of control. Supplier B: terminable on 30 days' notice. Licence C: non-transferable, expires six weeks after closing.",
       "task": "Prepare a three-row red-flag report with severity, impact, proposed mitigation and unresolved facts.",
-      "model": "High: consent on Customer A may jeopardise revenue; seek consent/CP or price and risk allocation. Supplier B: continuity risk; negotiate longer notice or alternative sourcing. Licence C: verify whether share sale triggers restriction; secure renewal or transition. Quantify impacts; do not assume consent refusal.",
+      "model": "High: consent on Customer A may jeopardise revenue; seek consent/CP or price and risk allocation. Medium, subject to how far Atlas depends on it: Supplier B is a continuity risk; negotiate longer notice or alternative sourcing. High if business-critical, otherwise medium: Licence C; verify whether share sale triggers restriction; secure renewal or transition. Quantify impacts; do not assume consent refusal.",
       "rubric": "Correct clause interpretation; materiality; mitigation; concise caveats.",
       "notice": "Original fictional exercise; not employer assessment, legal advice or work experience."
     },
@@ -1036,7 +1036,7 @@
       "scenario": "Fictional buyer discovers £400k tax exposure before signing.",
       "documents": "Draft SPA: general warranties capped at 10% of price; known tax claim excluded from warranties; separate tax covenant not agreed; disclosure letter identifies dispute.",
       "task": "Explain why the buyer should consider a specific indemnity or tax covenant rather than rely solely on warranties.",
-      "model": "Known risk may not be recoverable under a disclosed warranty. Consider specific payment protection, scope, exclusions, control of claim, time limits, cap and security. Alternatives include price adjustment or escrow; avoid double recovery.",
+      "model": "The draft SPA excludes the known tax claim from the warranties and the disclosure letter identifies the dispute, so on these facts the buyer should not expect to recover through the warranties. Consider specific payment protection, scope, exclusions, control of claim, time limits, cap and security. Alternatives include price adjustment or escrow; avoid double recovery.",
       "rubric": "Distinguish known risk and warranty; specific protection; economics; no guaranteed recovery.",
       "notice": "Original fictional exercise; not employer assessment, legal advice or work experience."
     },
@@ -1046,7 +1046,7 @@
       "scenario": "Fictional £100m committed loan finances acquisition.",
       "documents": "Conditions: signed SPA, board approvals, KYC, legal opinions and no specified default. £60m drawn at closing; £40m available subject to conditions.",
       "task": "Create a closing conditions checklist and explain liquidity risk.",
-      "model": "List each document, owner, status and deadline. Check actual availability conditions and long-stop date; undrawn commitment is not cash. Escalate missing legal opinion and align SPA completion with drawdown mechanics.",
+      "model": "List each document, owner, status and deadline. Check actual availability conditions and long-stop date; undrawn commitment is not cash. Confirm the status of each legal opinion, escalate any that is outstanding, and align SPA completion with drawdown mechanics.",
       "rubric": "Conditions checklist; commitment vs draw; dependencies; escalation.",
       "notice": "Original fictional exercise; not employer assessment, legal advice or work experience."
     },
@@ -1056,7 +1056,7 @@
       "scenario": "Fictional issuer launches £200m floating-rate notes.",
       "documents": "Coupon benchmark + 150bp; quarterly reset; maturity 2030; senior unsecured; no actual listing notice supplied.",
       "task": "Prepare a one-page note term summary and identify two questions.",
-      "model": "Principal £200m, floating interest, quarterly reset, maturity 2030, senior unsecured. Ask benchmark fallback, covenants, redemption, governing law and actual admission. Issuance amount is not enterprise value.",
+      "model": "Principal £200m, floating interest, quarterly reset, maturity 2030, senior unsecured. Ask any two well-reasoned questions, for example which benchmark and fallback apply, and whether the notes will be admitted to trading. Covenants, redemption and governing law are also good choices. Issuance amount is not enterprise value.",
       "rubric": "Accurate terms; no invented listing; risk questions; plain language.",
       "notice": "Original fictional exercise; not employer assessment, legal advice or work experience."
     },
@@ -1116,7 +1116,7 @@
       "scenario": "Fictional tech company receives three legal requests.",
       "documents": "Supplier renewal tomorrow; privacy incident reported this morning; marketing copy for next week. Incident severity unknown.",
       "task": "Prepare a prioritised action email with owners and next steps.",
-      "model": "Escalate privacy incident immediately through incident process; establish scope/timeline and applicable obligations. Parallel assign supplier renewal, check commercial deadline and authority. Schedule marketing review. Communicate dependencies; no unsupported notification conclusion.",
+      "model": "Escalate privacy incident immediately through incident process; establish scope/timeline and applicable obligations. Record when the company became aware: if personal data is involved, UK GDPR article 33 requires a notifiable breach to be reported without undue delay and, where feasible, within 72 hours of awareness, unless it is unlikely to result in a risk to individuals. Parallel assign supplier renewal, check commercial deadline and authority. Schedule marketing review. Communicate dependencies; no unsupported notification conclusion.",
       "rubric": "Urgency; incident response; delegation; clear communication.",
       "notice": "Original fictional exercise; not employer assessment, legal advice or work experience."
     },
@@ -1144,7 +1144,7 @@
       "id": "simulation-13",
       "title": "Completion accounts — equity bridge and dispute",
       "scenario": "Fictional Northbridge buyer has agreed £120m enterprise value with a completion-accounts mechanism. Prepare a short note for the supervising associate (suggested time: 25 minutes). All amounts are in GBP millions.",
-      "documents": "SPA extract: equity price = EV + cash − debt + (actual working capital − target working capital). Target working capital 14; cash 8; bank debt 25; actual working capital 11 before a disputed £2 overdue supplier invoice; the draft debt definition excludes ordinary trade payables. No other adjustments assumed. Seller excludes the invoice from working capital; buyer includes it as a current liability.",
+      "documents": "SPA extract: equity price = EV + cash − debt + (actual working capital − target working capital). Target working capital 14; cash 8; bank debt 25; actual working capital 11 before a disputed £2m overdue supplier invoice; the draft debt definition excludes ordinary trade payables. No other adjustments assumed. Seller excludes the invoice from working capital; buyer includes it as a current liability.",
       "task": "Calculate both parties' equity price; explain the disputed item and what evidence is needed; suggest the next step and avoid double-counting it as debt and working capital.",
       "model": "Seller calculation: 120 + 8 − 25 + (11 − 14) = £100m. Buyer calculation: actual working capital £9m after the £2m liability, so 120 + 8 − 25 + (9 − 14) = £98m. Difference £2m. Check whether invoice relates to pre-completion supply, accruals, underlying contracts, ledger and agreed accounting policies; confirm SPA definitions and dispute timetable. An overdue trade payable is not automatically financial debt. Avoid counting it in both categories. Escalate unresolved classification and preserve the disputed amount in the completion-accounts process; do not assert a final price before resolution.",
       "rubric": "10 points: seller and buyer calculations 4; clear disputed item and double-count prevention 2; relevant evidence and accounting hierarchy 2; procedural next steps and caveat 2.",
@@ -1155,7 +1155,7 @@
       "title": "Acquisition financing — covenant headroom and liquidity",
       "scenario": "Fictional borrower Elm Group is preparing a financing update. Suggested time: 30 minutes. Use only the simplified contractual assumptions provided; no external legal rules are necessary.",
       "documents": "Facility £80m, £50m drawn; no other debt; unrestricted cash £10m; LTM covenant EBITDA £20m. Net leverage covenant maximum 2.5x. A proposed £15m draw funds an immediate payment, leaving cash unchanged. Downside LTM EBITDA £17m. Facility requires no existing or resulting default at drawdown, subject to the terms. Ignore fees and other adjustments.",
-      "task": "Calculate current leverage, pro forma leverage and downside leverage. Explain whether undrawn commitments equal usable liquidity, then propose a concise escalation plan.",
+      "task": "Calculate current leverage, pro forma leverage and downside leverage after the proposed draw. Explain whether undrawn commitments equal usable liquidity, then propose a concise escalation plan.",
       "model": "Current net debt £40m; leverage 2.00x. After draw and spend, debt £65m, cash £10m, net debt £55m; leverage 2.75x, above 2.5x. Downside £55m/£17m = 3.24x. Current theoretical net debt ceiling £50m, headroom £10m before EBITDA changes. Undrawn £30m is not automatically available; verify exact test date, definitions, permitted adjustments, conditions, covenant cure and waivers with counsel. Escalate before draw; model smaller draw, equity injection or negotiated waiver. Do not say default has already occurred absent operative test mechanics.",
       "rubric": "10 points: three ratios and headroom 4; distinction between commitment and availability 2; timing and documentation caveats 2; realistic mitigations and escalation 2.",
       "notice": "Original fictional exercise; not employer assessment, legal advice, actual work experience or independently reviewed training."
@@ -1164,9 +1164,9 @@
       "id": "simulation-15",
       "title": "Legal research — source conflict and event chronology",
       "scenario": "Fictional retail merger: a partner needs a two-paragraph briefing before a client call. Suggested time: 20 minutes. The excerpts below are invented, not real documents.",
-      "documents": "A. Issuer release 3 March: recommended offer announced, expected completion Q3 subject to conditions. B. Regulator update 4 June: Phase 1 concerns; undertakings may avoid reference. C. Issuer release 12 June: parties submitted remedies. D. Regulator update 18 June: regulator considers remedies potentially acceptable; consultation to follow. E. Trade newsletter 19 June: 'Deal cleared', cites D only.",
+      "documents": "A. Issuer release 3 March: recommended offer announced, expected completion Q3 subject to conditions. B. Regulator update 4 June: Phase 1 concerns; undertakings may avoid reference. C. Issuer release 11 June: parties submitted remedies. D. Regulator update 18 June: regulator considers remedies potentially acceptable; consultation to follow. E. Trade newsletter 19 June: 'Deal cleared', cites D only.",
       "task": "Write a verified chronology and short client briefing, identify the misleading claim and explain whether the newsletter independently corroborates clearance.",
-      "model": "3 March announced; 4 June concerns; 12 June remedies submitted per parties; 18 June regulator considers potential acceptability, consultation pending. The latest primary regulator statement does not establish final acceptance or clearance. Newsletter is derivative of D and its interpretation conflicts with the source. Do not advance recorded lifecycle to cleared or completed. Check later official notices, consultation, final undertakings and remaining transaction conditions. Make any Q3 estimate explicitly conditional and distinguish issuer from regulator statements.",
+      "model": "3 March announced; 4 June concerns; 11 June remedies submitted per parties; 18 June regulator considers potential acceptability, consultation pending. The latest primary regulator statement does not establish final acceptance or clearance. Newsletter is derivative of D and its interpretation conflicts with the source. Do not advance recorded lifecycle to cleared or completed. Check later official notices, consultation, final undertakings and remaining transaction conditions. Make any Q3 estimate explicitly conditional and distinguish issuer from regulator statements.",
       "rubric": "10 points: chronology with correct attribution 3; accurate lifecycle distinction 3; shared-origin analysis 2; concise practical follow-up 2.",
       "notice": "Original fictional exercise; not employer assessment, legal advice, actual work experience or independently reviewed training."
     },
