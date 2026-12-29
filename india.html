@@ -47,7 +47,7 @@
   }
   html[data-theme="dark"]{
     --bg:#0d0d10; --surface:#16161a; --surface2:#121216;
-    --ink:#f0eee7; --ink2:#aaa79d; --ink3:#6f6d65; --ink4:#4c4b45;
+    --ink:#f0eee7; --ink2:#aaa79d; --ink3:#a09d92; --ink4:#a09d92;
     --line:#26262c; --line2:#1e1e23;
     --accent:#93a6cf; --accent-soft:#1a2336;
     --green:#4cba8b; --green-soft:#12291f;
@@ -71,12 +71,12 @@
   .brand .nm{font-size:16px;letter-spacing:-.3px;line-height:1;font-family:var(--sans)}
   .brand .nm .wm{font-weight:500;color:var(--ink3)}
   .brand .nm .wm b{font-weight:700;color:var(--ink)}
-  .brand .nm .sub{display:block;font-size:8.5px;font-weight:600;color:var(--ink3);letter-spacing:1.8px;margin-top:4px;font-family:var(--sans)}
+  .brand .nm .sub{display:block;font-size:11px;font-weight:600;color:var(--ink3);letter-spacing:.08em;margin-top:4px;font-family:var(--sans)}
   .search{flex:1;max-width:460px;position:relative}
   .search input{width:100%;background:var(--bg);border:1px solid var(--line);border-radius:11px;padding:9px 84px 9px 38px;font-size:13.5px;color:var(--ink);outline:none;transition:border-color .15s,box-shadow .15s;font-family:inherit}
   .search input:focus{border-color:var(--accent);background:var(--surface);box-shadow:0 0 0 4px var(--accent-soft)}
   .search svg{position:absolute;left:13px;top:11px}
-  .search .kbd{position:absolute;right:92px;top:10px;font-size:10px;color:var(--ink4);border:1px solid var(--line);border-radius:5px;padding:0 6px;line-height:17px;font-family:var(--mono);pointer-events:none}
+  .search .kbd{position:absolute;right:92px;top:10px;font-size:11px;color:var(--ink4);border:1px solid var(--line);border-radius:5px;padding:0 6px;line-height:17px;font-family:var(--mono);pointer-events:none}
   .advbtn{font-size:11px;font-weight:600;color:var(--accent);background:var(--accent-soft);border:none;border-radius:8px;padding:5px 11px;position:absolute;right:7px;top:7px;cursor:pointer}
   .hstatus{margin-left:auto;display:flex;align-items:center;gap:14px}
   .asof{font-size:11.5px;color:var(--ink3);text-align:right;line-height:1.4;white-space:nowrap}
@@ -93,14 +93,14 @@
   .rail{border-left:1px solid var(--line);background:var(--surface);overflow-y:auto;padding:26px 18px}
 
   .ng{margin-bottom:28px}
-  .ng h4{font-size:9.5px;letter-spacing:1.8px;color:var(--ink4);text-transform:uppercase;font-weight:650;margin:0 10px 9px}
+  .ng h4{font-size:11px;letter-spacing:.08em;color:var(--ink4);text-transform:uppercase;font-weight:650;margin:0 10px 9px}
   .ni{display:flex;align-items:center;gap:10px;padding:8px 12px;border-radius:10px;cursor:pointer;color:var(--ink2);font-size:13.5px;font-weight:500;transition:.12s}
   .ni:hover{background:var(--bg);color:var(--ink)}
   .ni.active{background:var(--accent-soft);color:var(--accent);font-weight:600}
   .ni .dot{width:7px;height:7px;border-radius:3px;flex:none;opacity:.85}
   .ni .ic{width:16px;text-align:center;flex:none;font-size:12px;color:var(--ink4)}
   .ni.active .ic{color:var(--accent)}
-  .ni .ct{margin-left:auto;font-size:10.5px;font-family:var(--mono);color:var(--ink4)}
+  .ni .ct{margin-left:auto;font-size:11px;font-family:var(--mono);color:var(--ink4)}
   .ni.active .ct{color:var(--accent)}
 
   /* ---- Today band ---- */
@@ -110,7 +110,7 @@
   .dlitem .dld{font-weight:650;color:var(--amber);white-space:nowrap;font-size:11px;letter-spacing:.2px}
   .dlitem .dlt{color:var(--ink);font-weight:550;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
   .bandh{display:flex;align-items:baseline;gap:12px;margin:4px 0 14px}
-  .bandh h3{font-size:11px;letter-spacing:1.8px;text-transform:uppercase;color:var(--ink3);font-weight:650}
+  .bandh h3{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink3);font-weight:650}
   .bandh .more{font-size:12px;font-weight:600;color:var(--accent);cursor:pointer;margin-left:auto}
   .prio{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin-bottom:34px}
   .priocard{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--red);border-radius:var(--r);padding:22px 24px;cursor:pointer;box-shadow:var(--shadow);transition:.15s}
@@ -124,15 +124,15 @@
   .stat:hover{border-color:var(--accent)}
   .stat .n{font-size:32px;font-weight:600;letter-spacing:-1px;font-variant-numeric:tabular-nums;font-family:var(--serif)}
   .stat .l{font-size:11.5px;color:var(--ink2);margin-top:4px;font-weight:500}
-  .stat .d{font-size:10.5px;margin-top:5px;font-weight:550;color:var(--ink3)}
+  .stat .d{font-size:11px;margin-top:5px;font-weight:550;color:var(--ink3)}
   .stat .d.muted{color:var(--ink3)}
   .pop{position:absolute;top:calc(100% + 8px);left:0;width:360px;max-width:92vw;background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow-h);padding:10px;z-index:46;max-height:380px;overflow-y:auto;opacity:0;visibility:hidden;transform:translateY(-5px);pointer-events:none;transition:opacity .16s cubic-bezier(.2,.7,.3,1),transform .16s cubic-bezier(.2,.7,.3,1),visibility .16s}
   .stats .stat:nth-child(n+3) .pop{left:auto;right:0}
   .stat:hover .pop,.stat:focus-within .pop{opacity:1;visibility:visible;transform:none;pointer-events:auto}
-  .pop .ph{font-size:10px;text-transform:uppercase;letter-spacing:1.2px;color:var(--ink3);font-weight:650;padding:8px 10px 10px}
+  .pop .ph{font-size:11px;text-transform:uppercase;letter-spacing:1.2px;color:var(--ink3);font-weight:650;padding:8px 10px 10px}
   .pop .pr{display:flex;gap:9px;align-items:flex-start;padding:9px 10px;border-radius:9px;cursor:pointer}
   .pop .pr:hover{background:var(--bg)}
-  .pop .pr .pt{font-size:9px;font-weight:650;padding:2px 7px;border-radius:5px;flex:none;margin-top:1px}
+  .pop .pr .pt{font-size:11px;font-weight:650;padding:2px 7px;border-radius:5px;flex:none;margin-top:1px}
   .pop .pr .px{font-size:12.5px;font-weight:550;line-height:1.4}
 
   .fb{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:16px}
@@ -162,19 +162,19 @@
   .card:hover{border-color:var(--accent);box-shadow:var(--shadow-h)}
   .accentbar{position:absolute;left:0;top:18px;bottom:18px;width:3px;border-radius:0 3px 3px 0}
   .r1{display:flex;align-items:center;gap:9px;margin-bottom:12px;flex-wrap:wrap}
-  .ttype{font-size:9.5px;font-weight:650;letter-spacing:.6px;padding:3px 9px;border-radius:6px;flex:none;text-transform:uppercase}
+  .ttype{font-size:11px;font-weight:650;letter-spacing:.6px;padding:3px 9px;border-radius:6px;flex:none;text-transform:uppercase}
   .t-ma{background:var(--accent-soft);color:var(--accent)} .t-ipo{background:var(--green-soft);color:var(--green)}
   .t-pe{background:var(--purple-soft);color:var(--purple)} .t-ibc{background:var(--red-soft);color:var(--red)}
   .t-reg{background:var(--amber-soft);color:var(--amber)} .t-bank{background:var(--teal-soft);color:var(--teal)}
   .t-lit{background:var(--slate-soft);color:var(--slate)}
   .stage{font-size:11px;font-weight:550;color:var(--ink2);display:inline-flex;align-items:center;gap:6px}
   .stage .sd{width:6px;height:6px;border-radius:50%}
-  .priority{font-size:9.5px;font-weight:650;color:var(--red);letter-spacing:.5px;border:1px solid var(--red);border-radius:6px;padding:2px 8px}
-  .real{font-size:9px;font-weight:650;color:var(--green);background:var(--green-soft);padding:3px 9px;border-radius:6px;letter-spacing:.5px;cursor:help}
+  .priority{font-size:11px;font-weight:650;color:var(--red);letter-spacing:.5px;border:1px solid var(--red);border-radius:6px;padding:2px 8px}
+  .real{font-size:11px;font-weight:650;color:var(--green);background:var(--green-soft);padding:3px 9px;border-radius:6px;letter-spacing:.5px;cursor:help}
   .real.reported{background:transparent;color:var(--amber);border:1px solid var(--amber)}
-  .srcct{font-size:9.5px;font-weight:600;color:var(--ink3);background:var(--bg);padding:2px 8px;border-radius:6px;cursor:help}
-  .official{font-size:9px;font-weight:650;color:var(--teal);background:var(--teal-soft);padding:3px 9px;border-radius:6px;letter-spacing:.4px;cursor:help}
-  .age{font-size:10.5px;font-family:var(--mono);color:var(--ink4);cursor:help}
+  .srcct{font-size:11px;font-weight:600;color:var(--ink3);background:var(--bg);padding:2px 8px;border-radius:6px;cursor:help}
+  .official{font-size:11px;font-weight:650;color:var(--teal);background:var(--teal-soft);padding:3px 9px;border-radius:6px;letter-spacing:.4px;cursor:help}
+  .age{font-size:11px;font-family:var(--mono);color:var(--ink4);cursor:help}
   .cardval{margin-left:auto;font-family:var(--mono);font-size:13px;font-weight:600;color:var(--green);white-space:nowrap}
   .impl{margin:12px 0 0;padding:13px 17px;background:var(--accent-soft);border-radius:12px;font-size:13px;line-height:1.6;color:var(--ink)}
   .impl b{color:var(--accent);font-weight:650;letter-spacing:.2px}
@@ -184,10 +184,10 @@
   .fwitem.amended{border-left-color:var(--amber);background:var(--amber-soft)}
   .fwref{font-size:13.5px;font-weight:600;color:var(--ink)}
   .fwnote{font-size:12.5px;color:var(--ink2);margin-top:3px;line-height:1.6}
-  .fwtag{font-size:8.5px;font-weight:650;padding:2px 7px;border-radius:4px;margin-left:8px;text-transform:uppercase;letter-spacing:.4px;vertical-align:middle}
+  .fwtag{font-size:11px;font-weight:650;padding:2px 7px;border-radius:4px;margin-left:8px;text-transform:uppercase;letter-spacing:.4px;vertical-align:middle}
   .fwtag.amd{background:var(--amber);color:#fff} .fwtag.ctr{background:var(--accent);color:#fff}
   .webstrip{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0 0 22px;max-width:780px}
-  .webstrip-lbl{font-size:10.5px;font-weight:650;color:var(--ink3);text-transform:uppercase;letter-spacing:.7px}
+  .webstrip-lbl{font-size:11px;font-weight:650;color:var(--ink3);text-transform:uppercase;letter-spacing:.7px}
   .webchip{font-size:12px;font-weight:550;background:var(--surface);border:1px solid var(--line);border-radius:9px;padding:6px 12px;cursor:pointer;color:var(--ink2);transition:.15s}
   .webchip:hover{border-color:var(--accent);color:var(--accent)}
   .webchip b{color:var(--accent);font-weight:650}
@@ -206,10 +206,10 @@
   .cal-n{font-size:13px;color:var(--ink2);line-height:1.65;margin:6px 0 9px}
   .cal-links{display:flex;gap:9px;flex-wrap:wrap}
   @media(max-width:600px){.cal-d{width:92px}}
-  .otag{font-size:9px;font-weight:650;color:var(--teal);background:var(--teal-soft);padding:2px 8px;border-radius:5px;margin-left:7px;cursor:help}
+  .otag{font-size:11px;font-weight:650;color:var(--teal);background:var(--teal-soft);padding:2px 8px;border-radius:5px;margin-left:7px;cursor:help}
   .star{margin-left:10px;cursor:pointer;color:var(--ink4);font-size:17px;line-height:1;background:none;border:none;padding:0;z-index:2;transition:.12s}
   .star:hover{color:var(--amber)} .star.on{color:var(--amber)}
-  .cmpadd{font-size:10px;font-weight:650;color:var(--ink3);border:1px solid var(--line);background:var(--surface);border-radius:6px;padding:3px 9px;cursor:pointer;letter-spacing:.3px;transition:.12s}
+  .cmpadd{font-size:11px;font-weight:650;color:var(--ink3);border:1px solid var(--line);background:var(--surface);border-radius:6px;padding:3px 9px;cursor:pointer;letter-spacing:.3px;transition:.12s}
   .cmpadd:hover{border-color:var(--accent);color:var(--accent)}
   .cmpadd.on{background:var(--accent);border-color:var(--accent);color:#fff}
   .card h3{font-size:18.5px;font-weight:600;line-height:1.4;letter-spacing:-.2px;margin-bottom:9px;font-family:var(--serif)}
@@ -224,8 +224,8 @@
   .firms b{color:var(--ink);font-weight:600}
   .firms .fm{font-weight:600;color:var(--ink)} .firms .side{color:var(--ink3);font-size:11.5px}
   .srcrow{display:flex;align-items:center;gap:8px;margin-top:13px;flex-wrap:wrap}
-  .schip{font-size:10.5px;font-weight:550;color:var(--ink3);background:var(--surface2);border:1px solid var(--line2);padding:2px 9px;border-radius:6px}
-  .lveri{display:inline-flex;align-items:center;gap:4px;font-size:10px;font-weight:700;letter-spacing:.2px;text-transform:none;color:var(--green);background:var(--green-soft);border-radius:6px;padding:2px 8px;margin-left:8px;vertical-align:middle}
+  .schip{font-size:11px;font-weight:550;color:var(--ink3);background:var(--surface2);border:1px solid var(--line2);padding:2px 9px;border-radius:6px}
+  .lveri{display:inline-flex;align-items:center;gap:4px;font-size:11px;font-weight:700;letter-spacing:.2px;text-transform:none;color:var(--green);background:var(--green-soft);border-radius:6px;padding:2px 8px;margin-left:8px;vertical-align:middle}
   .lveri.warn{color:var(--amber);background:var(--amber-soft)}
   .stime{font-size:11px;color:var(--ink4);margin-left:auto} .go{font-size:12px;color:var(--accent);font-weight:600}
   .card:hover .go{text-decoration:underline}
@@ -238,7 +238,7 @@
   .crow .ch{flex:1;min-width:0;font-size:13.5px;font-weight:600;font-family:var(--sans);letter-spacing:-.1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .crow:hover .ch{color:var(--accent)}
   .crow .cv{font-family:var(--mono);font-size:12px;font-weight:600;color:var(--ink);white-space:nowrap;width:96px;text-align:right;flex:none}
-  .crow .cs{font-size:10.5px;color:var(--ink3);white-space:nowrap;flex:none;width:112px;display:inline-flex;align-items:center;gap:6px}
+  .crow .cs{font-size:11px;color:var(--ink3);white-space:nowrap;flex:none;width:112px;display:inline-flex;align-items:center;gap:6px}
   .crow .age{width:34px;text-align:right;flex:none}
   @media(max-width:780px){.crow .cs{display:none}.crow .cv{width:auto}.crow .ttype{min-width:0}}
 
@@ -252,7 +252,7 @@
   .dd-grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:24px;align-items:start}
   @media(max-width:900px){.dd-grid{grid-template-columns:1fr}}
   .sec{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:24px 26px;margin-bottom:18px;box-shadow:var(--shadow)}
-  .sec h4{font-size:10px;letter-spacing:1.7px;text-transform:uppercase;color:var(--ink3);font-weight:650;margin-bottom:15px}
+  .sec h4{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink3);font-weight:650;margin-bottom:15px}
   .sec p{font-size:13.5px;color:var(--ink2);line-height:1.75;margin-bottom:12px}
   .sec p:last-child{margin-bottom:0} .sec p b{color:var(--ink)}
   .firmblk{padding:14px 0;border-bottom:1px solid var(--line2)} .firmblk:last-child{border:none;padding-bottom:0}
@@ -260,7 +260,7 @@
   .firmblk .fh{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-bottom:8px}
   .firmblk .fn{font-size:14.5px;font-weight:600;color:var(--ink);font-family:var(--serif)}
   .firmblk .fn.link{cursor:pointer} .firmblk .fn.link:hover{color:var(--accent)}
-  .sidetag{font-size:10px;font-weight:600;padding:3px 10px;border-radius:7px;background:var(--accent-soft);color:var(--accent)}
+  .sidetag{font-size:11px;font-weight:600;padding:3px 10px;border-radius:7px;background:var(--accent-soft);color:var(--accent)}
   .lead{font-size:13px;color:var(--ink);margin:4px 0}
   .lead .role{color:var(--ink3);font-size:11.5px;font-weight:450}
   .teamline{font-size:12.5px;color:var(--ink2);margin-top:6px;line-height:1.7}
@@ -301,19 +301,19 @@
   .pchip{font-size:12px;font-weight:550;background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:6px 13px;color:var(--ink)}
   .pchip .pr{color:var(--ink3);font-weight:450;font-size:11px}
 
-  .rail h4{font-size:9.5px;letter-spacing:1.8px;color:var(--ink4);text-transform:uppercase;font-weight:650;margin:0 0 13px}
+  .rail h4{font-size:11px;letter-spacing:.08em;color:var(--ink4);text-transform:uppercase;font-weight:650;margin:0 0 13px}
   .blk{margin-bottom:30px}
   .lr{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--line2);font-size:13px;cursor:pointer}
   .lr:last-child{border:none} .lr:hover .fn{color:var(--accent)}
-  .lr .rk{font-family:var(--mono);color:var(--ink3);width:18px;flex:none;font-size:10.5px;font-weight:650;text-align:center}
+  .lr .rk{font-family:var(--mono);color:var(--ink3);width:18px;flex:none;font-size:11px;font-weight:650;text-align:center}
   .lr:nth-child(1) .rk,.lr:nth-child(2) .rk,.lr:nth-child(3) .rk{color:var(--accent)}
   .lr .fn{flex:1;font-weight:550;white-space:nowrap;overflow:hidden;text-overflow:ellipsis} .lr .dl{font-family:var(--mono);color:var(--ink2);font-weight:600}
   .reg{padding:11px 0;border-bottom:1px solid var(--line2);cursor:pointer} .reg:last-child{border:none}
-  .reg .when{font-size:9px;color:var(--amber);font-weight:650;text-transform:uppercase;letter-spacing:.7px}
+  .reg .when{font-size:11px;color:var(--amber);font-weight:650;text-transform:uppercase;letter-spacing:.7px}
   .reg .what{color:var(--ink);font-size:12.5px;font-weight:550;margin-top:4px;line-height:1.5} .reg:hover .what{color:var(--accent)}
   .raildl{padding:10px 0;border-bottom:1px solid var(--line2);cursor:pointer}
   .raildl:last-child{border:none}
-  .raildl .rdd{font-size:10px;font-weight:650;color:var(--amber);letter-spacing:.3px}
+  .raildl .rdd{font-size:11px;font-weight:650;color:var(--amber);letter-spacing:.3px}
   .raildl .rdt{font-size:12.5px;font-weight:550;color:var(--ink);line-height:1.5;margin-top:3px}
   .raildl:hover .rdt{color:var(--accent)}
   .cov{font-size:11.5px;color:var(--ink2);line-height:1.9}
@@ -331,14 +331,14 @@
   .modal{background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow-h);width:660px;max-width:94vw;padding:28px 30px;max-height:82vh;overflow-y:auto}
   .modal h3{font-size:20px;font-weight:600;margin-bottom:5px;font-family:var(--serif)} .modal .msub{font-size:12.5px;color:var(--ink3);margin-bottom:18px;line-height:1.6}
   .frow{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}
-  .fld label{font-size:10.5px;font-weight:650;color:var(--ink3);text-transform:uppercase;letter-spacing:.8px;display:block;margin-bottom:6px}
+  .fld label{font-size:11px;font-weight:650;color:var(--ink3);text-transform:uppercase;letter-spacing:.8px;display:block;margin-bottom:6px}
   .fld select,.fld input{width:100%;background:var(--bg);border:1px solid var(--line);border-radius:9px;padding:9px 12px;font-size:13px;color:var(--ink);font-family:inherit;outline:none}
   .fld select:focus,.fld input:focus{border-color:var(--accent)}
   .mact{display:flex;gap:10px;margin-top:20px;justify-content:flex-end}
   .mbtn{padding:9px 18px;border-radius:10px;font-size:13px;font-weight:600;cursor:pointer;border:1px solid var(--line);background:var(--surface);color:var(--ink2)}
   .mbtn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
   .methsec{margin-bottom:18px}
-  .methsec h5{font-size:10.5px;letter-spacing:1.5px;text-transform:uppercase;color:var(--ink3);font-weight:650;margin-bottom:6px}
+  .methsec h5{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink3);font-weight:650;margin-bottom:6px}
   .methsec p{font-size:13px;color:var(--ink2);line-height:1.7}
   .methsec p b{color:var(--ink)}
 
@@ -347,26 +347,26 @@
   @media(max-width:900px){.anwrap{grid-template-columns:1fr}}
   .anrow{display:flex;align-items:center;gap:10px;padding:7px 0;font-size:13px;cursor:pointer}
   .anrow:hover .anlabel{color:var(--accent)}
-  .anrank{font-family:var(--mono);color:var(--ink4);width:18px;flex:none;font-size:10.5px}
+  .anrank{font-family:var(--mono);color:var(--ink4);width:18px;flex:none;font-size:11px}
   .anlabel{width:180px;flex:none;font-weight:550;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .anbar{height:12px;border-radius:6px;background:var(--accent);min-width:4px;opacity:.8}
   .anval{font-family:var(--mono);font-weight:600;color:var(--ink2);font-size:11.5px;white-space:nowrap}
   /* pipeline */
   .pipe{display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:14px;align-items:start}
   .pcol{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px;box-shadow:var(--shadow)}
-  .pcol h5{font-size:10.5px;letter-spacing:.8px;text-transform:uppercase;font-weight:650;margin-bottom:12px;display:flex;align-items:center;gap:8px}
+  .pcol h5{font-size:11px;letter-spacing:.8px;text-transform:uppercase;font-weight:650;margin-bottom:12px;display:flex;align-items:center;gap:8px}
   .pcol h5 .ct{margin-left:auto;font-family:var(--mono);color:var(--ink3)}
   .pitem{padding:11px 13px;border:1px solid var(--line2);border-radius:11px;margin-bottom:9px;cursor:pointer;transition:.15s}
   .pitem:hover{border-color:var(--accent);background:var(--surface2)}
   .pitem .ph{font-size:12.5px;font-weight:550;line-height:1.45}
-  .pitem .pm{font-size:10.5px;color:var(--ink3);margin-top:6px;display:flex;gap:7px;flex-wrap:wrap;align-items:center}
+  .pitem .pm{font-size:11px;color:var(--ink3);margin-top:6px;display:flex;gap:7px;flex-wrap:wrap;align-items:center}
   /* regulatory */
   .regc{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--amber);border-radius:var(--r);padding:24px 28px;margin-bottom:16px;box-shadow:var(--shadow)}
   .regc .rt{font-size:18px;font-weight:600;letter-spacing:-.2px;margin-bottom:6px;font-family:var(--serif);line-height:1.35}
   .regc .rmeta{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
   .regc .rpill{font-size:11px;font-weight:550;padding:3px 10px;border-radius:7px;background:var(--bg);border:1px solid var(--line);color:var(--ink2)}
   .regc .rpill.dead{color:var(--amber);background:var(--amber-soft);border-color:transparent}
-  .regc .rlab{font-size:9.5px;font-weight:650;text-transform:uppercase;letter-spacing:.8px;color:var(--ink3);margin-top:13px}
+  .regc .rlab{font-size:11px;font-weight:650;text-transform:uppercase;letter-spacing:.8px;color:var(--ink3);margin-top:13px}
   .regc p{font-size:13.5px;color:var(--ink2);line-height:1.7;margin-top:4px}
   .regc .ract{color:var(--ink);font-weight:550}
   /* regulatory library */
@@ -377,7 +377,7 @@
   .lawcard{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:22px 24px;margin-bottom:14px;box-shadow:var(--shadow)}
   .lawcard .lt{font-size:16px;font-weight:600;letter-spacing:-.2px;font-family:var(--serif)}
   .lawcard .lg{font-size:13px;color:var(--ink2);margin-top:5px;line-height:1.65}
-  .lawkeylbl{font-size:9.5px;font-weight:650;text-transform:uppercase;letter-spacing:.8px;color:var(--ink3);margin-top:14px;margin-bottom:6px}
+  .lawkeylbl{font-size:11px;font-weight:650;text-transform:uppercase;letter-spacing:.8px;color:var(--ink3);margin-top:14px;margin-bottom:6px}
   .keyrow{display:flex;gap:13px;padding:7px 0;border-bottom:1px solid var(--line2);font-size:12.5px}
   .keyrow:last-child{border:none}
   .keys{font-family:var(--mono);font-weight:600;color:var(--accent);white-space:normal;flex:none;width:152px;font-size:11.5px}
@@ -400,7 +400,7 @@
   .lpro-b b{color:var(--ink)}
   .amdc{display:flex;gap:15px;padding:11px 0;border-bottom:1px solid var(--line2)}
   .amdc:last-child{border:none}
-  .amdc-d{font-size:10.5px;font-weight:650;color:var(--amber);flex:none;width:112px;text-transform:uppercase;letter-spacing:.5px;line-height:1.7}
+  .amdc-d{font-size:11px;font-weight:650;color:var(--amber);flex:none;width:112px;text-transform:uppercase;letter-spacing:.5px;line-height:1.7}
   .amdc-b{font-size:13.5px;color:var(--ink2);line-height:1.7}
   .amdc-b b{color:var(--ink)}
   ul.play{margin:0;padding-left:20px}
@@ -408,10 +408,10 @@
   ul.play li::marker{color:var(--accent)}
   ul.play.pit li::marker{color:var(--amber)}
   @media(max-width:600px){.lpro-s{width:118px}}
-  .rev{font-size:9px;font-weight:650;color:var(--green);background:var(--green-soft);padding:3px 9px;border-radius:6px;letter-spacing:.4px}
+  .rev{font-size:11px;font-weight:650;color:var(--green);background:var(--green-soft);padding:3px 9px;border-radius:6px;letter-spacing:.4px}
   .stk{display:flex;gap:15px;padding:11px 0;border-bottom:1px solid var(--line2)}
   .stk:last-child{border:none}
-  .stk-l{font-size:10px;font-weight:650;text-transform:uppercase;letter-spacing:.6px;color:var(--ink3);flex:none;width:142px;padding-top:3px}
+  .stk-l{font-size:11px;font-weight:650;text-transform:uppercase;letter-spacing:.6px;color:var(--ink3);flex:none;width:142px;padding-top:3px}
   .stk-v{font-size:13.5px;color:var(--ink);line-height:1.7;flex:1}
   .stk-v ul li{font-size:13px;color:var(--ink2);margin-bottom:6px}
   .trigrow{display:flex;gap:15px;padding:11px 0;border-bottom:1px solid var(--line2)}
@@ -434,7 +434,7 @@
   .moverow .mv-what{color:var(--ink2);font-size:12.5px;margin-top:3px}
   .mv-right{display:flex;flex-direction:column;align-items:flex-end;gap:5px;flex:none}
   .mv-date{font-size:11px;color:var(--ink3)}
-  .mtype{font-size:9px;font-weight:650;text-transform:uppercase;letter-spacing:.5px;padding:3px 9px;border-radius:6px}
+  .mtype{font-size:11px;font-weight:650;text-transform:uppercase;letter-spacing:.5px;padding:3px 9px;border-radius:6px}
   .savebtn{font-size:11.5px;font-weight:600;color:var(--accent);background:var(--accent-soft);border:none;border-radius:8px;padding:6px 12px;cursor:pointer;margin-left:8px}
   .delx{margin-left:auto;color:var(--ink3);cursor:pointer;font-weight:600}
   .delx:hover{color:var(--red)}
@@ -445,7 +445,7 @@
   .hero .hsub{font-size:15px;color:var(--ink2);line-height:1.7;max-width:740px;margin-bottom:22px}
   .hero .hprops{display:grid;grid-template-columns:repeat(auto-fit,minmax(225px,1fr));gap:14px;margin-bottom:22px}
   .hero .hp{border:1px solid var(--line2);border-radius:14px;padding:14px 17px;background:var(--surface2)}
-  .hero .hp b{display:block;font-size:9.5px;text-transform:uppercase;letter-spacing:1.1px;color:var(--accent);margin-bottom:5px}
+  .hero .hp b{display:block;font-size:11px;text-transform:uppercase;letter-spacing:1.1px;color:var(--accent);margin-bottom:5px}
   .hero .hp span{font-size:12.5px;color:var(--ink2);line-height:1.6}
   .hero .hcta{display:flex;gap:10px;flex-wrap:wrap}
   .hero .hcta .abtn{padding:10px 18px;font-size:12.5px;border-radius:11px}
@@ -463,7 +463,7 @@
   .cmptbl .cmprow{display:grid;grid-template-columns:150px repeat(var(--cols),minmax(220px,1fr));border-bottom:1px solid var(--line2)}
   .cmptbl .cmprow:last-child{border-bottom:none}
   .cmptbl .cmprow.hd{background:var(--surface2);border-bottom:1px solid var(--line)}
-  .cmpk{font-size:10px;font-weight:650;text-transform:uppercase;letter-spacing:.8px;color:var(--ink3);padding:13px 15px;border-right:1px solid var(--line2)}
+  .cmpk{font-size:11px;font-weight:650;text-transform:uppercase;letter-spacing:.8px;color:var(--ink3);padding:13px 15px;border-right:1px solid var(--line2)}
   .cmpv{font-size:13px;color:var(--ink2);padding:13px 15px;border-right:1px solid var(--line2);line-height:1.6}
   .cmpv:last-child{border-right:none}
   .cmpv b{color:var(--ink)}
@@ -505,7 +505,7 @@
   /* Verification ladder - glyph + LABEL + colour (three channels, colour-blind safe) */
   .real.reported::before{content:"◔ ";font-weight:700}
   .official::before{content:"⛉ ";font-weight:700}
-  .priority::before{content:"▲ ";font-size:8px;vertical-align:1px}
+  .priority::before{content:"▲ ";font-size:11px;vertical-align:1px}
 
   /* Fiducial verification motif - presides over every empty state (themes via currentColor) */
   .empty{text-align:center}
@@ -522,7 +522,7 @@
 
   /* Confidence meter - quantifies evidentiary strength per deal */
   .confm{display:flex;align-items:center;gap:11px;flex-wrap:wrap;margin:0 0 16px;padding:11px 15px;border:1px solid var(--line);border-radius:var(--r-sm);background:var(--surface2)}
-  .confm-l{font-family:var(--mono);font-size:10px;letter-spacing:1px;text-transform:uppercase;color:var(--ink3)}
+  .confm-l{font-family:var(--mono);font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--ink3)}
   .confm-bar{display:inline-flex;gap:3px}
   .confm-bar .cseg{width:20px;height:6px;border-radius:2px;background:var(--line)}
   .confm-bar .cseg.on{background:var(--green)}
@@ -650,9 +650,55 @@
 /* Shared brand accents; preserve dark-mode contrast and semantic colours. */
 html[data-theme="light"] header{border-top:3px solid var(--clt-brand,#16243f)}html[data-theme="light"] .brand .nm .wm{color:var(--clt-brand,#16243f)}html[data-theme="light"] .ni.active{background:var(--clt-brand-tint,#edf1f7);color:var(--clt-brand,#16243f);box-shadow:inset 3px 0 var(--clt-brand,#16243f)}html[data-theme="light"] .ni.active .ic,html[data-theme="light"] .ni.active .ct{color:var(--clt-brand,#16243f)}html[data-theme="light"] .advbtn{background:var(--clt-brand-tint,#edf1f7);color:var(--clt-brand,#16243f)}html[data-theme="light"] .briefbtn{background:var(--clt-brand,#16243f);border-color:var(--clt-brand,#16243f)}
 /* Mobile header: separate search row, keep jurisdiction switch and theme accessible. */
-@media(max-width:780px){header{display:grid;grid-template-columns:auto minmax(0,1fr) auto;grid-template-rows:auto auto;gap:8px;height:auto;padding:9px 12px;align-items:center}.navtoggle{grid-column:1;grid-row:1}.brand{grid-column:2;grid-row:1;min-width:0;gap:6px}.brand .nm{min-width:0;overflow-wrap:anywhere}.brand .nm .wm{font-size:14px}.brand img{width:28px;height:28px}.brand .sub{display:none}.search{grid-column:1/-1;grid-row:2;width:100%;min-width:0;max-width:none}.search input{min-width:0;padding-right:12px;min-height:44px}.hstatus{grid-column:3;grid-row:1;gap:5px;margin-left:0;min-width:0}.hstatus #briefOpen{display:none}.hstatus a[aria-label="Switch to United Kingdom intelligence"]{display:inline-flex;align-items:center;min-height:36px;padding:7px;font-size:0}.hstatus a[aria-label="Switch to United Kingdom intelligence"]::after{content:"UK ↗";font-size:12px}.wrap{grid-template-columns:minmax(0,1fr)}.main{min-width:0;max-width:100%;overflow-wrap:anywhere}.toolbar{flex-wrap:wrap}.main .stats,.main .feed,.main .card,.main .dd-grid{min-width:0}.main .dd-grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:780px){header{display:grid;grid-template-columns:auto minmax(0,1fr) auto;grid-template-rows:auto auto;gap:8px;height:auto;padding:9px 12px;align-items:center}.navtoggle{grid-column:1;grid-row:1}.brand{grid-column:2;grid-row:1;min-width:0;gap:6px}.brand .nm{min-width:0;overflow-wrap:anywhere}.brand .nm .wm{font-size:14px}.brand img{width:28px;height:28px}.brand .sub{display:none}.search{grid-column:1/-1;grid-row:2;width:100%;min-width:0;max-width:none}.search input{min-width:0;padding-right:12px;min-height:44px}.hstatus{grid-column:3;grid-row:1;gap:5px;margin-left:0;min-width:0}.hstatus #briefOpen{display:none}.hstatus a[aria-label="Switch to United Kingdom intelligence"]{display:inline-flex;align-items:center;min-height:36px;padding:7px;font-size:0}.hstatus a[aria-label="Switch to United Kingdom intelligence"]::after{content:"UK";font-size:12px}.wrap{grid-template-columns:minmax(0,1fr)}.main{min-width:0;max-width:100%;overflow-wrap:anywhere}.toolbar{flex-wrap:wrap}.main .stats,.main .feed,.main .card,.main .dd-grid{min-width:0}.main .dd-grid{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:360px){header{padding:8px;gap:5px}.brand .nm .wm{font-size:12px}.brand img{width:25px;height:25px}}
 #seo-snapshot a,.main p a,.main li a{text-decoration:underline;text-underline-offset:2px}#seo-snapshot [style*="color:#8e897c"]{color:var(--ink3)!important}
+
+/* ===================== WORKING LAYOUT =====================
+   Links inside cards, bounded grids, readable type, keyboard states. */
+.hl{color:inherit;text-decoration:none}.hl:hover{text-decoration:underline;text-underline-offset:3px}
+a.ni,a.stat,a.lr,a.reg,a.raildl,a.doc,a.moverow,a.dlitem,a.webchip,a.back{color:inherit;text-decoration:none}a.ni{color:var(--ink2)}a.webchip{color:var(--ink2)}
+a.stat{display:block}a.stat>span,a.reg>span,a.raildl>span{display:block}a.raildl,a.reg{display:block}.raildl small{display:block;color:var(--ink3);font-size:12px;font-weight:450}
+.lr:nth-child(-n+3) .fn{color:inherit}.railmore{display:inline-block;margin-top:10px;font-size:12px;font-weight:600}
+button.back,button.more,button.clearf,.linkbtn{background:none;border:0;font:inherit;padding:0;cursor:pointer}button.back{font-size:13px;font-weight:550;color:var(--ink2);margin-bottom:18px}
+button.more{font-size:12px;font-weight:600;color:var(--accent);margin-left:auto}button.clearf{font-size:12px;font-weight:600;color:var(--accent);margin-left:auto}.linkbtn{color:var(--accent);font-weight:650;text-decoration:underline;text-underline-offset:2px}
+a.more{text-decoration:none}
+.anwrap{grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr))}.anwrap>.sec{min-width:0;margin-bottom:0}.anrow{min-width:0}.anrow.flat{cursor:default}.anrow.flat:hover .anlabel{color:inherit}
+.anlabel{width:auto;flex:0 1 44%;min-width:0}.antrack{flex:1 1 0;min-width:24px;display:block}.anbar{display:block;border-radius:2px;height:10px}.anval{margin-left:auto}
+.delx{background:none;border:0;font:inherit;font-size:12.5px;cursor:pointer}button.chip{font-family:inherit}
+.frow.three{grid-template-columns:repeat(3,minmax(0,1fr));max-width:660px;margin-bottom:10px}
+.also{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 16px;font-size:12px;color:var(--ink3)}
+.outlinks{list-style:none;padding:0}.outlinks li{padding:9px 0;border-bottom:1px solid var(--line2);font-size:13.5px;line-height:1.5}.outlinks li>a{color:var(--ink);font-weight:550;text-decoration:none}.outlinks li>a:hover{color:var(--accent);text-decoration:underline}.outlinks li>span{color:var(--ink3);font-size:12px;margin-left:6px}.outlinks .lawchip{margin-left:6px;display:inline-block}
+.morelinks summary{cursor:pointer;font-weight:600;color:var(--accent);padding:12px 0;font-size:13px}
+.calh{font:600 18px/1.4 var(--serif);margin:26px 0 4px;color:var(--ink)}.calh:first-of-type{margin-top:0}
+.docwhy{display:block;font-size:11.5px;color:var(--ink3);font-weight:500}
+.firmsum{margin-top:18px;max-width:700px}.firmsum .mv{font-weight:500}
+.mvf{margin-left:auto;font-size:12.5px;color:var(--ink3)}
+.empty{line-height:1.8}.empty a:not(.abtn){text-decoration:underline}
+.crow .cmpadd{font-weight:550}.crow{min-height:48px}.crow .ttype{min-width:88px}
+.star{min-width:28px;min-height:28px}.cmpadd{min-height:26px}
+.kbd{display:none}.search .kbd{display:none}
+[role="link"]{cursor:pointer}
+.main:focus{outline:none!important}
+/* One set of corner sizes. Pills are for status only. */
+.search input,.advbtn,.methlink,.icbtn,.abtn,.tsel,.seg,.toolbar,.moverow,.pitem,.dlitem,.doc,.webchip,.mbtn,.brief-form input,.brief-form button,.navtoggle{border-radius:6px}.modal{border-radius:10px}.fwitem.central,.fwitem.amended,.srcitem .sblurb{border-radius:0 4px 4px 0}.impl{border-radius:6px}.hero,.brief-cta{border-radius:8px}
+html[data-theme="dark"] .clt-wordmark{content:url(/brand/wordmark-dark.svg)}
+@media(min-width:781px){.search{max-width:620px;min-width:260px}.hstatus{gap:10px}.asof #asofsub{display:none}}
+@media(min-width:781px) and (max-width:1500px){#methOpen{display:none}}
+@media(min-width:781px) and (max-width:1120px){#briefOpen,.hstatus a[href="academy.html"]{display:none}}
+@media(max-width:780px){
+  .frow.three{grid-template-columns:1fr}.crow{flex-wrap:wrap;row-gap:4px;padding:11px 12px}.crow .ch{order:-1;flex:1 0 100%;white-space:normal;font-size:14px;line-height:1.4}.crow .cs{display:inline-flex;width:auto}.crow .cv{margin-left:auto}.crow .star{margin-left:auto}.crow .cv+.cs{order:-1}.crow .cs{order:0}.crow{contain-intrinsic-size:auto 84px}
+  .star{min-width:44px;min-height:40px;margin-left:0}.toolbar .tcount{flex:1 0 100%}
+  .moverow{flex-wrap:wrap}.moverow .mv-avatar{display:none}.moverow .mv-main{flex:1 0 100%}
+  .calrow{flex-direction:column;gap:2px}.cal-d{width:auto}
+  .cmptbl .cmprow{grid-template-columns:104px repeat(var(--cols),minmax(180px,1fr))}
+  .mvf{margin-left:0}
+}
+.crow .ch{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;line-height:1.4}.crow .cs{width:auto;min-width:92px}.crow .cv{width:auto;min-width:72px}.crow .age{width:28px}
+.prio{grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr))}.priocard{padding:18px 20px}
+.cmpk{letter-spacing:0;overflow-wrap:normal}.cmpk,.cmptbl .cmpv{min-width:0}
+@media(max-width:780px){.brand .nm .sub{display:none}.crow .ch{-webkit-line-clamp:3}.crow .cs{min-width:0}.crow .cv{min-width:0}}
+@media print{.webstrip,.back,.cmpadd,.star,.ovl,.navbackdrop,.footnav,#thinNote{display:none!important}html,body{height:auto}.dd-grid{display:block}.sec{break-inside:avoid;box-shadow:none;border-color:#ccc}.sec a[href^="http"]::after{content:" (" attr(href) ")";font-size:10px;word-break:break-all}}
 </style>
 </head>
 <body>
@@ -662,18 +708,18 @@ html[data-theme="light"] header{border-top:3px solid var(--clt-brand,#16243f)}ht
   <a class="brand" href="/india.html" aria-label="CorpLawTracker India home"><img src="/brand/icon.svg" alt="" width="32" height="32"><div class="nm"><img class="clt-wordmark" src="/brand/wordmark.svg" alt="CorpLawTracker" width="178" height="24"><span class="sub">LEGAL &amp; COMMERCIAL INTELLIGENCE · INDIA</span></div></a>
   <div class="search">
     <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#8b93a3" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4-4"/></svg>
-    <label for="q" class="sr-only">Search deals, firms, partners and rules</label>
-    <input id="q" type="search" autocomplete="off" placeholder="Ask a standing question - party, firm, partner, rule…">
+    <label for="q" class="sr-only">Search deals, companies, law firms, partners and statutes</label>
+    <input id="q" type="search" autocomplete="off" placeholder="Search deals, companies, firms, partners">
     <span class="kbd">⌘K</span>
     <button class="advbtn" id="advOpen">Advanced</button>
   </div>
   <div class="hstatus">
     <div class="asof"><b><span class="okdot"></span><span id="updated">Updated 29 Dec 2026</span></b><span id="asofsub">Source collection status is independently monitored</span></div>
-    <button class="briefbtn" id="briefOpen" title="Get the daily intelligence brief">✉ Get the brief</button>
-    <a class="methlink" href="/" style="background:var(--accent);color:white;border-color:var(--accent)" aria-label="Switch to United Kingdom intelligence">UK edition ↗</a>
-    <a class="methlink" href="academy.html" style="background:var(--accent);border-color:var(--accent);color:#fff;text-decoration:none">India Academy ↗</a>
+    <button class="briefbtn" id="briefOpen">Daily brief</button>
+    <a class="methlink" href="/" aria-label="Switch to United Kingdom intelligence">UK edition</a>
+    <a class="methlink" href="academy.html">Academy</a>
     <button class="methlink" id="methOpen">Methodology</button>
-    <button class="icbtn" id="theme" title="Dark / light mode">◐</button>
+    <button class="icbtn" id="theme" aria-label="Switch between light and dark mode" title="Light or dark mode"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 1.8a6.2 6.2 0 0 1 0 12.4z" fill="currentColor"/></svg></button>
   </div>
 </header>
 <div class="navbackdrop" id="navBackdrop"></div>
@@ -807,9 +853,9 @@ html[data-theme="light"] header{border-top:3px solid var(--clt-brand,#16243f)}ht
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Latest Indian corporate deals | CorpLawTracker","itemListElement":[{"@type":"ListItem","position":1,"url":"https://www.corplawtracker.com/d/BSE-rss-320a8b48488038aca65d1a.html","name":"Health X Platform Ltd (533259)"},{"@type":"ListItem","position":2,"url":"https://www.corplawtracker.com/d/shardul-amarchand-mangaldas-khaitan-co-sr-associates-act-on-oravel-stays-3350-crore-ipo.html","name":"Shardul Amarchand Mangaldas, Khaitan & Co, S&R Associates act on Oravel Stays ₹3,350 crore IPO"},{"@type":"ListItem","position":3,"url":"https://www.corplawtracker.com/d/saraf-and-partners-advises-brookfield-business-corporation-on-the-india-carve-out-and-restructuring-of-multiplex-group.html","name":"Saraf and Partners advises Brookfield Business Corporation on the India carve-out and restructuring of Multiplex Group"},{"@type":"ListItem","position":4,"url":"https://www.corplawtracker.com/d/bharucha-kanga-co-act-on-swaraj-green-power-and-fuel-1100-crore-proposed-ipo.html","name":"Bharucha, Kanga & Co act on Swaraj Green Power and Fuel ₹1,100 crore proposed IPO"},{"@type":"ListItem","position":5,"url":"https://www.corplawtracker.com/d/cyril-amarchand-mangaldas-dsk-legal-act-on-skf-engineerings-acquisition-of-luberr.html","name":"Cyril Amarchand Mangaldas, DSK Legal act on SKF Engineering's acquisition of Luberr"},{"@type":"ListItem","position":6,"url":"https://www.corplawtracker.com/d/cyril-amarchand-mangaldas-tta-hogan-lovells-cadwalader-act-on-capri-loans-3500-crore-qip.html","name":"Cyril Amarchand Mangaldas, TT&A, Hogan Lovells Cadwalader act on Capri Loans ₹3,500 crore QIP"},{"@type":"ListItem","position":7,"url":"https://www.corplawtracker.com/d/khaitan-co-advises-lead-investor-unbound-on-tbx-30-million-series-c-fundraise.html","name":"Shardul Amarchand Mangaldas, Khaitan & Co, Argus Partners act on TBX $30 million Series C fundraise"},{"@type":"ListItem","position":8,"url":"https://www.corplawtracker.com/d/desai-diwanji-tta-act-on-shapoorji-pallonji-groups-390-million-fundraise.html","name":"Desai & Diwanji, TT&A act on Shapoorji Pallonji group's $390 million fundraise"},{"@type":"ListItem","position":9,"url":"https://www.corplawtracker.com/d/cyril-amarchand-mangaldas-sr-associates-sidley-austin-act-on-fibe-1418-crore-ipo.html","name":"Cyril Amarchand Mangaldas, S&R Associates, Sidley Austin act on Fibe ₹1,418 crore IPO"},{"@type":"ListItem","position":10,"url":"https://www.corplawtracker.com/d/cyril-amarchand-mangaldas-jsa-khaitan-co-act-on-atomberg-1329-crore-ipo.html","name":"Cyril Amarchand Mangaldas, JSA, Khaitan & Co act on Atomberg ₹1,329 crore IPO"},{"@type":"ListItem","position":11,"url":"https://www.corplawtracker.com/d/cyril-amarchand-mangaldas-advises-elevation-capital-on-2000-crore-paytm-share-sale.html","name":"Cyril Amarchand Mangaldas advises Elevation Capital on ~₹2,000 crore PayTM share sale"},{"@type":"ListItem","position":12,"url":"https://www.corplawtracker.com/d/cms-induslaw-advises-nabard-on-securing-200-million-financing-from-aiib.html","name":"CMS INDUSLAW advises NABARD on securing $200 million financing from AIIB"},{"@type":"ListItem","position":13,"url":"https://www.corplawtracker.com/d/khaitan-co-advises-megaport-on-acquisition-of-aryaka-networks.html","name":"Khaitan & Co advises Megaport on acquisition of Aryaka Networks"},{"@type":"ListItem","position":14,"url":"https://www.corplawtracker.com/d/dsk-legal-jsa-synapse-lexstart-act-on-creme-castle-series-a-fundraise.html","name":"DSK Legal, JSA, Synapse, LexStart act on Creme Castle Series A fundraise"},{"@type":"ListItem","position":15,"url":"https://www.corplawtracker.com/d/khaitan-co-azb-act-on-rafael-advanced-defense-systems-centum-electronics-joint-venture.html","name":"Khaitan & Co, AZB act on Rafael Advanced Defense Systems - Centum Electronics joint venture"},{"@type":"ListItem","position":16,"url":"https://www.corplawtracker.com/d/kwality-walls-scoops-up-637-majority-stake-in-go-zero-anagram-partners-sr-associates-advise.html","name":"Kwality Wall’s scoops up 63.7% majority stake in Go Zero; Anagram Partners, S&R Associates advise"},{"@type":"ListItem","position":17,"url":"https://www.corplawtracker.com/d/cam-trilegal-jsa-sidley-austin-act-on-veritas-finance-1183-crore-ipo.html","name":"CAM, Trilegal, JSA, Sidley Austin act on Veritas Finance ₹1,183 crore IPO"},{"@type":"ListItem","position":18,"url":"https://www.corplawtracker.com/d/luthra-advises-hudco-on-sanctioning-5000-crore-to-adani-urban-developers-for-dharavi-redevelopment-project.html","name":"Luthra advises HUDCO on sanctioning ₹5,000 crore to Adani Urban Developers for Dharavi Redevelopment Project"},{"@type":"ListItem","position":19,"url":"https://www.corplawtracker.com/d/khaitan-co-trilegal-linklaters-act-on-incred-holding-1494-crore-ipo.html","name":"Khaitan & Co, Trilegal, Linklaters act on InCred Holding ₹1,494 crore IPO"},{"@type":"ListItem","position":20,"url":"https://www.corplawtracker.com/d/khaitan-co-acts-on-constl-550-crore-fundraise.html","name":"Khaitan & Co acts on Constl ₹550 crore fundraise"},{"@type":"ListItem","position":21,"url":"https://www.corplawtracker.com/d/khaitan-co-jsa-hogan-lovells-cadwalader-act-on-lalbaba-engineering-967-crore-ipo.html","name":"Khaitan & Co, JSA, Hogan Lovells Cadwalader act on Lalbaba Engineering ₹967 crore IPO"},{"@type":"ListItem","position":22,"url":"https://www.corplawtracker.com/d/trilegal-advises-circulate-capital-on-31-million-equity-investment-commitment-in-sree-sumangala.html","name":"Trilegal advises Circulate Capital on $31 million equity investment commitment in Sree Sumangala"},{"@type":"ListItem","position":23,"url":"https://www.corplawtracker.com/d/antares-legal-acts-on-samhi-hotels-marriott-international-collaboration-to-introduce-outdoor-collection-by-marriott-bonv.html","name":"Antares Legal acts on SAMHI Hotels - Marriott International collaboration to introduce Outdoor Collection by Marriott Bonvoy"},{"@type":"ListItem","position":24,"url":"https://www.corplawtracker.com/d/cyril-amarchand-mangaldas-sr-associates-linklaters-act-on-integris-medtech-1112-crore-ipo.html","name":"Cyril Amarchand Mangaldas, S&R Associates, Linklaters act on Integris Medtech ₹1,112 crore IPO"},{"@type":"ListItem","position":25,"url":"https://www.corplawtracker.com/d/trilegal-advises-style-union-on-485-crore-series-e-fundraise.html","name":"Trilegal advises Style Union on ₹485 crore Series E fundraise"},{"@type":"ListItem","position":26,"url":"https://www.corplawtracker.com/d/vertices-partners-advises-nepra-on-securing-110-crore-investment-from-pidg.html","name":"VERTICES PARTNERS advises NEPRA on securing ₹110 crore investment from PIDG"},{"@type":"ListItem","position":27,"url":"https://www.corplawtracker.com/d/khaitan-co-advises-sita-on-india-leg-of-acquisition-of-flightscape-from-cae-inc.html","name":"Khaitan & Co advises SITA on India leg of acquisition of Flightscape from CAE Inc"},{"@type":"ListItem","position":28,"url":"https://www.corplawtracker.com/d/nse-SWARAJENG-17-Dec-2026182854.html","name":"Swaraj Engines Limited: Action(s) initiated or orders passed"},{"@type":"ListItem","position":29,"url":"https://www.corplawtracker.com/d/khaitan-co-trilegal-hogan-lovells-cadwalader-act-on-milestone-gears-975-crore-ipo.html","name":"Khaitan & Co, Trilegal, Hogan Lovells Cadwalader act on Milestone Gears ₹975 crore IPO"},{"@type":"ListItem","position":30,"url":"https://www.corplawtracker.com/d/shardul-amarchand-mangaldas-advises-evonile-pharma-on-884-crore-rights-issue.html","name":"Shardul Amarchand Mangaldas advises Evonile Pharma on ₹884 crore rights issue"},{"@type":"ListItem","position":31,"url":"https://www.corplawtracker.com/d/resolt-partners-advises-ixigo-on-150-million-majority-acquisition-and-open-offer-of-yatra-india.html","name":"Resolüt Partners advises ixigo on ~$150 million majority acquisition and open offer of Yatra India"},{"@type":"ListItem","position":32,"url":"https://www.corplawtracker.com/d/azb-shardul-amarchand-mangaldas-sidley-austin-act-on-au-small-finance-bank-6000-crore-qip.html","name":"AZB, Shardul Amarchand Mangaldas, Sidley Austin act on AU Small Finance Bank ₹6,000 crore QIP"},{"@type":"ListItem","position":33,"url":"https://www.corplawtracker.com/d/luthra-advises-consortium-of-lenders-on-1891-crore-financing-for-hybrid-renewable-energy-project-in-karnataka.html","name":"Luthra advises consortium of lenders on ₹1,891 crore financing for hybrid renewable energy project in Karnataka"},{"@type":"ListItem","position":34,"url":"https://www.corplawtracker.com/d/BSE-rss-fe81d996341ec96fc87601.html","name":"MRO-Tek Networks Ltd (532376)"},{"@type":"ListItem","position":35,"url":"https://www.corplawtracker.com/d/BSE-rss-13d5d08d43359f437113df.html","name":"MRO-Tek Networks Ltd (532376)"},{"@type":"ListItem","position":36,"url":"https://www.corplawtracker.com/d/BSE-rss-443060dda3e7cfe8332887.html","name":"Trident Lifeline Ltd (543616)"},{"@type":"ListItem","position":37,"url":"https://www.corplawtracker.com/d/BSE-rss-fc0491b9154d792e06035e.html","name":"Trident Lifeline Ltd (543616)"},{"@type":"ListItem","position":38,"url":"https://www.corplawtracker.com/d/BSE-rss-f63904a6960755645daef2.html","name":"Bharat Agri Fert & Realty Ltd (531862)"},{"@type":"ListItem","position":39,"url":"https://www.corplawtracker.com/d/BSE-rss-d50acb940c0339ed82ca0f.html","name":"JK Paper Ltd (532162)"},{"@type":"ListItem","position":40,"url":"https://www.corplawtracker.com/d/nse-DEVX-15-Dec-2026115104.html","name":"Dev Accelerator Limited: Allotment of Securities"}]}</script></section>
 <!-- Keep the source-linked snapshot visible until the live app replaces it. --><!--PRERENDER-END--></div>
   <div class="rail">
-    <div class="blk"><h4>Deadlines</h4><div id="raildl"></div></div>
-    <div class="blk"><h4>Observed mandates · tracked records</h4><div id="league"></div></div>
-    <div class="blk"><h4>Regulatory Radar</h4><div id="radar"></div></div>
+    <div class="blk"><h4>Upcoming deadlines</h4><div id="raildl"></div></div>
+    <div class="blk"><h4>Counsel named most often</h4><div id="league"></div></div>
+    <div class="blk"><h4>Latest regulatory records</h4><div id="radar"></div></div>
     <div class="blk"><h4>Coverage &amp; Method</h4><div class="cov" id="cov"></div></div>
   </div>
 </div>
@@ -817,20 +863,25 @@ html[data-theme="light"] header{border-top:3px solid var(--clt-brand,#16243f)}ht
 <div class="ovl" id="adv">
   <div class="modal" role="dialog" aria-modal="true" aria-labelledby="advTitle">
     <h3 id="advTitle">Advanced search</h3>
-    <div class="msub">Combine filters into a standing question - e.g. every deal where <b>Khaitan &amp; Co</b> met <b>Linklaters</b>, in <b>Energy</b>. Then <b>Save &amp; track</b> it as an alert view.</div>
+    <div class="msub">Combine filters to find, for example, every energy deal naming both <b>Khaitan &amp; Co</b> and <b>Linklaters</b>. You can then save the search and return to see new matches.</div>
     <div class="frow">
-      <div class="fld"><label>Law firm</label><select id="aFirm"></select></div>
-      <div class="fld"><label>…together / opposite firm</label><select id="aFirm2"></select></div>
+      <div class="fld"><label for="aFirm">Law firm</label><select id="aFirm"></select></div>
+      <div class="fld"><label for="aFirm2">And also this firm</label><select id="aFirm2"></select></div>
     </div>
     <div class="frow">
-      <div class="fld"><label>City / region</label><select id="aCity"></select></div>
-      <div class="fld"><label>Sector</label><select id="aSector"></select></div>
+      <div class="fld"><label for="aCity">City / region</label><select id="aCity"></select></div>
+      <div class="fld"><label for="aSector">Sector</label><select id="aSector"></select></div>
     </div>
     <div class="frow">
-      <div class="fld"><label>Deal type</label><select id="aType"></select></div>
-      <div class="fld"><label>Stage</label><select id="aStage"></select></div>
+      <div class="fld"><label for="aType">Deal type</label><select id="aType"></select></div>
+      <div class="fld"><label for="aStage">Stage</label><select id="aStage"></select></div>
     </div>
-    <div class="fld"><label>Keyword (party, deal, partner)</label><input id="aText" type="text" placeholder="e.g. JSW, spectrum, Madhur Kohli"></div>
+    <div class="frow">
+      <div class="fld"><label for="aFrom">Disclosed from</label><input id="aFrom" type="date"></div>
+      <div class="fld"><label for="aTo">Disclosed to</label><input id="aTo" type="date"></div>
+    </div>
+    <div class="fld"><label for="aEv">Evidence</label><select id="aEv"></select></div>
+    <div class="fld"><label for="aText">Company, partner or other words</label><input id="aText" type="text" placeholder="For example JSW spectrum"></div>
     <div class="mact">
       <button class="mbtn" id="advReset">Reset</button>
       <button class="mbtn primary" id="advApply">Search</button>
@@ -843,9 +894,9 @@ html[data-theme="light"] header{border-top:3px solid var(--clt-brand,#16243f)}ht
     <h3 id="methTitle">Methodology &amp; verification standards</h3>
     <div class="msub">How items reach this tracker, and exactly what each label asserts.</div>
     <div class="methsec"><h5>What CorpLawTracker is</h5>
-      <p>A <b>decision engine, not a clippings file</b>. Everything here is machine-collected nightly, verified against primary filings where they exist, and labelled honestly when they don't - then turned into the pitch to make, the precedent to cite, and the documents to re-paper.</p></div>
+      <p>A research database of Indian corporate transactions and regulation. Records are collected automatically each night from legal press and exchange feeds. Most have not been checked by an editor, and each one shows the evidence behind it.</p></div>
     <div class="methsec"><h5>Pipeline &amp; cadence</h5>
-      <p>An automated pipeline ingests India's corporate-law trade press and regulator feeds <b>nightly</b>, deduplicates against everything already tracked, structures each item (parties, value, counsel, stage), and links it to the statutes and regulations it engages. The "Updated" date in the header is the date of the last successful run - there is no intraday updating.</p></div>
+      <p>An automated pipeline ingests India's corporate-law trade press and regulator feeds <b>nightly</b>, deduplicates against everything already tracked, structures each item (parties, value, counsel, stage), and links it to the statutes and regulations it engages. The "Updated" date in the header is the date of the last successful run - it is not updated during the day.</p></div>
     <div class="methsec"><h5>✓ Document-reviewed</h5>
       <p>A dated editorial review of transaction-specific documents has been recorded. An official link alone does not establish review of every claim.</p></div><div class="methsec"><h5>Official filing linked</h5><p>A specific official filing URL is recorded; the underlying facts may still require review.</p></div>
     <div class="methsec"><h5>Reported</h5>
@@ -855,7 +906,7 @@ html[data-theme="light"] header{border-top:3px solid var(--clt-brand,#16243f)}ht
     <div class="methsec"><h5>Priority scoring</h5>
       <p>Items are scored on deal value, marquee parties/counsel, regulatory significance and the presence of official corroboration. The highest band is flagged <b>PRIORITY</b> on cards and surfaced in "What matters now".</p></div>
     <div class="methsec"><h5>Limits</h5>
-      <p>This is a research and current-awareness tool, <b>not legal advice</b>. Headlines and snippets are shown under fair-use linking. Always read the primary filing and the current text of the law before advising.</p></div>
+      <p>This is a research and current-awareness tool, <b>not legal advice</b>. Always read the primary filing and the current text of the law before advising.</p></div>
     <div class="mact"><button class="mbtn primary" id="methClose">Close</button></div>
   </div>
 </div>
@@ -1011,7 +1062,7 @@ html[data-theme="light"] header{border-top:3px solid var(--clt-brand,#16243f)}ht
       .catch(function(){window.CLT_COMPANY_ALIASES=[];});});
 
   var code=Promise.all(PARTS.map(function(f){
-    return fetchBounded(f+"?v=20261124083206-2284").then(function(r){
+    return fetchBounded(f+"?v=20261229040000-ui").then(function(r){
       if(!r.ok) throw new Error(f+" -> HTTP "+r.status);
       return r.text();
     });
