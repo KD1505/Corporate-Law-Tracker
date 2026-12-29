@@ -418,19 +418,18 @@
   function boot(){
     styles();
     const hero=document.querySelector(".hero h1");
-    if(hero) hero.innerHTML='Mumbai Tier-1 M&A interviews. <em>Prepare like an associate.</em>';
+    if(hero) hero.innerHTML='Mumbai M&amp;A interviews. <em>Prepare like an associate.</em>';
     const lede=document.querySelector(".hero .lede");
-    if(lede) lede.innerHTML='A full interview syllabus, rapid-review system and live market layer for serious Indian corporate/M&A recruiting. <b>No single resource can guarantee an interview outcome</b>, but this is designed to cover the high-probability legal, transactional, commercial and practical ground you should be ready to defend.';
+    if(lede) lede.innerHTML='The law, deal mechanics and market knowledge that Tier-1 corporate teams test, with timed drills and recent transactions to discuss.';
     const first=document.querySelector('.goal[data-p="job"]');
     if(first){ first.querySelector(".gt").textContent="Master the M&A interview"; first.querySelector(".gd").textContent="Law, deal mechanics, drafting, DD, commercial awareness and drills."; }
 
     const panel=document.getElementById("p-job");
     if(!panel) return;
     panel.innerHTML =
-      '<div class="ph"><span class="pn">01</span><h2>Mumbai Tier-1 M&A Interview Academy</h2></div>'+
+      '<div class="ph"><span class="pn">01</span><h2>The interview syllabus</h2></div>'+
       '<div class="ac-shell">'+
-        '<div class="ac-callout"><div class="mono">What “comprehensive” means here</div><p>This is not a reading list. It is a <strong>defensible interview syllabus</strong>: what you should understand, what you should be able to explain in 60–90 seconds, the clauses and deal mechanics you should recognise, practical exercises you may be asked to perform, and the current-law points you must verify before an interview.</p></div>'+
-        '<div class="ac-section"><div class="ac-section-title"><div><h3>Use the right sprint</h3><p>Choose the time you actually have. The filter below will hide lower-priority modules automatically.</p></div></div>'+
+                '<div class="ac-section"><div class="ac-section-title"><div><h3>Use the right sprint</h3><p>Choose the time you actually have. The filter below shows only the modules that matter for it.</p></div></div>'+
           '<div class="ac-sprints"><div class="ac-sprint"><b>30 minutes</b><span>Core anchors + random rapid-fire. Use immediately before the interview.</span></div><div class="ac-sprint"><b>2 hours</b><span>CORE modules only. Focus on deal map, SPA, FEMA, SAST, CCI and DD.</span></div><div class="ac-sprint"><b>48 hours</b><span>CORE + HIGH. Add finance, closing, IBC and specialist diligence.</span></div><div class="ac-sprint"><b>7+ days</b><span>Full curriculum + firm-specific live deals + practical drafting drills.</span></div></div>'+
         '</div>'+
         '<div class="ac-toolbar"><div class="ac-tools"><button class="ac-btn on" data-mode="ALL">Full</button><button class="ac-btn" data-mode="CORE">Core only</button><button class="ac-btn" data-mode="48H">48-hour</button><input class="ac-search" id="academy-search" placeholder="Search law, clause, issue or question…"><span class="ac-progress" id="academy-progress">0 / '+MODULES.length+' complete</span></div></div>'+
@@ -439,7 +438,7 @@
         '</div></div></div>'+
         '<div class="ac-section"><div class="ac-section-title"><div><h3>Curriculum</h3><p>CORE = expected. HIGH = strong-candidate territory. EDGE = useful differentiation.</p></div></div><div id="academy-modules">'+MODULES.map(card).join("")+'</div></div>'+
         '<div class="ac-section"><div class="ac-section-title"><div><h3>Rapid-fire drill</h3><p>Answer aloud in under 60 seconds. Then ask yourself what changes in the document or timetable.</p></div></div><div class="ac-drill"><q id="academy-drill">'+esc(RAPID[0])+'</q><button id="academy-next">Next</button></div></div>'+
-        '<div class="ac-section"><div class="ac-section-title"><div><h3>Nightly material updates</h3><p>Only developments that are plausibly interview-relevant are added. No filler for the sake of daily activity.</p></div></div><div class="ac-updates" id="academy-updates"><div class="ac-empty">Loading material updates…</div></div></div>'+
+        '<div class="ac-section"><div class="ac-section-title"><div><h3>Nightly material updates</h3><p>Developments an interviewer could raise.</p></div></div><div class="ac-updates" id="academy-updates"><div class="ac-empty">Loading material updates…</div></div></div>'+
       '</div>';
 
     const saved=JSON.parse(localStorage.getItem("cltAcademyProgress")||"{}");

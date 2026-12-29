@@ -28,6 +28,7 @@ import { groupPossibleRelatedFilings, pairCrossListed, foldRepeats } from "./tra
 import { sanitiseDeal, dossierCounts } from "./quality.mjs";
 import { CORRECTED_ON, CORRECTIONS as RECORD_CORRECTIONS } from "./corrections.mjs";
 import { renderSitemap } from "./sitemap.mjs";
+import { mast, foot, mastHead, indiaSearch, ukSearch } from "./mast.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 // Location-robust: find the repo root by locating data.js, whether this file
@@ -73,7 +74,8 @@ const firmPath = n => `/firm/${slug(n)}.html`;
 const dealFirms = d => [...new Set((d.firms||[]).map(f=>f.name).filter(Boolean))];
 
 /* ---- shared shell ---- */
-function page({ title, desc, canonical, jsonld, body, crumbs, noindex }) {
+const navSection = u => /\/(d\/|deals\.html)/.test(u) ? "Deals" : /\/firms?[/.]/.test(u) ? "Law firms" : /\/filings\.html/.test(u) ? "Filings" : /\/changes\.html/.test(u) ? "Research changes" : "";
+function page({ title, desc, canonical, jsonld, body, crumbs, noindex, edition="in" }) {
   return `<!doctype html><html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)}</title>
@@ -97,8 +99,7 @@ ${jsonld?`<script type="application/ld+json">${JSON.stringify(jsonld)}</script>`
 <style>
 :root{--ink:var(--clt-ink,#26353f);--ink2:var(--clt-muted,#53656e);--ink3:var(--clt-muted,#53656e);--line:var(--clt-line,#dce3e2);--accent:var(--clt-accent,#225c57);--soft:var(--clt-selected,#eaf2ef);--bg:var(--clt-paper,#f6f7f6)}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 var(--clt-sans,system-ui,sans-serif)}
-.wrap{max-width:820px;margin:0 auto;padding:22px 20px 60px}
-header.top{display:flex;align-items:center;gap:10px;padding:6px 0 18px;border-bottom:1px solid var(--line);margin-bottom:22px}
+.wrap{max-width:960px;margin:0 auto;padding:28px 32px 20px}@media(max-width:780px){.wrap{padding:20px 16px 12px}}
 .mark{width:26px;height:26px;background:var(--accent);border-radius:6px;flex:none}
 .brand{font-weight:700;letter-spacing:-.01em;color:var(--accent);text-decoration:none;font-size:16px}
 .brand span{color:var(--ink3);font-weight:500}
@@ -108,8 +109,8 @@ header.top{display:flex;align-items:center;gap:10px;padding:6px 0 18px;border-bo
 main:focus{outline:none}
 :focus-visible{outline:3px solid var(--clt-focus,#916217);outline-offset:2px;border-radius:3px}
 .crumbs a{color:var(--ink2);text-decoration:none}
-h1{font-family:Georgia,serif;font-weight:600;font-size:27px;line-height:1.25;letter-spacing:-.01em;margin:0 0 12px}
-h2{font-family:Georgia,serif;font-weight:600;font-size:20px;margin:30px 0 10px}
+h1{font-family:var(--clt-serif);font-weight:450;font-size:clamp(28px,3.4vw,36px);line-height:1.18;letter-spacing:-.015em;margin:0 0 14px}
+h2{font-family:var(--clt-serif);font-weight:500;font-size:22px;margin:30px 0 10px}
 .meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 18px;font-size:12.5px;color:var(--ink2)}
 .pill{display:inline-block;font:600 11px/1 -apple-system,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:#fff;background:var(--accent);padding:4px 8px;border-radius:4px}
 .tag{color:var(--ink3)}.ok{color:var(--clt-positive,#24543d);font-weight:600}.rep{color:var(--clt-warning,#745518);font-weight:600}
@@ -129,23 +130,17 @@ body{overflow-wrap:anywhere}ul.links li{content-visibility:auto;contain-intrinsi
 .finder{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;margin:0 0 8px}.finder label{font-size:13px;font-weight:600;grid-column:1/-1}
 .finder input,.finder select{font:inherit;min-height:44px;padding:8px 12px;border:1px solid var(--clt-control,#75847f);border-radius:6px;background:#fff;color:var(--ink);min-width:0;width:100%}
 .found{font-size:13px;color:var(--ink3);margin:0 0 12px}.more{font:inherit;font-weight:600;min-height:44px;padding:8px 18px;margin-top:18px;border:1px solid var(--clt-control,#75847f);border-radius:6px;background:#fff;color:var(--accent);cursor:pointer}
-.topnav{display:flex;flex-wrap:wrap;gap:4px 18px;margin-left:auto;font-size:13px}.topnav a{color:var(--ink2);text-decoration:none;padding:4px 0}.topnav a:hover{text-decoration:underline}
-@media(max-width:620px){header.top{flex-wrap:wrap}.topnav{margin-left:0;flex-basis:100%}.finder{grid-template-columns:minmax(0,1fr)}.kv b{display:block}}
-@media print{header.top,.crumbs,.cta,footer,.finder{display:none}body{background:#fff}}
+@media(max-width:620px){.finder{grid-template-columns:minmax(0,1fr)}.kv b{display:block}}
+@media print{.crumbs,.cta,footer,.finder{display:none}body{background:#fff}}
 .cta{display:inline-block;margin:22px 0 0;background:var(--accent);color:#fff;text-decoration:none;padding:11px 20px;border-radius:6px;font-weight:600;font-size:14px}
-footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);font-size:12px;color:var(--ink3)}
-footer a{color:var(--ink2);text-decoration:none}
 
-header.top{border-top:3px solid var(--clt-brand,#16243f);padding-top:12px}.brand,h1,h2{color:var(--clt-brand,#16243f)}
-</style><script defer src="/shared/analytics.js?v=1"></script></head><body><a class="skiplink" href="#content">Skip to main content</a><div class="wrap">
-<header class="top" role="banner"><img src="/brand/icon.svg" alt="" width="28" height="28"><a class="brand" href="/india.html">CorpLawTracker · India</a><nav class="topnav" aria-label="India edition"><a href="/india.html">Dashboard</a><a href="/deals.html">Deals</a><a href="/firms.html">Law firms</a><a href="/academy.html">Academy</a><a href="/">UK edition</a></nav></header>
+h1,h2{color:var(--clt-brand,#16243f)}
+</style><script defer src="/shared/analytics.js?v=1"></script>${mastHead}</head><body><a class="skiplink" href="#content">Skip to main content</a>${mast({edition,current:edition==="in"?navSection(canonical):"",search:edition==="in"?indiaSearch:ukSearch})}<div class="wrap">
 ${crumbs?`<nav class="crumbs" aria-label="Breadcrumb">${crumbs}</nav>`:""}
 <main id="content" tabindex="-1">
 ${body}
 </main>
-<footer role="contentinfo"><b>CorpLawTracker</b> - legal and commercial intelligence for India and the United Kingdom. Research and current-awareness only - not legal advice. Read the primary filing and the current text of the law before advising.<br>
-<a href="/india.html">India home</a> · <a href="/deals.html">Deals</a> · <a href="/filings.html">Disclosure archive</a> · <a href="/changes.html">Research changes</a> · <a href="/brief.xml">Brief RSS</a> · <a href="/firms.html">Firms</a> · <a href="/methodology.html">Methodology</a> · <a href="/coverage.html">Coverage</a> · <a href="/corrections.html">Corrections</a> · <a href="/about.html">About</a> · <a href="/contact.html">Contact</a> · <a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a></footer>
-</div></body></html>`;
+</div>${foot(edition)}</body></html>`;
 }
 
 /* ---- deal page ---- */
@@ -339,7 +334,7 @@ const correctionRows = () => Object.entries(RECORD_CORRECTIONS).map(([id, c]) =>
 
 function govPage(slug,title,desc,body){
   return { slug, html: page({ title:`${title} | CorpLawTracker`, desc,
-    canonical:`${SITE}/${slug}.html`, crumbs:`<a href="/india.html">India home</a> / ${esc(title)}`,
+    canonical:`${SITE}/${slug}.html`, edition:/^(about|contact|corrections|terms|privacy)$/.test(slug)?"uk":"in", crumbs:/^(about|contact|corrections|terms|privacy)$/.test(slug)?`<a href="/">Home</a> / ${esc(title)}`:`<a href="/india.html">India home</a> / ${esc(title)}`,
     body:`<h1>${esc(title)}</h1>${body}` }) };
 }
 
@@ -435,12 +430,15 @@ function governancePages(all, firms, updated){
 
   govPage("terms","Terms of use",
     "Terms on which CorpLawTracker is made available, including limitation of reliance.",
-    `<p class="lead">Please read these before relying on anything here.</p>
-     <h2>Not legal advice</h2><p>CorpLawTracker is a research and current-awareness tool. Nothing on it is legal advice, and no lawyer–client relationship arises from using it. <b>Always read the primary filing and the current text of the law before advising.</b></p>
-     <h2>No warranty of accuracy</h2><p>We work hard to be accurate and we publish our methodology and our corrections. We do not warrant that every item is complete or error-free. Verification labels describe our evidence, not a guarantee.</p>
-     <h2>Sources and third-party content</h2><p>Headlines and short extracts are shown to identify and link to the underlying source, with attribution. Rights in third-party material remain with their owners. If you believe material has been used improperly, email <a href="mailto:${CONTACT}">${CONTACT}</a> and we will address it promptly.</p>
-     <h2>Acceptable use</h2><p>Do not scrape the site at a rate that degrades it for others, and do not redistribute the corpus wholesale as your own product.</p>
-     <h2>Changes</h2><p>These terms may change; the current version is always at this URL.</p>`)
+    `<p class="lead">These terms cover the UK desk, the careers area and the India edition. By using the site you agree to them.</p>
+     <h2>What the site is</h2><p>CorpLawTracker is a research, current-awareness and study tool. It is free to use at present. If a paid service is introduced, its price and terms will be shown before you buy, and nothing you use now will be charged for without your agreement.</p>
+     <h2>Not legal, financial or careers advice</h2><p>Nothing here is advice, and using the site does not create a lawyer and client relationship. <b>Read the primary document and the current law before you act.</b> Listings and deadlines are set by employers and can change, so confirm them on the employer’s own page before you apply.</p>
+     <h2>Accuracy</h2><p>We link facts to their sources and publish <a href="/corrections.html">corrections</a>. We do not promise that every record is complete, current or free from error. Labels such as “reported” describe the evidence we hold; they are not a guarantee.</p>
+     <h2>What you may do</h2><p>You may read, print, download and quote reasonable extracts for study, teaching, journalism and professional work, with a link to the page. Do not republish the database as your own product, or copy it automatically at a rate that slows the site for others.</p>
+     <h2>Other people’s material</h2><p>Headlines and short extracts identify and link to the original source. Rights in that material stay with its owners. To raise a concern, use the <a href="/contact.html">contact page</a>.</p>
+     <h2>Information you save</h2><p>Saved deals, searches, notes and applications stay in your browser. Clearing browser data deletes them, so export anything you need to keep. See the <a href="/privacy.html">privacy notice</a>.</p>
+     <h2>Our responsibility to you</h2><p>The site is provided as it is. We are not responsible for loss caused by relying on it without checking the source. Nothing in these terms limits liability that cannot be limited by law, or your rights as a consumer.</p>
+     <h2>Changes</h2><p>We may update these terms. The current version is always on this page.</p>`)
   ];
 }
 
