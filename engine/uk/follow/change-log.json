@@ -1,6 +1,6 @@
 {
  "version": 1,
- "next": 32,
+ "next": 61,
  "entries": [
   {
    "n": 1,
@@ -1417,6 +1417,572 @@
    ],
    "firms": [],
    "base": null
+  },
+  {
+   "n": 32,
+   "on": "2026-12-29",
+   "id": "altria-jt-imperial",
+   "title": "Altria and Japan Tobacco / Imperial Brands",
+   "category": "Transactions",
+   "url": "/uk/deals/altria-jt-imperial.html",
+   "items": [
+    {
+     "type": "new",
+     "text": "Possible offer; board minded to recommend, no firm offer yet",
+     "url": ""
+    }
+   ],
+   "firms": [],
+   "base": null
+  },
+  {
+   "n": 33,
+   "on": "2026-12-29",
+   "id": "nuveen-schroders",
+   "title": "Nuveen / Schroders",
+   "category": "Transactions",
+   "url": "/uk/deals/nuveen-schroders.html",
+   "items": [
+    {
+     "type": "new",
+     "text": "Completed 1 October 2026",
+     "url": ""
+    }
+   ],
+   "firms": [
+    "clifford-chance",
+    "slaughter-may"
+   ],
+   "base": null
+  },
+  {
+   "n": 34,
+   "on": "2026-12-29",
+   "id": "eqt-intertek",
+   "title": "EQT / Intertek",
+   "category": "Transactions",
+   "url": "/uk/deals/eqt-intertek.html",
+   "items": [
+    {
+     "type": "new",
+     "text": "Recommended offer; most regulatory approvals satisfied; completion expected in the first quarter of 2027",
+     "url": ""
+    }
+   ],
+   "firms": [
+    "freshfields",
+    "linklaters",
+    "slaughter-may"
+   ],
+   "base": null
+  },
+  {
+   "n": 35,
+   "on": "2026-12-29",
+   "id": "advent-bain-melrose",
+   "title": "Advent and Bain Capital / Melrose Industries",
+   "category": "Transactions",
+   "url": "/uk/deals/advent-bain-melrose.html",
+   "items": [
+    {
+     "type": "new",
+     "text": "Possible offer; two interested bidders, no firm offer yet",
+     "url": ""
+    }
+   ],
+   "firms": [
+    "cleary-gottlieb",
+    "kirkland-ellis",
+    "simpson-thacher"
+   ],
+   "base": null
+  },
+  {
+   "n": 36,
+   "on": "2026-12-29",
+   "id": "zurich-beazley",
+   "title": "Zurich / Beazley",
+   "category": "Transactions",
+   "url": "/uk/deals/zurich-beazley.html",
+   "items": [
+    {
+     "type": "new",
+     "text": "Completed; scheme became effective 1 October 2026",
+     "url": ""
+    }
+   ],
+   "firms": [
+    "freshfields",
+    "slaughter-may"
+   ],
+   "base": null
+  },
+  {
+   "n": 37,
+   "on": "2026-12-29",
+   "id": "kkr-ecp-dcc-energy",
+   "title": "KKR and Energy Capital Partners / DCC Energy",
+   "category": "Transactions",
+   "url": "/uk/deals/kkr-ecp-dcc-energy.html",
+   "items": [
+    {
+     "type": "new",
+     "text": "Recommended offer; shareholders approved; regulatory approvals and court sanction outstanding",
+     "url": ""
+    }
+   ],
+   "firms": [
+    "arthur-cox",
+    "cleary-gottlieb",
+    "gibson-dunn",
+    "kirkland-ellis",
+    "latham",
+    "matheson",
+    "william-fry"
+   ],
+   "base": null
+  },
+  {
+   "n": 38,
+   "on": "2026-12-29",
+   "id": "apollo-easyjet",
+   "title": "Apollo / easyJet",
+   "category": "Transactions",
+   "url": "/uk/deals/apollo-easyjet.html",
+   "items": [
+    {
+     "type": "new",
+     "text": "Recommended offer; shareholders approved; EU review, other approvals and court sanction outstanding",
+     "url": ""
+    }
+   ],
+   "firms": [
+    "clifford-chance",
+    "paul-weiss"
+   ],
+   "base": null
+  },
+  {
+   "n": 39,
+   "on": "2026-12-29",
+   "id": "abb-rotork",
+   "title": "ABB / Rotork",
+   "category": "Transactions",
+   "url": "/uk/deals/abb-rotork.html",
+   "items": [
+    {
+     "type": "new",
+     "text": "Recommended offer; shareholders approved; completion expected in the first half of 2027",
+     "url": ""
+    }
+   ],
+   "firms": [
+    "slaughter-may"
+   ],
+   "base": null
+  },
+  {
+   "n": 40,
+   "on": "2026-12-29",
+   "id": "ingredion-tate-lyle",
+   "title": "Ingredion / Tate & Lyle",
+   "category": "Transactions",
+   "url": "/uk/deals/ingredion-tate-lyle.html",
+   "items": [
+    {
+     "type": "new",
+     "text": "Recommended offer; shareholders approved; US, EU and other approvals outstanding",
+     "url": ""
+    }
+   ],
+   "firms": [
+    "hogan-lovells",
+    "linklaters"
+   ],
+   "base": null
+  },
+  {
+   "n": 41,
+   "on": "2026-12-29",
+   "id": "rhim-vesuvius",
+   "title": "RHI Magnesita / Vesuvius",
+   "category": "Transactions",
+   "url": "/uk/deals/rhim-vesuvius.html",
+   "items": [
+    {
+     "type": "new",
+     "text": "Recommended firm offer; scheme document awaited; no shareholder vote yet",
+     "url": ""
+    }
+   ],
+   "firms": [
+    "white-case"
+   ],
+   "base": null
+  },
+  {
+   "n": 42,
+   "on": "2026-12-29",
+   "id": "toscafund-spire",
+   "title": "Toscafund consortium / Spire Healthcare",
+   "category": "Transactions",
+   "url": "/uk/deals/toscafund-spire.html",
+   "items": [
+    {
+     "type": "new",
+     "text": "Completed; scheme took effect 7 December 2026",
+     "url": ""
+    }
+   ],
+   "firms": [
+    "dickson-minto",
+    "freshfields",
+    "proskauer"
+   ],
+   "base": null
+  },
+  {
+   "n": 43,
+   "on": "2026-12-29",
+   "id": "veritas-bodycote",
+   "title": "Veritas Capital / Bodycote",
+   "category": "Transactions",
+   "url": "/uk/deals/veritas-bodycote.html",
+   "items": [
+    {
+     "type": "new",
+     "text": "Recommended offer; shareholders approved; regulatory approvals and court sanction outstanding",
+     "url": ""
+    }
+   ],
+   "firms": [
+    "gibson-dunn",
+    "hsf-kramer"
+   ],
+   "base": null
+  },
+  {
+   "n": 44,
+   "on": "2026-12-29",
+   "id": "sprott-yellow-cake",
+   "title": "Sprott Physical Uranium Trust / Yellow Cake",
+   "category": "Transactions",
+   "url": "/uk/deals/sprott-yellow-cake.html",
+   "items": [
+    {
+     "type": "new",
+     "text": "Possible offer; advanced talks, no firm offer yet",
+     "url": ""
+    }
+   ],
+   "firms": [
+    "freshfields",
+    "stikeman-elliott"
+   ],
+   "base": null
+  },
+  {
+   "n": 45,
+   "on": "2026-12-29",
+   "id": "tinicum-blackstone-senior",
+   "title": "Tinicum and Blackstone / Senior",
+   "category": "Transactions",
+   "url": "/uk/deals/tinicum-blackstone-senior.html",
+   "items": [
+    {
+     "type": "new",
+     "text": "Completed; scheme became effective 8 October 2026",
+     "url": ""
+    }
+   ],
+   "firms": [
+    "linklaters",
+    "slaughter-may"
+   ],
+   "base": null
+  },
+  {
+   "n": 46,
+   "on": "2026-12-29",
+   "id": "epiris-gamma",
+   "title": "Epiris / Gamma Communications",
+   "category": "Transactions",
+   "url": "/uk/deals/epiris-gamma.html",
+   "items": [
+    {
+     "type": "new",
+     "text": "Recommended offer; shareholders approved and regulatory conditions satisfied; court sanction pending",
+     "url": ""
+    }
+   ],
+   "firms": [
+    "bird-bird",
+    "latham"
+   ],
+   "base": null
+  },
+  {
+   "n": 47,
+   "on": "2026-12-29",
+   "id": "hbfuller-ams",
+   "title": "H.B. Fuller / Advanced Medical Solutions",
+   "category": "Transactions",
+   "url": "/uk/deals/hbfuller-ams.html",
+   "items": [
+    {
+     "type": "new",
+     "text": "Completed; announced December 2026",
+     "url": ""
+    }
+   ],
+   "firms": [
+    "addleshaw",
+    "ashurst-perkins-coie"
+   ],
+   "base": null
+  },
+  {
+   "n": 48,
+   "on": "2026-12-29",
+   "id": "peel-harworth",
+   "title": "Peel / Harworth Group",
+   "category": "Transactions",
+   "url": "/uk/deals/peel-harworth.html",
+   "items": [
+    {
+     "type": "new",
+     "text": "Offer unconditional; squeeze-out started in November 2026",
+     "url": ""
+    }
+   ],
+   "firms": [
+    "travers-smith"
+   ],
+   "base": null
+  },
+  {
+   "n": 49,
+   "on": "2026-12-29",
+   "id": "ember-ashtead-technology",
+   "title": "Ember Infrastructure / Ashtead Technology",
+   "category": "Transactions",
+   "url": "/uk/deals/ember-ashtead-technology.html",
+   "items": [
+    {
+     "type": "new",
+     "text": "Completed; announced 16 December 2026",
+     "url": ""
+    }
+   ],
+   "firms": [
+    "ashurst-perkins-coie",
+    "latham",
+    "simpson-thacher"
+   ],
+   "base": null
+  },
+  {
+   "n": 50,
+   "on": "2026-12-29",
+   "id": "ridgeview-pinewood",
+   "title": "Ridgeview Partners / Pinewood Technologies",
+   "category": "Transactions",
+   "url": "/uk/deals/ridgeview-pinewood.html",
+   "items": [
+    {
+     "type": "new",
+     "text": "Completed; announced 27 October 2026",
+     "url": ""
+    }
+   ],
+   "firms": [
+    "cms",
+    "sidley"
+   ],
+   "base": null
+  },
+  {
+   "n": 51,
+   "on": "2026-12-29",
+   "id": "genel-capricorn",
+   "title": "Genel Energy / Capricorn Energy",
+   "category": "Transactions",
+   "url": "/uk/deals/genel-capricorn.html",
+   "items": [
+    {
+     "type": "new",
+     "text": "Completed 14 December 2026",
+     "url": ""
+    }
+   ],
+   "firms": [
+    "linklaters"
+   ],
+   "base": null
+  },
+  {
+   "n": 52,
+   "on": "2026-12-29",
+   "id": "irh-kenmare",
+   "title": "International Resources Holding / Kenmare Resources",
+   "category": "Transactions",
+   "url": "/uk/deals/irh-kenmare.html",
+   "items": [
+    {
+     "type": "new",
+     "text": "Possible offer; no firm offer yet",
+     "url": ""
+    }
+   ],
+   "firms": [],
+   "base": null
+  },
+  {
+   "n": 53,
+   "on": "2026-12-29",
+   "id": "huayou-andrada",
+   "title": "Huayou / Andrada Mining",
+   "category": "Transactions",
+   "url": "/uk/deals/huayou-andrada.html",
+   "items": [
+    {
+     "type": "new",
+     "text": "Possible offer; advanced talks, no firm offer yet",
+     "url": ""
+    }
+   ],
+   "firms": [],
+   "base": null
+  },
+  {
+   "n": 54,
+   "on": "2026-12-29",
+   "id": "helios-cab-payments",
+   "title": "Helios consortium / CAB Payments",
+   "category": "Transactions",
+   "url": "/uk/deals/helios-cab-payments.html",
+   "items": [
+    {
+     "type": "new",
+     "text": "Offer unconditional; consortium at 65.6% on 10 December 2026; independent board opposed",
+     "url": ""
+    }
+   ],
+   "firms": [
+    "akin-gump"
+   ],
+   "base": null
+  },
+  {
+   "n": 55,
+   "on": "2026-12-29",
+   "id": "dohler-treatt",
+   "title": "Döhler / Treatt",
+   "category": "Transactions",
+   "url": "/uk/deals/dohler-treatt.html",
+   "items": [
+    {
+     "type": "new",
+     "text": "Completed; scheme became effective 2 July 2026",
+     "url": ""
+    }
+   ],
+   "firms": [
+    "ashurst-perkins-coie",
+    "simmons-simmons"
+   ],
+   "base": null
+  },
+  {
+   "n": 56,
+   "on": "2026-12-29",
+   "id": "ratio-pharos",
+   "title": "Ratio Petroleum / Pharos Energy",
+   "category": "Transactions",
+   "url": "/uk/deals/ratio-pharos.html",
+   "items": [
+    {
+     "type": "new",
+     "text": "Recommended offer; Egyptian consent outstanding after ministry objection",
+     "url": ""
+    }
+   ],
+   "firms": [
+    "ashurst-perkins-coie",
+    "pinsent-masons"
+   ],
+   "base": null
+  },
+  {
+   "n": 57,
+   "on": "2026-12-29",
+   "id": "metalsx-first-tin",
+   "title": "Metals X / First Tin",
+   "category": "Transactions",
+   "url": "/uk/deals/metalsx-first-tin.html",
+   "items": [
+    {
+     "type": "new",
+     "text": "Recommended firm offer; not yet reported as unconditional",
+     "url": ""
+    }
+   ],
+   "firms": [
+    "charles-russell-speechlys",
+    "simmons-simmons"
+   ],
+   "base": null
+  },
+  {
+   "n": 58,
+   "on": "2026-12-29",
+   "id": "volution-titon",
+   "title": "Volution / Titon Holdings",
+   "category": "Transactions",
+   "url": "/uk/deals/volution-titon.html",
+   "items": [
+    {
+     "type": "new",
+     "text": "Recommended offer; completion expected in the first quarter of 2027",
+     "url": ""
+    }
+   ],
+   "firms": [],
+   "base": null
+  },
+  {
+   "n": 59,
+   "on": "2026-12-29",
+   "id": "icg-elixirr",
+   "title": "ICG / Elixirr International",
+   "category": "Transactions",
+   "url": "/uk/deals/icg-elixirr.html",
+   "items": [
+    {
+     "type": "new",
+     "text": "Possible offer; no firm offer yet",
+     "url": ""
+    }
+   ],
+   "firms": [],
+   "base": null
+  },
+  {
+   "n": 60,
+   "on": "2026-12-29",
+   "id": "circle8-sthree",
+   "title": "Circle8 / SThree",
+   "category": "Transactions",
+   "url": "/uk/deals/circle8-sthree.html",
+   "items": [
+    {
+     "type": "new",
+     "text": "Possible offer ended; Circle8 said it does not intend to bid",
+     "url": ""
+    }
+   ],
+   "firms": [],
+   "base": null
   }
  ],
  "state": {
@@ -1456,6 +2022,55 @@
      "2026-07-01",
      "Target confirmed joining AAB after approvals",
      "https://www.krestonreeves.com/news/we-have-joined-aab/"
+    ]
+   ]
+  },
+  "abb-rotork": {
+   "title": "ABB / Rotork",
+   "category": "Transactions",
+   "eventDate": "2026-09-03",
+   "status": "Recommended offer; shareholders approved; completion expected in the first half of 2027",
+   "deadline": null,
+   "advisers": [
+    [
+     "slaughter-may",
+     "Slaughter and May",
+     "Rotork plc",
+     "https://www.slaughterandmay.com/recent-work/rotork-plc-on-the-recommended-cash-acquisition-by-abb-ltd/"
+    ]
+   ],
+   "values": [
+    [
+     "Fully diluted equity value",
+     "About £4.136bn",
+     "https://new.abb.com/news/detail/137499/abb-expands-automation-offering-with-acquisition-of-rotork"
+    ],
+    [
+     "Value including debt and cash",
+     "About £4.084bn",
+     "https://new.abb.com/news/detail/137499/abb-expands-automation-offering-with-acquisition-of-rotork"
+    ],
+    [
+     "Cash per share",
+     "503p",
+     "https://new.abb.com/news/detail/137499/abb-expands-automation-offering-with-acquisition-of-rotork"
+    ],
+    [
+     "Interim dividend per share",
+     "Up to 3p",
+     "https://new.abb.com/news/detail/137499/abb-expands-automation-offering-with-acquisition-of-rotork"
+    ]
+   ],
+   "timeline": [
+    [
+     "2026-07-16",
+     "ABB announces a recommended cash offer",
+     "https://new.abb.com/news/detail/137499/abb-expands-automation-offering-with-acquisition-of-rotork"
+    ],
+    [
+     "2026-09-03",
+     "Press report that Rotork shareholders have approved the deal",
+     "https://www.ajbell.co.uk/news/articles/brief-rotork-shareholders-approve-gbp41-billion-abb-merger"
     ]
    ]
   },
@@ -1609,6 +2224,71 @@
     ]
    ]
   },
+  "advent-bain-melrose": {
+   "title": "Advent and Bain Capital / Melrose Industries",
+   "category": "Transactions",
+   "eventDate": "2026-12-18",
+   "status": "Possible offer; two interested bidders, no firm offer yet",
+   "deadline": [
+    "2027-01-06",
+    "Advent and Bain must make a firm offer for Melrose or walk away, unless extended",
+    "https://global.morningstar.com/en-gb/news/alliance-news/1797616933657940500/mtu-aero-engines-confirms-bid-interest-in-melrose-industries"
+   ],
+   "advisers": [
+    [
+     "cleary-gottlieb",
+     "Cleary Gottlieb",
+     "Advent International and Bain Capital",
+     "https://www.globallegalpost.com/news/cleary-kirkland-simpson-thacher-advise-on-advent-and-bains-proposed-takeover-of-melrose-1610404848"
+    ],
+    [
+     "kirkland-ellis",
+     "Kirkland & Ellis",
+     "Advent International and Bain Capital",
+     "https://www.globallegalpost.com/news/cleary-kirkland-simpson-thacher-advise-on-advent-and-bains-proposed-takeover-of-melrose-1610404848"
+    ],
+    [
+     "simpson-thacher",
+     "Simpson Thacher & Bartlett",
+     "Melrose Industries plc",
+     "https://www.globallegalpost.com/news/cleary-kirkland-simpson-thacher-advise-on-advent-and-bains-proposed-takeover-of-melrose-1610404848"
+    ]
+   ],
+   "values": [
+    [
+     "Possible offer value",
+     "About £8.8bn",
+     "https://www.globallegalpost.com/news/cleary-kirkland-simpson-thacher-advise-on-advent-and-bains-proposed-takeover-of-melrose-1610404848"
+    ],
+    [
+     "Possible cash price per share",
+     "700p",
+     "https://www.globallegalpost.com/news/cleary-kirkland-simpson-thacher-advise-on-advent-and-bains-proposed-takeover-of-melrose-1610404848"
+    ],
+    [
+     "Dividend per share",
+     "5.4p",
+     "https://www.globallegalpost.com/news/cleary-kirkland-simpson-thacher-advise-on-advent-and-bains-proposed-takeover-of-melrose-1610404848"
+    ]
+   ],
+   "timeline": [
+    [
+     "2026-12-09",
+     "Advent and Bain's possible offer of 700p plus a 5.4p dividend becomes public",
+     "https://www.ajbell.co.uk/news/articles/melrose-industries-shares-leap-receives-gbp88-billion-takeover-bid"
+    ],
+    [
+     "2026-12-16",
+     "MTU approaches Melrose",
+     "https://avitrader.com/2026/12/21/mtu-eyes-melrose-takeover/"
+    ],
+    [
+     "2026-12-18",
+     "MTU's interest is reported as confirmed, with a deadline of 15 January 2027",
+     "https://global.morningstar.com/en-gb/news/alliance-news/1797616933657940500/mtu-aero-engines-confirms-bid-interest-in-melrose-industries"
+    ]
+   ]
+  },
   "akzonobel-axalta": {
    "title": "AkzoNobel / Axalta",
    "category": "Transactions",
@@ -1652,6 +2332,121 @@
      "2026-12-14",
      "CMA published its decision that the undertakings might be accepted",
      "https://assets.publishing.service.gov.uk/media/6b1fd34db13e8be19e32d14c/Full_text_decision_AkzoNobelAxalta.pdf"
+    ]
+   ]
+  },
+  "altria-jt-imperial": {
+   "title": "Altria and Japan Tobacco / Imperial Brands",
+   "category": "Transactions",
+   "eventDate": "2026-12-24",
+   "status": "Possible offer; board minded to recommend, no firm offer yet",
+   "deadline": [
+    "2027-01-15",
+    "Bidders must make a firm offer for Imperial Brands or walk away by 5pm, unless extended",
+    "https://markets.chroniclejournal.com/chroniclejournal/article/bizwire-2026-12-24-altria-update-regarding-best-and-final-proposal-for-imperial-brands-plc"
+   ],
+   "advisers": [],
+   "values": [
+    [
+     "Possible equity value",
+     "About £30.06bn",
+     "https://www.businesswire.com/news/home/20261223382530/en/"
+    ],
+    [
+     "Possible cash price per share",
+     "£40.00",
+     "https://www.businesswire.com/news/home/20261223382530/en/"
+    ],
+    [
+     "Permitted dividends per share",
+     "Up to 170.06p",
+     "https://www.businesswire.com/news/home/20261223382530/en/"
+    ]
+   ],
+   "timeline": [
+    [
+     "2026-11-26",
+     "Altria confirms it is considering a possible offer",
+     "https://www.2firsts.com/news/altria-weighs-cash-bid-for-34-billion-imperial-brands-as-japan-tobacco-reportedly-explores-joint-takeover-and-asset-split"
+    ],
+    [
+     "2026-12-23",
+     "Altria and Japan Tobacco make a best and final proposal of £40 a share in cash plus permitted dividends",
+     "https://www.businesswire.com/news/home/20261223382530/en/"
+    ],
+    [
+     "2026-12-24",
+     "Imperial's board says it is minded to recommend a firm offer on those terms and the deadline moves to 15 January 2027",
+     "https://markets.chroniclejournal.com/chroniclejournal/article/bizwire-2026-12-24-altria-update-regarding-best-and-final-proposal-for-imperial-brands-plc"
+    ]
+   ]
+  },
+  "apollo-easyjet": {
+   "title": "Apollo / easyJet",
+   "category": "Transactions",
+   "eventDate": "2026-12-10",
+   "status": "Recommended offer; shareholders approved; EU review, other approvals and court sanction outstanding",
+   "deadline": [
+    "2027-01-25",
+    "EU merger decision due on Apollo and easyJet",
+    "https://www.pymnts.com/cpi-posts/apollos-7-3-billion-easyjet-takeover-poised-for-eu-antitrust-clearance/"
+   ],
+   "advisers": [
+    [
+     "clifford-chance",
+     "Clifford Chance",
+     "easyJet plc",
+     "https://www.cliffordchance.com/news/news/2026/08/clifford-chance-advises-easyjet-on-the-recommended-p5-7-billion-takeover.html"
+    ],
+    [
+     "paul-weiss",
+     "Paul Weiss",
+     "Apollo Funds",
+     "https://www.paulweiss.com/insights/client-news/apollo-funds-to-acquire-easyjet-in-recommended-offer"
+    ]
+   ],
+   "values": [
+    [
+     "Offer value",
+     "About £5.7bn",
+     "https://www.easyjet.com/en/news/airline/story/acquisition-of-easyjet-updates"
+    ],
+    [
+     "Cash per share",
+     "715p",
+     "https://www.easyjet.com/en/news/airline/story/acquisition-of-easyjet-updates"
+    ]
+   ],
+   "timeline": [
+    [
+     "2026-06-25",
+     "easyJet rejects a fourth Castlelake proposal, at £6.50 a share",
+     "https://www.easyjet.com/en/news/airline/story/acquisition-of-easyjet-updates"
+    ],
+    [
+     "2026-07-05",
+     "Board is minded to recommend Castlelake at £6.90 a share",
+     "https://www.easyjet.com/en/news/airline/story/acquisition-of-easyjet-updates"
+    ],
+    [
+     "2026-07-10",
+     "Board switches its support to Apollo's 715p proposal",
+     "https://www.easyjet.com/en/news/airline/story/acquisition-of-easyjet-updates"
+    ],
+    [
+     "2026-08-06",
+     "Apollo makes a firm recommended offer and Castlelake withdraws",
+     "https://www.easyjet.com/en/news/airline/story/acquisition-of-easyjet-updates"
+    ],
+    [
+     "2026-11-11",
+     "Shareholders approve the scheme at both meetings",
+     "https://www.traveldailynews.com/aviation/easyjet-takeover-apollo-shareholder-approval/"
+    ],
+    [
+     "2026-12-10",
+     "Apollo files for EU merger clearance",
+     "https://www.pymnts.com/cpi-posts/apollos-7-3-billion-easyjet-takeover-poised-for-eu-antitrust-clearance/"
     ]
    ]
   },
@@ -2136,6 +2931,37 @@
     ]
    ]
   },
+  "circle8-sthree": {
+   "title": "Circle8 / SThree",
+   "category": "Transactions",
+   "eventDate": "2026-11-18",
+   "status": "Possible offer ended; Circle8 said it does not intend to bid",
+   "deadline": null,
+   "advisers": [],
+   "values": [],
+   "timeline": [
+    [
+     "2026-09-09",
+     "SThree first discloses Circle8's approach",
+     "https://news.outsourceaccelerator.com/sthree-ends-circle8-talks/"
+    ],
+    [
+     "2026-09-11",
+     "SThree rejects the proposal as a significant undervaluation",
+     "https://www.ajbell.co.uk/news/articles/update-sthree-rejects-possible-offer-circle8"
+    ],
+    [
+     "2026-10-07",
+     "Deadline extended to 21 October after a revised proposal",
+     "https://news.outsourceaccelerator.com/sthree-ends-circle8-talks/"
+    ],
+    [
+     "2026-11-18",
+     "Talks end and Circle8 says it does not intend to bid",
+     "https://news.outsourceaccelerator.com/sthree-ends-circle8-talks/"
+    ]
+   ]
+  },
   "clean-power-auction": {
    "title": "New UK renewable power auction",
    "category": "Briefing",
@@ -2226,6 +3052,61 @@
    "values": [],
    "timeline": []
   },
+  "dohler-treatt": {
+   "title": "Döhler / Treatt",
+   "category": "Transactions",
+   "eventDate": "2026-07-02",
+   "status": "Completed; scheme became effective 2 July 2026",
+   "deadline": null,
+   "advisers": [
+    [
+     "simmons-simmons",
+     "Simmons & Simmons",
+     "Döhler Group",
+     "https://www.simmons-simmons.com/en/about-us/news/simmons-simmons-advises-d-hler-on-acquisition-of-treatt"
+    ],
+    [
+     "ashurst-perkins-coie",
+     "Ashurst Perkins Coie",
+     "Treatt plc",
+     "https://kalkine.co.uk/news/announcements/treatt-plc-acquired-by-dohler-as-court-sanctioned-scheme-of-arrangement-becomes-effective-at-305p-per-share"
+    ]
+   ],
+   "values": [
+    [
+     "Offer value for Treatt",
+     "About £183m",
+     "https://www.simmons-simmons.com/en/about-us/news/simmons-simmons-advises-d-hler-on-acquisition-of-treatt"
+    ],
+    [
+     "Cash price per share",
+     "305p",
+     "https://kalkine.co.uk/news/announcements/treatt-plc-acquired-by-dohler-as-court-sanctioned-scheme-of-arrangement-becomes-effective-at-305p-per-share"
+    ]
+   ],
+   "timeline": [
+    [
+     "2026-04-29",
+     "Recommended cash offer announced",
+     "https://www.simmons-simmons.com/en/about-us/news/simmons-simmons-advises-d-hler-on-acquisition-of-treatt"
+    ],
+    [
+     "2026-05-12",
+     "Scheme document published",
+     "https://kalkine.co.uk/news/announcements/treatt-plc-acquired-by-dohler-as-court-sanctioned-scheme-of-arrangement-becomes-effective-at-305p-per-share"
+    ],
+    [
+     "2026-06-30",
+     "Court sanction of the scheme announced",
+     "https://kalkine.co.uk/news/announcements/treatt-plc-acquired-by-dohler-as-court-sanctioned-scheme-of-arrangement-becomes-effective-at-305p-per-share"
+    ],
+    [
+     "2026-07-02",
+     "Scheme becomes effective and share trading is suspended",
+     "https://kalkine.co.uk/news/announcements/treatt-plc-acquired-by-dohler-as-court-sanctioned-scheme-of-arrangement-becomes-effective-at-305p-per-share"
+    ]
+   ]
+  },
   "drax-bluefield": {
    "title": "Drax / Bluefield Solar Income Fund",
    "category": "Transactions",
@@ -2299,6 +3180,67 @@
    "advisers": [],
    "values": [],
    "timeline": []
+  },
+  "ember-ashtead-technology": {
+   "title": "Ember Infrastructure / Ashtead Technology",
+   "category": "Transactions",
+   "eventDate": "2026-12-16",
+   "status": "Completed; announced 16 December 2026",
+   "deadline": null,
+   "advisers": [
+    [
+     "simpson-thacher",
+     "Simpson Thacher & Bartlett",
+     "Ember Infrastructure Management, LP",
+     "https://www.stblaw.com/simpson-thacher-advised-ember-infrastructure-management-on-its-acquisition-of-ashtead-technology-holdings/"
+    ],
+    [
+     "ashurst-perkins-coie",
+     "Ashurst Perkins Coie",
+     "Ashtead Technology Holdings plc",
+     "https://www.ashurstperkinscoie.com/en/who-we-are/our-news-work-market-recognition/ashurst-perkins-coie-advises-ashtead-technology-on-takeover-by-ember-infrastructure-management/"
+    ],
+    [
+     "latham",
+     "Latham & Watkins",
+     "Arranger of the acquisition financing",
+     "https://www.lw.com/en/news/2026/10/latham-advises-on-financing-for-embers-takeover-of-ashtead-technology"
+    ]
+   ],
+   "values": [
+    [
+     "Equity value of the offer",
+     "£505m",
+     "https://www.ashurstperkinscoie.com/en/who-we-are/our-news-work-market-recognition/ashurst-perkins-coie-advises-ashtead-technology-on-takeover-by-ember-infrastructure-management/"
+    ],
+    [
+     "Value including debt",
+     "About £625m",
+     "https://www.stblaw.com/simpson-thacher-advised-ember-infrastructure-management-on-its-acquisition-of-ashtead-technology-holdings/"
+    ],
+    [
+     "Cash price per share",
+     "615p",
+     "https://www.ashurstperkinscoie.com/en/who-we-are/our-news-work-market-recognition/ashurst-perkins-coie-advises-ashtead-technology-on-takeover-by-ember-infrastructure-management/"
+    ]
+   ],
+   "timeline": [
+    [
+     "2026-10-21",
+     "Target's counsel publishes details of the recommended offer",
+     "https://www.ashurstperkinscoie.com/en/who-we-are/our-news-work-market-recognition/ashurst-perkins-coie-advises-ashtead-technology-on-takeover-by-ember-infrastructure-management/"
+    ],
+    [
+     "2026-10-30",
+     "Counsel to the financing arranger publishes its role",
+     "https://www.lw.com/en/news/2026/10/latham-advises-on-financing-for-embers-takeover-of-ashtead-technology"
+    ],
+    [
+     "2026-12-16",
+     "Completion announced",
+     "https://www.oedigital.com/news/545126-ember-completes-800m-takeover-of-ashtead-technology"
+    ]
+   ]
   },
   "employment-rights-implementation": {
    "title": "Employment Rights Act implementation: 2027 changes",
@@ -2376,6 +3318,126 @@
      "2025-04-30",
      "Offer declared unconditional",
      "https://idsoffer.shareview.info/docs/offer_declared_unconditional.pdf"
+    ]
+   ]
+  },
+  "epiris-gamma": {
+   "title": "Epiris / Gamma Communications",
+   "category": "Transactions",
+   "eventDate": "2026-11-27",
+   "status": "Recommended offer; shareholders approved and regulatory conditions satisfied; court sanction pending",
+   "deadline": [
+    "2027-01-14",
+    "Court sanction hearing",
+    "https://www.asktraders.com/analysis/epiriss-1120p-gamma-communications-takeover-clears-all-regulatory-conditions/"
+   ],
+   "advisers": [
+    [
+     "latham",
+     "Latham & Watkins",
+     "Epiris",
+     "https://www.lw.com/en/news/2026/09/latham-advises-epiris-on-its-proposed-recommended-cash-offer-for-gamma-communications"
+    ],
+    [
+     "bird-bird",
+     "Bird & Bird",
+     "Gamma Communications plc",
+     "https://www.nonbillable.co.uk/news/private-equity-takeover-spree-keeps-city-firms-busy"
+    ]
+   ],
+   "values": [
+    [
+     "Fully diluted equity value",
+     "About £1.015bn",
+     "https://www.lw.com/en/news/2026/09/latham-advises-epiris-on-its-proposed-recommended-cash-offer-for-gamma-communications"
+    ],
+    [
+     "Cash per share",
+     "1,120p",
+     "https://www.lw.com/en/news/2026/09/latham-advises-epiris-on-its-proposed-recommended-cash-offer-for-gamma-communications"
+    ]
+   ],
+   "timeline": [
+    [
+     "2026-09-01",
+     "Recommended cash offer announced at 1,120p a share",
+     "https://www.lw.com/en/news/2026/09/latham-advises-epiris-on-its-proposed-recommended-cash-offer-for-gamma-communications"
+    ],
+    [
+     "2026-11-02",
+     "Shareholders approve the deal",
+     "https://www.asktraders.com/analysis/epiriss-1120p-gamma-communications-takeover-clears-all-regulatory-conditions/"
+    ],
+    [
+     "2026-11-27",
+     "Gamma says all regulatory conditions are satisfied and sets out the court timetable",
+     "https://www.asktraders.com/analysis/epiriss-1120p-gamma-communications-takeover-clears-all-regulatory-conditions/"
+    ]
+   ]
+  },
+  "eqt-intertek": {
+   "title": "EQT / Intertek",
+   "category": "Transactions",
+   "eventDate": "2026-11-25",
+   "status": "Recommended offer; most regulatory approvals satisfied; completion expected in the first quarter of 2027",
+   "deadline": null,
+   "advisers": [
+    [
+     "slaughter-may",
+     "Slaughter and May",
+     "Intertek Group plc",
+     "https://www.slaughterandmay.com/insights/client-case-studies/maximising-value-the-10-9bn-take-private-of-intertek-group-plc/"
+    ],
+    [
+     "freshfields",
+     "Freshfields",
+     "EQT and Isotope Bidco",
+     "https://www.freshfields.com/en/our-thinking/news/news-search/2026/06/freshfields-advises-eqt-on-recommended-9.5-billion-cash-offer-for-intertek"
+    ],
+    [
+     "linklaters",
+     "Linklaters",
+     "Luxinva S.A.",
+     "https://www.linklaters.com/about-us/news-and-deals/deals/2026/june/linklaters-advises-luxinva-as-consortium-partner-to-eqt"
+    ]
+   ],
+   "values": [
+    [
+     "Equity value",
+     "About £9.5bn",
+     "https://www.linklaters.com/about-us/news-and-deals/deals/2026/june/linklaters-advises-luxinva-as-consortium-partner-to-eqt"
+    ],
+    [
+     "Value including debt",
+     "About £10.9bn",
+     "https://www.linklaters.com/about-us/news-and-deals/deals/2026/june/linklaters-advises-luxinva-as-consortium-partner-to-eqt"
+    ],
+    [
+     "Cash per share",
+     "£60.00",
+     "https://eqtgroup.com/news/recommended-final-cash-acquisition-of-intertek-group-plc-agreed"
+    ],
+    [
+     "2025 final dividend per share",
+     "107.7p",
+     "https://eqtgroup.com/news/recommended-final-cash-acquisition-of-intertek-group-plc-agreed"
+    ]
+   ],
+   "timeline": [
+    [
+     "2026-06-18",
+     "Recommended final cash offer announced",
+     "https://eqtgroup.com/news/recommended-final-cash-acquisition-of-intertek-group-plc-agreed"
+    ],
+    [
+     "2026-06-22",
+     "Linklaters publishes its role for Luxinva",
+     "https://www.linklaters.com/about-us/news-and-deals/deals/2026/june/linklaters-advises-luxinva-as-consortium-partner-to-eqt"
+    ],
+    [
+     "2026-11-25",
+     "Intertek says most approvals are satisfied and expects completion in the first quarter of 2027",
+     "https://www.ajbell.co.uk/news/articles/brief-intertek-says-takeover-be-completed-first-quarter"
     ]
    ]
   },
@@ -2503,6 +3565,75 @@
    "advisers": [],
    "values": [],
    "timeline": []
+  },
+  "genel-capricorn": {
+   "title": "Genel Energy / Capricorn Energy",
+   "category": "Transactions",
+   "eventDate": "2026-12-14",
+   "status": "Completed 14 December 2026",
+   "deadline": null,
+   "advisers": [
+    [
+     "linklaters",
+     "Linklaters",
+     "Genel Energy plc",
+     "https://www.linklaters.com/about-us/news-and-deals/deals/2026/july/linklaters-advises-genel-energy-plc-on-its-recommended-cash-offer-for-capricorn-energy"
+    ]
+   ],
+   "values": [
+    [
+     "Increased offer value, September 2026",
+     "US$436m",
+     "https://www.offshore-technology.com/news/genel-outbids-dno-436m-capricorn-energy/"
+    ],
+    [
+     "Cash per share, excluding the special dividend",
+     "US$4.75",
+     "https://www.offshore-technology.com/news/genel-outbids-dno-436m-capricorn-energy/"
+    ],
+    [
+     "Initial offer value, July 2026",
+     "US$360m",
+     "https://www.linklaters.com/about-us/news-and-deals/deals/2026/july/linklaters-advises-genel-energy-plc-on-its-recommended-cash-offer-for-capricorn-energy"
+    ],
+    [
+     "Capricorn dividend per share",
+     "75.5p",
+     "https://egyptoil-gas.com/news/genel-energy-completes-capricorn-acquisition/"
+    ],
+    [
+     "Bridge facility limit",
+     "US$125m",
+     "https://www.linklaters.com/about-us/news-and-deals/deals/2026/july/linklaters-advises-genel-energy-plc-on-its-recommended-cash-offer-for-capricorn-energy"
+    ]
+   ],
+   "timeline": [
+    [
+     "2026-07-02",
+     "Linklaters announced its role on Genel’s recommended cash offer",
+     "https://www.linklaters.com/about-us/news-and-deals/deals/2026/july/linklaters-advises-genel-energy-plc-on-its-recommended-cash-offer-for-capricorn-energy"
+    ],
+    [
+     "2026-09-28",
+     "Trade press reports Genel's increased US$436m offer and the board's renewed support",
+     "https://www.offshore-technology.com/news/genel-outbids-dno-436m-capricorn-energy/"
+    ],
+    [
+     "2026-11-07",
+     "Deadline passes for the meetings DNO's offer needed, and that offer lapses",
+     "https://www.ajbell.co.uk/news/articles/dnos-offer-capricorn-lapses-clearing-way-genel-takeover"
+    ],
+    [
+     "2026-12-11",
+     "Record time for Capricorn shareholders to receive payment",
+     "https://egyptoil-gas.com/news/genel-energy-completes-capricorn-acquisition/"
+    ],
+    [
+     "2026-12-14",
+     "Acquisition completed and Capricorn shares suspended",
+     "https://egyptoil-gas.com/news/genel-energy-completes-capricorn-acquisition/"
+    ]
+   ]
   },
   "goldman-celnor": {
    "title": "Goldman Sachs Alternatives / Celnor Group",
@@ -2670,6 +3801,105 @@
     ]
    ]
   },
+  "hbfuller-ams": {
+   "title": "H.B. Fuller / Advanced Medical Solutions",
+   "category": "Transactions",
+   "eventDate": "2026-12-22",
+   "status": "Completed; announced December 2026",
+   "deadline": null,
+   "advisers": [
+    [
+     "ashurst-perkins-coie",
+     "Ashurst Perkins Coie",
+     "H.B. Fuller Company",
+     "https://www.ashurstperkinscoie.com/en/who-we-are/our-news-work-market-recognition/ashurst-perkins-coie-advises-hb-fuller-on-recommended-all-cash-acquisition-of-ams/"
+    ],
+    [
+     "addleshaw",
+     "Addleshaw Goddard",
+     "Advanced Medical Solutions Group plc",
+     "https://www.addleshawgoddard.com/en/news/2026/ag-advising-advanced-medical-solutions-653m-takeover-h.b.-fuller/"
+    ]
+   ],
+   "values": [
+    [
+     "Equity value",
+     "£659m",
+     "https://www.ashurstperkinscoie.com/en/who-we-are/our-news-work-market-recognition/ashurst-perkins-coie-advises-hb-fuller-on-recommended-all-cash-acquisition-of-ams/"
+    ],
+    [
+     "Implied enterprise value",
+     "£715m",
+     "https://www.ashurstperkinscoie.com/en/who-we-are/our-news-work-market-recognition/ashurst-perkins-coie-advises-hb-fuller-on-recommended-all-cash-acquisition-of-ams/"
+    ]
+   ],
+   "timeline": [
+    [
+     "2026-06-25",
+     "Recommended all-cash acquisition announced",
+     "https://www.ashurstperkinscoie.com/en/who-we-are/our-news-work-market-recognition/ashurst-perkins-coie-advises-hb-fuller-on-recommended-all-cash-acquisition-of-ams/"
+    ],
+    [
+     "2026-06-30",
+     "Ashurst Perkins Coie published its role for H.B. Fuller",
+     "https://www.ashurstperkinscoie.com/en/who-we-are/our-news-work-market-recognition/ashurst-perkins-coie-advises-hb-fuller-on-recommended-all-cash-acquisition-of-ams/"
+    ],
+    [
+     "2026-12-22",
+     "H.B. Fuller announced completion",
+     "https://www.businesswire.com/news/home/20261222412776/en/H.B.-Fuller-Completes-Acquisition-of-Advanced-Medical-Solutions-to-Create-Worlds-Second-Largest-Tissue-Bonding-Adhesives-Company"
+    ]
+   ]
+  },
+  "helios-cab-payments": {
+   "title": "Helios consortium / CAB Payments",
+   "category": "Transactions",
+   "eventDate": "2026-12-10",
+   "status": "Offer unconditional; consortium at 65.6% on 10 December 2026; independent board opposed",
+   "deadline": null,
+   "advisers": [
+    [
+     "akin-gump",
+     "Akin",
+     "Helios Investment Partners and Helios Fairfax Partners Corporation",
+     "https://akingump.com/en/insights/press-releases/akin-advises-helios-and-hfp-on-dollar297-million-takeprivate-offer-for-cab-payments"
+    ]
+   ],
+   "values": [
+    [
+     "Offer value in sterling",
+     "£221m",
+     "https://www.gibsondunn.com/uk-public-ma-the-year-in-a-minute-december-2026/"
+    ],
+    [
+     "Offer value in dollars",
+     "$297m",
+     "https://akingump.com/en/insights/press-releases/akin-advises-helios-and-hfp-on-dollar297-million-takeprivate-offer-for-cab-payments"
+    ],
+    [
+     "Cash offer per share",
+     "$1.15",
+     "https://www.ajbell.co.uk/news/articles/brief-helios-declares-cab-payments-takeover-offer-unconditional"
+    ]
+   ],
+   "timeline": [
+    [
+     "2026-03-04",
+     "Akin announced its role on the $297m take-private offer",
+     "https://akingump.com/en/insights/press-releases/akin-advises-helios-and-hfp-on-dollar297-million-takeprivate-offer-for-cab-payments"
+    ],
+    [
+     "2026-11-24",
+     "Helios reported 52.4% support and declared the offer unconditional",
+     "https://www.ajbell.co.uk/news/articles/brief-helios-declares-cab-payments-takeover-offer-unconditional"
+    ],
+    [
+     "2026-12-10",
+     "Consortium owns or has acceptances for about 65.6% of the shares",
+     "https://thefintechtimes.com/payments/helios-consortium-secures-656-cab-payments-final-offer"
+    ]
+   ]
+  },
   "hpe-juniper": {
    "title": "Hewlett Packard Enterprise / Juniper Networks",
    "category": "Transactions",
@@ -2747,6 +3977,57 @@
     ]
    ]
   },
+  "huayou-andrada": {
+   "title": "Huayou / Andrada Mining",
+   "category": "Transactions",
+   "eventDate": "2026-12-24",
+   "status": "Possible offer; advanced talks, no firm offer yet",
+   "deadline": [
+    "2027-01-21",
+    "Deadline for a firm offer or a statement of no intention to bid",
+    "https://northernminer.com/news/chinas-huayou-eyes-322m-andrada-takeover/1003903892"
+   ],
+   "advisers": [],
+   "values": [
+    [
+     "Possible offer value",
+     "About US$322m",
+     "https://northernminer.com/news/chinas-huayou-eyes-322m-andrada-takeover/1003903892"
+    ],
+    [
+     "Possible cash price per share",
+     "9.28p",
+     "https://miningmx.com/2026-12-24-andrada-in-talks-over-322m-chinese-takeover"
+    ]
+   ],
+   "timeline": [
+    [
+     "2026-12-24",
+     "Talks on a possible cash offer are reported",
+     "https://miningmx.com/2026-12-24-andrada-in-talks-over-322m-chinese-takeover"
+    ]
+   ]
+  },
+  "icg-elixirr": {
+   "title": "ICG / Elixirr International",
+   "category": "Transactions",
+   "eventDate": "2026-12-11",
+   "status": "Possible offer; no firm offer yet",
+   "deadline": [
+    "2027-01-08",
+    "Deadline for a firm offer or a statement of no intention to bid",
+    "https://kalkine.co.uk/news/announcements/elixirr-international-enters-takeover-panel-offer-period-as-icg-europe-fund-ix-named-offeror"
+   ],
+   "advisers": [],
+   "values": [],
+   "timeline": [
+    [
+     "2026-12-11",
+     "Elixirr is added to the Takeover Panel's Disclosure Table with ICG Europe Fund IX as the named offeror",
+     "https://kalkine.co.uk/news/announcements/elixirr-international-enters-takeover-panel-offer-period-as-icg-europe-fund-ix-named-offeror"
+    ]
+   ]
+  },
   "ifpr-review": {
    "title": "FCA review of investment firms prudential regime",
    "category": "Regulation",
@@ -2780,6 +4061,61 @@
    "advisers": [],
    "values": [],
    "timeline": []
+  },
+  "ingredion-tate-lyle": {
+   "title": "Ingredion / Tate & Lyle",
+   "category": "Transactions",
+   "eventDate": "2026-12-01",
+   "status": "Recommended offer; shareholders approved; US, EU and other approvals outstanding",
+   "deadline": null,
+   "advisers": [
+    [
+     "linklaters",
+     "Linklaters",
+     "Tate & Lyle PLC",
+     "https://www.linklaters.com/en/about-us/news-and-deals/deals/2026/june/linklaters-advises-tate-and-lyle"
+    ],
+    [
+     "hogan-lovells",
+     "Hogan Lovells",
+     "Ingredion Incorporated",
+     "https://www.globallegalpost.com/news/linklaters-hogan-lovells-lead-ingredions-ps27bn-tate-lyle-buy-631327375"
+    ]
+   ],
+   "values": [
+    [
+     "Offer value",
+     "About £2.7bn",
+     "https://www.linklaters.com/en/about-us/news-and-deals/deals/2026/june/linklaters-advises-tate-and-lyle"
+    ],
+    [
+     "Value including debt",
+     "About £3.7bn",
+     "https://ingredion.gcs-web.com/node/29796"
+    ],
+    [
+     "Cash per share",
+     "595p",
+     "https://www.globallegalpost.com/news/linklaters-hogan-lovells-lead-ingredions-ps27bn-tate-lyle-buy-631327375"
+    ],
+    [
+     "Dividends per share",
+     "20p",
+     "https://www.globallegalpost.com/news/linklaters-hogan-lovells-lead-ingredions-ps27bn-tate-lyle-buy-631327375"
+    ]
+   ],
+   "timeline": [
+    [
+     "2026-06-08",
+     "Recommended cash offer announced",
+     "https://www.linklaters.com/en/about-us/news-and-deals/deals/2026/june/linklaters-advises-tate-and-lyle"
+    ],
+    [
+     "2026-12-01",
+     "Trade press lists six clearances obtained and six approvals outstanding",
+     "https://www.foodnavigator.com/Article/2026/12/01/what-hurdles-remain-for-ingredion-tate-lyle/"
+    ]
+   ]
   },
   "insurance-stress": {
    "title": "PRA publishes general insurance stress test results",
@@ -2861,6 +4197,52 @@
     ]
    ]
   },
+  "irh-kenmare": {
+   "title": "International Resources Holding / Kenmare Resources",
+   "category": "Transactions",
+   "eventDate": "2026-12-24",
+   "status": "Possible offer; no firm offer yet",
+   "deadline": [
+    "2027-01-20",
+    "IRH must announce a firm offer or say it will not bid, unless the deadline is extended",
+    "https://www.globenewswire.com/news-release/2026/12/24/3427201/0/en/updated-possible-offer.html"
+   ],
+   "advisers": [],
+   "values": [
+    [
+     "Possible equity value at 351p",
+     "£326m",
+     "https://miningmx.com/2026-12-24-kenmare-backs-revised-irh-offer-as-funding-pressures-mount"
+    ],
+    [
+     "Possible cash offer per share",
+     "351p",
+     "https://www.globenewswire.com/news-release/2026/12/24/3427201/0/en/updated-possible-offer.html"
+    ],
+    [
+     "Earlier possible equity value at 380p, replaced",
+     "£352.8m",
+     "https://miningmx.com/2026-12-24-kenmare-backs-revised-irh-offer-as-funding-pressures-mount"
+    ]
+   ],
+   "timeline": [
+    [
+     "2026-11-23",
+     "Kenmare and IRH jointly announced possible offer terms at 380p a share",
+     "https://miningmx.com/2026-12-24-kenmare-backs-revised-irh-offer-as-funding-pressures-mount"
+    ],
+    [
+     "2026-12-15",
+     "Deadline for a firm offer extended to 20 January 2027",
+     "https://www.globenewswire.com/news-release/2026/12/24/3427201/0/en/updated-possible-offer.html"
+    ],
+    [
+     "2026-12-24",
+     "Possible offer price reduced to 351p a share",
+     "https://www.globenewswire.com/news-release/2026/12/24/3427201/0/en/updated-possible-offer.html"
+    ]
+   ]
+  },
   "itm-gbe-equity": {
    "title": "Great British Energy / ITM Power strategic equity investment",
    "category": "Transactions",
@@ -2902,6 +4284,96 @@
      "2026-07-09",
      "Grant formally awarded",
      "https://itm-power.com/news/award-of-pound46.5m-desnz-grant"
+    ]
+   ]
+  },
+  "kkr-ecp-dcc-energy": {
+   "title": "KKR and Energy Capital Partners / DCC Energy",
+   "category": "Transactions",
+   "eventDate": "2026-09-18",
+   "status": "Recommended offer; shareholders approved; regulatory approvals and court sanction outstanding",
+   "deadline": null,
+   "advisers": [
+    [
+     "gibson-dunn",
+     "Gibson Dunn",
+     "KKR and Dragon Bidco",
+     "https://www.globallegalpost.com/news/clutch-of-law-firms-guide-dcc-energys-77bn-takeover-by-kkr-ecp-1826078096"
+    ],
+    [
+     "latham",
+     "Latham & Watkins",
+     "Energy Capital Partners and Bidco",
+     "https://www.globallegalpost.com/news/clutch-of-law-firms-guide-dcc-energys-77bn-takeover-by-kkr-ecp-1826078096"
+    ],
+    [
+     "matheson",
+     "Matheson",
+     "Energy Capital Partners and Bidco",
+     "https://www.globallegalpost.com/news/clutch-of-law-firms-guide-dcc-energys-77bn-takeover-by-kkr-ecp-1826078096"
+    ],
+    [
+     "arthur-cox",
+     "Arthur Cox",
+     "KKR",
+     "https://www.arthurcox.com/arthur-cox-advises-kkr-on-5-75-billion-acquisition-of-dcc-energy-plc/"
+    ],
+    [
+     "kirkland-ellis",
+     "Kirkland & Ellis",
+     "Dragon Bidco",
+     "https://www.globallegalpost.com/news/clutch-of-law-firms-guide-dcc-energys-77bn-takeover-by-kkr-ecp-1826078096"
+    ],
+    [
+     "cleary-gottlieb",
+     "Cleary Gottlieb",
+     "DCC Energy plc",
+     "https://www.clearygottlieb.com/news-and-insights/news-listing/dcc-energy-in-5-75-billion-recommended-acquisition-by-energy-capital-partners-and-kkr"
+    ],
+    [
+     "william-fry",
+     "William Fry",
+     "DCC Energy plc",
+     "https://www.globallegalpost.com/news/clutch-of-law-firms-guide-dcc-energys-77bn-takeover-by-kkr-ecp-1826078096"
+    ]
+   ],
+   "values": [
+    [
+     "Offer value",
+     "About £5.75bn",
+     "https://www.clearygottlieb.com/news-and-insights/news-listing/dcc-energy-in-5-75-billion-recommended-acquisition-by-energy-capital-partners-and-kkr"
+    ],
+    [
+     "Cash per share",
+     "£65.25",
+     "https://www.globallegalpost.com/news/clutch-of-law-firms-guide-dcc-energys-77bn-takeover-by-kkr-ecp-1826078096"
+    ],
+    [
+     "Final dividend per share",
+     "147.22p",
+     "https://www.globallegalpost.com/news/clutch-of-law-firms-guide-dcc-energys-77bn-takeover-by-kkr-ecp-1826078096"
+    ],
+    [
+     "Extra payment linked to Nexora, maximum per share",
+     "Up to £1.25",
+     "https://www.globallegalpost.com/news/clutch-of-law-firms-guide-dcc-energys-77bn-takeover-by-kkr-ecp-1826078096"
+    ],
+    [
+     "Extra payment now expected per share",
+     "About 42p",
+     "https://global.morningstar.com/en-gb/news/alliance-news/1791532022965654200/dcc-energy-sells-unit-for-over-usd700-million-as-kkr-buyout-looms"
+    ]
+   ],
+   "timeline": [
+    [
+     "2026-07-27",
+     "Recommended acquisition announced",
+     "https://www.clearygottlieb.com/news-and-insights/news-listing/dcc-energy-in-5-75-billion-recommended-acquisition-by-energy-capital-partners-and-kkr"
+    ],
+    [
+     "2026-09-18",
+     "Shareholders approve the deal with 78.1% in favour",
+     "https://www.irishtimes.com/business/2026/09/18/dcc-shareholders-narrowly-approve-sale-to-us-private-equity-firms/"
     ]
    ]
   },
@@ -3129,6 +4601,51 @@
    "values": [],
    "timeline": []
   },
+  "metalsx-first-tin": {
+   "title": "Metals X / First Tin",
+   "category": "Transactions",
+   "eventDate": "2026-11-20",
+   "status": "Recommended firm offer; not yet reported as unconditional",
+   "deadline": null,
+   "advisers": [
+    [
+     "simmons-simmons",
+     "Simmons & Simmons",
+     "Metals X Limited",
+     "https://announcements.asx.com.au/asxpdf/20261120/pdf/076w3pycvrr67z.pdf"
+    ],
+    [
+     "charles-russell-speechlys",
+     "Charles Russell Speechlys",
+     "First Tin plc",
+     "https://announcements.asx.com.au/asxpdf/20261120/pdf/076w3pycvrr67z.pdf"
+    ]
+   ],
+   "values": [
+    [
+     "Value of First Tin's entire share capital",
+     "About £89.4m",
+     "https://announcements.asx.com.au/asxpdf/20261120/pdf/076w3pycvrr67z.pdf"
+    ],
+    [
+     "Cash price per share",
+     "16.5p",
+     "https://announcements.asx.com.au/asxpdf/20261120/pdf/076w3pycvrr67z.pdf"
+    ]
+   ],
+   "timeline": [
+    [
+     "2026-10-08",
+     "Last trading day before the offer period, used as the undisturbed price date",
+     "https://www.ajbell.co.uk/news/articles/first-tin-accepts-takeover-offer-largest-shareholder-metals-x"
+    ],
+    [
+     "2026-11-20",
+     "Recommended firm offer announced",
+     "https://announcements.asx.com.au/asxpdf/20261120/pdf/076w3pycvrr67z.pdf"
+    ]
+   ]
+  },
   "microsoft-activision": {
    "title": "Microsoft / Activision Blizzard (restructured)",
    "category": "Transactions",
@@ -3304,6 +4821,56 @@
     ]
    ]
   },
+  "nuveen-schroders": {
+   "title": "Nuveen / Schroders",
+   "category": "Transactions",
+   "eventDate": "2026-10-01",
+   "status": "Completed 1 October 2026",
+   "deadline": null,
+   "advisers": [
+    [
+     "slaughter-may",
+     "Slaughter and May",
+     "Schroders plc",
+     "https://www.slaughterandmay.com/services/case-studies/schroders/"
+    ],
+    [
+     "clifford-chance",
+     "Clifford Chance",
+     "Nuveen",
+     "https://www.cliffordchance.com/news/news/2026/02/clifford-chance-advises-nuveen-llc-on-9-9-billion-recommended-offer-for-schroders-plc.html"
+    ]
+   ],
+   "values": [
+    [
+     "Offer value",
+     "About £9.9bn",
+     "https://www.cliffordchance.com/news/news/2026/02/clifford-chance-advises-nuveen-llc-on-9-9-billion-recommended-offer-for-schroders-plc.html"
+    ],
+    [
+     "Cash per share",
+     "590p",
+     "https://www.slaughterandmay.com/services/case-studies/schroders/"
+    ],
+    [
+     "Permitted dividends per share",
+     "Up to 22p",
+     "https://www.slaughterandmay.com/services/case-studies/schroders/"
+    ]
+   ],
+   "timeline": [
+    [
+     "2026-02-12",
+     "Recommended offer announced",
+     "https://www.cliffordchance.com/news/news/2026/02/clifford-chance-advises-nuveen-llc-on-9-9-billion-recommended-offer-for-schroders-plc.html"
+    ],
+    [
+     "2026-10-01",
+     "Acquisition completed",
+     "https://www.thetradenews.com/nuveen-completes-10-billion-schroders-acquisition/"
+    ]
+   ]
+  },
   "ocs-mitie": {
    "title": "OCS / Mitie",
    "category": "Transactions",
@@ -3461,6 +5028,50 @@
     ]
    ]
   },
+  "peel-harworth": {
+   "title": "Peel / Harworth Group",
+   "category": "Transactions",
+   "eventDate": "2026-11-12",
+   "status": "Offer unconditional; squeeze-out started in November 2026",
+   "deadline": null,
+   "advisers": [
+    [
+     "travers-smith",
+     "Travers Smith",
+     "Peel Pepper (UK) Limited (Peel)",
+     "https://www.traverssmith.com/knowledge/knowledge-container/travers-smith-advises-peel-group-on-its-cash-offer-for-harworth-group-plc/"
+    ]
+   ],
+   "values": [
+    [
+     "Final offer value",
+     "£631m",
+     "https://www.gibsondunn.com/uk-public-ma-the-year-in-a-minute-december-2026/"
+    ],
+    [
+     "Final cash offer per share",
+     "187p",
+     "https://www.placenorthwest.co.uk/harworth-to-exit-london-stock-exchange-after-630m-hostile-takeover/"
+    ],
+    [
+     "Opening cash offer per share, later replaced",
+     "172.5p",
+     "https://www.traverssmith.com/knowledge/knowledge-container/travers-smith-advises-peel-group-on-its-cash-offer-for-harworth-group-plc/"
+    ]
+   ],
+   "timeline": [
+    [
+     "2026-08-06",
+     "Harworth's board responds to Peel's unsolicited 172.5p cash offer",
+     "https://www.ajbell.co.uk/news/articles/harworth-contemplates-surprise-takeover-offer-largest-shareholder"
+    ],
+    [
+     "2026-11-12",
+     "Date reported for Harworth’s exit from the London Stock Exchange",
+     "https://www.placenorthwest.co.uk/harworth-to-exit-london-stock-exchange-after-630m-hostile-takeover/"
+    ]
+   ]
+  },
   "primary-market-bulletin-67": {
    "title": "FCA Primary Market Bulletin 67: proposed technical-note changes",
    "category": "Regulation",
@@ -3534,6 +5145,218 @@
    "advisers": [],
    "values": [],
    "timeline": []
+  },
+  "ratio-pharos": {
+   "title": "Ratio Petroleum / Pharos Energy",
+   "category": "Transactions",
+   "eventDate": "2026-12-23",
+   "status": "Recommended offer; Egyptian consent outstanding after ministry objection",
+   "deadline": [
+    "2027-07-15",
+    "Long stop date for the takeover, which can be extended",
+    "https://www.directorstalkinterviews.com/pharos-energy-ratio-raises-offer-as-serica-withdraws/4121260379"
+   ],
+   "advisers": [
+    [
+     "pinsent-masons",
+     "Pinsent Masons",
+     "Ratio Petroleum Energy LP",
+     "https://www.pinsentmasons.com/about-us/announcements/pinsent-masons-advises-ratio-petroleum-on-124-million-acquisition-of-pharos-energy"
+    ],
+    [
+     "ashurst-perkins-coie",
+     "Ashurst Perkins Coie",
+     "Pharos Energy plc",
+     "https://www.ashurst.com/en/who-we-are/our-news-work-market-recognition/ashurst-advises-pharos-energy-plc-on-its-124-million-takeover-by-ratio-petroleum/"
+    ]
+   ],
+   "values": [
+    [
+     "Improved offer value",
+     "£146.4m",
+     "https://www.ajbell.co.uk/news/articles/pharos-energy-stands-ratio-deal-serica-energy-pulls-out"
+    ],
+    [
+     "Improved cash price per share, excluding dividends",
+     "28.8183p",
+     "https://www.directorstalkinterviews.com/pharos-energy-ratio-raises-offer-as-serica-withdraws/4121260379"
+    ],
+    [
+     "Special dividend per share",
+     "4.0p",
+     "https://www.directorstalkinterviews.com/pharos-energy-ratio-raises-offer-as-serica-withdraws/4121260379"
+    ],
+    [
+     "2025 final dividend per share",
+     "0.9317p",
+     "https://www.directorstalkinterviews.com/pharos-energy-ratio-raises-offer-as-serica-withdraws/4121260379"
+    ],
+    [
+     "Initial offer value, June 2026, before the increase",
+     "£124m",
+     "https://www.pinsentmasons.com/about-us/announcements/pinsent-masons-advises-ratio-petroleum-on-124-million-acquisition-of-pharos-energy"
+    ]
+   ],
+   "timeline": [
+    [
+     "2026-06-24",
+     "Ratio’s recommended £124m offer announced",
+     "https://www.pinsentmasons.com/about-us/announcements/pinsent-masons-advises-ratio-petroleum-on-124-million-acquisition-of-pharos-energy"
+    ],
+    [
+     "2026-07-21",
+     "Scheme document published",
+     "https://kalkine.co.uk/news/announcements/pharos-energy-vietnam-regulatory-conditions-satisfied-as-egypt-approval-remains-outstanding-for-ratio-acquisition"
+    ],
+    [
+     "2026-07-26",
+     "Serica announced its competing offer",
+     "https://www.directorstalkinterviews.com/pharos-energy-ratio-raises-offer-as-serica-withdraws/4121260379"
+    ],
+    [
+     "2026-08-07",
+     "Pharos and Ratio agreed an improved offer",
+     "https://www.directorstalkinterviews.com/pharos-energy-ratio-raises-offer-as-serica-withdraws/4121260379"
+    ],
+    [
+     "2026-08-10",
+     "Serica said its terms were final",
+     "https://www.directorstalkinterviews.com/pharos-energy-ratio-raises-offer-as-serica-withdraws/4121260379"
+    ],
+    [
+     "2026-08-13",
+     "Serica confirms it will not proceed with its rival offer",
+     "https://www.ajbell.co.uk/news/articles/pharos-energy-stands-ratio-deal-serica-energy-pulls-out"
+    ],
+    [
+     "2026-11-20",
+     "Egyptian ministry said consent could not be granted",
+     "https://kalkine.co.uk/news/announcements/pharos-energy-vietnam-regulatory-conditions-satisfied-as-egypt-approval-remains-outstanding-for-ratio-acquisition"
+    ],
+    [
+     "2026-12-08",
+     "SOVICO waived its pre-emption rights in Vietnam",
+     "https://kalkine.co.uk/news/announcements/pharos-energy-vietnam-regulatory-conditions-satisfied-as-egypt-approval-remains-outstanding-for-ratio-acquisition"
+    ],
+    [
+     "2026-12-23",
+     "Vietnamese regulatory conditions reported as satisfied",
+     "https://kalkine.co.uk/news/announcements/pharos-energy-vietnam-regulatory-conditions-satisfied-as-egypt-approval-remains-outstanding-for-ratio-acquisition"
+    ]
+   ]
+  },
+  "rhim-vesuvius": {
+   "title": "RHI Magnesita / Vesuvius",
+   "category": "Transactions",
+   "eventDate": "2026-12-08",
+   "status": "Recommended firm offer; scheme document awaited; no shareholder vote yet",
+   "deadline": [
+    "2027-01-15",
+    "Last date for publishing the scheme document",
+    "https://www.ad-hoc-news.de/boerse/news/corporate-news/vesuvius-stock-takeover-deadline-extended-to-15-january-2027/70669204"
+   ],
+   "advisers": [
+    [
+     "white-case",
+     "White & Case",
+     "RHI Magnesita N.V.",
+     "https://www.whitecase.com/news/press-release/white-case-advises-rhi-magnesita-ps19-billion-acquisition-vesuvius-and-eur445"
+    ]
+   ],
+   "values": [
+    [
+     "Equity value of the offer",
+     "About £1.38bn",
+     "https://www.gibsondunn.com/uk-public-ma-the-year-in-a-minute-december-2026/"
+    ],
+    [
+     "Implied enterprise value",
+     "About £1.94bn",
+     "https://www.thearmchairtrader.com/uk-shares/rhi-magnesita-to-acquire-vesuvius-for-1-38bn/"
+    ],
+    [
+     "Cash per Vesuvius share, before the share element",
+     "470p",
+     "https://www.thearmchairtrader.com/uk-shares/rhi-magnesita-to-acquire-vesuvius-for-1-38bn/"
+    ],
+    [
+     "Bridge financing",
+     "€4.45bn",
+     "https://www.whitecase.com/news/press-release/white-case-advises-rhi-magnesita-ps19-billion-acquisition-vesuvius-and-eur445"
+    ]
+   ],
+   "timeline": [
+    [
+     "2026-09-29",
+     "RHI Magnesita confirms possible offer discussions with Vesuvius",
+     "https://www.rhimagnesita.com/category/press-release"
+    ],
+    [
+     "2026-11-30",
+     "Recommended cash and share acquisition announced",
+     "https://www.rhimagnesita.com/category/press-release"
+    ],
+    [
+     "2026-12-08",
+     "Parties agree to extend the scheme document deadline to 15 January 2027",
+     "https://www.ad-hoc-news.de/boerse/news/corporate-news/vesuvius-stock-takeover-deadline-extended-to-15-january-2027/70669204"
+    ]
+   ]
+  },
+  "ridgeview-pinewood": {
+   "title": "Ridgeview Partners / Pinewood Technologies",
+   "category": "Transactions",
+   "eventDate": "2026-10-27",
+   "status": "Completed; announced 27 October 2026",
+   "deadline": null,
+   "advisers": [
+    [
+     "sidley",
+     "Sidley Austin",
+     "Ridgeview Partners",
+     "https://www.sidley.com/en/newslanding/newsannouncements/2026/08/sidley-represents-ridgeview-partners-in-its-proposed-545-million-acquisition"
+    ],
+    [
+     "cms",
+     "CMS Cameron McKenna Nabarro Olswang",
+     "Pinewood Technologies Group plc",
+     "https://www.webull.com/news/15822206476996608"
+    ]
+   ],
+   "values": [
+    [
+     "Fully diluted equity value",
+     "£545m",
+     "https://www.am-online.com/news/pinewood-s-545m-takeover-clears-court-ahead-of-completion"
+    ],
+    [
+     "Cash offer per share",
+     "448p",
+     "https://www.am-online.com/news/pinewood-s-545m-takeover-clears-court-ahead-of-completion"
+    ]
+   ],
+   "timeline": [
+    [
+     "2026-08-19",
+     "Sidley announced its role on the proposed £545m acquisition",
+     "https://www.sidley.com/en/newslanding/newsannouncements/2026/08/sidley-represents-ridgeview-partners-in-its-proposed-545-million-acquisition"
+    ],
+    [
+     "2026-09-25",
+     "Shareholders approved the takeover",
+     "https://www.am-online.com/news/pinewood-s-545m-takeover-clears-court-ahead-of-completion"
+    ],
+    [
+     "2026-10-07",
+     "Court approved the scheme",
+     "https://www.am-online.com/news/pinewood-s-545m-takeover-clears-court-ahead-of-completion"
+    ],
+    [
+     "2026-10-27",
+     "Ridgeview announced completion",
+     "https://www.webull.com/news/15822206476996608"
+    ]
+   ]
   },
   "rwe-kkr-vanguard": {
    "title": "RWE / KKR — Vanguard offshore wind projects",
@@ -3711,6 +5534,50 @@
     ]
    ]
   },
+  "sprott-yellow-cake": {
+   "title": "Sprott Physical Uranium Trust / Yellow Cake",
+   "category": "Transactions",
+   "eventDate": "2026-12-18",
+   "status": "Possible offer; advanced talks, no firm offer yet",
+   "deadline": [
+    "2027-01-15",
+    "Deadline for a firm offer or a statement of no intention to bid",
+    "https://sprott.com/investor-relations/press-releases/sprott-physical-uranium-trust-and-yellow-cake-plc-confirm-they-are-in-advanced-discussions-regarding-a-possible-combination/"
+   ],
+   "advisers": [
+    [
+     "freshfields",
+     "Freshfields",
+     "Sprott Physical Uranium Trust and Sprott Asset Management LP",
+     "https://sprott.com/investor-relations/press-releases/sprott-physical-uranium-trust-and-yellow-cake-plc-confirm-they-are-in-advanced-discussions-regarding-a-possible-combination/"
+    ],
+    [
+     "stikeman-elliott",
+     "Stikeman Elliott",
+     "Sprott Physical Uranium Trust and Sprott Asset Management LP",
+     "https://sprott.com/investor-relations/press-releases/sprott-physical-uranium-trust-and-yellow-cake-plc-confirm-they-are-in-advanced-discussions-regarding-a-possible-combination/"
+    ]
+   ],
+   "values": [
+    [
+     "Illustrative value of all Yellow Cake shares",
+     "About £1.461bn",
+     "https://sprott.com/investor-relations/press-releases/sprott-physical-uranium-trust-and-yellow-cake-plc-confirm-they-are-in-advanced-discussions-regarding-a-possible-combination/"
+    ]
+   ],
+   "timeline": [
+    [
+     "2026-12-17",
+     "Reference date for the prices and net asset values used in the illustrative terms",
+     "https://sprott.com/investor-relations/press-releases/sprott-physical-uranium-trust-and-yellow-cake-plc-confirm-they-are-in-advanced-discussions-regarding-a-possible-combination/"
+    ],
+    [
+     "2026-12-18",
+     "Parties confirm advanced discussions on a possible combination",
+     "https://sprott.com/investor-relations/press-releases/sprott-physical-uranium-trust-and-yellow-cake-plc-confirm-they-are-in-advanced-discussions-regarding-a-possible-combination/"
+    ]
+   ]
+  },
   "standard-chartered-dnn": {
    "title": "Standard Chartered / US$200m digitally native notes",
    "category": "Transactions",
@@ -3883,6 +5750,137 @@
     ]
    ]
   },
+  "tinicum-blackstone-senior": {
+   "title": "Tinicum and Blackstone / Senior",
+   "category": "Transactions",
+   "eventDate": "2026-10-08",
+   "status": "Completed; scheme became effective 8 October 2026",
+   "deadline": null,
+   "advisers": [
+    [
+     "slaughter-may",
+     "Slaughter and May",
+     "Senior plc",
+     "https://www.slaughterandmay.com/recent-work/senior-plc-on-its-recommended-takeover/"
+    ],
+    [
+     "linklaters",
+     "Linklaters",
+     "The Tinicum and Blackstone consortium",
+     "https://www.linklaters.com/about-us/news-and-deals/deals/2026/april/linklaters-advises-tinicum-and-blackstone"
+    ]
+   ],
+   "values": [
+    [
+     "Fully diluted value of the offer",
+     "About £1.28bn",
+     "https://www.ajbell.co.uk/news/articles/brief-senior-says-regulatory-hurdle-cleared-consortium-buyout"
+    ],
+    [
+     "Implied enterprise value",
+     "£1.40bn",
+     "https://www.ajbell.co.uk/news/articles/brief-senior-says-regulatory-hurdle-cleared-consortium-buyout"
+    ],
+    [
+     "Cash per share",
+     "297.85p",
+     "https://www.slaughterandmay.com/recent-work/senior-plc-on-its-recommended-takeover/"
+    ],
+    [
+     "Permitted dividend counted in the 300p",
+     "2.15p",
+     "https://www.slaughterandmay.com/recent-work/senior-plc-on-its-recommended-takeover/"
+    ]
+   ],
+   "timeline": [
+    [
+     "2026-04-07",
+     "Recommended cash acquisition published on the target counsel page",
+     "https://www.slaughterandmay.com/recent-work/senior-plc-on-its-recommended-takeover/"
+    ],
+    [
+     "2026-05-26",
+     "Shareholders approve the scheme and the related resolution, with 99.7% of votes cast in favour",
+     "https://www.seniorplc.com/~/media/Files/S/Senior-PLC/reports-and-presentations/interim_results_2026_final.pdf"
+    ],
+    [
+     "2026-07-31",
+     "Senior reports that 10 of 12 required approvals have been granted",
+     "https://www.seniorplc.com/~/media/Files/S/Senior-PLC/reports-and-presentations/interim_results_2026_final.pdf"
+    ],
+    [
+     "2026-09-29",
+     "All regulatory conditions reported as satisfied, with a court hearing set for 6 October",
+     "https://www.ajbell.co.uk/news/articles/brief-senior-says-regulatory-hurdle-cleared-consortium-buyout"
+    ],
+    [
+     "2026-10-08",
+     "Scheme of arrangement becomes effective",
+     "https://kalkine.co.uk/news/industrials/senior-lsesnr-takeover-completes-as-tinicumblackstone-scheme-becomes-effective-at-29785p-a-share"
+    ]
+   ]
+  },
+  "toscafund-spire": {
+   "title": "Toscafund consortium / Spire Healthcare",
+   "category": "Transactions",
+   "eventDate": "2026-12-07",
+   "status": "Completed; scheme took effect 7 December 2026",
+   "deadline": null,
+   "advisers": [
+    [
+     "freshfields",
+     "Freshfields",
+     "Spire Healthcare Group plc",
+     "https://www.freshfields.com/en/our-thinking/news/news-search/2026/09/freshfields-advises-spire-healthcare-on-1bn-acquisition-by-toscafund-led-consortium"
+    ],
+    [
+     "proskauer",
+     "Proskauer",
+     "Three Hills and Ares",
+     "https://www.nonbillable.co.uk/news/freshfields-proskauer-dickson-minto-spire-takeover"
+    ],
+    [
+     "dickson-minto",
+     "Dickson Minto",
+     "Toscafund and the acquisition vehicle",
+     "https://www.nonbillable.co.uk/news/freshfields-proskauer-dickson-minto-spire-takeover"
+    ]
+   ],
+   "values": [
+    [
+     "Equity value of the offer",
+     "About £1.03bn",
+     "https://www.freshfields.com/en/our-thinking/news/news-search/2026/09/freshfields-advises-spire-healthcare-on-1bn-acquisition-by-toscafund-led-consortium"
+    ],
+    [
+     "Enterprise value reported in the press",
+     "About £2.31bn",
+     "https://www.asktraders.com/analysis/spire-healthcare-completes-250p-a-share-takeover/"
+    ],
+    [
+     "Cash per share",
+     "250p",
+     "https://www.freshfields.com/en/our-thinking/news/news-search/2026/09/freshfields-advises-spire-healthcare-on-1bn-acquisition-by-toscafund-led-consortium"
+    ]
+   ],
+   "timeline": [
+    [
+     "2026-09-05",
+     "Consortium announces recommended cash offer",
+     "https://www.gibsondunn.com/uk-public-ma-the-year-in-a-minute-december-2026/"
+    ],
+    [
+     "2026-09-08",
+     "Freshfields publishes its role for Spire and the 250p terms",
+     "https://www.freshfields.com/en/our-thinking/news/news-search/2026/09/freshfields-advises-spire-healthcare-on-1bn-acquisition-by-toscafund-led-consortium"
+    ],
+    [
+     "2026-12-07",
+     "Scheme takes legal effect and trading in Spire shares is suspended",
+     "https://www.asktraders.com/analysis/spire-healthcare-completes-250p-a-share-takeover/"
+    ]
+   ]
+  },
   "uk-logistics-cmbs": {
    "title": "UK Logistics 2026-3 / £603m CMBS",
    "category": "Transactions",
@@ -3919,6 +5917,71 @@
      "2026-10-08",
      "Completed issuance reported by transaction counsel",
      "https://www.cliffordchance.com/news/news/2026/10/clifford-chance-advises-deutsche-bank-and-standard-chartered-on-603-million-uk-logistics-cmbs.html"
+    ]
+   ]
+  },
+  "veritas-bodycote": {
+   "title": "Veritas Capital / Bodycote",
+   "category": "Transactions",
+   "eventDate": "2026-10-21",
+   "status": "Recommended offer; shareholders approved; regulatory approvals and court sanction outstanding",
+   "deadline": null,
+   "advisers": [
+    [
+     "gibson-dunn",
+     "Gibson Dunn",
+     "Veritas Capital",
+     "https://www.nonbillable.co.uk/news/private-equity-takeover-spree-keeps-city-firms-busy"
+    ],
+    [
+     "hsf-kramer",
+     "HSF Kramer",
+     "Bodycote plc",
+     "https://www.nonbillable.co.uk/news/private-equity-takeover-spree-keeps-city-firms-busy"
+    ]
+   ],
+   "values": [
+    [
+     "Equity value of the offer",
+     "About £1.64bn",
+     "https://www.gibsondunn.com/uk-public-ma-the-year-in-a-minute-december-2026/"
+    ],
+    [
+     "Offer value including debt",
+     "About £1.85bn",
+     "https://www.legalbusiness.co.uk/law-firms/hsf-kramer-and-gibson-dunn-lead-as-bodycote-board-agrees-1-85bn-take-private-offer-with-veritas/"
+    ],
+    [
+     "Cash per share",
+     "932.8p",
+     "https://kalkine.co.uk/news/industrials/why-bodycote-lseboy-is-counting-down-to-a-940p-veritas-takeover"
+    ],
+    [
+     "Interim dividend counted in the 940p",
+     "7.2p",
+     "https://kalkine.co.uk/news/industrials/why-bodycote-lseboy-is-counting-down-to-a-940p-veritas-takeover"
+    ],
+    [
+     "Term Loan B",
+     "£960m",
+     "https://www.gibsondunn.com/uk-public-ma-the-year-in-a-minute-december-2026/"
+    ]
+   ],
+   "timeline": [
+    [
+     "2026-08-05",
+     "Conditional proposals disclosed from CVC at up to 915p and Veritas at up to 914p, both including the 7.2p interim dividend",
+     "https://kalkine.co.uk/news/industrials/why-bodycote-lseboy-is-counting-down-to-a-940p-veritas-takeover"
+    ],
+    [
+     "2026-09-01",
+     "Board recommends the Veritas offer at 940p a share",
+     "https://kalkine.co.uk/news/industrials/why-bodycote-lseboy-is-counting-down-to-a-940p-veritas-takeover"
+    ],
+    [
+     "2026-10-21",
+     "Shareholders approve the scheme, with 99.79% of votes cast at the court meeting in favour",
+     "https://kalkine.co.uk/news/industrials/why-bodycote-lseboy-is-counting-down-to-a-940p-veritas-takeover"
     ]
    ]
   },
@@ -4024,6 +6087,93 @@
      "2026-09-29",
      "CMA published VodafoneThree's first annual progress report",
      "https://www.gov.uk/cma-cases/vodafone-slash-ck-hutchison-jv-merger-inquiry"
+    ]
+   ]
+  },
+  "volution-titon": {
+   "title": "Volution / Titon Holdings",
+   "category": "Transactions",
+   "eventDate": "2026-11-23",
+   "status": "Recommended offer; completion expected in the first quarter of 2027",
+   "deadline": null,
+   "advisers": [],
+   "values": [
+    [
+     "Offer value for Titon",
+     "£14.3m",
+     "https://www.ajbell.co.uk/news/articles/volution-cites-highly-compelling-fit-agrees-titon-takeover"
+    ],
+    [
+     "Cash price per share",
+     "115p",
+     "https://www.ajbell.co.uk/news/articles/volution-cites-highly-compelling-fit-agrees-titon-takeover"
+    ]
+   ],
+   "timeline": [
+    [
+     "2026-11-23",
+     "Recommended cash offer announced",
+     "https://www.ajbell.co.uk/news/articles/volution-cites-highly-compelling-fit-agrees-titon-takeover"
+    ]
+   ]
+  },
+  "zurich-beazley": {
+   "title": "Zurich / Beazley",
+   "category": "Transactions",
+   "eventDate": "2026-10-02",
+   "status": "Completed; scheme became effective 1 October 2026",
+   "deadline": null,
+   "advisers": [
+    [
+     "slaughter-may",
+     "Slaughter and May",
+     "Zurich Insurance Group",
+     "https://www.slaughterandmay.com/insights/client-case-studies/zurich-to-acquire-beazley-in-recommended-8-2bn-all-cash-offer-for-beazley-plc/"
+    ],
+    [
+     "freshfields",
+     "Freshfields",
+     "Beazley plc",
+     "https://www.freshfields.com/en/our-thinking/news/news-search/2026/03/freshfields-advises-beazley-plc-on-its-recommended-acquisition-by-zurich"
+    ]
+   ],
+   "values": [
+    [
+     "Offer value",
+     "About £8.2bn",
+     "https://www.slaughterandmay.com/insights/client-case-studies/zurich-to-acquire-beazley-in-recommended-8-2bn-all-cash-offer-for-beazley-plc/"
+    ],
+    [
+     "Cash per share",
+     "1,310p",
+     "https://www.slaughterandmay.com/insights/client-case-studies/zurich-to-acquire-beazley-in-recommended-8-2bn-all-cash-offer-for-beazley-plc/"
+    ],
+    [
+     "Permitted dividend per share",
+     "25p",
+     "https://www.slaughterandmay.com/insights/client-case-studies/zurich-to-acquire-beazley-in-recommended-8-2bn-all-cash-offer-for-beazley-plc/"
+    ],
+    [
+     "New Zurich shares sold to help fund the deal",
+     "US$5bn",
+     "https://www.slaughterandmay.com/insights/client-case-studies/zurich-to-acquire-beazley-in-recommended-8-2bn-all-cash-offer-for-beazley-plc/"
+    ]
+   ],
+   "timeline": [
+    [
+     "2026-03-02",
+     "Recommended terms announced",
+     "https://www.slaughterandmay.com/insights/client-case-studies/zurich-to-acquire-beazley-in-recommended-8-2bn-all-cash-offer-for-beazley-plc/"
+    ],
+    [
+     "2026-10-01",
+     "Scheme becomes effective after the court order is delivered to Companies House",
+     "https://www.insurancetimes.co.uk/news/zurich-takes-ownership-of-beazley-as-court-signs-off-deal/1459830.article"
+    ],
+    [
+     "2026-10-02",
+     "Zurich announces completion",
+     "https://www.zurich.com/media/news-releases/2026/2026-1002-01"
     ]
    ]
   }
