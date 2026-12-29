@@ -1,6 +1,21 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "trailingSlash": false,
+  "functions": {
+    "api/pass.mjs": {
+      "includeFiles": "engine/uk/season-pass/{assets,sample}/**"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/pass",
+      "destination": "/api/pass?__path="
+    },
+    {
+      "source": "/pass/:path*",
+      "destination": "/api/pass?__path=:path*"
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",
