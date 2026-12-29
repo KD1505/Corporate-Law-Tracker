@@ -60,6 +60,19 @@ URL:https://www.corplawtracker.com/uk/deals/icg-elixirr.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:volution-titon@corplawtracker.com
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Volution / Titon Holdings: Titon shareholder meetings (10am and 10.
+ 15am)
+DESCRIPTION:Recorded from https://www.titon.com/hubfs/Offer/151226/Project%
+ 20Purple%20Scheme%20Document%20CL_FINAL.pdf?hsLang=en. Dates can move\, so
+  check the source.
+URL:https://www.corplawtracker.com/uk/deals/volution-titon.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:epiris-gamma@corplawtracker.com
 DTSTAMP:20261229T000000Z
 DTSTART;VALUE=DATE:20270114

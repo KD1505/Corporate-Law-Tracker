@@ -1,6 +1,6 @@
 {
  "version": 1,
- "next": 88,
+ "next": 89,
  "entries": [
   {
    "n": 1,
@@ -3418,26 +3418,6 @@
    "base": null
   },
   {
-   "n": 86,
-   "on": "2026-12-29",
-   "id": "bentley-park-time-finance",
-   "title": "Bentley Park / Time Finance",
-   "category": "Transactions",
-   "url": "/uk/deals/bentley-park-time-finance.html",
-   "items": [
-    {
-     "type": "new",
-     "text": "Completed 16 December 2026",
-     "url": ""
-    }
-   ],
-   "firms": [
-    "dickson-minto",
-    "simmons-simmons"
-   ],
-   "base": null
-  },
-  {
    "n": 87,
    "on": "2026-12-29",
    "id": "taboola-dianomi",
@@ -3454,6 +3434,26 @@
    "firms": [
     "davis-polk",
     "kl-gates"
+   ],
+   "base": null
+  },
+  {
+   "n": 88,
+   "on": "2026-12-29",
+   "id": "bentley-park-time-finance",
+   "title": "Bentley Park / Time Finance",
+   "category": "Transactions",
+   "url": "/uk/deals/bentley-park-time-finance.html",
+   "items": [
+    {
+     "type": "new",
+     "text": "Completed; scheme became effective 15 December 2026",
+     "url": ""
+    }
+   ],
+   "firms": [
+    "dickson-minto",
+    "simmons-simmons"
    ],
    "base": null
   }
@@ -4176,8 +4176,8 @@
   "bentley-park-time-finance": {
    "title": "Bentley Park / Time Finance",
    "category": "Transactions",
-   "eventDate": "2026-12-16",
-   "status": "Completed 16 December 2026",
+   "eventDate": "2026-12-15",
+   "status": "Completed; scheme became effective 15 December 2026",
    "deadline": null,
    "advisers": [
     [
@@ -4212,14 +4212,29 @@
      "https://www.ajbell.co.uk/news/articles/time-finance-accepts-gbp55-million-takeover-bid-ultimate-finance"
     ],
     [
+     "2026-10-01",
+     "Shareholders approve the scheme, with 90.47% support at the court meeting",
+     "https://www.investing.com/news/company-news/time-finance-shareholders-approve-bentley-park-acquisition-93CH-4927253"
+    ],
+    [
+     "2026-11-27",
+     "Companies announce that the Financial Conduct Authority condition is satisfied",
+     "https://www.privatecrediteurope.com/article/fca-clears-bentley-park-ultimate-finance-55m-time-finance-takeover"
+    ],
+    [
      "2026-12-09",
      "Press reports that the court has sanctioned the scheme",
      "https://www.asktraders.com/analysis/time-finance-wins-court-approval-for-59-1p-bentley-park-takeover/"
     ],
     [
+     "2026-12-15",
+     "Scheme becomes effective and the acquisition completes",
+     "https://www.directorstalkinterviews.com/bentley-park-completes-acquisition-of-time-finance/4121271883"
+    ],
+    [
      "2026-12-16",
-     "Bentley Park completes the acquisition",
-     "https://www.abfjournal.com/ultimate-finance-parent-company-bentley-park-acquires-time-finance/"
+     "AIM trading in Time Finance shares due to be cancelled",
+     "https://www.directorstalkinterviews.com/bentley-park-completes-acquisition-of-time-finance/4121271883"
     ]
    ]
   },
@@ -4982,9 +4997,19 @@
      "https://www.lw.com/en/news/2026/10/latham-advises-on-financing-for-embers-takeover-of-ashtead-technology"
     ],
     [
+     "2026-12-07",
+     "Shareholders approve the scheme, with 88.34% by value and 77.14% by number at the court meeting",
+     "https://kalkinemedia.com/uk/news/announcements/ashtead-technology-holdings-shareholders-greenlight-615p-cash-acquisition-by-ember-infrastructure-during-court-and-general-meetings"
+    ],
+    [
      "2026-12-16",
      "Completion announced",
      "https://www.oedigital.com/news/545126-ember-completes-800m-takeover-of-ashtead-technology"
+    ],
+    [
+     "2026-12-17",
+     "Ashtead Technology leaves the London Stock Exchange",
+     "https://www.marketscreener.com/news/ashtead-technology-delists-from-london-bourse-after-takeover-ce7850dcd088f222"
     ]
    ]
   },
@@ -5391,6 +5416,11 @@
      "2026-08-18",
      "Capricorn shareholders back Genel's first offer with 99.80% support",
      "https://www.capricornenergy.com/media/isvibjky/announcement-results-of-shareholder-meetings-18-august-2026.pdf"
+    ],
+    [
+     "2026-09-07",
+     "Egyptian Competition Authority clears the deal",
+     "https://www.offshore-technology.com/news/genel-outbids-dno-436m-capricorn-energy/"
     ],
     [
      "2026-09-25",
@@ -8264,7 +8294,11 @@
    "category": "Transactions",
    "eventDate": "2026-11-23",
    "status": "Recommended offer; completion expected in the first quarter of 2027",
-   "deadline": null,
+   "deadline": [
+    "2027-01-08",
+    "Titon shareholder meetings (10am and 10.15am)",
+    "https://www.titon.com/hubfs/Offer/151226/Project%20Purple%20Scheme%20Document%20CL_FINAL.pdf?hsLang=en"
+   ],
    "advisers": [
     [
      "norton-rose-fulbright",
@@ -8300,7 +8334,7 @@
     [
      "2026-12-14",
      "Scheme document published",
-     "https://www.titon.com/offer"
+     "https://www.titon.com/hubfs/Offer/151226/Project%20Purple%20Scheme%20Document%20CL_FINAL.pdf?hsLang=en"
     ]
    ]
   },
