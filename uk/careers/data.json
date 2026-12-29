@@ -1901,7 +1901,7 @@
       "body": "The UK merger regime is generally voluntary, but the CMA may investigate qualifying anticipated or completed transactions. Review can lead to clearance, commitments, deeper investigation or prohibition. Contractual closing conditions, long-stop dates and risk allocation need to reflect the transaction's particular facts and any separate mandatory regimes.",
       "pathway": "Applied transactions",
       "exercise": "Using the linked dossier, identify the parties, the recorded CMA stage, the next dated milestone and the impact of a potential remedy on deal economics.",
-      "practical": "Competition analysis begins with the enterprises, control and jurisdictional tests, then considers overlap, market definition and the theory of harm. The UK regime permits voluntary notification in many cases; completion without clearance can still expose parties to investigation and interim measures. In an SPA, a competition condition, cooperation obligations, remedy commitments and long-stop date allocate timing and outcome risk. A divestiture could remove assets the buyer expected to use to achieve synergies. Do not infer clearance merely from the expiry of a privately agreed deadline.",
+      "practical": "Competition analysis begins with the enterprises, control and jurisdictional tests, then considers overlap, market definition and the theory of harm. The UK regime permits voluntary notification in many cases; completion without clearance can still expose parties to investigation and interim measures. A completed merger can generally be referred only within four months of completion or, if later, of the material facts being made public or given to the CMA (Enterprise Act 2002, section 24), subject to extensions. In an SPA, a competition condition, cooperation obligations, remedy commitments and long-stop date allocate timing and outcome risk. A divestiture could remove assets the buyer expected to use to achieve synergies. Do not infer clearance merely from the expiry of a privately agreed deadline.",
       "scenario": "A buyer completes a UK transaction before the CMA reviews it. Which statement is safest?",
       "options": [
         "CMA cannot review because legal ownership has transferred",
@@ -1910,7 +1910,7 @@
         "The CMA may review only if a competitor submits a formal complaint"
       ],
       "answer": 2,
-      "explanation": "A qualifying completed merger may still be reviewed; the Co-operative case provides a concrete illustration.",
+      "explanation": "A qualifying completed merger may still be reviewed; for example, the CMA investigated Co-operative Group’s completed acquisition of The Southern Co-operative and accepted undertakings in place of a Phase 2 reference on 5 November 2026.",
       "source": {
         "name": "CMA jurisdiction guidance",
         "url": "https://www.gov.uk/government/publications/mergers-guidance-on-the-cmas-jurisdiction-and-procedure"
@@ -1919,7 +1919,7 @@
     {
       "id": "capital-markets",
       "title": "Public M&A and capital markets",
-      "body": "A public takeover and an equity issuance solve different commercial problems. Before planning a public acquisition, establish whether the Takeover Code applies; before a capital raising, identify the market, admission route, offer and applicable prospectus rules. Regulatory timetables, disclosure and execution risk affect the financing plan.",
+      "body": "A public takeover and an equity issuance solve different commercial problems. Before planning a public acquisition, establish whether the Takeover Code applies; before a capital raising, identify the market, admission route, offer and the rules on public offers and admission to trading, which changed on 19 January 2026. Regulatory timetables, disclosure and execution risk affect the financing plan.",
       "pathway": "Applied transactions",
       "exercise": "Compare a takeover and a primary equity issuance: client objective, cash flows, principal documents, approvals and timing risk.",
       "practical": "For a takeover, establish the target's status and the applicable scope of the Takeover Code before considering announcement, offer or scheme routes. For an issuance, distinguish primary proceeds received by the issuer from a secondary sale by investors. Publicity and disclosure obligations, underwriting or placing arrangements, investor eligibility, admission and transaction timetable are separate workstreams. The client's funding objective and existing shareholder dilution are central commercial questions. Do not transpose takeover requirements into a capital raising simply because both involve listed securities.",
@@ -1931,10 +1931,10 @@
         "Yes, if the bidder intends to list the combined business in London"
       ],
       "answer": 1,
-      "explanation": "The location of an adviser is not a standalone test of the Code’s applicability.",
+      "explanation": "The location of an adviser is not a test of whether the Code applies. In general it covers a company with its registered office in the UK, Channel Islands or Isle of Man whose securities are UK quoted, or stopped being so within the previous two years having been quoted on or after 3 February 2025. Transitional cover for certain other companies ends by 2 February 2027.",
       "source": {
-        "name": "Panel scope guidance",
-        "url": "https://www.takeoverpanel.org.uk/the-code/companies-to-which-the-takeover-code-applies"
+        "name": "Takeover Panel scope guidance",
+        "url": "https://www.thetakeoverpanel.org.uk/the-code/companies-to-which-the-takeover-code-applies"
       }
     },
     {
@@ -1993,7 +1993,7 @@
       "answer": 1,
       "explanation": "Continuing shareholders need a workable governance and exit framework, distinct from the acquisition terms.",
       "source": {
-        "name": "Celnor transaction example",
+        "name": "Celnor example: existing sponsor keeps a minority stake",
         "url": "https://www.inflexion.com/news-and-insights/news/2026/inflexion-agrees-sale-of-majority-stake-in-celnor-to-goldman-sachs-alternatives/"
       }
     },
@@ -2014,7 +2014,7 @@
       "answer": 2,
       "explanation": "An investment decision is distinct from completion, drawdown and commissioning.",
       "source": {
-        "name": "RWE project example",
+        "name": "RWE and KKR: Vanguard projects reach financial close",
         "url": "https://www.rwe.com/en/investor-relations/financial-calendar-and-publications/news-and-ad-hoc-announcements/news/news-2026-11-11_a/"
       }
     },
@@ -2024,7 +2024,7 @@
       "body": "Completion involves more than payment: approvals, executed documents, registers, appointments and filings may matter. In UK transactions the precise obligations depend on company type, structure and the law in force. Check current Companies House identity-verification requirements for directors and persons with significant control rather than applying one deadline to everyone.",
       "pathway": "Legal workstreams",
       "exercise": "Build a completion checklist for a director appointment and share acquisition, with responsible person, dependency and evidence of completion.",
-      "practical": "Prepare a completion agenda that distinguishes documents signed before closing, items delivered at completion and post-closing filings. Verify authority under the company's constitutional documents, board and shareholder approvals, execution capacity, registers and any applicable identity-verification requirements. Director and PSC requirements may have different commencement or transition arrangements. The Companies House process does not replace review of the underlying corporate approvals or transaction-specific conditions. Escalate missing evidence rather than marking a checklist complete prematurely.",
+      "practical": "Prepare a completion agenda that distinguishes documents signed before closing, items delivered at completion and post-closing filings. Verify authority under the company's constitutional documents, board and shareholder approvals, execution capacity, the register of members and any applicable identity-verification requirements. Identity verification has been mandatory since 18 November 2025. An individual must not act as a director until verified; doing so is an offence by the individual, and the company and any officer in default also commit one (Companies Act 2006, section 167M). The breach does not invalidate what the director does. People with significant control have their own due dates. The Companies House process does not replace review of the underlying corporate approvals or transaction-specific conditions. Escalate missing evidence rather than marking a checklist complete prematurely.",
       "scenario": "A director will be appointed at completion. Which approach is best?",
       "options": [
         "Record the appointment and treat identity verification as a routine later filing in all cases",
@@ -2033,7 +2033,7 @@
         "Treat the signed SPA as evidence of all corporate authorisations"
       ],
       "answer": 1,
-      "explanation": "Verification and filing readiness should be checked against the applicable rules for the individual and transaction.",
+      "explanation": "An incoming director’s identity must be verified before they act. Confirm it before completion instead of leaving it to a later filing.",
       "source": {
         "name": "Companies House guidance",
         "url": "https://www.gov.uk/government/publications/companies-house-approach-to-non-compliance-with-mandatory-identity-verification/companies-house-approach-to-non-compliance-with-mandatory-identity-verification"
@@ -2045,7 +2045,7 @@
       "body": "The National Security and Investment Act creates a distinct national security review regime. Certain qualifying acquisitions of control over entities in specified sectors require mandatory notification. Asset acquisitions are not subject to mandatory notification but may be called in. Competition and national security reviews require separate analysis.",
       "pathway": "Legal workstreams",
       "exercise": "Prepare a screening memo listing target activities, acquired rights, control change, possible mandatory sector, call-in risk and proposed next step.",
-      "practical": "Distinguish mandatory notification of qualifying acquisitions of entities in specified sectors from the wider call-in power. Analyse the activities of the target, the control threshold and transaction structure, rather than relying only on the buyer's nationality or industry label. Review the regime alongside competition and other sector approvals. A potentially notifiable transaction requires specialist assessment before completion; the SPA should address conditions, information obligations and timing. The government guidance and legislation must be checked for the particular acquisition.",
+      "practical": "Distinguish mandatory notification of qualifying acquisitions of entities in specified sectors from the wider call-in power. Analyse the activities of the target, the control threshold and transaction structure, rather than relying only on the buyer's nationality or industry label. Review the regime alongside competition and other sector approvals. A notifiable acquisition completed without government approval is void (National Security and Investment Act 2021, section 13), so assess a potentially notifiable transaction before completion; the SPA should address conditions, information obligations and timing. The government guidance and legislation must be checked for the particular acquisition.",
       "scenario": "An acquisition is cleared by the CMA on competition grounds. Does that establish NSI clearance?",
       "options": [
         "Yes, provided the CMA considered the same assets",
@@ -2087,7 +2087,7 @@
       "body": "A scheme of arrangement is a court-supervised process. A public takeover implemented by scheme typically requires the relevant shareholder approvals and court sanction, alongside satisfaction of applicable offer conditions. Check the transaction documents and the relevant Companies Act and Takeover Code provisions.",
       "pathway": "Legal workstreams",
       "exercise": "Build a timeline from recommended announcement to shareholder meeting, regulatory decisions, court hearing and effectiveness. Mark the dependencies.",
-      "practical": "A scheme can bind the relevant class when the statutory and procedural requirements are met and the scheme becomes effective. Do not confuse an announcement, shareholder vote, court sanction and effectiveness. Transaction documentation identifies conditions, long-stop arrangements and the required steps. Competition review or sector approvals may remain outstanding even after shareholders vote. Consider whether the consideration, financing arrangements or timetable could be affected by a delay. The governing transaction documents and statutory provisions determine the precise position.",
+      "practical": "A members’ scheme needs approval by a majority in number representing 75% in value of the class members voting, in person or by proxy, then court sanction. It takes effect once the court’s order is delivered to the registrar (Companies Act 2006, section 899). Do not confuse an announcement, shareholder vote, court sanction and effectiveness. Transaction documentation identifies conditions, long-stop arrangements and the required steps. Competition review or sector approvals may remain outstanding even after shareholders vote. Consider whether the consideration, financing arrangements or timetable could be affected by a delay. The governing transaction documents and statutory provisions determine the precise position.",
       "scenario": "A scheme has shareholder support but merger clearance is outstanding. Which conclusion is sound?",
       "options": [
         "Shareholder approval generally removes all regulatory conditions",
@@ -2147,7 +2147,7 @@
       "body": "Employment risk can arise from accrued liabilities, incentives, pensions, disputes, consultation and transfer rules. In England and Wales, analyse the applicable law and the difference between a share sale, where the employer entity usually remains unchanged, and a qualifying business transfer. Check current commencement and exceptions.",
       "pathway": "Legal workstreams",
       "exercise": "Compare a share acquisition and a business transfer in a two-column diligence note, with employment, consultation, pension and liability questions.",
-      "practical": "Start by identifying the legal employer, the assets and activities transferring, and the affected workforce. A share acquisition normally does not change the employing entity, while a qualifying business transfer may engage TUPE. Analyse information and consultation duties, historic claims, employment terms, incentives and pension issues with specialist input. The parties may allocate some liabilities contractually, but contractual allocation does not necessarily remove statutory rights. Consider proposed integration and restrictions on transfer-related changes.",
+      "practical": "Start by identifying the legal employer, the assets and activities transferring, and the affected workforce. A share acquisition normally does not change the employing entity, while a qualifying business transfer may engage TUPE. Analyse information and consultation duties, historic claims, employment terms, incentives and pension issues with specialist input. The parties may allocate some liabilities contractually, but contractual allocation does not necessarily remove statutory rights. Check what is in force on the relevant date: from 1 January 2027 the unfair dismissal qualifying period falls to six months and compensatory awards are uncapped, and fire and rehire protections are due in March 2027. Consider proposed integration and restrictions on transfer-related changes.",
       "scenario": "A deal involves transfer of an operating business rather than the company's shares. Which is best?",
       "options": [
         "Assume the purchase agreement alone determines whether TUPE applies",
@@ -2179,8 +2179,8 @@
       "answer": 1,
       "explanation": "Facility commitment and equity consideration are not comparable transaction values. Market measures need a consistent definition.",
       "source": {
-        "name": "ONS methodology and bulletin",
-        "url": "https://www.ons.gov.uk/businessindustryandtrade/changestobusiness/mergersandacquisitions/bulletins/mergersandacquisitionsinvolvingukcompanies/apriltojune2026"
+        "name": "ONS bulletin, July to September 2026",
+        "url": "https://www.ons.gov.uk/businessindustryandtrade/changestobusiness/mergersandacquisitions/bulletins/mergersandacquisitionsinvolvingukcompanies/julytoseptember2026"
       }
     },
     {
@@ -2391,7 +2391,7 @@
     {
       "id": "cinven-theramex",
       "title": "Cinven / Theramex",
-      "fact": "Cinven announced an agreement to acquire Theramex on 3 November 2026. The buyer’s release does not disclose financial terms. Counsel disclosures identify separate buyer, seller and financing-side mandates. The deal remains subject to regulatory approvals and closing conditions; the announcement gives no timetable.",
+      "fact": "Cinven announced an agreement to acquire Theramex on 3 November 2026. The buyer’s release does not disclose financial terms. Counsel disclosures identify separate buyer, seller and financing-side mandates. The deal remains subject to regulatory approvals and closing conditions; Cinven's announcement gives no timetable, but Proskauer, counsel to the financing sources, says completion is expected in the first half of 2027.",
       "analysis": "The sponsor-to-sponsor exit centres on durable product rights, commercialisation networks and management of regulatory/IP risk. Leverage and returns depend on the actual debt and acquisition economics, not media headline estimates.",
       "interview": "How would diligence of a specialty pharmaceutical portfolio differ from diligence of an ordinary consumer-products company?",
       "related": [
@@ -2443,7 +2443,7 @@
     {
       "id": "prologis-segro",
       "title": "Prologis / SEGRO",
-      "fact": "Prologis announced a recommended offer for SEGRO in August 2026; SEGRO reports shareholder approval on 28 September. The CMA comment period ran from 27 October to 10 November; its formal inquiry had not launched at the recorded review. Completion is not established.",
+      "fact": "Prologis announced a recommended offer for SEGRO on 4 August 2026; SEGRO reports shareholder approval on 28 September. The CMA comment period ran from 27 October to 10 November; its formal inquiry had not launched at the recorded review. Completion is not established.",
       "analysis": "The published procedural milestone identifies regulatory risk, not a completed or prohibited transaction. Transaction economics require separate issuer or party evidence.",
       "interview": "Why might geographic market definition matter for warehouse tenants?",
       "related": [
@@ -2527,7 +2527,7 @@
     {
       "id": "standard-chartered-dnn",
       "title": "Standard Chartered / US$200m digitally native notes",
-      "fact": "Standard Chartered announced $200m three-year floating-rate digitally native notes on 20 August 2026 using Euroclear D-FMI. Issuer counsel confirmed maturity in 2029; an application for ISM admission was made, not established as granted.",
+      "fact": "Standard Chartered announced $200m three-year floating-rate digitally native notes on 20 August 2026 using Euroclear D-FMI. Issuer counsel confirmed maturity in 2029; an application for ISM admission was made, and Linklaters, counsel to the lead manager, describes the notes as admitted to trading there.",
       "analysis": "This is a debt funding transaction, not a token investment or equity raising. D-FMI uses distributed ledger infrastructure while connecting to established settlement and servicing workflows. The credit exposure remains to the issuer; digital title, settlement finality and operational continuity require separate diligence.",
       "interview": "What legal and operational risks remain when a bond is issued using distributed ledger infrastructure?",
       "related": [
@@ -2615,7 +2615,7 @@
     {
       "id": "synopsys-ansys",
       "title": "Synopsys / Ansys",
-      "fact": "Synopsys announced a roughly $35bn enterprise-value acquisition of Ansys in January 2024. UK undertakings were accepted on 5 March 2025; closing occurred 17 July 2025. Its later SEC filing records approximately $34.9bn purchase consideration.",
+      "fact": "Synopsys announced a roughly $35bn enterprise-value acquisition of Ansys in January 2024. UK undertakings were accepted on 5 March 2025; closing occurred 17 July 2025. The remedy sale completed on 17 October 2025 and the CMA closed its case on 27 November. Its later SEC filing records approximately $34.9bn purchase consideration.",
       "analysis": "Engineering design and simulation are complementary across the chip-to-system workflow, but the divestitures show that complementarity at portfolio level can coexist with rivalry in individual software products. The original EV is tied to the December 2023 stock price; compare it with closing accounting only after reconciling the different basis and stock consideration.",
       "interview": "Why can a deal involving two US companies still require UK competition analysis?",
       "related": [

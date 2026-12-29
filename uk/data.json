@@ -37,13 +37,21 @@
         {
           "name": "Linklaters corporate lawyer transaction experience",
           "url": "https://www.linklaters.com/find-a-lawyer/daniel-cartwright"
+        },
+        {
+          "name": "Weil bidder mandate, 21 July 2026",
+          "url": "https://www.weil.com/articles/weil-advises-ocs-on-its-3-1-billion-recommended-acquisition-of-mitie-group-plc"
+        },
+        {
+          "name": "Debevoise bidder mandate, 22 July 2026",
+          "url": "https://www.debevoise.com/news/2026/07/debevoise-advises-ocs"
         }
       ],
       "related": [
         "merger-control",
         "public-schemes"
       ],
-      "verifiedOn": "2026-12-28",
+      "verifiedOn": "2026-12-29",
       "dealType": "Public M&A",
       "parties": [
         [
@@ -90,7 +98,7 @@
         }
       ],
       "financing": "The August scheme describes CD&R fund equity and term loan financing; Lazard provided the bidder's resources confirmation. Subsequent commitment-paper amendments are listed in the offer document register.",
-      "regulatory": "The published Phase 1 decision deadline is 20 January 2027, subject to extension. Shareholder support is not regulatory approval.",
+      "regulatory": "The European Commission cleared the deal on 19 October 2026 and the UK national security condition was satisfied on 21 October. CMA clearance is outstanding: the published Phase 1 decision deadline is 20 January 2027, subject to extension. The Scottish court must also sanction the scheme.",
       "timeline": [
         {
           "date": "2026-07-21",
@@ -101,6 +109,21 @@
           "date": "2026-09-15",
           "event": "CMA consultation opened",
           "source": "https://www.gov.uk/cma-cases/ocs-slash-mitie-merger-inquiry"
+        },
+        {
+          "date": "2026-09-16",
+          "event": "Mitie shareholders approved the scheme with 99.7% of votes cast in favour",
+          "source": "https://www.mitie.com/wp-content/uploads/2026/11/Mitie-H1-FY27-Results.pdf"
+        },
+        {
+          "date": "2026-10-19",
+          "event": "European Commission merger clearance received",
+          "source": "https://www.mitie.com/wp-content/uploads/2026/11/Mitie-H1-FY27-Results.pdf"
+        },
+        {
+          "date": "2026-10-21",
+          "event": "UK national security condition satisfied",
+          "source": "https://www.mitie.com/wp-content/uploads/2026/11/Mitie-H1-FY27-Results.pdf"
         },
         {
           "date": "2026-11-18",
@@ -127,6 +150,20 @@
           "client": "Mitie Group plc",
           "scope": "Target-side public M&A (firm experience disclosure)",
           "source": "https://www.linklaters.com/find-a-lawyer/daniel-cartwright"
+        },
+        {
+          "firm": "Weil, Gotshal & Manges",
+          "firmId": "weil",
+          "client": "OCS",
+          "scope": "Recommended cash acquisition; bidder counsel",
+          "source": "https://www.weil.com/articles/weil-advises-ocs-on-its-3-1-billion-recommended-acquisition-of-mitie-group-plc"
+        },
+        {
+          "firm": "Debevoise & Plimpton",
+          "firmId": "debevoise",
+          "client": "OCS",
+          "scope": "Financing and competition",
+          "source": "https://www.debevoise.com/news/2026/07/debevoise-advises-ocs"
         }
       ],
       "research": {
@@ -175,7 +212,7 @@
           },
           {
             "heading": "Adviser attribution",
-            "text": "Linklaters lists the OCS/Mitie offer among its major public M&A mandates and a corporate lawyer's published experience specifies advice to Mitie. The latter provides the client-side attribution; the generic transaction list alone would not.",
+            "text": "Linklaters lists the OCS/Mitie offer among its major public M&A mandates and a corporate lawyer's published experience specifies advice to Mitie. The latter provides the client-side attribution; the generic transaction list alone would not. On the bidder side, Weil discloses advice to OCS on the acquisition and Debevoise discloses advice to OCS on financing and competition.",
             "evidence": [
               {
                 "url": "https://www.linklaters.com/about-us/news-and-deals/deals/2026/august/linklaters-advises-prologis-on-its-recommended-offer-for-segro-plc",
@@ -186,6 +223,16 @@
                 "url": "https://www.linklaters.com/find-a-lawyer/daniel-cartwright",
                 "publisher": "Linklaters",
                 "locator": "Named lawyer's client experience"
+              },
+              {
+                "url": "https://www.weil.com/articles/weil-advises-ocs-on-its-3-1-billion-recommended-acquisition-of-mitie-group-plc",
+                "publisher": "Weil",
+                "locator": "OCS mandate"
+              },
+              {
+                "url": "https://www.debevoise.com/news/2026/07/debevoise-advises-ocs",
+                "publisher": "Debevoise & Plimpton",
+                "locator": "OCS mandate"
               }
             ],
             "qualification": "documented"
@@ -257,7 +304,7 @@
           }
         ],
         "openQuestions": [
-          "Buyer counsel and lending syndicate role mapping not yet established.",
+          "Lending syndicate and lender counsel not yet established.",
           "Latest scheme amendment terms, detailed financing conditions and regulator outcomes require document inspection."
         ],
         "relatedDeals": [
@@ -324,7 +371,7 @@
         "merger-control",
         "valuation"
       ],
-      "verifiedOn": "2026-12-27",
+      "verifiedOn": "2026-12-29",
       "dealType": "Cross-border M&A",
       "parties": [
         [
@@ -454,6 +501,13 @@
           "client": "McCormick",
           "scope": "Combination counsel including M&A, US/UK tax and finance",
           "source": "https://www.clearygottlieb.com/news-and-insights/news-listing/mccormick-in-44-8-billion-merger-with-unilevers-foods-business"
+        },
+        {
+          "firm": "Wachtell, Lipton, Rosen & Katz",
+          "firmId": "wachtell",
+          "client": "Unilever",
+          "scope": "Legal adviser on the combination",
+          "source": "https://ir.mccormick.com/news-releases/news-release-details/mccormick-combine-unilevers-foods-business-creating-preeminent"
         }
       ],
       "research": {
@@ -551,7 +605,7 @@
           },
           {
             "heading": "Mandate allocation",
-            "text": "Clifford Chance identifies Unilever as its client; Hogan Lovells and Cleary separately identify McCormick as theirs. The latter disclosures describe cross-border corporate, antitrust, finance, tax and other specialist roles. A firm announcement establishes its disclosed mandate, not exclusivity.",
+            "text": "Clifford Chance identifies Unilever as its client, and McCormick's announcement also names Wachtell for Unilever; Hogan Lovells and Cleary separately identify McCormick as theirs. The latter disclosures describe cross-border corporate, antitrust, finance, tax and other specialist roles. A firm announcement establishes its disclosed mandate, not exclusivity.",
             "evidence": [
               {
                 "url": "https://www.cliffordchance.com/news/news/2026/03/clifford-chance-advises-unilever-on-the-45bn-combination-of-unilever-foods1-with-mccormick-and-company-inc.html",
@@ -567,6 +621,11 @@
                 "url": "https://www.clearygottlieb.com/news-and-insights/news-listing/mccormick-in-44-8-billion-merger-with-unilevers-foods-business",
                 "publisher": "Cleary Gottlieb",
                 "locator": "Client and specialist teams"
+              },
+              {
+                "url": "https://ir.mccormick.com/news-releases/news-release-details/mccormick-combine-unilevers-foods-business-creating-preeminent",
+                "publisher": "McCormick",
+                "locator": "Advisers"
               }
             ],
             "qualification": "documented"
@@ -697,7 +756,7 @@
       "sector": "Media",
       "fact": "A public-interest intervention notice was issued on 4 November 2026 in connection with Sky UK's proposed purchase of ITV M&E Holdings. The published timetable identifies 27 January 2027 for CMA and Ofcom reports to the Secretary of State.",
       "analysis": "Media acquisitions may face scrutiny beyond ordinary competition effects, including plurality of news views. Regulatory allocation and long-stop dates become important negotiation points.",
-      "watch": "27 January 2027: published reporting deadline; check for extensions.",
+      "watch": "27 January 2027: published reporting deadline; check for extensions. ITV News reported expected completion in the second half of 2027.",
       "sources": [
         {
           "name": "CMA case",
@@ -722,12 +781,16 @@
         {
           "name": "Freshfields — 6 July ITV mandate",
           "url": "https://www.freshfields.com/en/our-thinking/news/news-search/2026/07/freshfields-advises-itv-on-sale-of-its-media--entertainment-business-to-sky-and-the-acquisition-of-love-productions"
+        },
+        {
+          "name": "ITV News — sale agreed and expected timing, 6 July 2026",
+          "url": "https://www.itv.com/news/2026-07-06/itv-agrees-sale-of-media-and-entertainment-business-to-sky-for-up-to-16bn"
         }
       ],
       "related": [
         "merger-control"
       ],
-      "verifiedOn": "2026-12-26",
+      "verifiedOn": "2026-12-29",
       "dealType": "Public-interest M&A",
       "parties": [
         [
@@ -740,7 +803,7 @@
         ]
       ],
       "structure": "£1.2bn cash, Love Productions and up to £200m performance-linked earn-out, subject to adjustments and approvals.",
-      "regulatory": "Section 42 Enterprise Act 2002 intervention requires separate reports from CMA and Ofcom. The notice addresses media plurality and free expression. A proposed extension to on-demand programming is not treated as enacted law.",
+      "regulatory": "Section 42 Enterprise Act 2002 intervention requires separate reports from CMA and Ofcom. The notice addresses media plurality and free expression. A proposed extension to on-demand programming is not treated as enacted law. Completion is subject to regulatory approval and was expected in the second half of 2027 when the sale was announced.",
       "timeline": [
         {
           "date": "2026-07-06",
@@ -894,6 +957,23 @@
               }
             ],
             "qualification": "documented"
+          },
+          {
+            "heading": "Expected completion",
+            "qualification": "documented",
+            "text": "ITV News reported when the sale was announced that completion was expected in the second half of 2027, subject to regulatory approval. That is an expectation set before the public-interest intervention, not a confirmed date.",
+            "evidence": [
+              {
+                "url": "https://www.itv.com/news/2026-07-06/itv-agrees-sale-of-media-and-entertainment-business-to-sky-for-up-to-16bn",
+                "publisher": "ITV News",
+                "locator": "Expected completion"
+              },
+              {
+                "url": "https://www.cmcsa.com/news-releases/news-release-details/sky-agrees-acquire-itv-media-entertainment-creating-commercial",
+                "publisher": "Comcast",
+                "locator": "Closing conditions"
+              }
+            ]
           }
         ],
         "workstreams": [
@@ -984,7 +1064,7 @@
       "sector": "Retail",
       "fact": "The societies announced plans to combine on 8 April 2026. Southern Co-op subsequently announced member approval and legal completion in July. The CMA accepted undertakings in lieu of a Phase 2 reference on 5 November 2026.",
       "analysis": "A co-operative transfer of engagements has member-governance and continuity questions unlike a conventional listed-company takeover. Closing preceded the formal merger investigation, illustrating how UK merger review can constrain post-closing operations. The CMA's concerns involved local overlaps, making store and funeral-home catchments more informative than national market shares alone.",
-      "watch": "Implementation of the undertakings. The CMA case remained open at the recorded review.",
+      "watch": "Implementation of the undertakings, which require the divestments to complete within seven months of taking effect on 5 November 2026 at the latest. The CMA case remained open at the recorded review.",
       "sources": [
         {
           "name": "CMA — Case chronology and 5 November undertakings",
@@ -1005,6 +1085,10 @@
         {
           "name": "CMA — Proposed remedy package and local overlaps",
           "url": "https://www.gov.uk/government/news/cma-proposes-to-accept-remedies-package-in-co-op-group-deal-to-address-competition-concerns"
+        },
+        {
+          "name": "CMA — final undertakings, 5 November 2026",
+          "url": "https://assets.publishing.service.gov.uk/media/6aeb5af172d4b308dbe5c314/final_undertakings.pdf"
         }
       ],
       "related": [
@@ -1195,7 +1279,7 @@
           }
         ],
         "openQuestions": [
-          "Final binding remedy terms and implementation",
+          "Named purchasers and progress of the divestments",
           "Any disclosed financial terms",
           "Legal adviser mandates not yet established"
         ],
@@ -2390,6 +2474,10 @@
         {
           "name": "TheBusinessDesk — shareholder vote report, 17 December 2026",
           "url": "https://www.thebusinessdesk.com/westmidlands/news/2120694-national-express-owner-mobico-moves-closer-to-308m-spanish-takeover-after-shareholder-vote"
+        },
+        {
+          "name": "Latham & Watkins bidder mandate, 30 October 2026",
+          "url": "https://www.lw.com/en/news/2026/10/latham-advises-cmc-group-and-asterion-industrial-partners-on-recommended-cash-offer-for-mobico-group"
         }
       ],
       "related": [
@@ -2412,6 +2500,13 @@
           "client": "Lenders",
           "scope": "Acquisition financing",
           "source": "https://www.cliffordchance.com/news/news/2026/11/clifford-chance-advises-on-the-financing-of-cmc-group-and-asterion-industrial-partners-recommended-cash-offer-for-mobico-group.html"
+        },
+        {
+          "firm": "Latham & Watkins",
+          "firmId": "latham",
+          "client": "Autobuses de León, CMC Group and Asterion",
+          "scope": "Recommended cash offer; bidder counsel",
+          "source": "https://www.lw.com/en/news/2026/10/latham-advises-cmc-group-and-asterion-industrial-partners-on-recommended-cash-offer-for-mobico-group"
         }
       ],
       "dealType": "Public M&A",
@@ -2489,7 +2584,7 @@
           },
           {
             "heading": "Financing and counsel",
-            "text": "Freshfields represents Mobico. Clifford Chance acts for the lenders and identifies Julia House as the lead debt finance partner; the disclosed team also includes high yield, M&A, hedging, Madrid financing and tax specialists. The lender mandate does not establish the size or terms of the facility.",
+            "text": "Freshfields represents Mobico. Latham & Watkins advised the bidder side, naming Autobuses de León, CMC Group and Asterion. Clifford Chance acts for the lenders and identifies Julia House as the lead debt finance partner; the disclosed team also includes high yield, M&A, hedging, Madrid financing and tax specialists. The lender mandate does not establish the size or terms of the facility.",
             "evidence": [
               {
                 "url": "https://www.freshfields.com/en/our-thinking/news/news-search/2026/10/freshfields-advises-mobico-on-its-recommended-acquisition-by-leita-mobility",
@@ -2500,6 +2595,11 @@
                 "url": "https://www.cliffordchance.com/news/news/2026/11/clifford-chance-advises-on-the-financing-of-cmc-group-and-asterion-industrial-partners-recommended-cash-offer-for-mobico-group.html",
                 "publisher": "Clifford Chance",
                 "locator": "Lenders and named practice workstreams"
+              },
+              {
+                "url": "https://www.lw.com/en/news/2026/10/latham-advises-cmc-group-and-asterion-industrial-partners-on-recommended-cash-offer-for-mobico-group",
+                "publisher": "Latham & Watkins",
+                "locator": "Bidder mandate"
               }
             ],
             "qualification": "documented"
@@ -2697,6 +2797,10 @@
         [
           "Target",
           "Cary Group"
+        ],
+        [
+          "Exiting co-owner",
+          "CVC Capital Partners VIII"
         ]
       ],
       "structure": "Joint investment by institutional investors alongside existing sponsor.",
@@ -2714,7 +2818,7 @@
         "claims": [
           {
             "heading": "Consortium structure",
-            "text": "CPP and Ontario Teachers’ agreed to join Nordic Capital as owners; investor commitments do not establish whole-company valuation.",
+            "text": "CPP and Ontario Teachers’ agreed to join Nordic Capital as owners, each with approximately equal co-control. CVC, a co-owner since 2022, exits in full, and Nordic is making a new investment after realising its existing stake; investor commitments do not establish whole-company valuation.",
             "evidence": [
               {
                 "publisher": "Nordic Capital announcement",
@@ -2825,7 +2929,7 @@
           }
         ],
         "openQuestions": [
-          "Overall price, ownership percentages, Nordic contribution, leverage and approval timetable not established."
+          "Overall price, exact ownership percentages, Nordic contribution, leverage and approval timetable not established."
         ],
         "relatedDeals": [
           "goldman-celnor",
@@ -3397,7 +3501,7 @@
     {
       "jurisdiction": "UK",
       "category": "Transactions",
-      "verifiedOn": "2026-12-28",
+      "verifiedOn": "2026-12-29",
       "id": "lseg-octus",
       "title": "LSEG / Octus",
       "eventDate": "2026-10-22",
@@ -3487,6 +3591,13 @@
           "client": "Permira and Octus",
           "scope": "Agreed sale of Octus",
           "source": "https://www.mcdermottlaw.com/news/mcdermott-will-schulte-advises-permira-and-octus-on-agreed-3-535-billion-sale-to-lseg/"
+        },
+        {
+          "firm": "Weil, Gotshal & Manges",
+          "firmId": "weil",
+          "client": "Permira and Octus",
+          "scope": "Sale to LSEG",
+          "source": "https://www.permira.com/news-and-insights/announcements/permira-agrees-sale-of-octus-to-lseg"
         }
       ],
       "related": [
@@ -3559,7 +3670,7 @@
           },
           {
             "heading": "Client-side legal mandates",
-            "text": "Latham identifies LSEG as its acquisition client and specialist roles in finance, antitrust, financial regulation, privacy and IP. McDermott identifies Permira and Octus as its clients. The separate mandates do not imply exclusivity.",
+            "text": "Latham identifies LSEG as its acquisition client and specialist roles in finance, antitrust, financial regulation, privacy and IP. McDermott identifies Permira and Octus as its clients. Permira names Weil alongside McDermott as counsel to Permira and Octus, and names Kleinberg, Kaplan, Wolff & Cohen and Moulton Moore Stella as counsel to the Octus chief executive and management team. The separate mandates do not imply exclusivity.",
             "evidence": [
               {
                 "url": "https://www.lw.com/en/news/2026/10/Latham%20Advises%20LSEG%20on%20Acquisition%20of%20Octus",
@@ -3570,6 +3681,11 @@
                 "url": "https://www.mcdermottlaw.com/news/mcdermott-will-schulte-advises-permira-and-octus-on-agreed-3-535-billion-sale-to-lseg/",
                 "publisher": "McDermott Will & Schulte",
                 "locator": "Seller and target counsel"
+              },
+              {
+                "url": "https://www.permira.com/news-and-insights/announcements/permira-agrees-sale-of-octus-to-lseg",
+                "publisher": "Permira",
+                "locator": "Adviser list"
               }
             ],
             "qualification": "documented"
@@ -4257,7 +4373,7 @@
         ]
       ],
       "structure": "Floating-rate digitally native notes due 2029.",
-      "fact": "Standard Chartered announced $200m three-year floating-rate digitally native notes on 20 August 2026 using Euroclear D-FMI. Issuer counsel confirmed maturity in 2029; an application for ISM admission was made, not established as granted.",
+      "fact": "Standard Chartered announced $200m three-year floating-rate digitally native notes on 20 August 2026 using Euroclear D-FMI. Issuer counsel confirmed maturity in 2029; an application for ISM admission was made, and Linklaters, counsel to the lead manager, describes the notes as admitted to trading there.",
       "values": [
         {
           "label": "Note principal",
@@ -4272,7 +4388,7 @@
       ],
       "analysis": "This is a debt funding transaction, not a token investment or equity raising. D-FMI uses distributed ledger infrastructure while connecting to established settlement and servicing workflows. The credit exposure remains to the issuer; digital title, settlement finality and operational continuity require separate diligence.",
       "legalWork": "Examine issuance and settlement arrangements, title and payment mechanics, continuity provisions, disclosure and admission requirements. Distinguish application for admission from actual admission.",
-      "watch": "Further issuances and evidence of completed admission.",
+      "watch": "Further issuances on the same infrastructure.",
       "interview": "What legal and operational risks remain when a bond is issued using distributed ledger infrastructure?",
       "timeline": [
         {
@@ -4294,6 +4410,10 @@
         {
           "name": "Standard Chartered — 20 August issuer release",
           "url": "https://www.sc.com/en/press-release/standard-chartered-becomes-first-g-sib-to-issue-digitally-native-notes-on-euroclears-d-fmi/"
+        },
+        {
+          "name": "Linklaters manager and trustee mandates, 20 August 2026",
+          "url": "https://www.linklaters.com/about-us/news-and-deals/deals/2026/august/linklaters-advises-on-standard-chartered-banks-debut-issuance-of-digitally-native-notes"
         }
       ],
       "advisers": [
@@ -4303,6 +4423,20 @@
           "client": "Standard Chartered Bank",
           "scope": "Legal structuring, documentation and execution",
           "source": "https://www.cliffordchance.com/news/news/2026/08/clifford-chance-advises-on-landmark-digitally-native-note-issuance-for-standard-chartered.html"
+        },
+        {
+          "firm": "Linklaters",
+          "firmId": "linklaters",
+          "client": "Standard Chartered Bank as sole lead manager",
+          "scope": "Debut digitally native note issuance",
+          "source": "https://www.linklaters.com/about-us/news-and-deals/deals/2026/august/linklaters-advises-on-standard-chartered-banks-debut-issuance-of-digitally-native-notes"
+        },
+        {
+          "firm": "Linklaters",
+          "firmId": "linklaters",
+          "client": "Citi",
+          "scope": "Trustee and digitally native notes agent",
+          "source": "https://www.linklaters.com/about-us/news-and-deals/deals/2026/august/linklaters-advises-on-standard-chartered-banks-debut-issuance-of-digitally-native-notes"
         }
       ],
       "related": [
@@ -4320,7 +4454,7 @@
         "claims": [
           {
             "heading": "Debt instrument",
-            "text": "Issuer and counsel confirm $200m floating-rate notes with three-year tenor and 2029 maturity; coupon benchmark and spread are not established.",
+            "text": "Issuer and counsel confirm $200m floating-rate notes with three-year tenor and 2029 maturity; Linklaters says interest is paid quarterly at a floating rate based on compounded daily SOFR; the spread is not established.",
             "evidence": [
               {
                 "publisher": "Standard Chartered",
@@ -4331,6 +4465,11 @@
                 "publisher": "Clifford Chance",
                 "url": "https://www.cliffordchance.com/news/news/2026/08/clifford-chance-advises-on-landmark-digitally-native-note-issuance-for-standard-chartered.html",
                 "locator": "21 August mandate and maturity"
+              },
+              {
+                "url": "https://www.linklaters.com/about-us/news-and-deals/deals/2026/august/linklaters-advises-on-standard-chartered-banks-debut-issuance-of-digitally-native-notes",
+                "publisher": "Linklaters",
+                "locator": "Terms of the notes"
               }
             ],
             "qualification": "documented"
@@ -4349,7 +4488,7 @@
           },
           {
             "heading": "Admission and mandate",
-            "text": "Both announcements refer to an application for ISM admission. Clifford Chance identifies the issuer as its client; admission itself needs a separate exchange record.",
+            "text": "Both the issuer and Clifford Chance refer to an application for ISM admission; Linklaters describes the notes as admitted. No exchange record was checked. Clifford Chance identifies the issuer as its client, while Linklaters advised Standard Chartered as sole lead manager and Citi as trustee and notes agent.",
             "evidence": [
               {
                 "publisher": "Standard Chartered",
@@ -4360,6 +4499,11 @@
                 "publisher": "Clifford Chance",
                 "url": "https://www.cliffordchance.com/news/news/2026/08/clifford-chance-advises-on-landmark-digitally-native-note-issuance-for-standard-chartered.html",
                 "locator": "21 August mandate and maturity"
+              },
+              {
+                "url": "https://www.linklaters.com/about-us/news-and-deals/deals/2026/august/linklaters-advises-on-standard-chartered-banks-debut-issuance-of-digitally-native-notes",
+                "publisher": "Linklaters",
+                "locator": "Admission and clients"
               }
             ],
             "qualification": "documented"
@@ -4404,7 +4548,7 @@
           }
         ],
         "openQuestions": [
-          "ISIN, coupon spread, ranking, issue price, final terms and admission record remain outstanding."
+          "ISIN, spread, ranking, issue price and final terms remain outstanding."
         ],
         "relatedDeals": [
           "uk-logistics-cmbs",
@@ -4545,6 +4689,10 @@
         {
           "name": "Solar Power Portal — Bluefield Services report, 24 November 2026",
           "url": "https://www.solarpowerportal.co.uk/solar-pv/drax-expands-solar-and-wind-operations-with-9-15-million-bluefield-acquisition"
+        },
+        {
+          "name": "Ogier — Guernsey bidder mandate, 5 August 2026",
+          "url": "https://www.ogier.com/news-and-insights/deals/ogier-in-guernsey-advises-drax-group-plc-on-548-million-acquisition-of-lse-listed-bluefield-solar-income-fund/"
         }
       ],
       "related": [
@@ -4565,6 +4713,20 @@
           "client": "Bluefield Solar Income Fund",
           "scope": "Target counsel",
           "source": "https://www.nortonrosefulbright.com/en-gb/news/15fb9249/norton-rose-fulbright-advises-bluefield-solar-income-fund"
+        },
+        {
+          "firm": "Pinsent Masons",
+          "firmId": "pinsent-masons",
+          "client": "Drax Group plc",
+          "scope": "Lead bidder counsel",
+          "source": "https://www.ogier.com/news-and-insights/deals/ogier-in-guernsey-advises-drax-group-plc-on-548-million-acquisition-of-lse-listed-bluefield-solar-income-fund/"
+        },
+        {
+          "firm": "Ogier",
+          "firmId": "ogier",
+          "client": "Drax Group plc",
+          "scope": "Guernsey law",
+          "source": "https://www.ogier.com/news-and-insights/deals/ogier-in-guernsey-advises-drax-group-plc-on-548-million-acquisition-of-lse-listed-bluefield-solar-income-fund/"
         }
       ],
       "evidenceScope": "Targeted public-document research, with claim-specific references and explicit limits; not independently certified in full.",
@@ -4607,7 +4769,7 @@
           },
           {
             "heading": "Counsel and operating rationale",
-            "text": "Norton Rose Fulbright identifies its target mandate. Drax presents the combination as diversification into solar and wind; the outcome is not yet demonstrated.",
+            "text": "Norton Rose Fulbright identifies its target mandate. Ogier discloses Guernsey advice to Drax and names Pinsent Masons as Drax’s lead counsel. Drax presents the combination as diversification into solar and wind; the outcome is not yet demonstrated.",
             "evidence": [
               {
                 "publisher": "Norton Rose Fulbright",
@@ -4618,6 +4780,11 @@
                 "publisher": "Drax",
                 "url": "https://www.drax.com/news/drax-completes-transformational-548-million-acquisition-of-solar-and-wind-assets/",
                 "locator": "31 July completion and 1 June agreement"
+              },
+              {
+                "url": "https://www.ogier.com/news-and-insights/deals/ogier-in-guernsey-advises-drax-group-plc-on-548-million-acquisition-of-lse-listed-bluefield-solar-income-fund/",
+                "publisher": "Ogier",
+                "locator": "Drax mandate and other counsel"
               }
             ],
             "qualification": "documented"
@@ -4706,7 +4873,7 @@
           }
         ],
         "openQuestions": [
-          "Full scheme price/dividend bridge, bidder and specialist counsel, detailed facility terms and project liabilities."
+          "Full scheme price/dividend bridge, detailed facility terms and project liabilities."
         ],
         "relatedDeals": [
           "rwe-kkr-vanguard",
@@ -4941,7 +5108,7 @@
     {
       "jurisdiction": "UK",
       "category": "Transactions",
-      "verifiedOn": "2026-12-28",
+      "verifiedOn": "2026-12-29",
       "id": "firstcash-ramsdens",
       "title": "FirstCash / Ramsdens",
       "eventDate": "2026-12-22",
@@ -4975,6 +5142,11 @@
           "date": "2026-07-16",
           "event": "Revised final offer announced with stated exceptions",
           "source": "https://www.lse.co.uk/rns/final-recommended-cash-offer-evgpeb59alcpxqd.html"
+        },
+        {
+          "date": "2026-08-10",
+          "event": "Shareholder approval of the scheme reported, with more than 95% of votes cast in favour",
+          "source": "https://www.tipranks.com/news/company-announcements/ramsdens-shareholders-approve-firstcash-takeover-as-regulatory-hurdles-ease"
         },
         {
           "date": "2026-10-26",
@@ -5038,6 +5210,14 @@
         {
           "name": "AJ Bell — Ramsdens response to the CMA decision, 22 December 2026",
           "url": "https://www.ajbell.co.uk/news/articles/ramsdens-says-remedies-eyed-takeover-faces-uk-competition-concerns"
+        },
+        {
+          "name": "FirstCash Form 10-Q, third quarter 2026",
+          "url": "https://www.sec.gov/Archives/edgar/data/0000840489/000084048926000099/fcfs-20260930.htm"
+        },
+        {
+          "name": "TipRanks — report of the shareholder vote, 10 August 2026 (secondary)",
+          "url": "https://www.tipranks.com/news/company-announcements/ramsdens-shareholders-approve-firstcash-takeover-as-regulatory-hurdles-ease"
         }
       ],
       "related": [
@@ -5233,6 +5413,23 @@
               }
             ],
             "qualification": "documented"
+          },
+          {
+            "heading": "Approvals already obtained",
+            "qualification": "documented",
+            "text": "FirstCash's quarterly report says Ramsdens' shareholders and the Financial Conduct Authority both approved the acquisition in the third quarter of 2026. A press report dated 10 August puts support at more than 95% of votes cast at both meetings. CMA clearance and court sanction were still needed.",
+            "evidence": [
+              {
+                "url": "https://www.sec.gov/Archives/edgar/data/0000840489/000084048926000099/fcfs-20260930.htm",
+                "publisher": "FirstCash",
+                "locator": "Note 3, pending acquisition"
+              },
+              {
+                "url": "https://www.tipranks.com/news/company-announcements/ramsdens-shareholders-approve-firstcash-takeover-as-regulatory-hurdles-ease",
+                "publisher": "TipRanks",
+                "locator": "Report of meeting results"
+              }
+            ]
           }
         ],
         "workstreams": [
@@ -5300,7 +5497,7 @@
         ],
         "openQuestions": [
           "Whether undertakings are offered by 31 December and accepted, or the merger is referred to Phase 2.",
-          "Current operative scheme conditions, shareholder votes and court sanction need further verification.",
+          "Court sanction of the scheme is outstanding.",
           "The executed credit documentation and final funding draw have not been inspected."
         ],
         "relatedDeals": [
@@ -5312,7 +5509,7 @@
     {
       "jurisdiction": "UK",
       "category": "Transactions",
-      "verifiedOn": "2026-12-27",
+      "verifiedOn": "2026-12-29",
       "id": "prologis-segro",
       "title": "Prologis / SEGRO",
       "eventDate": "2026-10-27",
@@ -5330,7 +5527,7 @@
         ]
       ],
       "structure": "Recommended share offer with partial cash alternative, proposed Part 26 scheme.",
-      "fact": "Prologis announced a recommended offer for SEGRO in August 2026; SEGRO reports shareholder approval on 28 September. The CMA comment period ran from 27 October to 10 November; its formal inquiry had not launched at the recorded review. Completion is not established.",
+      "fact": "Prologis announced a recommended offer for SEGRO on 4 August 2026; SEGRO reports shareholder approval on 28 September. The CMA comment period ran from 27 October to 10 November; its formal inquiry had not launched at the recorded review. Completion is not established.",
       "regulatory": "The CMA comment period closed on 10 November 2026. Its timetable lists the formal launch and Phase 1 deadline as to be confirmed. The target reported shareholder approval and expected H1 2027 closing subject to remaining conditions.",
       "analysis": "The published procedural milestone identifies regulatory risk, not a completed or prohibited transaction. Transaction economics require separate issuer or party evidence.",
       "legalWork": "Assess logistics property market definition, customer alternatives and geographic overlap; avoid equating pre-notification with formal inquiry.",
@@ -5338,7 +5535,7 @@
       "interview": "Why might geographic market definition matter for warehouse tenants?",
       "timeline": [
         {
-          "date": "2026-08-03",
+          "date": "2026-08-04",
           "event": "Recommended offer announced",
           "source": "https://ir.prologis.com/news-events/press-releases/detail/1049/prologis-announces-recommended-acquisition-of-segro-plc"
         },
@@ -5380,14 +5577,22 @@
           "url": "https://www.linklaters.com/about-us/news-and-deals/deals/2026/august/linklaters-advises-prologis-on-its-recommended-offer-for-segro-plc"
         },
         {
-          "name": "Rule 2.7 announcement filed with SEC",
+          "name": "Co-operation Agreement, 4 August 2026 (filed with SEC)",
           "url": "https://ir.prologis.com/financials/sec-filings/content/0001104659-26-089980/tm2621154d2_ex2-1.htm"
+        },
+        {
+          "name": "Slaughter and May target mandate, 4 August 2026",
+          "url": "https://www.slaughterandmay.com/recent-work/advising-segro-on-the-recommended-share-offer-by-prologis/"
+        },
+        {
+          "name": "Willkie bidder mandate, 6 August 2026",
+          "url": "https://www.willkie.com/news/2026/08/willkie-represents-prologis-in-18-8-billion-acquisition-of-segro"
         }
       ],
       "related": [
         "merger-control"
       ],
-      "announcedOn": "2026-08-03",
+      "announcedOn": "2026-08-04",
       "values": [
         {
           "label": "Announced offer value",
@@ -5428,6 +5633,20 @@
           "client": "Prologis",
           "scope": "Recommended offer; cross-practice bidder counsel",
           "source": "https://www.linklaters.com/about-us/news-and-deals/deals/2026/august/linklaters-advises-prologis-on-its-recommended-offer-for-segro-plc"
+        },
+        {
+          "firm": "Slaughter and May",
+          "firmId": "slaughter-may",
+          "client": "SEGRO",
+          "scope": "Recommended share offer; target counsel",
+          "source": "https://www.slaughterandmay.com/recent-work/advising-segro-on-the-recommended-share-offer-by-prologis/"
+        },
+        {
+          "firm": "Willkie Farr & Gallagher",
+          "firmId": "willkie",
+          "client": "Prologis",
+          "scope": "US securities laws",
+          "source": "https://www.willkie.com/news/2026/08/willkie-represents-prologis-in-18-8-billion-acquisition-of-segro"
         }
       ],
       "research": {
@@ -5435,7 +5654,7 @@
         "claims": [
           {
             "heading": "Public offer and conditions",
-            "text": "The recommended combination provides 0.0920 Prologis shares for each SEGRO share, with a partial cash alternative. The bidder's Rule 2.7 announcement and target's later trading update establish agreement and shareholder approval; the October CMA invitation does not establish regulatory clearance or completion.",
+            "text": "The recommended combination provides 0.0920 Prologis shares for each SEGRO share, with a partial cash alternative. The bidder's announcement and the target's later trading update establish agreement and shareholder approval; the October CMA invitation does not establish regulatory clearance or completion.",
             "evidence": [
               {
                 "url": "https://ir.prologis.com/news-events/press-releases/detail/1049/prologis-announces-recommended-acquisition-of-segro-plc",
@@ -5486,12 +5705,22 @@
           },
           {
             "heading": "Mandate and specialist work",
-            "text": "Linklaters' bidder team was led by Iain Fenn and Jonathan Sadler. Its announcement identifies antitrust and foreign investment, banking, employment and incentives support. Target counsel and any lender-side representation are not inferred from this disclosure.",
+            "text": "Linklaters' bidder team was led by Iain Fenn and Jonathan Sadler. Its announcement identifies antitrust and foreign investment, banking, employment and incentives support. Slaughter and May separately discloses that it advises SEGRO, and Willkie that it advises Prologis on US securities laws. Lender-side counsel is not established.",
             "evidence": [
               {
                 "url": "https://www.linklaters.com/about-us/news-and-deals/deals/2026/august/linklaters-advises-prologis-on-its-recommended-offer-for-segro-plc",
                 "publisher": "Linklaters",
                 "locator": "Named corporate and specialist team"
+              },
+              {
+                "url": "https://www.slaughterandmay.com/recent-work/advising-segro-on-the-recommended-share-offer-by-prologis/",
+                "publisher": "Slaughter and May",
+                "locator": "SEGRO mandate"
+              },
+              {
+                "url": "https://www.willkie.com/news/2026/08/willkie-represents-prologis-in-18-8-billion-acquisition-of-segro",
+                "publisher": "Willkie Farr & Gallagher",
+                "locator": "Prologis mandate"
               }
             ],
             "qualification": "documented"
@@ -5525,9 +5754,9 @@
         ],
         "documents": [
           {
-            "title": "Rule 2.7 announcement",
+            "title": "Co-operation Agreement, 4 August 2026",
             "url": "https://ir.prologis.com/financials/sec-filings/content/0001104659-26-089980/tm2621154d2_ex2-1.htm",
-            "purpose": "Detailed offer terms and conditions"
+            "purpose": "How the parties agreed to run the offer, clearances and scheme"
           },
           {
             "title": "Bidder press announcement",
@@ -7055,11 +7284,11 @@
     {
       "jurisdiction": "UK",
       "category": "Transactions",
-      "verifiedOn": "2026-11-24",
+      "verifiedOn": "2026-12-29",
       "id": "synopsys-ansys",
       "title": "Synopsys / Ansys",
       "eventDate": "2025-07-17",
-      "status": "Completed; UK remedies",
+      "status": "Completed; UK remedy sale completed",
       "sector": "Engineering software",
       "dealType": "Cross-border M&A",
       "parties": [
@@ -7073,8 +7302,8 @@
         ]
       ],
       "structure": "Delaware cash-and-stock merger; merger agreement dated 15 January 2024, announced the following day.",
-      "fact": "Synopsys announced a roughly $35bn enterprise-value acquisition of Ansys in January 2024. UK undertakings were accepted on 5 March 2025; closing occurred 17 July 2025. Its later SEC filing records approximately $34.9bn purchase consideration.",
-      "regulatory": "UK undertakings in lieu were accepted; other jurisdictions' decisions require separate evidence.",
+      "fact": "Synopsys announced a roughly $35bn enterprise-value acquisition of Ansys in January 2024. UK undertakings were accepted on 5 March 2025; closing occurred 17 July 2025. The remedy sale completed on 17 October 2025 and the CMA closed its case on 27 November. Its later SEC filing records approximately $34.9bn purchase consideration.",
+      "regulatory": "UK undertakings in lieu were accepted on 5 March 2025. The sale of the divestment businesses completed on 17 October 2025, and the CMA closed the case on 27 November 2025. The FTC's final order is a separate US decision; other jurisdictions need separate evidence.",
       "timeline": [
         {
           "date": "2024-01-16",
@@ -7095,12 +7324,22 @@
           "date": "2025-07-17",
           "event": "Buyer confirmed completion",
           "source": "https://news.synopsys.com/2025-07-17-Synopsys-Completes-Acquisition-of-Ansys"
+        },
+        {
+          "date": "2025-10-17",
+          "event": "Sale of the CMA divestment businesses completed",
+          "source": "https://www.gov.uk/cma-cases/synopsys-slash-ansys-merger-inquiry"
+        },
+        {
+          "date": "2025-11-27",
+          "event": "CMA closed the case",
+          "source": "https://www.gov.uk/cma-cases/synopsys-slash-ansys-merger-inquiry"
         }
       ],
       "analysis": "Engineering design and simulation are complementary across the chip-to-system workflow, but the divestitures show that complementarity at portfolio level can coexist with rivalry in individual software products. The original EV is tied to the December 2023 stock price; compare it with closing accounting only after reconciling the different basis and stock consideration.",
       "legalWork": "Diligence software licensing, IP and customer concentration; separate remedy assets and ongoing services; coordinate cross-border conditions and transitional arrangements.",
       "interview": "Why can a deal involving two US companies still require UK competition analysis?",
-      "watch": "Remedy compliance and integration disclosures.",
+      "watch": "Integration disclosures and later Synopsys filings.",
       "sources": [
         {
           "name": "CMA decision",
@@ -7279,7 +7518,7 @@
           },
           {
             "heading": "Regulatory perimeter",
-            "text": "The CMA accepted undertakings in March; the FTC's final order addresses optical and photonic software and Ansys PowerArtist divestitures to Keysight. These are separate authorities' decisions.",
+            "text": "The CMA accepted undertakings in March 2025, and the required sale completed on 17 October; the FTC's final order addresses optical and photonic software and Ansys PowerArtist divestitures to Keysight. These are separate authorities' decisions.",
             "evidence": [
               {
                 "publisher": "CMA",
@@ -7388,7 +7627,7 @@
           }
         ],
         "openQuestions": [
-          "Detailed UK undertakings text and implementation, actual financing drawdowns, and post-close synergy realisation require further review."
+          "Actual financing drawdowns and post-close synergy realisation require further review."
         ],
         "relatedDeals": [
           "broadcom-vmware",
@@ -7399,7 +7638,7 @@
     {
       "jurisdiction": "UK",
       "category": "Transactions",
-      "verifiedOn": "2026-12-28",
+      "verifiedOn": "2026-12-29",
       "id": "international-paper-ds-smith",
       "title": "International Paper / DS Smith",
       "eventDate": "2026-12-07",
@@ -7420,14 +7659,24 @@
       "fact": "International Paper completed its all-share acquisition of DS Smith on 31 January 2025, then separated its European packaging business as an independent, listed DS Smith on 7 December 2026. International Paper keeps a 19.9% stake. Five European plants had been sold on 30 June 2025 as a competition remedy.",
       "values": [
         {
-          "label": "Agreed acquisition value reported by target counsel",
-          "amount": "£7.8bn",
-          "source": "https://www.slaughterandmay.com/services/practices/corporate-and-m-a/",
-          "basis": "acquisition-value",
+          "label": "Enterprise value at announcement",
+          "amount": "Approximately £7.8bn",
+          "source": "https://www.dssmith.com/media/our-stories/2024/4/recommended-all-share-combination-of-ds-smith-plc-with-international-paper-company",
+          "basis": "enterprise-value",
           "currency": "GBP",
           "numericAmount": 7800000000,
           "unit": "currency",
-          "disclosure": "stated"
+          "disclosure": "approximate"
+        },
+        {
+          "label": "Equity value at announcement, fully diluted",
+          "amount": "Approximately £5.8bn",
+          "source": "https://www.dssmith.com/media/our-stories/2024/4/recommended-all-share-combination-of-ds-smith-plc-with-international-paper-company",
+          "basis": "equity-value",
+          "currency": "GBP",
+          "numericAmount": 5800000000,
+          "unit": "currency",
+          "disclosure": "approximate"
         },
         {
           "label": "Scheme exchange ratio",
@@ -7480,6 +7729,11 @@
           "date": "2026-12-07",
           "event": "Separation completed; DS Smith independent and listed again",
           "source": "https://www.stibbe.com/publications-and-insights/stibbe-advises-international-paper-on-separation-of-its-emea-packaging"
+        },
+        {
+          "date": "2026-12-22",
+          "event": "International Paper's London listing cancelled; New York listing kept",
+          "source": "https://www.sec.gov/Archives/edgar/data/51434/000162828026080768/exhibit991-8xklsedelisting.htm"
         }
       ],
       "analysis": "Packaging consolidation can create procurement, manufacturing and regional network opportunities. Integration economics depend on capacity utilisation, customer retention, energy costs and competition constraints. The 2026 separation makes this a full-cycle case study: a takeover, a competition remedy and a demerger in under two years. Compare the original rationale with the reasons given for separating, and do not assume that the separated DS Smith has the same perimeter as the company acquired.",
@@ -7526,6 +7780,14 @@
         {
           "name": "Stibbe — separation mandate, 9 December 2026",
           "url": "https://www.stibbe.com/publications-and-insights/stibbe-advises-international-paper-on-separation-of-its-emea-packaging"
+        },
+        {
+          "name": "International Paper SEC filing — April 2024 announcement and advisers",
+          "url": "https://www.sec.gov/Archives/edgar/data/51434/000119312524097354/d827360ddefa14a.htm"
+        },
+        {
+          "name": "International Paper — London delisting completed, 22 December 2026",
+          "url": "https://www.sec.gov/Archives/edgar/data/51434/000162828026080768/exhibit991-8xklsedelisting.htm"
         }
       ],
       "advisers": [
@@ -7542,6 +7804,20 @@
           "client": "International Paper Company",
           "scope": "Contested all-equity acquisition",
           "source": "https://www.skadden.com/professionals/c/corte-lorenzo"
+        },
+        {
+          "firm": "Sidley Austin",
+          "firmId": "sidley",
+          "client": "International Paper Company",
+          "scope": "US antitrust",
+          "source": "https://www.sec.gov/Archives/edgar/data/51434/000119312524097354/d827360ddefa14a.htm"
+        },
+        {
+          "firm": "Sullivan & Cromwell",
+          "firmId": "sullivan-cromwell",
+          "client": "DS Smith",
+          "scope": "US law",
+          "source": "https://www.sec.gov/Archives/edgar/data/51434/000119312524097354/d827360ddefa14a.htm"
         }
       ],
       "related": [
@@ -7584,7 +7860,7 @@
           },
           {
             "heading": "Reference valuation",
-            "text": "415p implied value uses IP’s US$40.85 price and GBP/USD rate of 1.2645 on 25 March 2024. Value fluctuates with share price and FX, rather than fixed cash consideration.",
+            "text": "The 415p price valued DS Smith’s fully diluted equity at approximately £5.8bn and its enterprise value at approximately £7.8bn. The 415p implied value uses IP’s US$40.85 price and GBP/USD rate of 1.2645 on 25 March 2024. Value fluctuates with share price and FX, rather than fixed cash consideration.",
             "evidence": [
               {
                 "publisher": "DS Smith",
@@ -7618,7 +7894,7 @@
           },
           {
             "heading": "Legal roles",
-            "text": "Skadden identifies IP as client for its contested all-equity offer; Slaughter and May identifies DS Smith work across competing approaches.",
+            "text": "Skadden identifies IP as client for its contested all-equity offer; Slaughter and May identifies DS Smith work across competing approaches. The announcement also names Sidley Austin for International Paper on US antitrust and Sullivan & Cromwell for DS Smith on US law.",
             "evidence": [
               {
                 "publisher": "Skadden",
@@ -7629,13 +7905,18 @@
                 "publisher": "Slaughter and May corporate practice mandate",
                 "url": "https://www.slaughterandmay.com/services/practices/corporate-and-m-a/",
                 "locator": "DS Smith competing offers mandate"
+              },
+              {
+                "url": "https://www.sec.gov/Archives/edgar/data/51434/000119312524097354/d827360ddefa14a.htm",
+                "publisher": "International Paper",
+                "locator": "Adviser notices"
               }
             ],
             "qualification": "documented"
           },
           {
             "heading": "Separation in December 2026",
-            "text": "International Paper completed the separation of its EMEA packaging business on 7 December 2026. The business operates as DS Smith, listed in London and New York. International Paper retains 19.9% and planned to leave the London market on 22 December, keeping its New York listing. Stibbe advised International Paper on Dutch law.",
+            "text": "International Paper completed the separation of its EMEA packaging business on 7 December 2026. The business operates as DS Smith, listed in London and New York. International Paper retains 19.9% and cancelled its own London listing on 22 December, keeping its New York listing. Stibbe advised International Paper on Dutch law.",
             "evidence": [
               {
                 "url": "https://www.packagingdive.com/news/international-paper-finalizes-separation-from-ds-smith/875713/",
@@ -7646,6 +7927,11 @@
                 "url": "https://www.stibbe.com/publications-and-insights/stibbe-advises-international-paper-on-separation-of-its-emea-packaging",
                 "publisher": "Stibbe",
                 "locator": "Separation completed on 7 December 2026"
+              },
+              {
+                "url": "https://www.sec.gov/Archives/edgar/data/51434/000162828026080768/exhibit991-8xklsedelisting.htm",
+                "publisher": "International Paper",
+                "locator": "Delisting announcement"
               }
             ],
             "qualification": "documented"
@@ -7725,7 +8011,7 @@
           }
         ],
         "openQuestions": [
-          "Accounting acquisition value and other advisers require further reconciliation."
+          "Accounting acquisition value requires further reconciliation."
         ],
         "relatedDeals": [
           "synopsys-ansys",
@@ -8788,7 +9074,7 @@
       "analysis": "A pension risk-transfer acquisition combines long-duration liabilities and investment portfolios. The buyer's capacity to source suitable assets and maintain prudential capital matters alongside purchase price. Integration and group supervision are separate from completion.",
       "legalWork": "Assess change-in-control notifications, insurance solvency and group structure, investment and reinsurance arrangements, funding conditions, warranties and post-closing governance.",
       "interview": "How do prudential approval, acquisition financing and the buyer's planned relocation create separate workstreams?",
-      "watch": "The separately proposed UK headquarters relocation and applicable supervisory arrangements.",
+      "watch": "The planned move of Athora’s headquarters from Bermuda to the UK by late 2027 through a new English public limited company, subject to regulatory approvals.",
       "timeline": [
         {
           "date": "2025-07-03",
@@ -8890,7 +9176,7 @@
           },
           {
             "heading": "Regulatory chronology",
-            "text": "PIC reported PRA approval in March and Athora confirmed completion 27 March. Proposed UK headquarters relocation is separately subject to approvals.",
+            "text": "PIC reported PRA approval in March and Athora confirmed completion 27 March. Athora separately plans to move its headquarters from Bermuda to the UK by late 2027, transferring its business to a new public limited company in England and Wales. That move needs regulatory approvals, after which it expects the PRA to become group supervisor.",
             "evidence": [
               {
                 "publisher": "PIC regulatory approval and financing update",
@@ -9272,7 +9558,7 @@
     {
       "jurisdiction": "UK",
       "category": "Transactions",
-      "verifiedOn": "2026-12-28",
+      "verifiedOn": "2026-12-29",
       "evidenceScope": "Targeted public-document research; prospective legal workstreams are not documented mandates. Underlying non-public agreements not independently inspected; full independent certification not established.",
       "id": "cip-noriker-kilmarnock",
       "title": "Copenhagen Infrastructure Partners / Noriker Kilmarnock South BESS",
@@ -9428,6 +9714,18 @@
               }
             ],
             "qualification": "documented"
+          },
+          {
+            "heading": "Revenue arrangement",
+            "qualification": "documented",
+            "text": "CIP says the project has an optimisation agreement with Shell Energy Europe Ltd that provides long-term contracted revenue. Its price, term and allocation of trading risk are not disclosed.",
+            "evidence": [
+              {
+                "url": "https://www.cip.com/copenhagen-infrastructure-partners-p-s/r/copenhagen-infrastructure-partners-announces-eur-270-million-investment-in-new-scottish-battery-stor,c4388796?nfiid=3297",
+                "publisher": "Copenhagen Infrastructure Partners",
+                "locator": "Optimisation agreement"
+              }
+            ]
           }
         ],
         "workstreams": [
@@ -9474,7 +9772,7 @@
           }
         ],
         "openQuestions": [
-          "Exact January date, sale price, debt/equity mix, contract terms and grid/revenue agreements not established."
+          "Exact January date, sale price, debt/equity mix, terms of the Shell optimisation agreement and grid agreements not established."
         ],
         "relatedDeals": [
           "rwe-kkr-vanguard",
@@ -9569,6 +9867,13 @@
           "client": "AAB",
           "scope": "Co-adviser, as disclosed by Addleshaw Goddard",
           "source": "https://www.addleshawgoddard.com/en/news/2026/ag-advises-aab-investment-kreston-reeves-create-200m-group/"
+        },
+        {
+          "firm": "Shoosmiths",
+          "firmId": "shoosmiths",
+          "client": "Kreston Reeves",
+          "scope": "Legal adviser on joining AAB",
+          "source": "https://www.krestonreeves.com/news/joining-forces-with-aab/"
         }
       ],
       "related": [
@@ -9620,12 +9925,17 @@
           },
           {
             "heading": "Mandate",
-            "text": "Addleshaw identifies work for AAB and confirms Linklaters involvement; exact workstream allocation beyond disclosure remains uncertain.",
+            "text": "Addleshaw identifies work for AAB and confirms Linklaters involvement; exact workstream allocation beyond disclosure remains uncertain. Kreston Reeves names Shoosmiths as its legal adviser and Rothschild & Co as its financial adviser.",
             "evidence": [
               {
                 "publisher": "Addleshaw Goddard mandate disclosure",
                 "url": "https://www.addleshawgoddard.com/en/news/2026/ag-advises-aab-investment-kreston-reeves-create-200m-group/",
                 "locator": "AAB counsel disclosure"
+              },
+              {
+                "url": "https://www.krestonreeves.com/news/joining-forces-with-aab/",
+                "publisher": "Kreston Reeves",
+                "locator": "Advisers"
               }
             ],
             "qualification": "documented"
@@ -9772,6 +10082,10 @@
         {
           "name": "Saragossa — New York expansion and office network",
           "url": "https://saragossa.io/insights/saragossa-accelerates-east-coast-expansion/"
+        },
+        {
+          "name": "MAinsights — minority stake report, 1 October 2026 (secondary)",
+          "url": "https://www.mainsights.io/ma-news/belgian-investment-company-tilleghem-capital-acquires-a-minority-stake-in-uk-technology-solutions-provider-saragossa"
         }
       ],
       "advisers": [
@@ -9793,7 +10107,7 @@
         "claims": [
           {
             "heading": "Equity structure",
-            "text": "Target announced growth investment from Tilleghem Capital. Counsel describes equity stake acquisition; BDO identifies Tilleghem Partners BV. Control and percentage not disclosed.",
+            "text": "Target announced growth investment from Tilleghem Capital. Counsel describes equity stake acquisition; BDO identifies Tilleghem Partners BV. A trade report describes the stake as a minority one; the parties do not say so, and the percentage is not disclosed.",
             "evidence": [
               {
                 "publisher": "Saragossa investment announcement",
@@ -9809,6 +10123,11 @@
                 "publisher": "BDO",
                 "url": "https://www.bdo.co.uk/en-gb/deals/investment-in-saragossa-limited-by-tilleghem-partners-bv",
                 "locator": "1 October transaction entry"
+              },
+              {
+                "url": "https://www.mainsights.io/ma-news/belgian-investment-company-tilleghem-capital-acquires-a-minority-stake-in-uk-technology-solutions-provider-saragossa",
+                "publisher": "MAinsights",
+                "locator": "Headline"
               }
             ],
             "qualification": "documented"
@@ -9985,6 +10304,10 @@
         {
           "name": "Burges Salmon mandate disclosure",
           "url": "https://www.burges-salmon.com/burges-salmon-advises-the-shareholders-of-wind2-on-disposal-to-boralex/"
+        },
+        {
+          "name": "PV Tech — Boralex ownership, 17 August 2026",
+          "url": "https://www.pv-tech.org/brookfield-la-caisse-complete-boralex-acquisition/"
         }
       ],
       "advisers": [
@@ -10066,6 +10389,18 @@
               }
             ],
             "qualification": "party-position"
+          },
+          {
+            "heading": "Who owns the buyer",
+            "qualification": "documented",
+            "text": "PV Tech reported on 17 August 2026 that Brookfield and La Caisse had completed their purchase of Boralex for CA$37.25 a share, with delisting from the Toronto Stock Exchange to follow. Boralex was therefore under new ownership when it announced the Wind2 deal in October. The split between the two owners is not stated.",
+            "evidence": [
+              {
+                "url": "https://www.pv-tech.org/brookfield-la-caisse-complete-boralex-acquisition/",
+                "publisher": "PV Tech",
+                "locator": "Completion of the Boralex acquisition"
+              }
+            ]
           }
         ],
         "workstreams": [
@@ -10303,7 +10638,7 @@
       "title": "Cinven / Theramex",
       "eventDate": "2026-11-03",
       "announcedOn": "2026-11-03",
-      "verifiedOn": "2026-12-28",
+      "verifiedOn": "2026-12-29",
       "status": "Agreement announced",
       "dealType": "Private equity M&A",
       "sector": "Healthcare",
@@ -10322,7 +10657,7 @@
         ]
       ],
       "structure": "Agreement for Cinven to acquire London-headquartered specialty pharmaceuticals group from its private equity owners.",
-      "fact": "Cinven announced an agreement to acquire Theramex on 3 November 2026. The buyer’s release does not disclose financial terms. Counsel disclosures identify separate buyer, seller and financing-side mandates. The deal remains subject to regulatory approvals and closing conditions; the announcement gives no timetable.",
+      "fact": "Cinven announced an agreement to acquire Theramex on 3 November 2026. The buyer’s release does not disclose financial terms. Counsel disclosures identify separate buyer, seller and financing-side mandates. The deal remains subject to regulatory approvals and closing conditions; Cinven's announcement gives no timetable, but Proskauer, counsel to the financing sources, says completion is expected in the first half of 2027.",
       "analysis": "The sponsor-to-sponsor exit centres on durable product rights, commercialisation networks and management of regulatory/IP risk. Leverage and returns depend on the actual debt and acquisition economics, not media headline estimates.",
       "legalWork": "Investigate product authorisations, distribution and licensing rights, pharmacovigilance, supply chain, IP, leveraged acquisition financing and management rollover.",
       "interview": "How would diligence of a specialty pharmaceutical portfolio differ from diligence of an ordinary consumer-products company?",
@@ -10385,7 +10720,7 @@
         }
       ],
       "financing": "Proskauer disclosed a financing-source mandate; financing amount and instruments are not established in the reviewed primary sources.",
-      "regulatory": "Specific conditions and closing timetable not established in these sources.",
+      "regulatory": "Completion is expected in the first half of 2027, subject to customary regulatory approvals and other closing conditions, according to Proskauer. The specific approvals are not established.",
       "research": {
         "reviewedOn": "2026-12-28",
         "claims": [
@@ -10500,7 +10835,8 @@
       },
       "factSources": [
         "https://www.cinven.com/news-insights/cinven-to-acquire-theramex/",
-        "https://www.freshfields.com/en/our-thinking/news/news-search/2026/10/freshfields-advises-cinven-on-its-acquisition-of-theramex"
+        "https://www.freshfields.com/en/our-thinking/news/news-search/2026/10/freshfields-advises-cinven-on-its-acquisition-of-theramex",
+        "https://www.proskauer.com/release/proskauer-advises-financing-sources-on-cinvens-acquisition-of-theramex"
       ]
     },
     {
@@ -10510,7 +10846,7 @@
       "title": "Softcat / General Datatech",
       "eventDate": "2026-12-01",
       "announcedOn": "2026-09-17",
-      "verifiedOn": "2026-12-28",
+      "verifiedOn": "2026-12-29",
       "status": "Completed",
       "dealType": "Cross-border M&A",
       "sector": "Technology",
@@ -10521,7 +10857,7 @@
         ],
         [
           "Target",
-          "General Datatech, L.P."
+          "General Datatech (GDT), held through GDT Topco"
         ],
         [
           "Sellers",
@@ -10760,7 +11096,7 @@
           }
         ],
         "openQuestions": [
-          "Actual equity issue proceeds, drawdown and final price adjustments not established by the reviewed accessible sources. Completion rests on press reports, not a reviewed issuer page.",
+          "Actual equity issue proceeds, drawdown and final price adjustments not established by the reviewed accessible sources. The completion date rests on two press reports of Softcat's announcement.",
           "Seller counsel and individual facility terms not established."
         ],
         "relatedDeals": [
@@ -11472,7 +11808,7 @@
       "title": "Bridgepoint / Complii",
       "eventDate": "2026-11-24",
       "announcedOn": "2026-11-24",
-      "verifiedOn": "2026-12-28",
+      "verifiedOn": "2026-12-29",
       "status": "Majority acquisition agreed",
       "sector": "Testing, inspection and compliance",
       "dealType": "Private equity M&A",
@@ -11553,7 +11889,7 @@
         "claims": [
           {
             "heading": "Majority acquisition",
-            "text": "The target announcement identifies Bridgepoint's agreed majority investment; this is not evidence of completion.",
+            "text": "The target announcement identifies Bridgepoint's agreed majority investment; this is not evidence of completion. Complii’s management team will reinvest alongside Bridgepoint.",
             "evidence": [
               {
                 "url": "https://www.complii.com/news-and-insights/bridgepoint-backs-complii-mission-to-keep-britains-buildings-safe",
@@ -11689,7 +12025,7 @@
       "title": "OrbeNovo Capital / Stellex Capital Management — Score Group",
       "eventDate": "2026-11-23",
       "announcedOn": "2026-11-20",
-      "verifiedOn": "2026-12-28",
+      "verifiedOn": "2026-12-29",
       "status": "Sale agreement announced",
       "sector": "Industrial services",
       "dealType": "Private equity M&A",
@@ -11831,12 +12167,17 @@
           },
           {
             "heading": "Disclosed legal mandate",
-            "text": "Dentons names SCF Partners as the client on the sale to OrbeNovo and Stellex. Buyer-side counsel and the precise specialist workstreams remain unknown.",
+            "text": "Dentons names SCF Partners as the client on the sale to OrbeNovo and Stellex. Davis Polk discloses that it is advising Stellex on the purchase, which it expected to close in late 2026. Any separate counsel for OrbeNovo is not established.",
             "evidence": [
               {
                 "url": "https://www.dentons.com/en/about-dentons/news-events-and-awards/news/2026/november/dentons-advises-scf-partners-on-the-sale-of-score-group",
                 "publisher": "Dentons",
                 "locator": "23 November mandate title and announcement"
+              },
+              {
+                "url": "https://www.davispolk.com/experience/stellex-capital-management-acquisition-score-group",
+                "publisher": "Davis Polk",
+                "locator": "Stellex mandate"
               }
             ],
             "qualification": "documented"
@@ -11944,7 +12285,7 @@
       "watch": "CMA consultation and purchaser assessment, then the 27 January 2027 decision date and completion conditions.",
       "structure": "All-stock merger of equals under the announced Dutch holding company structure; exchange terms stated at signing.",
       "financing": "The original announcement described share consideration and a conditional special cash dividend; current funding, adjustments and actual leverage have not been reconciled.",
-      "regulatory": "CMA Phase 1 concerns relate to vehicle refinish coatings in the UK. The regulator has until 27 January 2027, extendable to 25 March, to accept the offered divestment or refer to Phase 2. An upfront buyer condition applies; binding acceptance and UK clearance remain outstanding.",
+      "regulatory": "CMA Phase 1 concerns relate to vehicle refinish coatings in the UK. The regulator has until 27 January 2027, extendable to 25 March, to accept the offered divestment or refer to Phase 2. An upfront buyer condition applies; binding acceptance and UK clearance remain outstanding. Separately, the parties announced conditional European Commission approval on 6 November 2026, subject to divesting AkzoNobel’s European vehicle refinish business. They expected closing in early 2027.",
       "values": [
         {
           "label": "Combined company enterprise value at announcement (not target price)",
@@ -11977,6 +12318,10 @@
         {
           "name": "CMA decision that undertakings might be accepted, published 14 December 2026",
           "url": "https://assets.publishing.service.gov.uk/media/6b1fd34db13e8be19e32d14c/Full_text_decision_AkzoNobelAxalta.pdf"
+        },
+        {
+          "name": "AkzoNobel and Axalta — European Commission conditional approval, 6 November 2026",
+          "url": "https://www.sec.gov/Archives/edgar/data/0000003124/000095010326017091/dp256483_ex9901.htm"
         }
       ],
       "factSources": [
@@ -12003,6 +12348,11 @@
           "source": "https://www.gov.uk/cma-cases/akzonobel-slash-axalta-merger-inquiry"
         },
         {
+          "date": "2026-11-06",
+          "event": "Parties announced conditional European Commission approval, subject to divesting AkzoNobel's European vehicle refinish business",
+          "source": "https://www.sec.gov/Archives/edgar/data/0000003124/000095010326017091/dp256483_ex9901.htm"
+        },
+        {
           "date": "2026-11-11",
           "event": "CMA identifies competition concerns",
           "source": "https://www.gov.uk/cma-cases/akzonobel-slash-axalta-merger-inquiry"
@@ -12020,7 +12370,7 @@
       ],
       "legalWork": "Map regulatory remedies, standalone viability, asset separation and approval conditions; check the latest amended transaction documents and share exchange terms.",
       "interview": "Why can divestment of a viable business be more effective than a promise not to raise prices?",
-      "verifiedOn": "2026-12-28",
+      "verifiedOn": "2026-12-29",
       "research": {
         "reviewedOn": "2026-12-28",
         "claims": [
@@ -12093,6 +12443,23 @@
               }
             ],
             "qualification": "documented"
+          },
+          {
+            "heading": "European Commission approval",
+            "qualification": "documented",
+            "text": "The parties announced on 6 November 2026 that the European Commission had conditionally approved the merger. AkzoNobel is to divest its European vehicle refinish business, which the parties say removes the overlap in the EEA, UK and Switzerland. The CMA is considering a remedy for the same territories but decides separately, so EU approval does not settle the UK case.",
+            "evidence": [
+              {
+                "url": "https://www.sec.gov/Archives/edgar/data/0000003124/000095010326017091/dp256483_ex9901.htm",
+                "publisher": "AkzoNobel and Axalta",
+                "locator": "Joint release on conditional approval"
+              },
+              {
+                "url": "https://www.gov.uk/government/news/cma-considers-remedies-to-resolve-coatings-merger-concerns",
+                "publisher": "CMA",
+                "locator": "25 November remedy proposal"
+              }
+            ]
           }
         ],
         "workstreams": [
@@ -12169,7 +12536,7 @@
         "openQuestions": [
           "Latest amended agreement and current shareholder approvals require inspection.",
           "Independent corroboration of advisers and firm registry associations outstanding.",
-          "Final purchaser, binding remedies, other jurisdictional outcomes and closing remain unconfirmed."
+          "Final purchaser, binding UK remedies, outcomes outside the EU and UK, and closing remain unconfirmed."
         ],
         "relatedDeals": [
           "mccormick-unilever",
@@ -20683,21 +21050,21 @@
         "The CMA may review only if a competitor submits a formal complaint"
       ],
       "answer": 2,
-      "explanation": "A qualifying completed merger may still be reviewed; the Co-operative case provides a concrete illustration.",
+      "explanation": "A qualifying completed merger may still be reviewed; for example, the CMA investigated Co-operative Group’s completed acquisition of The Southern Co-operative and accepted undertakings in place of a Phase 2 reference on 5 November 2026.",
       "source": {
         "name": "CMA jurisdiction guidance",
         "url": "https://www.gov.uk/government/publications/mergers-guidance-on-the-cmas-jurisdiction-and-procedure"
       },
       "pathway": "Applied transactions",
-      "practical": "Competition analysis begins with the enterprises, control and jurisdictional tests, then considers overlap, market definition and the theory of harm. The UK regime permits voluntary notification in many cases; completion without clearance can still expose parties to investigation and interim measures. In an SPA, a competition condition, cooperation obligations, remedy commitments and long-stop date allocate timing and outcome risk. A divestiture could remove assets the buyer expected to use to achieve synergies. Do not infer clearance merely from the expiry of a privately agreed deadline.",
+      "practical": "Competition analysis begins with the enterprises, control and jurisdictional tests, then considers overlap, market definition and the theory of harm. The UK regime permits voluntary notification in many cases; completion without clearance can still expose parties to investigation and interim measures. A completed merger can generally be referred only within four months of completion or, if later, of the material facts being made public or given to the CMA (Enterprise Act 2002, section 24), subject to extensions. In an SPA, a competition condition, cooperation obligations, remedy commitments and long-stop date allocate timing and outcome risk. A divestiture could remove assets the buyer expected to use to achieve synergies. Do not infer clearance merely from the expiry of a privately agreed deadline.",
       "exercise": "Using the linked dossier, identify the parties, the recorded CMA stage, the next dated milestone and the impact of a potential remedy on deal economics.",
-      "version": "2026-11-24-v2"
+      "version": "2026-12-29-v3"
     },
     {
       "id": "capital-markets",
       "title": "Public M&A and capital markets",
       "level": "Intermediate",
-      "body": "A public takeover and an equity issuance solve different commercial problems. Before planning a public acquisition, establish whether the Takeover Code applies; before a capital raising, identify the market, admission route, offer and applicable prospectus rules. Regulatory timetables, disclosure and execution risk affect the financing plan.",
+      "body": "A public takeover and an equity issuance solve different commercial problems. Before planning a public acquisition, establish whether the Takeover Code applies; before a capital raising, identify the market, admission route, offer and the rules on public offers and admission to trading, which changed on 19 January 2026. Regulatory timetables, disclosure and execution risk affect the financing plan.",
       "scenario": "A foreign bidder retains a London law firm to acquire a foreign private company. Does that alone establish Takeover Code jurisdiction?",
       "options": [
         "Yes, because English governing law can determine Code jurisdiction",
@@ -20706,15 +21073,15 @@
         "Yes, if the bidder intends to list the combined business in London"
       ],
       "answer": 1,
-      "explanation": "The location of an adviser is not a standalone test of the Code’s applicability.",
+      "explanation": "The location of an adviser is not a test of whether the Code applies. In general it covers a company with its registered office in the UK, Channel Islands or Isle of Man whose securities are UK quoted, or stopped being so within the previous two years having been quoted on or after 3 February 2025. Transitional cover for certain other companies ends by 2 February 2027.",
       "source": {
-        "name": "Panel scope guidance",
-        "url": "https://www.takeoverpanel.org.uk/the-code/companies-to-which-the-takeover-code-applies"
+        "name": "Takeover Panel scope guidance",
+        "url": "https://www.thetakeoverpanel.org.uk/the-code/companies-to-which-the-takeover-code-applies"
       },
       "pathway": "Applied transactions",
       "practical": "For a takeover, establish the target's status and the applicable scope of the Takeover Code before considering announcement, offer or scheme routes. For an issuance, distinguish primary proceeds received by the issuer from a secondary sale by investors. Publicity and disclosure obligations, underwriting or placing arrangements, investor eligibility, admission and transaction timetable are separate workstreams. The client's funding objective and existing shareholder dilution are central commercial questions. Do not transpose takeover requirements into a capital raising simply because both involve listed securities.",
       "exercise": "Compare a takeover and a primary equity issuance: client objective, cash flows, principal documents, approvals and timing risk.",
-      "version": "2026-11-24-v2"
+      "version": "2026-12-29-v3"
     },
     {
       "id": "business-model",
@@ -20774,13 +21141,13 @@
       "answer": 1,
       "explanation": "Continuing shareholders need a workable governance and exit framework, distinct from the acquisition terms.",
       "source": {
-        "name": "Celnor transaction example",
+        "name": "Celnor example: existing sponsor keeps a minority stake",
         "url": "https://www.inflexion.com/news-and-insights/news/2026/inflexion-agrees-sale-of-majority-stake-in-celnor-to-goldman-sachs-alternatives/"
       },
       "pathway": "Applied transactions",
       "practical": "Consider a sponsor acquiring 80% while management rolls 20% into the new ownership structure. Management's economics may differ from the sponsor's because of preferred securities, vesting, ratchets or leaver terms. The shareholders' agreement and articles may address reserved matters, board representation, information, transfer restrictions, drag/tag rights and exit. Acquisition financing and distributions interact with equity returns but are not the same as the enterprise valuation. Review conflicts of interest and management incentives as well as the SPA.",
       "exercise": "Identify five questions to ask about rollover securities, governance, incentives, transfer restrictions and exit economics.",
-      "version": "2026-11-24-v2"
+      "version": "2026-12-29-v3"
     },
     {
       "id": "project-finance",
@@ -20797,13 +21164,13 @@
       "answer": 2,
       "explanation": "An investment decision is distinct from completion, drawdown and commissioning.",
       "source": {
-        "name": "RWE project example",
+        "name": "RWE and KKR: Vanguard projects reach financial close",
         "url": "https://www.rwe.com/en/investor-relations/financial-calendar-and-publications/news-and-ad-hoc-announcements/news/news-2026-11-11_a/"
       },
       "pathway": "Applied transactions",
       "practical": "A project company's debt service depends on construction completion and operating cash flows. A lender may examine EPC obligations, completion tests, delay damages, revenue arrangements, operating contracts, insurance, reserves and direct agreements. A final investment decision signals sponsor approval; financing documentation, drawdown conditions and construction risk may remain. A contracted revenue stream can mitigate price exposure but creates counterparty and performance risks. Distinguish project investment from the committed facility and actual drawn debt.",
       "exercise": "Map construction, revenue, operational and refinancing risks to contractual mitigants and identify who bears residual exposure.",
-      "version": "2026-11-24-v2"
+      "version": "2026-12-29-v3"
     },
     {
       "id": "corporate-governance",
@@ -20818,15 +21185,15 @@
         "Treat the signed SPA as evidence of all corporate authorisations"
       ],
       "answer": 1,
-      "explanation": "Verification and filing readiness should be checked against the applicable rules for the individual and transaction.",
+      "explanation": "An incoming director’s identity must be verified before they act. Confirm it before completion instead of leaving it to a later filing.",
       "source": {
         "name": "Companies House guidance",
         "url": "https://www.gov.uk/government/publications/companies-house-approach-to-non-compliance-with-mandatory-identity-verification/companies-house-approach-to-non-compliance-with-mandatory-identity-verification"
       },
       "pathway": "Legal workstreams",
-      "practical": "Prepare a completion agenda that distinguishes documents signed before closing, items delivered at completion and post-closing filings. Verify authority under the company's constitutional documents, board and shareholder approvals, execution capacity, registers and any applicable identity-verification requirements. Director and PSC requirements may have different commencement or transition arrangements. The Companies House process does not replace review of the underlying corporate approvals or transaction-specific conditions. Escalate missing evidence rather than marking a checklist complete prematurely.",
+      "practical": "Prepare a completion agenda that distinguishes documents signed before closing, items delivered at completion and post-closing filings. Verify authority under the company's constitutional documents, board and shareholder approvals, execution capacity, the register of members and any applicable identity-verification requirements. Identity verification has been mandatory since 18 November 2025. An individual must not act as a director until verified; doing so is an offence by the individual, and the company and any officer in default also commit one (Companies Act 2006, section 167M). The breach does not invalidate what the director does. People with significant control have their own due dates. The Companies House process does not replace review of the underlying corporate approvals or transaction-specific conditions. Escalate missing evidence rather than marking a checklist complete prematurely.",
       "exercise": "Build a completion checklist for a director appointment and share acquisition, with responsible person, dependency and evidence of completion.",
-      "version": "2026-11-24-v2"
+      "version": "2026-12-29-v3"
     },
     {
       "id": "national-security",
@@ -20847,9 +21214,9 @@
         "url": "https://www.gov.uk/guidance/national-security-and-investment-act-guidance-on-acquisitions"
       },
       "pathway": "Legal workstreams",
-      "practical": "Distinguish mandatory notification of qualifying acquisitions of entities in specified sectors from the wider call-in power. Analyse the activities of the target, the control threshold and transaction structure, rather than relying only on the buyer's nationality or industry label. Review the regime alongside competition and other sector approvals. A potentially notifiable transaction requires specialist assessment before completion; the SPA should address conditions, information obligations and timing. The government guidance and legislation must be checked for the particular acquisition.",
+      "practical": "Distinguish mandatory notification of qualifying acquisitions of entities in specified sectors from the wider call-in power. Analyse the activities of the target, the control threshold and transaction structure, rather than relying only on the buyer's nationality or industry label. Review the regime alongside competition and other sector approvals. A notifiable acquisition completed without government approval is void (National Security and Investment Act 2021, section 13), so assess a potentially notifiable transaction before completion; the SPA should address conditions, information obligations and timing. The government guidance and legislation must be checked for the particular acquisition.",
       "exercise": "Prepare a screening memo listing target activities, acquired rights, control change, possible mandatory sector, call-in risk and proposed next step.",
-      "version": "2026-11-24-v2"
+      "version": "2026-12-29-v3"
     },
     {
       "id": "securitisation",
@@ -20893,9 +21260,9 @@
         "url": "https://www.mitie.com/wp-content/uploads/2026/08/Project-Marlin_Scheme_Document.pdf"
       },
       "pathway": "Legal workstreams",
-      "practical": "A scheme can bind the relevant class when the statutory and procedural requirements are met and the scheme becomes effective. Do not confuse an announcement, shareholder vote, court sanction and effectiveness. Transaction documentation identifies conditions, long-stop arrangements and the required steps. Competition review or sector approvals may remain outstanding even after shareholders vote. Consider whether the consideration, financing arrangements or timetable could be affected by a delay. The governing transaction documents and statutory provisions determine the precise position.",
+      "practical": "A members’ scheme needs approval by a majority in number representing 75% in value of the class members voting, in person or by proxy, then court sanction. It takes effect once the court’s order is delivered to the registrar (Companies Act 2006, section 899). Do not confuse an announcement, shareholder vote, court sanction and effectiveness. Transaction documentation identifies conditions, long-stop arrangements and the required steps. Competition review or sector approvals may remain outstanding even after shareholders vote. Consider whether the consideration, financing arrangements or timetable could be affected by a delay. The governing transaction documents and statutory provisions determine the precise position.",
       "exercise": "Build a timeline from recommended announcement to shareholder meeting, regulatory decisions, court hearing and effectiveness. Mark the dependencies.",
-      "version": "2026-11-24-v2"
+      "version": "2026-12-29-v3"
     },
     {
       "id": "due-diligence",
@@ -20959,9 +21326,9 @@
         "url": "https://www.gov.uk/transfers-takeovers"
       },
       "pathway": "Legal workstreams",
-      "practical": "Start by identifying the legal employer, the assets and activities transferring, and the affected workforce. A share acquisition normally does not change the employing entity, while a qualifying business transfer may engage TUPE. Analyse information and consultation duties, historic claims, employment terms, incentives and pension issues with specialist input. The parties may allocate some liabilities contractually, but contractual allocation does not necessarily remove statutory rights. Consider proposed integration and restrictions on transfer-related changes.",
+      "practical": "Start by identifying the legal employer, the assets and activities transferring, and the affected workforce. A share acquisition normally does not change the employing entity, while a qualifying business transfer may engage TUPE. Analyse information and consultation duties, historic claims, employment terms, incentives and pension issues with specialist input. The parties may allocate some liabilities contractually, but contractual allocation does not necessarily remove statutory rights. Check what is in force on the relevant date: from 1 January 2027 the unfair dismissal qualifying period falls to six months and compensatory awards are uncapped, and fire and rehire protections are due in March 2027. Consider proposed integration and restrictions on transfer-related changes.",
       "exercise": "Compare a share acquisition and a business transfer in a two-column diligence note, with employment, consultation, pension and liability questions.",
-      "version": "2026-11-24-v2"
+      "version": "2026-12-29-v3"
     },
     {
       "id": "market-methodology",
@@ -20978,13 +21345,13 @@
       "answer": 1,
       "explanation": "Facility commitment and equity consideration are not comparable transaction values. Market measures need a consistent definition.",
       "source": {
-        "name": "ONS methodology and bulletin",
-        "url": "https://www.ons.gov.uk/businessindustryandtrade/changestobusiness/mergersandacquisitions/bulletins/mergersandacquisitionsinvolvingukcompanies/apriltojune2026"
+        "name": "ONS bulletin, July to September 2026",
+        "url": "https://www.ons.gov.uk/businessindustryandtrade/changestobusiness/mergersandacquisitions/bulletins/mergersandacquisitionsinvolvingukcompanies/julytoseptember2026"
       },
       "pathway": "Foundations",
       "practical": "A deal count depends on what is counted: completed control acquisitions, announced offers, minority investments, restructurings or financing. A market total is sensitive to currency conversion, transaction value definitions and missing disclosures. Compare periods only on a consistent basis, and do not infer market share from a curated adviser database. A spike in aggregate value may be driven by a single transaction. Report observed mandates separately from independent market statistics, with period, denominator and known limitations.",
       "exercise": "Write a two-sentence caveat for a chart comparing 20 tracked transactions with an official completed-M&A series.",
-      "version": "2026-11-24-v2"
+      "version": "2026-12-29-v3"
     },
     {
       "id": "contract-remedies",
@@ -21335,6 +21702,48 @@
       "programme": "See the firm's official recruitment pages for current programmes.",
       "url": "https://www.algoodbody.com/careers/trainees-interns/dublin-programmes/trainee-solicitor-programme",
       "research": "A&L Goodbody advised Irish Continental Group on its management buyout."
+    },
+    {
+      "id": "weil",
+      "name": "Weil, Gotshal & Manges",
+      "programme": "See the firm's official recruitment pages for current programmes.",
+      "url": "https://ukrecruiting.weil.com/training-contract",
+      "research": "Weil disclosed advice to OCS on its offer for Mitie and is named by Permira on the sale of Octus."
+    },
+    {
+      "id": "debevoise",
+      "name": "Debevoise & Plimpton",
+      "programme": "See the firm's official recruitment pages for current programmes.",
+      "url": "https://www.debevoise.com/careers/london",
+      "research": "Debevoise disclosed financing and competition advice to OCS on its offer for Mitie."
+    },
+    {
+      "id": "sullivan-cromwell",
+      "name": "Sullivan & Cromwell",
+      "programme": "See the firm's official recruitment pages for current programmes.",
+      "url": "https://www.sullcrom.com/Careers/Offices/United-Kingdom/U.K.-Trainee-Solicitors-Programme",
+      "research": "Sullivan & Cromwell was US legal adviser to DS Smith on the International Paper combination."
+    },
+    {
+      "id": "willkie",
+      "name": "Willkie Farr & Gallagher",
+      "programme": "See the firm's official recruitment pages for current programmes.",
+      "url": "https://www.willkie.com/careers/legal-professional/early-careers/discover-more-and-apply/united-kingdom",
+      "research": "Willkie disclosed US securities law advice to Prologis on its offer for SEGRO."
+    },
+    {
+      "id": "shoosmiths",
+      "name": "Shoosmiths",
+      "programme": "See the firm's official recruitment pages for current programmes.",
+      "url": "https://www.shoosmiths.com/careers/emerging-talent/training-contract",
+      "research": "Kreston Reeves named Shoosmiths as its legal adviser on joining AAB."
+    },
+    {
+      "id": "ogier",
+      "name": "Ogier",
+      "programme": "See the firm's official recruitment pages for current programmes.",
+      "url": "https://careers.ogier.com/trainee-opportunities",
+      "research": "Ogier disclosed Guernsey law advice to Drax on its acquisition of Bluefield Solar Income Fund."
     }
   ],
   "registry": [

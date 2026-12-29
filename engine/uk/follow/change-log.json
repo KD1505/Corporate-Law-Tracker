@@ -1,6 +1,6 @@
 {
  "version": 1,
- "next": 66,
+ "next": 78,
  "entries": [
   {
    "n": 1,
@@ -182,109 +182,6 @@
     }
    ],
    "firms": []
-  },
-  {
-   "n": 10,
-   "on": "2026-12-29",
-   "id": "mccormick-unilever",
-   "title": "McCormick / Unilever Foods",
-   "category": "Transactions",
-   "url": "/uk/deals/mccormick-unilever.html",
-   "items": [
-    {
-     "type": "event",
-     "date": "2026-12-15",
-     "text": "CMA published its decision that the undertakings might be accepted",
-     "url": "https://assets.publishing.service.gov.uk/media/6b2010adb13e8be19e32d1ae/McCormick-Unilever_full_text_decision.pdf"
-    },
-    {
-     "type": "date",
-     "date": "2027-01-27",
-     "text": "CMA decision on whether to accept undertakings (extendable)",
-     "url": "https://assets.publishing.service.gov.uk/media/6b2010adb13e8be19e32d1ae/McCormick-Unilever_full_text_decision.pdf"
-    }
-   ],
-   "firms": [
-    "cleary-gottlieb",
-    "clifford-chance",
-    "hogan-lovells"
-   ],
-   "base": {
-    "title": "McCormick / Unilever Foods",
-    "category": "Transactions",
-    "eventDate": "2026-11-25",
-    "status": "Phase 1 — proposed undertakings under consideration",
-    "deadline": null,
-    "advisers": [
-     [
-      "clifford-chance",
-      "Clifford Chance",
-      "Unilever",
-      "https://www.cliffordchance.com/news/news/2026/03/clifford-chance-advises-unilever-on-the-45bn-combination-of-unilever-foods1-with-mccormick-and-company-inc.html"
-     ],
-     [
-      "hogan-lovells",
-      "Hogan Lovells",
-      "McCormick",
-      "https://www.hlc.com/en/news/hogan-lovells-advises-mccormick-on-its-landmark-448-billion-acquisition-of-unilevers-food-division"
-     ],
-     [
-      "cleary-gottlieb",
-      "Cleary Gottlieb",
-      "McCormick",
-      "https://www.clearygottlieb.com/news-and-insights/news-listing/mccormick-in-44-8-billion-merger-with-unilevers-foods-business"
-     ]
-    ],
-    "values": [
-     [
-      "Announced Unilever Foods enterprise value",
-      "US$44.8bn",
-      "https://www.unilever.com/news/press-and-media/press-releases/2026/unilever-announces-the-combination-of-unilever-foods-with-mccormick/"
-     ],
-     [
-      "Announced cash component (subject to adjustments)",
-      "US$15.7bn",
-      "https://www.unilever.com/news/press-and-media/press-releases/2026/unilever-announces-the-combination-of-unilever-foods-with-mccormick/"
-     ],
-     [
-      "Committed bridge financing (not deal value)",
-      "US$15.7bn",
-      "https://www.unilever.com/news/press-and-media/press-releases/2026/unilever-announces-the-combination-of-unilever-foods-with-mccormick/"
-     ],
-     [
-      "Illustrative equity component at announcement VWAP",
-      "US$29.1bn",
-      "https://www.unilever.com/news/press-and-media/press-releases/2026/unilever-announces-the-combination-of-unilever-foods-with-mccormick/"
-     ],
-     [
-      "Specified termination fee (conditional, not purchase price)",
-      "US$420m",
-      "https://www.unilever.com/news/press-and-media/press-releases/2026/unilever-announces-the-combination-of-unilever-foods-with-mccormick/"
-     ]
-    ],
-    "timeline": [
-     [
-      "2026-03-31",
-      "Combination announced",
-      "https://www.unilever.com/news/press-and-media/press-releases/2026/unilever-announces-the-combination-of-unilever-foods-with-mccormick/"
-     ],
-     [
-      "2026-09-16",
-      "CMA Phase 1 launched",
-      "https://www.gov.uk/cma-cases/mccormick-slash-unilever-merger-inquiry"
-     ],
-     [
-      "2026-11-11",
-      "CMA announced competition concerns",
-      "https://www.gov.uk/cma-cases/mccormick-slash-unilever-merger-inquiry"
-     ],
-     [
-      "2026-11-25",
-      "CMA said the proposed undertakings may address competition concerns; no final acceptance established",
-      "https://www.gov.uk/government/news/mccormick-offers-remedies-to-resolve-competition-concerns-in-unilever-foods-deal"
-     ]
-    ]
-   }
   },
   {
    "n": 11,
@@ -489,92 +386,6 @@
    }
   },
   {
-   "n": 15,
-   "on": "2026-12-29",
-   "id": "leita-mobico",
-   "title": "Leita Mobility / Mobico Group",
-   "category": "Transactions",
-   "url": "/uk/deals/leita-mobico.html",
-   "items": [
-    {
-     "type": "status",
-     "from": "Scheme document published; shareholder meetings scheduled",
-     "text": "Shareholders approved scheme; court sanction pending",
-     "url": ""
-    },
-    {
-     "type": "event",
-     "date": "2026-12-17",
-     "text": "Shareholder approval of the takeover reported",
-     "url": "https://www.thebusinessdesk.com/westmidlands/news/2120694-national-express-owner-mobico-moves-closer-to-308m-spanish-takeover-after-shareholder-vote"
-    },
-    {
-     "type": "date-cleared",
-     "from": "2026-12-17",
-     "text": "Court Meeting and General Meeting scheduled",
-     "url": ""
-    }
-   ],
-   "firms": [
-    "clifford-chance",
-    "freshfields"
-   ],
-   "base": {
-    "title": "Leita Mobility / Mobico Group",
-    "category": "Transactions",
-    "eventDate": "2026-11-25",
-    "status": "Scheme document published; shareholder meetings scheduled",
-    "deadline": [
-     "2026-12-17",
-     "Court Meeting and General Meeting scheduled",
-     "https://www.tradingview.com/news/reuters.com,2026-11-25:newsml_RSY5251Ea:0-reg-mobico-group-plc-publication-of-scheme-document/"
-    ],
-    "advisers": [
-     [
-      "freshfields",
-      "Freshfields",
-      "Mobico",
-      "https://www.freshfields.com/en/our-thinking/news/news-search/2026/10/freshfields-advises-mobico-on-its-recommended-acquisition-by-leita-mobility"
-     ],
-     [
-      "clifford-chance",
-      "Clifford Chance",
-      "Lenders",
-      "https://www.cliffordchance.com/news/news/2026/11/clifford-chance-advises-on-the-financing-of-cmc-group-and-asterion-industrial-partners-recommended-cash-offer-for-mobico-group.html"
-     ]
-    ],
-    "values": [
-     [
-      "Equity value",
-      "Approximately £308m",
-      "https://www.freshfields.com/en/our-thinking/news/news-search/2026/10/freshfields-advises-mobico-on-its-recommended-acquisition-by-leita-mobility"
-     ],
-     [
-      "Enterprise value",
-      "Approximately £2.3bn",
-      "https://www.freshfields.com/en/our-thinking/news/news-search/2026/10/freshfields-advises-mobico-on-its-recommended-acquisition-by-leita-mobility"
-     ],
-     [
-      "Offer per share",
-      "46p",
-      "https://www.freshfields.com/en/our-thinking/news/news-search/2026/10/freshfields-advises-mobico-on-its-recommended-acquisition-by-leita-mobility"
-     ]
-    ],
-    "timeline": [
-     [
-      "2026-10-29",
-      "Recommended cash acquisition agreed (issuer announcement date confirmed in 25 November notice)",
-      "https://www.tradingview.com/news/reuters.com,2026-11-25:newsml_RSY5251Ea:0-reg-mobico-group-plc-publication-of-scheme-document/"
-     ],
-     [
-      "2026-11-25",
-      "Issuer announces scheme publication and 17 December meetings",
-      "https://www.tradingview.com/news/reuters.com,2026-11-25:newsml_RSY5251Ea:0-reg-mobico-group-plc-publication-of-scheme-document/"
-     ]
-    ]
-   }
-  },
-  {
    "n": 16,
    "on": "2026-12-29",
    "id": "vivisol-airliquide",
@@ -635,132 +446,6 @@
       "2026-11-19",
       "Phase 1 concerns",
       "https://www.gov.uk/cma-cases/vivisol-slash-air-liquide-home-oxygen-services-business-merger-inquiry"
-     ]
-    ]
-   }
-  },
-  {
-   "n": 17,
-   "on": "2026-12-29",
-   "id": "firstcash-ramsdens",
-   "title": "FirstCash / Ramsdens",
-   "category": "Transactions",
-   "url": "/uk/deals/firstcash-ramsdens.html",
-   "items": [
-    {
-     "type": "status",
-     "from": "Phase 1 inquiry",
-     "text": "Phase 1 concerns; undertakings due 31 December",
-     "url": ""
-    },
-    {
-     "type": "event",
-     "date": "2026-12-08",
-     "text": "Parties agreed to extend the long-stop date to 31 May 2027, subject to court approval",
-     "url": "https://www.sec.gov/Archives/edgar/data/0000840489/000084048926000108/fcfs-20261208.htm"
-    },
-    {
-     "type": "event",
-     "date": "2026-12-14",
-     "text": "Court approval of the long-stop extension reported",
-     "url": "https://www.tipranks.com/news/company-announcements/court-approves-extension-of-ramsdens-acquisition-long-stop-date"
-    },
-    {
-     "type": "event",
-     "date": "2026-12-22",
-     "text": "CMA Phase 1 decision: competition concerns in local pawnbroking markets",
-     "url": "https://assets.publishing.service.gov.uk/media/6b295d25151adcdc01d0cbd7/FirstCash_Ramsdens_-_summary_of_phase_1_decision.pdf"
-    },
-    {
-     "type": "date",
-     "date": "2026-12-31",
-     "text": "Last day to offer undertakings in lieu of Phase 2",
-     "url": "https://assets.publishing.service.gov.uk/media/6b295d25151adcdc01d0cbd7/FirstCash_Ramsdens_-_summary_of_phase_1_decision.pdf",
-     "from": "2026-12-22"
-    }
-   ],
-   "firms": [
-    "addleshaw",
-    "alston-bird",
-    "gowling-wlg"
-   ],
-   "base": {
-    "title": "FirstCash / Ramsdens",
-    "category": "Transactions",
-    "eventDate": "2026-10-26",
-    "status": "Phase 1 inquiry",
-    "deadline": [
-     "2026-12-22",
-     "CMA Phase 1 decision deadline",
-     "https://www.gov.uk/cma-cases/firstcash-slash-ramsdens-merger-inquiry"
-    ],
-    "advisers": [
-     [
-      "gowling-wlg",
-      "Gowling WLG",
-      "FirstCash / Chess Bidco",
-      "https://www.sec.gov/Archives/edgar/data/840489/000110465926076623/tm2618455d1_ex2-1.htm"
-     ],
-     [
-      "alston-bird",
-      "Alston & Bird",
-      "FirstCash / Chess Bidco",
-      "https://www.sec.gov/Archives/edgar/data/840489/000110465926076623/tm2618455d1_ex2-1.htm"
-     ],
-     [
-      "addleshaw",
-      "Addleshaw Goddard",
-      "Ramsdens Holdings",
-      "https://www.sec.gov/Archives/edgar/data/840489/000110465926076623/tm2618455d1_ex2-1.htm"
-     ]
-    ],
-    "values": [
-     [
-      "Revised fully diluted value including permitted dividends",
-      "Up to c.£232m",
-      "https://www.lse.co.uk/rns/final-recommended-cash-offer-evgpeb59alcpxqd.html"
-     ],
-     [
-      "Revised cash consideration in aggregate",
-      "c.£229m",
-      "https://www.lse.co.uk/rns/final-recommended-cash-offer-evgpeb59alcpxqd.html"
-     ],
-     [
-      "Revised bid cash price per share",
-      "675p",
-      "https://www.lse.co.uk/rns/final-recommended-cash-offer-evgpeb59alcpxqd.html"
-     ],
-     [
-      "Permitted dividend cap per share",
-      "9p",
-      "https://www.lse.co.uk/rns/final-recommended-cash-offer-evgpeb59alcpxqd.html"
-     ],
-     [
-      "Initial announced fully diluted offer value (superseded)",
-      "c.£206m",
-      "https://gowlingwlg.com/en/insights-resources/client-work/2026/capital-markets-team-advises-chess-bidco-limited"
-     ],
-     [
-      "July amended bridge facility ceiling",
-      "Up to £239m",
-      "https://www.lse.co.uk/rns/final-recommended-cash-offer-evgpeb59alcpxqd.html"
-     ]
-    ],
-    "timeline": [
-     [
-      "2026-06-23",
-      "Initial recommended offer announced",
-      "https://www.sec.gov/Archives/edgar/data/840489/000110465926076623/tm2618455d1_ex2-1.htm"
-     ],
-     [
-      "2026-07-16",
-      "Revised final offer announced with stated exceptions",
-      "https://www.lse.co.uk/rns/final-recommended-cash-offer-evgpeb59alcpxqd.html"
-     ],
-     [
-      "2026-10-26",
-      "Phase 1 inquiry",
-      "https://www.gov.uk/cma-cases/firstcash-slash-ramsdens-merger-inquiry"
      ]
     ]
    }
@@ -1045,97 +730,6 @@
    }
   },
   {
-   "n": 23,
-   "on": "2026-12-29",
-   "id": "international-paper-ds-smith",
-   "title": "International Paper / DS Smith",
-   "category": "Transactions",
-   "url": "/uk/deals/international-paper-ds-smith.html",
-   "items": [
-    {
-     "type": "status",
-     "from": "Completed",
-     "text": "Completed; DS Smith separated again in December 2026",
-     "url": ""
-    },
-    {
-     "type": "event",
-     "date": "2026-12-07",
-     "text": "Separation completed; DS Smith independent and listed again",
-     "url": "https://www.stibbe.com/publications-and-insights/stibbe-advises-international-paper-on-separation-of-its-emea-packaging"
-    }
-   ],
-   "firms": [
-    "skadden",
-    "slaughter-may"
-   ],
-   "base": {
-    "title": "International Paper / DS Smith",
-    "category": "Transactions",
-    "eventDate": "2025-01-31",
-    "status": "Completed",
-    "deadline": null,
-    "advisers": [
-     [
-      "slaughter-may",
-      "Slaughter and May",
-      "DS Smith",
-      "https://www.slaughterandmay.com/services/practices/corporate-and-m-a/"
-     ],
-     [
-      "skadden",
-      "Skadden",
-      "International Paper Company",
-      "https://www.skadden.com/professionals/c/corte-lorenzo"
-     ]
-    ],
-    "values": [
-     [
-      "Agreed acquisition value reported by target counsel",
-      "£7.8bn",
-      "https://www.slaughterandmay.com/services/practices/corporate-and-m-a/"
-     ],
-     [
-      "Scheme exchange ratio",
-      "0.1285 IP shares per DS Smith share",
-      "https://www.bailii.org/ew/cases/EWHC/Ch/2025/696.html"
-     ],
-     [
-      "Reference implied offer value",
-      "415p",
-      "https://www.dssmith.com/media/our-stories/2024/4/recommended-all-share-combination-of-ds-smith-plc-with-international-paper-company"
-     ]
-    ],
-    "timeline": [
-     [
-      "2024-04-16",
-      "Recommended all-share combination",
-      "https://www.dssmith.com/media/our-stories/2024/4/recommended-all-share-combination-of-ds-smith-plc-with-international-paper-company"
-     ],
-     [
-      "2025-01-24",
-      "European Commission conditional clearance",
-      "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A32025M11564"
-     ],
-     [
-      "2025-01-30",
-      "High Court scheme sanction",
-      "https://www.bailii.org/ew/cases/EWHC/Ch/2025/696.html"
-     ],
-     [
-      "2025-01-31",
-      "Completion and share issuance",
-      "https://www.sec.gov/Archives/edgar/data/51434/000005143425000025/ip-20250331.htm"
-     ],
-     [
-      "2025-06-30",
-      "Five remedy plants divested",
-      "https://www.sec.gov/Archives/edgar/data/51434/000005143425000048/ip-20250630.htm"
-     ]
-    ]
-   }
-  },
-  {
    "n": 24,
    "on": "2026-12-29",
    "id": "employment-rights-implementation",
@@ -1286,66 +880,6 @@
       "2026-11-23",
       "Dentons disclosed SCF sale mandate",
       "https://www.dentons.com/en/about-dentons/news-events-and-awards/news/2026/november/dentons-advises-scf-partners-on-the-sale-of-score-group"
-     ]
-    ]
-   }
-  },
-  {
-   "n": 27,
-   "on": "2026-12-29",
-   "id": "akzonobel-axalta",
-   "title": "AkzoNobel / Axalta",
-   "category": "Transactions",
-   "url": "/uk/deals/akzonobel-axalta.html",
-   "items": [
-    {
-     "type": "event",
-     "date": "2026-12-14",
-     "text": "CMA published its decision that the undertakings might be accepted",
-     "url": "https://assets.publishing.service.gov.uk/media/6b1fd34db13e8be19e32d14c/Full_text_decision_AkzoNobelAxalta.pdf"
-    },
-    {
-     "type": "date",
-     "date": "2027-01-27",
-     "text": "CMA decision on whether to accept undertakings (extendable)",
-     "url": "https://assets.publishing.service.gov.uk/media/6b1fd34db13e8be19e32d14c/Full_text_decision_AkzoNobelAxalta.pdf"
-    }
-   ],
-   "firms": [],
-   "base": {
-    "title": "AkzoNobel / Axalta",
-    "category": "Transactions",
-    "eventDate": "2026-11-25",
-    "status": "Phase 1; undertakings under consideration",
-    "deadline": null,
-    "advisers": [],
-    "values": [
-     [
-      "Combined company enterprise value at announcement (not target price)",
-      "Approximately US$25bn",
-      "https://newsroom.axalta.com/posts/pressreleases/akzonobel-and-axalta-to-combine-in-all-stock"
-     ]
-    ],
-    "timeline": [
-     [
-      "2025-11-18",
-      "Merger agreement announced",
-      "https://newsroom.axalta.com/posts/pressreleases/akzonobel-and-axalta-to-combine-in-all-stock"
-     ],
-     [
-      "2026-09-16",
-      "CMA formal Phase 1 begins",
-      "https://www.gov.uk/cma-cases/akzonobel-slash-axalta-merger-inquiry"
-     ],
-     [
-      "2026-11-11",
-      "CMA identifies competition concerns",
-      "https://www.gov.uk/cma-cases/akzonobel-slash-axalta-merger-inquiry"
-     ],
-     [
-      "2026-11-25",
-      "CMA to consider undertakings offered",
-      "https://www.gov.uk/government/news/cma-considers-remedies-to-resolve-coatings-merger-concerns"
      ]
     ]
    }
@@ -2080,6 +1614,1098 @@
     "davis-polk"
    ],
    "base": null
+  },
+  {
+   "n": 66,
+   "on": "2026-12-29",
+   "id": "ocs-mitie",
+   "title": "OCS / Mitie",
+   "category": "Transactions",
+   "url": "/uk/deals/ocs-mitie.html",
+   "items": [
+    {
+     "type": "event",
+     "date": "2026-09-16",
+     "text": "Mitie shareholders approved the scheme with 99.7% of votes cast in favour",
+     "url": "https://www.mitie.com/wp-content/uploads/2026/11/Mitie-H1-FY27-Results.pdf"
+    },
+    {
+     "type": "event",
+     "date": "2026-10-19",
+     "text": "European Commission merger clearance received",
+     "url": "https://www.mitie.com/wp-content/uploads/2026/11/Mitie-H1-FY27-Results.pdf"
+    },
+    {
+     "type": "event",
+     "date": "2026-10-21",
+     "text": "UK national security condition satisfied",
+     "url": "https://www.mitie.com/wp-content/uploads/2026/11/Mitie-H1-FY27-Results.pdf"
+    },
+    {
+     "type": "adviser",
+     "firm": "weil",
+     "text": "Weil, Gotshal & Manges, advising OCS",
+     "url": "https://www.weil.com/articles/weil-advises-ocs-on-its-3-1-billion-recommended-acquisition-of-mitie-group-plc"
+    },
+    {
+     "type": "adviser",
+     "firm": "debevoise",
+     "text": "Debevoise & Plimpton, advising OCS",
+     "url": "https://www.debevoise.com/news/2026/07/debevoise-advises-ocs"
+    }
+   ],
+   "firms": [
+    "debevoise",
+    "linklaters",
+    "weil"
+   ],
+   "base": {
+    "title": "OCS / Mitie",
+    "category": "Transactions",
+    "eventDate": "2026-11-19",
+    "status": "Inquiry launched",
+    "deadline": [
+     "2027-01-20",
+     "CMA Phase 1 decision deadline",
+     "https://www.gov.uk/cma-cases/ocs-slash-mitie-merger-inquiry"
+    ],
+    "advisers": [
+     [
+      "linklaters",
+      "Linklaters",
+      "Mitie Group plc",
+      "https://www.linklaters.com/find-a-lawyer/daniel-cartwright"
+     ]
+    ],
+    "values": [
+     [
+      "Fully diluted acquisition value, including final dividend",
+      "Approximately £3.1bn",
+      "https://www.mitie.com/wp-content/uploads/2026/08/Project-Marlin_Scheme_Document.pdf"
+     ],
+     [
+      "Cash offer per share",
+      "218.5p",
+      "https://www.mitie.com/wp-content/uploads/2026/11/Mitie-H1-FY27-Results.pdf"
+     ],
+     [
+      "FY26 final dividend per share (paid separately)",
+      "3.1p",
+      "https://www.mitie.com/wp-content/uploads/2026/11/Mitie-H1-FY27-Results.pdf"
+     ]
+    ],
+    "timeline": [
+     [
+      "2026-07-21",
+      "Recommended acquisition agreed",
+      "https://www.mitie.com/investors/recommended-cash-offer-by-ocs-for-mitie/"
+     ],
+     [
+      "2026-09-15",
+      "CMA consultation opened",
+      "https://www.gov.uk/cma-cases/ocs-slash-mitie-merger-inquiry"
+     ],
+     [
+      "2026-11-18",
+      "Formal Phase 1 inquiry started",
+      "https://www.gov.uk/cma-cases/ocs-slash-mitie-merger-inquiry"
+     ],
+     [
+      "2026-11-19",
+      "Mitie reported approval progress and expected Q1 2027 completion",
+      "https://www.mitie.com/wp-content/uploads/2026/11/Mitie-H1-FY27-Results.pdf"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 67,
+   "on": "2026-12-29",
+   "id": "mccormick-unilever",
+   "title": "McCormick / Unilever Foods",
+   "category": "Transactions",
+   "url": "/uk/deals/mccormick-unilever.html",
+   "items": [
+    {
+     "type": "event",
+     "date": "2026-12-15",
+     "text": "CMA published its decision that the undertakings might be accepted",
+     "url": "https://assets.publishing.service.gov.uk/media/6b2010adb13e8be19e32d1ae/McCormick-Unilever_full_text_decision.pdf"
+    },
+    {
+     "type": "date",
+     "date": "2027-01-27",
+     "text": "CMA decision on whether to accept undertakings (extendable)",
+     "url": "https://assets.publishing.service.gov.uk/media/6b2010adb13e8be19e32d1ae/McCormick-Unilever_full_text_decision.pdf"
+    },
+    {
+     "type": "adviser",
+     "firm": "wachtell",
+     "text": "Wachtell, Lipton, Rosen & Katz, advising Unilever",
+     "url": "https://ir.mccormick.com/news-releases/news-release-details/mccormick-combine-unilevers-foods-business-creating-preeminent"
+    }
+   ],
+   "firms": [
+    "cleary-gottlieb",
+    "clifford-chance",
+    "hogan-lovells",
+    "wachtell"
+   ],
+   "base": {
+    "title": "McCormick / Unilever Foods",
+    "category": "Transactions",
+    "eventDate": "2026-11-25",
+    "status": "Phase 1 — proposed undertakings under consideration",
+    "deadline": null,
+    "advisers": [
+     [
+      "clifford-chance",
+      "Clifford Chance",
+      "Unilever",
+      "https://www.cliffordchance.com/news/news/2026/03/clifford-chance-advises-unilever-on-the-45bn-combination-of-unilever-foods1-with-mccormick-and-company-inc.html"
+     ],
+     [
+      "hogan-lovells",
+      "Hogan Lovells",
+      "McCormick",
+      "https://www.hlc.com/en/news/hogan-lovells-advises-mccormick-on-its-landmark-448-billion-acquisition-of-unilevers-food-division"
+     ],
+     [
+      "cleary-gottlieb",
+      "Cleary Gottlieb",
+      "McCormick",
+      "https://www.clearygottlieb.com/news-and-insights/news-listing/mccormick-in-44-8-billion-merger-with-unilevers-foods-business"
+     ]
+    ],
+    "values": [
+     [
+      "Announced Unilever Foods enterprise value",
+      "US$44.8bn",
+      "https://www.unilever.com/news/press-and-media/press-releases/2026/unilever-announces-the-combination-of-unilever-foods-with-mccormick/"
+     ],
+     [
+      "Announced cash component (subject to adjustments)",
+      "US$15.7bn",
+      "https://www.unilever.com/news/press-and-media/press-releases/2026/unilever-announces-the-combination-of-unilever-foods-with-mccormick/"
+     ],
+     [
+      "Committed bridge financing (not deal value)",
+      "US$15.7bn",
+      "https://www.unilever.com/news/press-and-media/press-releases/2026/unilever-announces-the-combination-of-unilever-foods-with-mccormick/"
+     ],
+     [
+      "Illustrative equity component at announcement VWAP",
+      "US$29.1bn",
+      "https://www.unilever.com/news/press-and-media/press-releases/2026/unilever-announces-the-combination-of-unilever-foods-with-mccormick/"
+     ],
+     [
+      "Specified termination fee (conditional, not purchase price)",
+      "US$420m",
+      "https://www.unilever.com/news/press-and-media/press-releases/2026/unilever-announces-the-combination-of-unilever-foods-with-mccormick/"
+     ]
+    ],
+    "timeline": [
+     [
+      "2026-03-31",
+      "Combination announced",
+      "https://www.unilever.com/news/press-and-media/press-releases/2026/unilever-announces-the-combination-of-unilever-foods-with-mccormick/"
+     ],
+     [
+      "2026-09-16",
+      "CMA Phase 1 launched",
+      "https://www.gov.uk/cma-cases/mccormick-slash-unilever-merger-inquiry"
+     ],
+     [
+      "2026-11-11",
+      "CMA announced competition concerns",
+      "https://www.gov.uk/cma-cases/mccormick-slash-unilever-merger-inquiry"
+     ],
+     [
+      "2026-11-25",
+      "CMA said the proposed undertakings may address competition concerns; no final acceptance established",
+      "https://www.gov.uk/government/news/mccormick-offers-remedies-to-resolve-competition-concerns-in-unilever-foods-deal"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 68,
+   "on": "2026-12-29",
+   "id": "leita-mobico",
+   "title": "Leita Mobility / Mobico Group",
+   "category": "Transactions",
+   "url": "/uk/deals/leita-mobico.html",
+   "items": [
+    {
+     "type": "status",
+     "from": "Scheme document published; shareholder meetings scheduled",
+     "text": "Shareholders approved scheme; court sanction pending",
+     "url": ""
+    },
+    {
+     "type": "event",
+     "date": "2026-12-17",
+     "text": "Shareholder approval of the takeover reported",
+     "url": "https://www.thebusinessdesk.com/westmidlands/news/2120694-national-express-owner-mobico-moves-closer-to-308m-spanish-takeover-after-shareholder-vote"
+    },
+    {
+     "type": "date-cleared",
+     "from": "2026-12-17",
+     "text": "Court Meeting and General Meeting scheduled",
+     "url": ""
+    },
+    {
+     "type": "adviser",
+     "firm": "latham",
+     "text": "Latham & Watkins, advising Autobuses de León, CMC Group and Asterion",
+     "url": "https://www.lw.com/en/news/2026/10/latham-advises-cmc-group-and-asterion-industrial-partners-on-recommended-cash-offer-for-mobico-group"
+    }
+   ],
+   "firms": [
+    "clifford-chance",
+    "freshfields",
+    "latham"
+   ],
+   "base": {
+    "title": "Leita Mobility / Mobico Group",
+    "category": "Transactions",
+    "eventDate": "2026-11-25",
+    "status": "Scheme document published; shareholder meetings scheduled",
+    "deadline": [
+     "2026-12-17",
+     "Court Meeting and General Meeting scheduled",
+     "https://www.tradingview.com/news/reuters.com,2026-11-25:newsml_RSY5251Ea:0-reg-mobico-group-plc-publication-of-scheme-document/"
+    ],
+    "advisers": [
+     [
+      "freshfields",
+      "Freshfields",
+      "Mobico",
+      "https://www.freshfields.com/en/our-thinking/news/news-search/2026/10/freshfields-advises-mobico-on-its-recommended-acquisition-by-leita-mobility"
+     ],
+     [
+      "clifford-chance",
+      "Clifford Chance",
+      "Lenders",
+      "https://www.cliffordchance.com/news/news/2026/11/clifford-chance-advises-on-the-financing-of-cmc-group-and-asterion-industrial-partners-recommended-cash-offer-for-mobico-group.html"
+     ]
+    ],
+    "values": [
+     [
+      "Equity value",
+      "Approximately £308m",
+      "https://www.freshfields.com/en/our-thinking/news/news-search/2026/10/freshfields-advises-mobico-on-its-recommended-acquisition-by-leita-mobility"
+     ],
+     [
+      "Enterprise value",
+      "Approximately £2.3bn",
+      "https://www.freshfields.com/en/our-thinking/news/news-search/2026/10/freshfields-advises-mobico-on-its-recommended-acquisition-by-leita-mobility"
+     ],
+     [
+      "Offer per share",
+      "46p",
+      "https://www.freshfields.com/en/our-thinking/news/news-search/2026/10/freshfields-advises-mobico-on-its-recommended-acquisition-by-leita-mobility"
+     ]
+    ],
+    "timeline": [
+     [
+      "2026-10-29",
+      "Recommended cash acquisition agreed (issuer announcement date confirmed in 25 November notice)",
+      "https://www.tradingview.com/news/reuters.com,2026-11-25:newsml_RSY5251Ea:0-reg-mobico-group-plc-publication-of-scheme-document/"
+     ],
+     [
+      "2026-11-25",
+      "Issuer announces scheme publication and 17 December meetings",
+      "https://www.tradingview.com/news/reuters.com,2026-11-25:newsml_RSY5251Ea:0-reg-mobico-group-plc-publication-of-scheme-document/"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 69,
+   "on": "2026-12-29",
+   "id": "lseg-octus",
+   "title": "LSEG / Octus",
+   "category": "Transactions",
+   "url": "/uk/deals/lseg-octus.html",
+   "items": [
+    {
+     "type": "adviser",
+     "firm": "weil",
+     "text": "Weil, Gotshal & Manges, advising Permira and Octus",
+     "url": "https://www.permira.com/news-and-insights/announcements/permira-agrees-sale-of-octus-to-lseg"
+    }
+   ],
+   "firms": [
+    "latham",
+    "mcdermott",
+    "weil"
+   ],
+   "base": {
+    "title": "LSEG / Octus",
+    "category": "Transactions",
+    "eventDate": "2026-10-22",
+    "status": "Acquisition agreed",
+    "deadline": null,
+    "advisers": [
+     [
+      "latham",
+      "Latham & Watkins",
+      "LSEG",
+      "https://www.lw.com/en/news/2026/10/Latham%20Advises%20LSEG%20on%20Acquisition%20of%20Octus"
+     ],
+     [
+      "mcdermott",
+      "McDermott Will & Schulte",
+      "Permira and Octus",
+      "https://www.mcdermottlaw.com/news/mcdermott-will-schulte-advises-permira-and-octus-on-agreed-3-535-billion-sale-to-lseg/"
+     ]
+    ],
+    "values": [
+     [
+      "Cash consideration",
+      "US$3.535bn",
+      "https://www.lseg.com/en/media-centre/press-releases/2026/lseg-acquire-octus-public-private-credit-solutions"
+     ]
+    ],
+    "timeline": [
+     [
+      "2026-10-22",
+      "Acquisition announced",
+      "https://www.lseg.com/en/investor-relations/regulatory-news/details/announcement/bff8-d7-2b-10-d5-4bdab1"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 70,
+   "on": "2026-12-29",
+   "id": "standard-chartered-dnn",
+   "title": "Standard Chartered / US$200m digitally native notes",
+   "category": "Transactions",
+   "url": "/uk/deals/standard-chartered-dnn.html",
+   "items": [
+    {
+     "type": "adviser",
+     "firm": "linklaters",
+     "text": "Linklaters, advising Standard Chartered Bank as sole lead manager",
+     "url": "https://www.linklaters.com/about-us/news-and-deals/deals/2026/august/linklaters-advises-on-standard-chartered-banks-debut-issuance-of-digitally-native-notes"
+    }
+   ],
+   "firms": [
+    "clifford-chance",
+    "linklaters"
+   ],
+   "base": {
+    "title": "Standard Chartered / US$200m digitally native notes",
+    "category": "Transactions",
+    "eventDate": "2026-08-21",
+    "status": "Notes issued (mandate disclosure)",
+    "deadline": null,
+    "advisers": [
+     [
+      "clifford-chance",
+      "Clifford Chance",
+      "Standard Chartered Bank",
+      "https://www.cliffordchance.com/news/news/2026/08/clifford-chance-advises-on-landmark-digitally-native-note-issuance-for-standard-chartered.html"
+     ]
+    ],
+    "values": [
+     [
+      "Note principal",
+      "US$200m",
+      "https://www.cliffordchance.com/news/news/2026/08/clifford-chance-advises-on-landmark-digitally-native-note-issuance-for-standard-chartered.html"
+     ]
+    ],
+    "timeline": [
+     [
+      "2026-08-20",
+      "Issuer announced notes issued",
+      "https://www.sc.com/en/press-release/standard-chartered-becomes-first-g-sib-to-issue-digitally-native-notes-on-euroclears-d-fmi/"
+     ],
+     [
+      "2026-08-21",
+      "Issuer counsel disclosed issuance",
+      "https://www.cliffordchance.com/news/news/2026/08/clifford-chance-advises-on-landmark-digitally-native-note-issuance-for-standard-chartered.html"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 71,
+   "on": "2026-12-29",
+   "id": "drax-bluefield",
+   "title": "Drax / Bluefield Solar Income Fund",
+   "category": "Transactions",
+   "url": "/uk/deals/drax-bluefield.html",
+   "items": [
+    {
+     "type": "adviser",
+     "firm": "pinsent-masons",
+     "text": "Pinsent Masons, advising Drax Group plc",
+     "url": "https://www.ogier.com/news-and-insights/deals/ogier-in-guernsey-advises-drax-group-plc-on-548-million-acquisition-of-lse-listed-bluefield-solar-income-fund/"
+    },
+    {
+     "type": "adviser",
+     "firm": "ogier",
+     "text": "Ogier, advising Drax Group plc",
+     "url": "https://www.ogier.com/news-and-insights/deals/ogier-in-guernsey-advises-drax-group-plc-on-548-million-acquisition-of-lse-listed-bluefield-solar-income-fund/"
+    }
+   ],
+   "firms": [
+    "norton-rose-fulbright",
+    "ogier",
+    "pinsent-masons"
+   ],
+   "base": {
+    "title": "Drax / Bluefield Solar Income Fund",
+    "category": "Transactions",
+    "eventDate": "2026-07-31",
+    "status": "Completed",
+    "deadline": null,
+    "advisers": [
+     [
+      "norton-rose-fulbright",
+      "Norton Rose Fulbright",
+      "Bluefield Solar Income Fund",
+      "https://www.nortonrosefulbright.com/en-gb/news/15fb9249/norton-rose-fulbright-advises-bluefield-solar-income-fund"
+     ]
+    ],
+    "values": [
+     [
+      "Announced headline offer",
+      "£548m",
+      "https://www.drax.com/news/drax-completes-transformational-548-million-acquisition-of-solar-and-wind-assets/"
+     ],
+     [
+      "Consideration reported in trading update",
+      "£561m",
+      "https://www.drax.com/financial-news/trading-update-upgraded-outlook-for-2026-ebitda/"
+     ],
+     [
+      "Enterprise value reported in trading update",
+      "£1.082bn",
+      "https://www.drax.com/financial-news/trading-update-upgraded-outlook-for-2026-ebitda/"
+     ],
+     [
+      "Bridge facility drawn for acquisition and refinancing",
+      "£800m",
+      "https://www.drax.com/financial-news/trading-update-upgraded-outlook-for-2026-ebitda/"
+     ],
+     [
+      "Existing BSIF facilities repaid",
+      "£300m",
+      "https://www.drax.com/financial-news/trading-update-upgraded-outlook-for-2026-ebitda/"
+     ],
+     [
+      "Existing BSIF facilities retained",
+      "£200m",
+      "https://www.drax.com/financial-news/trading-update-upgraded-outlook-for-2026-ebitda/"
+     ]
+    ],
+    "timeline": [
+     [
+      "2026-06-01",
+      "Recommended offer announced",
+      "https://www.drax.com/news/drax-completes-transformational-548-million-acquisition-of-solar-and-wind-assets/"
+     ],
+     [
+      "2026-06-29",
+      "Scheme document dated",
+      "https://www.londonstockexchange.com/en/news/article/BSIF/scheme-of-arrangement-becomes-effective/17716705"
+     ],
+     [
+      "2026-07-31",
+      "Acquisition effective",
+      "https://www.drax.com/investors/bsif-acquisition/"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 72,
+   "on": "2026-12-29",
+   "id": "firstcash-ramsdens",
+   "title": "FirstCash / Ramsdens",
+   "category": "Transactions",
+   "url": "/uk/deals/firstcash-ramsdens.html",
+   "items": [
+    {
+     "type": "status",
+     "from": "Phase 1 inquiry",
+     "text": "Phase 1 concerns; undertakings due 31 December",
+     "url": ""
+    },
+    {
+     "type": "event",
+     "date": "2026-08-10",
+     "text": "Shareholder approval of the scheme reported, with more than 95% of votes cast in favour",
+     "url": "https://www.tipranks.com/news/company-announcements/ramsdens-shareholders-approve-firstcash-takeover-as-regulatory-hurdles-ease"
+    },
+    {
+     "type": "event",
+     "date": "2026-12-08",
+     "text": "Parties agreed to extend the long-stop date to 31 May 2027, subject to court approval",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000840489/000084048926000108/fcfs-20261208.htm"
+    },
+    {
+     "type": "event",
+     "date": "2026-12-14",
+     "text": "Court approval of the long-stop extension reported",
+     "url": "https://www.tipranks.com/news/company-announcements/court-approves-extension-of-ramsdens-acquisition-long-stop-date"
+    },
+    {
+     "type": "event",
+     "date": "2026-12-22",
+     "text": "CMA Phase 1 decision: competition concerns in local pawnbroking markets",
+     "url": "https://assets.publishing.service.gov.uk/media/6b295d25151adcdc01d0cbd7/FirstCash_Ramsdens_-_summary_of_phase_1_decision.pdf"
+    },
+    {
+     "type": "date",
+     "date": "2026-12-31",
+     "text": "Last day to offer undertakings in lieu of Phase 2",
+     "url": "https://assets.publishing.service.gov.uk/media/6b295d25151adcdc01d0cbd7/FirstCash_Ramsdens_-_summary_of_phase_1_decision.pdf",
+     "from": "2026-12-22"
+    }
+   ],
+   "firms": [
+    "addleshaw",
+    "alston-bird",
+    "gowling-wlg"
+   ],
+   "base": {
+    "title": "FirstCash / Ramsdens",
+    "category": "Transactions",
+    "eventDate": "2026-10-26",
+    "status": "Phase 1 inquiry",
+    "deadline": [
+     "2026-12-22",
+     "CMA Phase 1 decision deadline",
+     "https://www.gov.uk/cma-cases/firstcash-slash-ramsdens-merger-inquiry"
+    ],
+    "advisers": [
+     [
+      "gowling-wlg",
+      "Gowling WLG",
+      "FirstCash / Chess Bidco",
+      "https://www.sec.gov/Archives/edgar/data/840489/000110465926076623/tm2618455d1_ex2-1.htm"
+     ],
+     [
+      "alston-bird",
+      "Alston & Bird",
+      "FirstCash / Chess Bidco",
+      "https://www.sec.gov/Archives/edgar/data/840489/000110465926076623/tm2618455d1_ex2-1.htm"
+     ],
+     [
+      "addleshaw",
+      "Addleshaw Goddard",
+      "Ramsdens Holdings",
+      "https://www.sec.gov/Archives/edgar/data/840489/000110465926076623/tm2618455d1_ex2-1.htm"
+     ]
+    ],
+    "values": [
+     [
+      "Revised fully diluted value including permitted dividends",
+      "Up to c.£232m",
+      "https://www.lse.co.uk/rns/final-recommended-cash-offer-evgpeb59alcpxqd.html"
+     ],
+     [
+      "Revised cash consideration in aggregate",
+      "c.£229m",
+      "https://www.lse.co.uk/rns/final-recommended-cash-offer-evgpeb59alcpxqd.html"
+     ],
+     [
+      "Revised bid cash price per share",
+      "675p",
+      "https://www.lse.co.uk/rns/final-recommended-cash-offer-evgpeb59alcpxqd.html"
+     ],
+     [
+      "Permitted dividend cap per share",
+      "9p",
+      "https://www.lse.co.uk/rns/final-recommended-cash-offer-evgpeb59alcpxqd.html"
+     ],
+     [
+      "Initial announced fully diluted offer value (superseded)",
+      "c.£206m",
+      "https://gowlingwlg.com/en/insights-resources/client-work/2026/capital-markets-team-advises-chess-bidco-limited"
+     ],
+     [
+      "July amended bridge facility ceiling",
+      "Up to £239m",
+      "https://www.lse.co.uk/rns/final-recommended-cash-offer-evgpeb59alcpxqd.html"
+     ]
+    ],
+    "timeline": [
+     [
+      "2026-06-23",
+      "Initial recommended offer announced",
+      "https://www.sec.gov/Archives/edgar/data/840489/000110465926076623/tm2618455d1_ex2-1.htm"
+     ],
+     [
+      "2026-07-16",
+      "Revised final offer announced with stated exceptions",
+      "https://www.lse.co.uk/rns/final-recommended-cash-offer-evgpeb59alcpxqd.html"
+     ],
+     [
+      "2026-10-26",
+      "Phase 1 inquiry",
+      "https://www.gov.uk/cma-cases/firstcash-slash-ramsdens-merger-inquiry"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 73,
+   "on": "2026-12-29",
+   "id": "prologis-segro",
+   "title": "Prologis / SEGRO",
+   "category": "Transactions",
+   "url": "/uk/deals/prologis-segro.html",
+   "items": [
+    {
+     "type": "event",
+     "date": "2026-08-04",
+     "text": "Recommended offer announced",
+     "url": "https://ir.prologis.com/news-events/press-releases/detail/1049/prologis-announces-recommended-acquisition-of-segro-plc"
+    },
+    {
+     "type": "adviser",
+     "firm": "slaughter-may",
+     "text": "Slaughter and May, advising SEGRO",
+     "url": "https://www.slaughterandmay.com/recent-work/advising-segro-on-the-recommended-share-offer-by-prologis/"
+    },
+    {
+     "type": "adviser",
+     "firm": "willkie",
+     "text": "Willkie Farr & Gallagher, advising Prologis",
+     "url": "https://www.willkie.com/news/2026/08/willkie-represents-prologis-in-18-8-billion-acquisition-of-segro"
+    }
+   ],
+   "firms": [
+    "linklaters",
+    "slaughter-may",
+    "willkie"
+   ],
+   "base": {
+    "title": "Prologis / SEGRO",
+    "category": "Transactions",
+    "eventDate": "2026-10-27",
+    "status": "Pre-notification / consultation",
+    "deadline": null,
+    "advisers": [
+     [
+      "linklaters",
+      "Linklaters",
+      "Prologis",
+      "https://www.linklaters.com/about-us/news-and-deals/deals/2026/august/linklaters-advises-prologis-on-its-recommended-offer-for-segro-plc"
+     ]
+    ],
+    "values": [
+     [
+      "Announced offer value",
+      "£14bn",
+      "https://www.linklaters.com/about-us/news-and-deals/deals/2026/august/linklaters-advises-prologis-on-its-recommended-offer-for-segro-plc"
+     ],
+     [
+      "Share exchange ratio",
+      "0.0920",
+      "https://ir.prologis.com/news-events/press-releases/detail/1049/prologis-announces-recommended-acquisition-of-segro-plc"
+     ],
+     [
+      "Unsecured term loan commitments",
+      "£3.6bn",
+      "https://ir.prologis.com/financials/sec-filings/content/0001193125-26-436160/pld-20260930.htm"
+     ]
+    ],
+    "timeline": [
+     [
+      "2026-08-03",
+      "Recommended offer announced",
+      "https://ir.prologis.com/news-events/press-releases/detail/1049/prologis-announces-recommended-acquisition-of-segro-plc"
+     ],
+     [
+      "2026-09-28",
+      "Shareholders approved scheme at court and general meetings",
+      "https://www.segro.com/en/investors/financial-results-centre/q3-trading-update"
+     ],
+     [
+      "2026-10-27",
+      "Pre-notification / consultation",
+      "https://www.gov.uk/cma-cases/prologis-slash-segro-merger-inquiry"
+     ],
+     [
+      "2026-10-28",
+      "Quarterly filing discloses acquisition term loan",
+      "https://ir.prologis.com/financials/sec-filings/content/0001193125-26-436160/pld-20260930.htm"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 74,
+   "on": "2026-12-29",
+   "id": "synopsys-ansys",
+   "title": "Synopsys / Ansys",
+   "category": "Transactions",
+   "url": "/uk/deals/synopsys-ansys.html",
+   "items": [
+    {
+     "type": "status",
+     "from": "Completed; UK remedies",
+     "text": "Completed; UK remedy sale completed",
+     "url": ""
+    },
+    {
+     "type": "event",
+     "date": "2025-10-17",
+     "text": "Sale of the CMA divestment businesses completed",
+     "url": "https://www.gov.uk/cma-cases/synopsys-slash-ansys-merger-inquiry"
+    },
+    {
+     "type": "event",
+     "date": "2025-11-27",
+     "text": "CMA closed the case",
+     "url": "https://www.gov.uk/cma-cases/synopsys-slash-ansys-merger-inquiry"
+    }
+   ],
+   "firms": [
+    "cleary-gottlieb",
+    "goodwin",
+    "skadden"
+   ],
+   "base": {
+    "title": "Synopsys / Ansys",
+    "category": "Transactions",
+    "eventDate": "2025-07-17",
+    "status": "Completed; UK remedies",
+    "deadline": null,
+    "advisers": [
+     [
+      "cleary-gottlieb",
+      "Cleary Gottlieb",
+      "Synopsys",
+      "https://www.clearygottlieb.com/news-and-insights/news-listing/synopsys-to-acquire-ansys"
+     ],
+     [
+      "skadden",
+      "Skadden",
+      "Ansys",
+      "https://ansys.synopsys.com/news-center/press-releases/1-16-24-synopsys-acquires-ansys"
+     ],
+     [
+      "goodwin",
+      "Goodwin",
+      "Ansys",
+      "https://www.goodwinlaw.com/en/news-and-events/news/2025/07/announcements-technology-ma-synopsys-completes-acquisition-of-ansys"
+     ]
+    ],
+    "values": [
+     [
+      "Announced enterprise value",
+      "Approx. US$35bn",
+      "https://ansys.synopsys.com/news-center/press-releases/1-16-24-synopsys-acquires-ansys"
+     ],
+     [
+      "Cash per Ansys share",
+      "US$197",
+      "https://ansys.synopsys.com/news-center/press-releases/1-16-24-synopsys-acquires-ansys"
+     ],
+     [
+      "Synopsys shares per Ansys share",
+      "0.345",
+      "https://ansys.synopsys.com/news-center/press-releases/1-16-24-synopsys-acquires-ansys"
+     ],
+     [
+      "Signing debt commitment",
+      "US$16bn",
+      "https://ansys.synopsys.com/news-center/press-releases/1-16-24-synopsys-acquires-ansys"
+     ],
+     [
+      "Completed purchase consideration",
+      "Approx. US$34.9bn",
+      "https://www.sec.gov/Archives/edgar/data/883241/000088324126000025/snps-20260731.htm"
+     ],
+     [
+      "Cash component at closing",
+      "US$17.6bn",
+      "https://www.sec.gov/Archives/edgar/data/883241/000088324126000025/snps-20260731.htm"
+     ],
+     [
+      "Fair value of shares at closing",
+      "US$17.1bn",
+      "https://www.sec.gov/Archives/edgar/data/883241/000088324126000025/snps-20260731.htm"
+     ]
+    ],
+    "timeline": [
+     [
+      "2024-01-16",
+      "Acquisition announced",
+      "https://ansys.synopsys.com/news-center/press-releases/1-16-24-synopsys-acquires-ansys"
+     ],
+     [
+      "2024-12-20",
+      "CMA identified Phase 1 concerns",
+      "https://www.gov.uk/cma-cases/synopsys-slash-ansys-merger-inquiry"
+     ],
+     [
+      "2025-03-05",
+      "CMA accepted undertakings",
+      "https://www.gov.uk/cma-cases/synopsys-slash-ansys-merger-inquiry"
+     ],
+     [
+      "2025-07-17",
+      "Buyer confirmed completion",
+      "https://news.synopsys.com/2025-07-17-Synopsys-Completes-Acquisition-of-Ansys"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 75,
+   "on": "2026-12-29",
+   "id": "international-paper-ds-smith",
+   "title": "International Paper / DS Smith",
+   "category": "Transactions",
+   "url": "/uk/deals/international-paper-ds-smith.html",
+   "items": [
+    {
+     "type": "status",
+     "from": "Completed",
+     "text": "Completed; DS Smith separated again in December 2026",
+     "url": ""
+    },
+    {
+     "type": "event",
+     "date": "2026-12-07",
+     "text": "Separation completed; DS Smith independent and listed again",
+     "url": "https://www.stibbe.com/publications-and-insights/stibbe-advises-international-paper-on-separation-of-its-emea-packaging"
+    },
+    {
+     "type": "event",
+     "date": "2026-12-22",
+     "text": "International Paper's London listing cancelled; New York listing kept",
+     "url": "https://www.sec.gov/Archives/edgar/data/51434/000162828026080768/exhibit991-8xklsedelisting.htm"
+    },
+    {
+     "type": "adviser",
+     "firm": "sidley",
+     "text": "Sidley Austin, advising International Paper Company",
+     "url": "https://www.sec.gov/Archives/edgar/data/51434/000119312524097354/d827360ddefa14a.htm"
+    },
+    {
+     "type": "adviser",
+     "firm": "sullivan-cromwell",
+     "text": "Sullivan & Cromwell, advising DS Smith",
+     "url": "https://www.sec.gov/Archives/edgar/data/51434/000119312524097354/d827360ddefa14a.htm"
+    },
+    {
+     "type": "value",
+     "text": "Enterprise value at announcement: Approximately £7.8bn",
+     "url": "https://www.dssmith.com/media/our-stories/2024/4/recommended-all-share-combination-of-ds-smith-plc-with-international-paper-company"
+    },
+    {
+     "type": "value",
+     "text": "Equity value at announcement, fully diluted: Approximately £5.8bn",
+     "url": "https://www.dssmith.com/media/our-stories/2024/4/recommended-all-share-combination-of-ds-smith-plc-with-international-paper-company"
+    }
+   ],
+   "firms": [
+    "sidley",
+    "skadden",
+    "slaughter-may",
+    "sullivan-cromwell"
+   ],
+   "base": {
+    "title": "International Paper / DS Smith",
+    "category": "Transactions",
+    "eventDate": "2025-01-31",
+    "status": "Completed",
+    "deadline": null,
+    "advisers": [
+     [
+      "slaughter-may",
+      "Slaughter and May",
+      "DS Smith",
+      "https://www.slaughterandmay.com/services/practices/corporate-and-m-a/"
+     ],
+     [
+      "skadden",
+      "Skadden",
+      "International Paper Company",
+      "https://www.skadden.com/professionals/c/corte-lorenzo"
+     ]
+    ],
+    "values": [
+     [
+      "Agreed acquisition value reported by target counsel",
+      "£7.8bn",
+      "https://www.slaughterandmay.com/services/practices/corporate-and-m-a/"
+     ],
+     [
+      "Scheme exchange ratio",
+      "0.1285 IP shares per DS Smith share",
+      "https://www.bailii.org/ew/cases/EWHC/Ch/2025/696.html"
+     ],
+     [
+      "Reference implied offer value",
+      "415p",
+      "https://www.dssmith.com/media/our-stories/2024/4/recommended-all-share-combination-of-ds-smith-plc-with-international-paper-company"
+     ]
+    ],
+    "timeline": [
+     [
+      "2024-04-16",
+      "Recommended all-share combination",
+      "https://www.dssmith.com/media/our-stories/2024/4/recommended-all-share-combination-of-ds-smith-plc-with-international-paper-company"
+     ],
+     [
+      "2025-01-24",
+      "European Commission conditional clearance",
+      "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A32025M11564"
+     ],
+     [
+      "2025-01-30",
+      "High Court scheme sanction",
+      "https://www.bailii.org/ew/cases/EWHC/Ch/2025/696.html"
+     ],
+     [
+      "2025-01-31",
+      "Completion and share issuance",
+      "https://www.sec.gov/Archives/edgar/data/51434/000005143425000025/ip-20250331.htm"
+     ],
+     [
+      "2025-06-30",
+      "Five remedy plants divested",
+      "https://www.sec.gov/Archives/edgar/data/51434/000005143425000048/ip-20250630.htm"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 76,
+   "on": "2026-12-29",
+   "id": "aab-kreston-reeves",
+   "title": "AAB / Kreston Reeves",
+   "category": "Transactions",
+   "url": "/uk/deals/aab-kreston-reeves.html",
+   "items": [
+    {
+     "type": "adviser",
+     "firm": "shoosmiths",
+     "text": "Shoosmiths, advising Kreston Reeves",
+     "url": "https://www.krestonreeves.com/news/joining-forces-with-aab/"
+    }
+   ],
+   "firms": [
+    "addleshaw",
+    "linklaters",
+    "shoosmiths"
+   ],
+   "base": {
+    "title": "AAB / Kreston Reeves",
+    "category": "Transactions",
+    "eventDate": "2026-07-01",
+    "status": "Completed",
+    "deadline": null,
+    "advisers": [
+     [
+      "addleshaw",
+      "Addleshaw Goddard",
+      "AAB",
+      "https://www.addleshawgoddard.com/en/news/2026/ag-advises-aab-investment-kreston-reeves-create-200m-group/"
+     ],
+     [
+      "linklaters",
+      "Linklaters",
+      "AAB",
+      "https://www.addleshawgoddard.com/en/news/2026/ag-advises-aab-investment-kreston-reeves-create-200m-group/"
+     ]
+    ],
+    "values": [],
+    "timeline": [
+     [
+      "2026-02-09",
+      "Target announced intended combination",
+      "https://www.krestonreeves.com/news/joining-forces-with-aab/"
+     ],
+     [
+      "2026-02-10",
+      "Addleshaw Goddard disclosed advice alongside Linklaters",
+      "https://www.addleshawgoddard.com/en/news/2026/ag-advises-aab-investment-kreston-reeves-create-200m-group/"
+     ],
+     [
+      "2026-07-01",
+      "Target confirmed joining AAB after approvals",
+      "https://www.krestonreeves.com/news/we-have-joined-aab/"
+     ]
+    ]
+   }
+  },
+  {
+   "n": 77,
+   "on": "2026-12-29",
+   "id": "akzonobel-axalta",
+   "title": "AkzoNobel / Axalta",
+   "category": "Transactions",
+   "url": "/uk/deals/akzonobel-axalta.html",
+   "items": [
+    {
+     "type": "event",
+     "date": "2026-11-06",
+     "text": "Parties announced conditional European Commission approval, subject to divesting AkzoNobel's European vehicle refinish business",
+     "url": "https://www.sec.gov/Archives/edgar/data/0000003124/000095010326017091/dp256483_ex9901.htm"
+    },
+    {
+     "type": "event",
+     "date": "2026-12-14",
+     "text": "CMA published its decision that the undertakings might be accepted",
+     "url": "https://assets.publishing.service.gov.uk/media/6b1fd34db13e8be19e32d14c/Full_text_decision_AkzoNobelAxalta.pdf"
+    },
+    {
+     "type": "date",
+     "date": "2027-01-27",
+     "text": "CMA decision on whether to accept undertakings (extendable)",
+     "url": "https://assets.publishing.service.gov.uk/media/6b1fd34db13e8be19e32d14c/Full_text_decision_AkzoNobelAxalta.pdf"
+    }
+   ],
+   "firms": [],
+   "base": {
+    "title": "AkzoNobel / Axalta",
+    "category": "Transactions",
+    "eventDate": "2026-11-25",
+    "status": "Phase 1; undertakings under consideration",
+    "deadline": null,
+    "advisers": [],
+    "values": [
+     [
+      "Combined company enterprise value at announcement (not target price)",
+      "Approximately US$25bn",
+      "https://newsroom.axalta.com/posts/pressreleases/akzonobel-and-axalta-to-combine-in-all-stock"
+     ]
+    ],
+    "timeline": [
+     [
+      "2025-11-18",
+      "Merger agreement announced",
+      "https://newsroom.axalta.com/posts/pressreleases/akzonobel-and-axalta-to-combine-in-all-stock"
+     ],
+     [
+      "2026-09-16",
+      "CMA formal Phase 1 begins",
+      "https://www.gov.uk/cma-cases/akzonobel-slash-axalta-merger-inquiry"
+     ],
+     [
+      "2026-11-11",
+      "CMA identifies competition concerns",
+      "https://www.gov.uk/cma-cases/akzonobel-slash-axalta-merger-inquiry"
+     ],
+     [
+      "2026-11-25",
+      "CMA to consider undertakings offered",
+      "https://www.gov.uk/government/news/cma-considers-remedies-to-resolve-coatings-merger-concerns"
+     ]
+    ]
+   }
   }
  ],
  "state": {
@@ -2101,6 +2727,12 @@
      "Linklaters",
      "AAB",
      "https://www.addleshawgoddard.com/en/news/2026/ag-advises-aab-investment-kreston-reeves-create-200m-group/"
+    ],
+    [
+     "shoosmiths",
+     "Shoosmiths",
+     "Kreston Reeves",
+     "https://www.krestonreeves.com/news/joining-forces-with-aab/"
     ]
    ],
    "values": [],
@@ -2479,6 +3111,11 @@
      "2026-09-16",
      "CMA formal Phase 1 begins",
      "https://www.gov.uk/cma-cases/akzonobel-slash-axalta-merger-inquiry"
+    ],
+    [
+     "2026-11-06",
+     "Parties announced conditional European Commission approval, subject to divesting AkzoNobel's European vehicle refinish business",
+     "https://www.sec.gov/Archives/edgar/data/0000003124/000095010326017091/dp256483_ex9901.htm"
     ],
     [
      "2026-11-11",
@@ -3407,6 +4044,18 @@
      "Norton Rose Fulbright",
      "Bluefield Solar Income Fund",
      "https://www.nortonrosefulbright.com/en-gb/news/15fb9249/norton-rose-fulbright-advises-bluefield-solar-income-fund"
+    ],
+    [
+     "pinsent-masons",
+     "Pinsent Masons",
+     "Drax Group plc",
+     "https://www.ogier.com/news-and-insights/deals/ogier-in-guernsey-advises-drax-group-plc-on-548-million-acquisition-of-lse-listed-bluefield-solar-income-fund/"
+    ],
+    [
+     "ogier",
+     "Ogier",
+     "Drax Group plc",
+     "https://www.ogier.com/news-and-insights/deals/ogier-in-guernsey-advises-drax-group-plc-on-548-million-acquisition-of-lse-listed-bluefield-solar-income-fund/"
     ]
    ],
    "values": [
@@ -3821,6 +4470,11 @@
      "2026-07-16",
      "Revised final offer announced with stated exceptions",
      "https://www.lse.co.uk/rns/final-recommended-cash-offer-evgpeb59alcpxqd.html"
+    ],
+    [
+     "2026-08-10",
+     "Shareholder approval of the scheme reported, with more than 95% of votes cast in favour",
+     "https://www.tipranks.com/news/company-announcements/ramsdens-shareholders-approve-firstcash-takeover-as-regulatory-hurdles-ease"
     ],
     [
      "2026-10-26",
@@ -4484,13 +5138,30 @@
      "Skadden",
      "International Paper Company",
      "https://www.skadden.com/professionals/c/corte-lorenzo"
+    ],
+    [
+     "sidley",
+     "Sidley Austin",
+     "International Paper Company",
+     "https://www.sec.gov/Archives/edgar/data/51434/000119312524097354/d827360ddefa14a.htm"
+    ],
+    [
+     "sullivan-cromwell",
+     "Sullivan & Cromwell",
+     "DS Smith",
+     "https://www.sec.gov/Archives/edgar/data/51434/000119312524097354/d827360ddefa14a.htm"
     ]
    ],
    "values": [
     [
-     "Agreed acquisition value reported by target counsel",
-     "£7.8bn",
-     "https://www.slaughterandmay.com/services/practices/corporate-and-m-a/"
+     "Enterprise value at announcement",
+     "Approximately £7.8bn",
+     "https://www.dssmith.com/media/our-stories/2024/4/recommended-all-share-combination-of-ds-smith-plc-with-international-paper-company"
+    ],
+    [
+     "Equity value at announcement, fully diluted",
+     "Approximately £5.8bn",
+     "https://www.dssmith.com/media/our-stories/2024/4/recommended-all-share-combination-of-ds-smith-plc-with-international-paper-company"
     ],
     [
      "Scheme exchange ratio",
@@ -4533,6 +5204,11 @@
      "2026-12-07",
      "Separation completed; DS Smith independent and listed again",
      "https://www.stibbe.com/publications-and-insights/stibbe-advises-international-paper-on-separation-of-its-emea-packaging"
+    ],
+    [
+     "2026-12-22",
+     "International Paper's London listing cancelled; New York listing kept",
+     "https://www.sec.gov/Archives/edgar/data/51434/000162828026080768/exhibit991-8xklsedelisting.htm"
     ]
    ]
   },
@@ -4734,6 +5410,12 @@
      "Clifford Chance",
      "Lenders",
      "https://www.cliffordchance.com/news/news/2026/11/clifford-chance-advises-on-the-financing-of-cmc-group-and-asterion-industrial-partners-recommended-cash-offer-for-mobico-group.html"
+    ],
+    [
+     "latham",
+     "Latham & Watkins",
+     "Autobuses de León, CMC Group and Asterion",
+     "https://www.lw.com/en/news/2026/10/latham-advises-cmc-group-and-asterion-industrial-partners-on-recommended-cash-offer-for-mobico-group"
     ]
    ],
    "values": [
@@ -4789,6 +5471,12 @@
      "McDermott Will & Schulte",
      "Permira and Octus",
      "https://www.mcdermottlaw.com/news/mcdermott-will-schulte-advises-permira-and-octus-on-agreed-3-535-billion-sale-to-lseg/"
+    ],
+    [
+     "weil",
+     "Weil, Gotshal & Manges",
+     "Permira and Octus",
+     "https://www.permira.com/news-and-insights/announcements/permira-agrees-sale-of-octus-to-lseg"
     ]
    ],
    "values": [
@@ -4873,6 +5561,12 @@
      "Cleary Gottlieb",
      "McCormick",
      "https://www.clearygottlieb.com/news-and-insights/news-listing/mccormick-in-44-8-billion-merger-with-unilevers-foods-business"
+    ],
+    [
+     "wachtell",
+     "Wachtell, Lipton, Rosen & Katz",
+     "Unilever",
+     "https://ir.mccormick.com/news-releases/news-release-details/mccormick-combine-unilevers-foods-business-creating-preeminent"
     ]
    ],
    "values": [
@@ -5226,6 +5920,18 @@
      "Linklaters",
      "Mitie Group plc",
      "https://www.linklaters.com/find-a-lawyer/daniel-cartwright"
+    ],
+    [
+     "weil",
+     "Weil, Gotshal & Manges",
+     "OCS",
+     "https://www.weil.com/articles/weil-advises-ocs-on-its-3-1-billion-recommended-acquisition-of-mitie-group-plc"
+    ],
+    [
+     "debevoise",
+     "Debevoise & Plimpton",
+     "OCS",
+     "https://www.debevoise.com/news/2026/07/debevoise-advises-ocs"
     ]
    ],
    "values": [
@@ -5255,6 +5961,21 @@
      "2026-09-15",
      "CMA consultation opened",
      "https://www.gov.uk/cma-cases/ocs-slash-mitie-merger-inquiry"
+    ],
+    [
+     "2026-09-16",
+     "Mitie shareholders approved the scheme with 99.7% of votes cast in favour",
+     "https://www.mitie.com/wp-content/uploads/2026/11/Mitie-H1-FY27-Results.pdf"
+    ],
+    [
+     "2026-10-19",
+     "European Commission merger clearance received",
+     "https://www.mitie.com/wp-content/uploads/2026/11/Mitie-H1-FY27-Results.pdf"
+    ],
+    [
+     "2026-10-21",
+     "UK national security condition satisfied",
+     "https://www.mitie.com/wp-content/uploads/2026/11/Mitie-H1-FY27-Results.pdf"
     ],
     [
      "2026-11-18",
@@ -5433,6 +6154,18 @@
      "Linklaters",
      "Prologis",
      "https://www.linklaters.com/about-us/news-and-deals/deals/2026/august/linklaters-advises-prologis-on-its-recommended-offer-for-segro-plc"
+    ],
+    [
+     "slaughter-may",
+     "Slaughter and May",
+     "SEGRO",
+     "https://www.slaughterandmay.com/recent-work/advising-segro-on-the-recommended-share-offer-by-prologis/"
+    ],
+    [
+     "willkie",
+     "Willkie Farr & Gallagher",
+     "Prologis",
+     "https://www.willkie.com/news/2026/08/willkie-represents-prologis-in-18-8-billion-acquisition-of-segro"
     ]
    ],
    "values": [
@@ -5454,7 +6187,7 @@
    ],
    "timeline": [
     [
-     "2026-08-03",
+     "2026-08-04",
      "Recommended offer announced",
      "https://ir.prologis.com/news-events/press-releases/detail/1049/prologis-announces-recommended-acquisition-of-segro-plc"
     ],
@@ -5929,6 +6662,18 @@
      "Clifford Chance",
      "Standard Chartered Bank",
      "https://www.cliffordchance.com/news/news/2026/08/clifford-chance-advises-on-landmark-digitally-native-note-issuance-for-standard-chartered.html"
+    ],
+    [
+     "linklaters",
+     "Linklaters",
+     "Standard Chartered Bank as sole lead manager",
+     "https://www.linklaters.com/about-us/news-and-deals/deals/2026/august/linklaters-advises-on-standard-chartered-banks-debut-issuance-of-digitally-native-notes"
+    ],
+    [
+     "linklaters",
+     "Linklaters",
+     "Citi",
+     "https://www.linklaters.com/about-us/news-and-deals/deals/2026/august/linklaters-advises-on-standard-chartered-banks-debut-issuance-of-digitally-native-notes"
     ]
    ],
    "values": [
@@ -5979,7 +6724,7 @@
    "title": "Synopsys / Ansys",
    "category": "Transactions",
    "eventDate": "2025-07-17",
-   "status": "Completed; UK remedies",
+   "status": "Completed; UK remedy sale completed",
    "deadline": null,
    "advisers": [
     [
@@ -6058,6 +6803,16 @@
      "2025-07-17",
      "Buyer confirmed completion",
      "https://news.synopsys.com/2025-07-17-Synopsys-Completes-Acquisition-of-Ansys"
+    ],
+    [
+     "2025-10-17",
+     "Sale of the CMA divestment businesses completed",
+     "https://www.gov.uk/cma-cases/synopsys-slash-ansys-merger-inquiry"
+    ],
+    [
+     "2025-11-27",
+     "CMA closed the case",
+     "https://www.gov.uk/cma-cases/synopsys-slash-ansys-merger-inquiry"
     ]
    ]
   },
