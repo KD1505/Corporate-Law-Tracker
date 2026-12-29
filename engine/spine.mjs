@@ -4,10 +4,9 @@
 // SEBI LODR Reg. 30. NSE and BSE each publish those announcements as an RSS feed.
 //
 // Both feeds hold ONE Indian calendar day and restart at midnight IST. The nightly build
-// regularly starts after midnight IST, when the day's filings have already gone, so
-// collect-feeds.mjs reads the feeds through the day into an inbox and this module turns
-// the inbox into candidate deals. Items over the nightly ceiling stay in the inbox and are
-// considered again the next night.
+// regularly starts after midnight IST, when the day's filings have already gone, so most
+// days are incomplete and source-health.json says so. collect-feeds.mjs can read the feeds
+// through the day into an inbox, but it is NOT scheduled: see "Exchange feeds" in README.md.
 //
 // The BSE and NSE website JSON endpoints are no longer called: BSE refuses automated
 // requests (HTTP 403) and NSE's website terms prohibit automated collection.
@@ -72,7 +71,12 @@ export function sourceHealth(receipts, candidates, prior = {}, now = Date.now())
     const mine = receipts.filter((r) => r.source === source), good = mine.filter((r) => r.ok);
     const last = mine.at(-1), previous = prior.monitors?.find((m) => m.source === source) || {};
     const lastSuccess = good.reduce((a, r) => (a > r.at ? a : r.at), "") || previous.lastSuccess || null;
-    const days = dayCoverage(receipts, source, { now });
+    // Reads made by earlier builds live only in the last report, so carry their days forward.
+    const days = dayCoverage(receipts, source, { now }).map((d, i) => {
+      const past = previous.days?.find((x) => x.date === d.date);
+      if (!past || (past.readThroughIST || "") <= (d.readThroughIST || "") && past.reads <= d.reads) return d;
+      return i || past.status !== "in progress" ? { ...past, status: past.status === "in progress" ? (!past.readThroughIST ? "failed" : past.readThroughIST >= "23:00" ? "read to close of day" : "partial") : past.status } : past;
+    });
     const stale = !lastSuccess || now - Date.parse(lastSuccess) > 24 * 36e5;
     const gaps = days.slice(1).filter((d) => d.status !== "read to close of day");
     const records = candidates.filter((c) => c.source === source).length;

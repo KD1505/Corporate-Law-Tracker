@@ -82,3 +82,13 @@ test("RBI items keep separate ids and SEBI notices naming individuals are left o
  assert.deepEqual(items.map(i=>i.id),["rbi-1","rbi-2","review_2"]);assert.equal(items[0].headline,"Directions One");
  assert.equal(receipts.length,REGULATOR_FEEDS.length);
 });
+test("days read by earlier builds stay on record without an inbox",()=>{
+ const t=Date.parse("2026-12-28T17:50:00Z"),r=(at)=>({source:"NSE",at:new Date(at).toISOString(),ok:true,items:4,newest:null});
+ const first=sourceHealth([r(t)],[],{},t),next=sourceHealth([r(t+864e5)],[],first,t+864e5);
+ const d=next.monitors.find(m=>m.source==="NSE").days;
+ assert.equal(d[0].status,"in progress");assert.equal(d[1].status,"read to close of day");assert.equal(d[1].readThroughIST,"23:20");assert.equal(d[2].status,"not collected");
+});
+test("the exchange collector is not scheduled while permission is outstanding",()=>{
+ const dir=new URL("../../.github/workflows/",import.meta.url);
+ for(const f of fs.readdirSync(dir))assert.doesNotMatch(fs.readFileSync(new URL(f,dir),"utf8"),/collect-feeds/,f);
+});
