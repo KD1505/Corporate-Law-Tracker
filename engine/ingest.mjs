@@ -49,7 +49,7 @@ const REG_WORDS = /circular|notification|master direction|guideline|amendment|re
 export function structureRegulatorFree(item) {
   const d = new Date(item.published).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
   return {
-    id: item.id, reg: item.regulator, title: item.headline, status: "Notification", effective: d, deadline: "—",
+    id: item.id, reg: item.regulator, title: item.headline, status: "Notification", published: d, effective: `See notification (published ${d})`, deadline: "—",
     impact: `New ${item.regulator} issuance - review the source for applicability and any deadlines.`,
     action: "Read the notification and assess impact on live mandates and document templates.",
     sources: [{ name: item.regulator, url: item.url, official: true, blurb: `Official ${item.regulator} issuance.` }],

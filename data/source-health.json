@@ -1,41 +1,174 @@
 {
-  "asOf": "2026-12-29T02:12:06.089Z",
+  "version": 2,
+  "asOf": "2026-12-29T02:15:26.243Z",
   "monitors": [
     {
-      "source": "BSE",
-      "kind": "exchange announcement API + bounded official RSS fallback",
-      "status": "RSS fallback responded; no qualifying records",
-      "lastAttempt": "2026-12-29T02:12:06.089Z",
-      "lastSuccess": "2026-12-29T02:12:06.089Z",
-      "recentQualifyingRecords": 0,
-      "contentFreshnessProven": false,
-      "error": "BSE page 1 failed: bse 403",
-      "recordsInBatch": 0
-    },
-    {
       "source": "NSE",
-      "kind": "exchange announcement API + bounded official RSS fallback",
-      "status": "RSS fallback returned candidate records",
-      "lastAttempt": "2026-12-29T02:12:06.089Z",
-      "lastSuccess": "2026-12-29T02:12:06.089Z",
-      "recentQualifyingRecords": 1,
+      "kind": "official announcement RSS feed (current day only)",
+      "status": "responding; earlier days incomplete",
+      "lastAttempt": "2026-12-29T02:15:25.753Z",
+      "lastSuccess": "2026-12-29T02:15:25.753Z",
+      "newestAnnouncement": "2026-12-28T21:11:11.000Z",
+      "recentQualifyingRecords": 0,
+      "recordsInBatch": 0,
       "contentFreshnessProven": true,
-      "error": "NSE failed: This operation was aborted",
-      "recordsInBatch": 1
+      "error": null,
+      "days": [
+        {
+          "date": "2026-12-29",
+          "reads": 1,
+          "succeeded": 1,
+          "readThroughIST": "07:45",
+          "announcementsListed": 191,
+          "status": "in progress"
+        },
+        {
+          "date": "2026-12-28",
+          "reads": 0,
+          "succeeded": 0,
+          "readThroughIST": null,
+          "announcementsListed": 0,
+          "status": "not collected"
+        },
+        {
+          "date": "2026-12-27",
+          "reads": 0,
+          "succeeded": 0,
+          "readThroughIST": null,
+          "announcementsListed": 0,
+          "status": "not collected"
+        },
+        {
+          "date": "2026-12-26",
+          "reads": 0,
+          "succeeded": 0,
+          "readThroughIST": null,
+          "announcementsListed": 0,
+          "status": "not collected"
+        },
+        {
+          "date": "2026-12-25",
+          "reads": 0,
+          "succeeded": 0,
+          "readThroughIST": null,
+          "announcementsListed": 0,
+          "status": "not collected"
+        },
+        {
+          "date": "2026-12-24",
+          "reads": 0,
+          "succeeded": 0,
+          "readThroughIST": null,
+          "announcementsListed": 0,
+          "status": "not collected"
+        },
+        {
+          "date": "2026-12-23",
+          "reads": 0,
+          "succeeded": 0,
+          "readThroughIST": null,
+          "announcementsListed": 0,
+          "status": "not collected"
+        }
+      ]
     },
     {
-      "source": "RBI / PIB",
-      "kind": "RSS feed",
-      "status": "best effort; per-source receipt not independently recorded"
+      "source": "BSE",
+      "kind": "official announcement RSS feed (current day only)",
+      "status": "responding; earlier days incomplete",
+      "lastAttempt": "2026-12-29T02:15:25.755Z",
+      "lastSuccess": "2026-12-29T02:15:25.755Z",
+      "newestAnnouncement": "2026-12-28T21:50:41.000Z",
+      "recentQualifyingRecords": 0,
+      "recordsInBatch": 0,
+      "contentFreshnessProven": true,
+      "error": null,
+      "days": [
+        {
+          "date": "2026-12-29",
+          "reads": 1,
+          "succeeded": 1,
+          "readThroughIST": "07:45",
+          "announcementsListed": 1959,
+          "status": "in progress"
+        },
+        {
+          "date": "2026-12-28",
+          "reads": 0,
+          "succeeded": 0,
+          "readThroughIST": null,
+          "announcementsListed": 0,
+          "status": "not collected"
+        },
+        {
+          "date": "2026-12-27",
+          "reads": 0,
+          "succeeded": 0,
+          "readThroughIST": null,
+          "announcementsListed": 0,
+          "status": "not collected"
+        },
+        {
+          "date": "2026-12-26",
+          "reads": 0,
+          "succeeded": 0,
+          "readThroughIST": null,
+          "announcementsListed": 0,
+          "status": "not collected"
+        },
+        {
+          "date": "2026-12-25",
+          "reads": 0,
+          "succeeded": 0,
+          "readThroughIST": null,
+          "announcementsListed": 0,
+          "status": "not collected"
+        },
+        {
+          "date": "2026-12-24",
+          "reads": 0,
+          "succeeded": 0,
+          "readThroughIST": null,
+          "announcementsListed": 0,
+          "status": "not collected"
+        },
+        {
+          "date": "2026-12-23",
+          "reads": 0,
+          "succeeded": 0,
+          "readThroughIST": null,
+          "announcementsListed": 0,
+          "status": "not collected"
+        }
+      ]
     },
     {
-      "source": "SEBI / CCI / IBBI / MCA / NCLT",
+      "source": "RBI",
+      "kind": "official RSS feed",
+      "status": "responding",
+      "lastAttempt": "2026-12-29T02:15:26.290Z",
+      "lastSuccess": "2026-12-29T02:15:26.290Z",
+      "newestAnnouncement": "2026-12-24T11:20:00.000Z",
+      "error": null
+    },
+    {
+      "source": "SEBI",
+      "kind": "official RSS feed",
+      "status": "responding",
+      "lastAttempt": "2026-12-29T02:15:26.375Z",
+      "lastSuccess": "2026-12-29T02:15:26.375Z",
+      "newestAnnouncement": "2026-12-23T18:30:00.000Z",
+      "error": null
+    },
+    {
+      "source": "CCI / IBBI / MCA / NCLT",
       "kind": "occasional supporting documents",
       "status": "not comprehensively monitored"
     }
   ],
   "limitations": [
-    "A successful GitHub Actions build does not mean upstream BSE/NSE data refreshed.",
-    "HTTP 403, timeouts and automated blocking must not be mistaken for no disclosures."
+    "Each exchange feed lists one Indian calendar day and restarts at midnight IST. Filings made after a day's last successful read are missing and are shown as a gap.",
+    "A failed or partial day must not be read as a day without disclosures.",
+    "The feeds are headlines and links. A listed filing has not been checked fact by fact."
   ]
 }

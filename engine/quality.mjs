@@ -2,6 +2,7 @@
 // This module is applied deterministically to EVERY historical and incoming record
 // at publication time; source items are not erased when removed from the deal feed.
 import { scoreDeal } from "./score.mjs";
+import { isHoldingDisclosure, restateFiling } from "./filing-facts.mjs";
 
 const VERIFIED_FIRMS = [
  "Cyril Amarchand Mangaldas","Shardul Amarchand Mangaldas","Khaitan & Co",
@@ -78,7 +79,7 @@ export function cleanCounsel(firms=[]) {
  return {accepted,quarantined};
 }
 const GENERIC_URL = /\/stock-share-price\/|\/get-quotes\/|\/content\/RSS\/|\/rss-feed\/?$|\/sitemap\/|\/corporates\/ann\.html|\/companies-listing\/corporate-filings|\/combination\/orders\/?$|\/public-issues\.html\/?$|\/sebiweb\/home\/|\/BS_ViewMasDirections\.aspx|\/AllReleasem\.aspx|\/order-judgement-date-wise\/?$|\/en\/orders\/?$|\/corporates\/?$|\/corporate\/?$|\/legal\/regulations\/?$/i;
-const OFFICIAL_HOST = /(^|\.)(?:sebi\.gov\.in|rbi\.org\.in|cci\.gov\.in|ibbi\.gov\.in|mca\.gov\.in|bseindia\.com|nseindia\.com|nclt\.gov\.in|nclat\.gov\.in|sci\.gov\.in|pib\.gov\.in|gov\.in|nic\.in)$/i;
+const OFFICIAL_HOST = /(^|\.)(?:sebi\.gov\.in|rbi\.org\.in|cci\.gov\.in|ibbi\.gov\.in|mca\.gov\.in|bseindia\.com|nseindia\.(?:com|in)|nclt\.gov\.in|nclat\.gov\.in|sci\.gov\.in|pib\.gov\.in|gov\.in|nic\.in)$/i;
 export function classifySource(url) {
  try {
   const u=new URL(url);
@@ -118,7 +119,7 @@ export function recordQuality(d) {
  // Corporate Law Tracker is India-focused. A global IPO or financing without
  // Indian counsel, India nexus, or a source from Indian regulators is out of scope.
  const india=/\b(?:India|Indian|Mumbai|Delhi|Bengaluru|Hyderabad|GIFT City|NSE|BSE|SEBI|RBI|FEMA|CCI|Maharashtra|Gujarat|Rupees|INR)\b|₹/i;
- const officialIndia=(d.sources||[]).some(x=>/nseindia\.com|bseindia\.com|sebi\.gov\.in|cci\.gov\.in|rbi\.org\.in|mca\.gov\.in/i.test(x.url||""));
+ const officialIndia=(d.sources||[]).some(x=>/nseindia\.(?:com|in)|bseindia\.com|sebi\.gov\.in|cci\.gov\.in|rbi\.org\.in|mca\.gov\.in/i.test(x.url||""));
  const indiaFirm=(d.firms||[]).some(x=>/\b(?:Khaitan|Trilegal|Amarchand|JSA|Sagar Associates|AZB|IndusLaw|DSK Legal|S&R Associates|TT&A|Bharucha|Saraf|Quillon|ELP|Economic Laws Practice|Vertices Partners|Dentons Link Legal|Argus Partners)\b/i.test(x.name||""));
  if(d.geo==="global"&&!india.test([headline,body,d.parties||""].join(" "))&&!officialIndia&&!indiaFirm)
    return {kind:"needs-research",reason:"Global transaction lacks a documented Indian market, client or legal-adviser connection"};
@@ -131,6 +132,8 @@ export function recordQuality(d) {
  if(ROUTINE_TITLE.test(headline)||REG31.test(body))return {kind:"disclosure",reason:"Routine compliance/disclosure, not proof of a new economic transaction"};
  if(THIN_HEADLINE.test(headline) && body.length<210)
   return {kind:"needs-research",reason:"Generic filing headline without material transaction facts"};
+ if(/^(nse|bse)-/i.test(d.id||"")&&isHoldingDisclosure(headline+". "+body))
+  return {kind:"disclosure",reason:"Takeover-code notice of a holding, not evidence of a separate transaction"};
  if(/disclosure under sebi takeover regulations/i.test(headline)&&!/open offer|share purchase|acqui(?:red|sition|re|ring)|transaction|sale of\b/i.test(body))
   return {kind:"disclosure",reason:"Ownership disclosure is not automatically M&A"};
  return {kind:"deal",reason:""};
@@ -145,7 +148,8 @@ function evidenceStage(d,q) {
    return "filed";
  return stage;
 }
-export function sanitiseDeal(d) {
+export function sanitiseDeal(record) {
+ const d=restateFiling(record);
  const firm=cleanCounsel(d.firms||[]),sources=sourceList(d.sources||[]),docs=sourceList((d.docs||[]).map(x=>({name:x.label,url:x.url})));
  const q=recordQuality(d);
  // Historical curated verified flags are *not* discarded, but the public badge

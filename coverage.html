@@ -53,7 +53,7 @@ footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);font-si
 footer a{color:var(--ink2);text-decoration:none}
 
 header.top{border-top:3px solid var(--clt-brand,#16243f);padding-top:12px}.brand,h1,h2{color:var(--clt-brand,#16243f)}
-</style></head><body><a class="skiplink" href="#content">Skip to main content</a><div class="wrap">
+</style><script defer src="/shared/analytics.js?v=1"></script></head><body><a class="skiplink" href="#content">Skip to main content</a><div class="wrap">
 <header class="top" role="banner"><img src="/brand/icon.svg" alt="" width="28" height="28"><a class="brand" href="/india.html">CorpLawTracker · India</a><a href="/" style="margin-left:auto;font-size:13px">UK edition</a></header>
 <nav class="crumbs" aria-label="Breadcrumb"><a href="/india.html">India home</a> / Coverage &amp;amp; method</nav>
 <main id="content" tabindex="-1">
@@ -61,21 +61,24 @@ header.top{border-top:3px solid var(--clt-brand,#16243f);padding-top:12px}.brand
      <h2>Corpus</h2>
      <table><caption>Coverage at last build</caption>
      <tbody>
-     <tr><th scope="row">Items tracked</th><td>2,616</td></tr>
+     <tr><th scope="row">Items tracked</th><td>2,368</td></tr>
      <tr><th scope="row">Document-reviewed case studies</th><td>4 (0%)</td></tr>
-     <tr><th scope="row">Transaction-specific official document link</th><td>1,791 (68%)</td></tr>
-     <tr><th scope="row">Routine/low-information disclosures kept outside deal feed</th><td>3,158</td></tr>
+     <tr><th scope="row">Transaction-specific official document link</th><td>1,692 (71%)</td></tr>
+     <tr><th scope="row">Routine/low-information disclosures kept outside deal feed</th><td>3,406</td></tr>
      <tr><th scope="row">Firms with attributed mandates</th><td>53</td></tr>
      <tr><th scope="row">Date range</th><td>Oct 23 2024 - Dec 25 2026</td></tr>
      <tr><th scope="row">Last successful run</th><td>29 Dec 2026</td></tr>
      </tbody></table>
-     <h2>Sources monitored</h2><p>Direct automated collection: BSE and NSE corporate disclosures; Bar & Bench trade reporting; and RBI / PIB RSS where available. Other regulator documents may appear through cross-linking and additional research, but <b>SEBI, CCI, IBBI, MCA and NCLT are not claimed as complete direct monitored feeds</b>. Source coverage is partial, and upstream access may fail. See the <a href="/data/source-health.json">source health report</a>.</p>
+     <h2>Sources monitored</h2><p>Collected automatically: the public announcement feeds of NSE and BSE, notifications from the RBI, circulars, regulations and consultation papers from SEBI, and Bar & Bench trade reporting. <b>CCI, IBBI, MCA and NCLT are not monitored as feeds</b>; their documents appear only where a matter led us to them. We read only feeds that publishers offer to automated readers. If one refuses us, we show the gap below.</p>
+     <table><caption>Source status at the last build</caption><thead><tr><th scope="col">Source</th><th scope="col">Status</th><th scope="col">Last read</th></tr></thead><tbody><tr><th scope="row">NSE</th><td>responding; earlier days incomplete</td><td>2026-12-29 07:45 IST</td></tr><tr><th scope="row">BSE</th><td>responding; earlier days incomplete</td><td>2026-12-29 07:45 IST</td></tr><tr><th scope="row">RBI</th><td>responding</td><td>2026-12-29 07:45 IST</td></tr><tr><th scope="row">SEBI</th><td>responding</td><td>2026-12-29 07:45 IST</td></tr><tr><th scope="row">CCI / IBBI / MCA / NCLT</th><td>not comprehensively monitored</td><td>Not recorded</td></tr></tbody></table><table><caption>Exchange announcements held, by day</caption><thead><tr><th scope="col">Day</th><th scope="col">NSE</th><th scope="col">BSE</th></tr></thead><tbody><tr><th scope="row">2026-12-29</th><td>Read to 07:45 IST</td><td>Read to 07:45 IST</td></tr><tr><th scope="row">2026-12-28</th><td>Not collected</td><td>Not collected</td></tr><tr><th scope="row">2026-12-27</th><td>Not collected</td><td>Not collected</td></tr><tr><th scope="row">2026-12-26</th><td>Not collected</td><td>Not collected</td></tr><tr><th scope="row">2026-12-25</th><td>Not collected</td><td>Not collected</td></tr><tr><th scope="row">2026-12-24</th><td>Not collected</td><td>Not collected</td></tr><tr><th scope="row">2026-12-23</th><td>Not collected</td><td>Not collected</td></tr></tbody></table><p>Each exchange feed lists one day and restarts at midnight. Anything filed after the time shown was not collected, so a quiet day here is not proof of a quiet market. The same data is available as a <a href="/data/source-health.json">source report</a>.</p>
      <h2>Known gaps</h2>
      <p>These are real and we would rather state them than have you discover them:</p>
      <ul class="links">
        <li>Firms that do not publicise mandates are <b>systematically undercounted</b>. Any ranking here measures our coverage, not market share.</li>
        <li>Private transactions with no filing obligation and no press coverage do not appear.</li>
        <li>Counsel attribution reflects what the source states. Where only one side is named, only that side is recorded.</li>
+       <li>Dual-listed companies often file the same announcement on both exchanges. We publish it once and cite both documents.</li>
+       <li>An exchange record is marked completed only where the filing says so. Otherwise it is marked announced.</li>
        <li>Exchange filings are ingested above a materiality threshold; routine periodic disclosures may be omitted by design.</li>
      </ul>
      <p><a href="/methodology.html">Full methodology →</a></p>
