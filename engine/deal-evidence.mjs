@@ -3,6 +3,7 @@
 // legal advisers, share allocations or deal completion from a headline.
 // The published "verified" flag means a relevant filing LINK exists;
 // it does not verify every sentence in the record.
+import { CHECKED, CHECKED_ON } from "./press-text.mjs";
 const REGULATOR_HOST = /(^|\.)(sebi\.gov\.in|rbi\.org\.in|cci\.gov\.in|ibbi\.gov\.in|mca\.gov\.in|bseindia\.com|nseindia\.(?:com|in)|nclt\.gov\.in|nclat\.gov\.in|sci\.gov\.in|pib\.gov\.in|egazette\.gov\.in|indiacode\.nic\.in|gov\.in|nic\.in)$/i;
 const PORTAL_ONLY = /(?:\/stock-share-price\/|\/get-quotes\/|\/content\/RSS\/|\/rss-feed\/?$|\/corporates\/ann\.html\/?$|\/corporate-filings-announcements\/?$|\/combination\/orders\/?$|\/public-issues\.html\/?$|\/sebiweb\/home\/|\/en\/orders\/?$|\/order-judgement-date-wise\/?$|^\/$)/i;
 const NO_DATA = /^(?:—|-|n\/a|unknown|undisclosed|not disclosed)$/i;
@@ -84,5 +85,7 @@ export function dossierForDeal(d) {
   };
 }
 export function attachEvidenceDossier(deal) {
-  return {...deal, evidenceDossier:dossierForDeal(deal)};
+  const evidenceDossier=dossierForDeal(deal);
+  if(CHECKED.has(deal.id))evidenceDossier.coverageStatement+=` On ${CHECKED_ON} we compared the status, value and named advisers with the text we hold from the linked source.`;
+  return {...deal, evidenceDossier};
 }

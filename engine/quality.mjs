@@ -4,6 +4,7 @@
 import { scoreDeal } from "./score.mjs";
 import { isHoldingDisclosure, isHoldingNotice, restateFiling } from "./filing-facts.mjs";
 import { cleanText, isHousekeeping, namesOnlyItsLabel, withoutCommentary } from "./record-text.mjs";
+import { PRESS_FIRMS, firmMatcher, restatePress } from "./press-text.mjs";
 import { correct } from "./corrections.mjs";
 
 const VERIFIED_FIRMS = [
@@ -24,7 +25,8 @@ const VERIFIED_FIRMS = [
  "Quillon Partners","FBT Gibbons","Vidhigya Associates","Pinac",
  "Luthra and Luthra","Talwar Thakore & Associates"
 ];
-const FIRM_NAMES = new Map(VERIFIED_FIRMS.map(x=>[key(x),x]));
+const FIRM_NAMES = new Map([...VERIFIED_FIRMS,...PRESS_FIRMS].map(x=>[key(x),x]));
+const MATCHER = firmMatcher(VERIFIED_FIRMS);
 function key(s){return String(s||"").normalize("NFKC").trim().toLowerCase().replace(/[.]/g,"").replace(/[\s–—-]+/g," ").replace(/\s*&\s*/g," & ").replace(/\s+/g," ");}
 const ALIASES = {
  "jsa advocates & solicitors":"JSA","jsa advocates and solicitors":"JSA",
@@ -160,7 +162,7 @@ function evidenceStage(d,q) {
 }
 export function sanitiseDeal(record) {
  // Quality rules read the record's full stored text; commentary is dropped afterwards.
- const full=restateFiling(cleanText(record)),d=withoutCommentary(correct(full));
+ const full=restateFiling(cleanText(record)),d=withoutCommentary(restatePress(correct(full),MATCHER));
  const firm=cleanCounsel(d.firms||[]),machine=/^(nse|bse)-/i.test(d.id||""),sources=sourceList(d.sources||[],machine),docs=sourceList((d.docs||[]).map(x=>({name:x.label,url:x.url})),machine);
  let q=recordQuality(d===full?d:{...full,headline:d.headline});
  if(q.kind==="deal"&&!sources.specific.length&&!docs.specific.length&&!d.editoriallyReviewed)q={kind:"needs-research",reason:"No source document is linked to this record"};
