@@ -1,13 +1,13 @@
 {
   "version": 2,
-  "asOf": "2026-12-29T02:15:26.243Z",
+  "asOf": "2026-12-29T02:16:17.263Z",
   "monitors": [
     {
       "source": "NSE",
       "kind": "official announcement RSS feed (current day only)",
       "status": "responding; earlier days incomplete",
-      "lastAttempt": "2026-12-29T02:15:25.753Z",
-      "lastSuccess": "2026-12-29T02:15:25.753Z",
+      "lastAttempt": "2026-12-29T02:16:16.821Z",
+      "lastSuccess": "2026-12-29T02:16:16.821Z",
       "newestAnnouncement": "2026-12-28T21:11:11.000Z",
       "recentQualifyingRecords": 0,
       "recordsInBatch": 0,
@@ -16,9 +16,9 @@
       "days": [
         {
           "date": "2026-12-29",
-          "reads": 1,
-          "succeeded": 1,
-          "readThroughIST": "07:45",
+          "reads": 2,
+          "succeeded": 2,
+          "readThroughIST": "07:46",
           "announcementsListed": 191,
           "status": "in progress"
         },
@@ -76,8 +76,8 @@
       "source": "BSE",
       "kind": "official announcement RSS feed (current day only)",
       "status": "responding; earlier days incomplete",
-      "lastAttempt": "2026-12-29T02:15:25.755Z",
-      "lastSuccess": "2026-12-29T02:15:25.755Z",
+      "lastAttempt": "2026-12-29T02:16:16.823Z",
+      "lastSuccess": "2026-12-29T02:16:16.823Z",
       "newestAnnouncement": "2026-12-28T21:50:41.000Z",
       "recentQualifyingRecords": 0,
       "recordsInBatch": 0,
@@ -86,9 +86,9 @@
       "days": [
         {
           "date": "2026-12-29",
-          "reads": 1,
-          "succeeded": 1,
-          "readThroughIST": "07:45",
+          "reads": 2,
+          "succeeded": 2,
+          "readThroughIST": "07:46",
           "announcementsListed": 1959,
           "status": "in progress"
         },
@@ -146,8 +146,8 @@
       "source": "RBI",
       "kind": "official RSS feed",
       "status": "responding",
-      "lastAttempt": "2026-12-29T02:15:26.290Z",
-      "lastSuccess": "2026-12-29T02:15:26.290Z",
+      "lastAttempt": "2026-12-29T02:16:17.402Z",
+      "lastSuccess": "2026-12-29T02:16:17.402Z",
       "newestAnnouncement": "2026-12-24T11:20:00.000Z",
       "error": null
     },
@@ -155,8 +155,8 @@
       "source": "SEBI",
       "kind": "official RSS feed",
       "status": "responding",
-      "lastAttempt": "2026-12-29T02:15:26.375Z",
-      "lastSuccess": "2026-12-29T02:15:26.375Z",
+      "lastAttempt": "2026-12-29T02:16:18.531Z",
+      "lastSuccess": "2026-12-29T02:16:18.531Z",
       "newestAnnouncement": "2026-12-23T18:30:00.000Z",
       "error": null
     },
