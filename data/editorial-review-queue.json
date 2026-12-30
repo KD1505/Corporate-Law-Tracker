@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T22:51:16.427Z",
-  "totalExceptions": 1791,
+  "generatedAt": "2026-12-30T22:58:45.903Z",
+  "totalExceptions": 1793,
   "queued": 500,
   "note": "A bounded editor review queue, not a claim that all flagged entries have been manually checked.",
   "items": [
@@ -4638,6 +4638,26 @@
       ]
     },
     {
+      "id": "NSE-rss-ae89931428b7f5c89e17b8",
+      "headline": "NDL Ventures Limited: Scheme of Arrangement",
+      "kind": "needs-research",
+      "importance": "lo",
+      "score": 13,
+      "reasons": [
+        "The filing notice names a type of event but gives no details of it"
+      ]
+    },
+    {
+      "id": "NSE-rss-8b7d1baef7c974bc602431",
+      "headline": "NDL Ventures Limited: Press Release",
+      "kind": "needs-research",
+      "importance": "lo",
+      "score": 13,
+      "reasons": [
+        "Broad exchange update lacks a specific evidenced economic transaction or closing"
+      ]
+    },
+    {
       "id": "NSE-rss-4b306d25a1821e04ec6356",
       "headline": "Foseco India Limited: Acquisition",
       "kind": "needs-research",
@@ -4980,26 +5000,6 @@
     {
       "id": "nse-VSTTILLERS-17-Dec-2026173601",
       "headline": "V.S.T Tillers Tractors Limited: Acquisition",
-      "kind": "needs-research",
-      "importance": "lo",
-      "score": 13,
-      "reasons": [
-        "Generic filing headline without material transaction facts"
-      ]
-    },
-    {
-      "id": "nse-RAYMOND-17-Dec-2026170417",
-      "headline": "Raymond Limited: Acquisition",
-      "kind": "needs-research",
-      "importance": "lo",
-      "score": 13,
-      "reasons": [
-        "The filing notice names a type of event but gives no details of it"
-      ]
-    },
-    {
-      "id": "nse-CRYSTALCP-17-Dec-2026103654",
-      "headline": "Crystal Crop Protection Limited: Acquisition",
       "kind": "needs-research",
       "importance": "lo",
       "score": 13,
