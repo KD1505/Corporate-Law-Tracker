@@ -2,45 +2,97 @@
   "schemaVersion": 1,
   "notice": "Periodic public-domain observations, not exact publication times, uptime, or independent accuracy. Baseline is not historical publication. Added/changed IDs were observed between successful samples; review-only timestamps are excluded from fingerprints. History retains 90 attempts; repository git history preserves prior snapshots.",
   "lastAttempt": {
-    "at": "2026-12-29T04:01:14.450Z",
+    "at": "2026-12-30T02:14:49.531Z",
     "outcome": "observed",
     "baseline": false,
-    "count": 45,
-    "latestEvent": "2026-12-22",
-    "previousSuccessfulAt": "2026-12-28T01:41:30.244Z",
+    "count": 79,
+    "latestEvent": "2026-12-24",
+    "previousSuccessfulAt": "2026-12-29T04:01:14.450Z",
     "repositoryParity": true,
-    "added": [],
+    "added": [
+      "abb-rotork",
+      "accelkkr-eleco",
+      "advent-bain-melrose",
+      "altria-jt-imperial",
+      "apollo-easyjet",
+      "bentley-park-time-finance",
+      "bluefin-irish-continental",
+      "circle8-sthree",
+      "dohler-treatt",
+      "ember-ashtead-technology",
+      "epiris-gamma",
+      "eqt-intertek",
+      "genel-capricorn",
+      "glenstone-alternative-income-reit",
+      "hbfuller-ams",
+      "helios-cab-payments",
+      "huayou-andrada",
+      "icg-elixirr",
+      "ingredion-tate-lyle",
+      "irh-kenmare",
+      "kkr-ecp-dcc-energy",
+      "metalsx-first-tin",
+      "nuveen-schroders",
+      "peel-harworth",
+      "ratio-pharos",
+      "rhim-vesuvius",
+      "ridgeview-pinewood",
+      "sprott-yellow-cake",
+      "taboola-dianomi",
+      "tinicum-blackstone-senior",
+      "toscafund-spire",
+      "veritas-bodycote",
+      "volution-titon",
+      "zurich-beazley"
+    ],
     "changed": [
-      "abp-ifm",
+      "aab-kreston-reeves",
       "akzonobel-axalta",
+      "athora-picg",
+      "aviva-direct-line",
+      "boralex-wind2",
       "bridgepoint-complii",
+      "carlsberg-britvic",
       "cary-consortium",
       "cinven-theramex",
+      "cip-noriker-kilmarnock",
       "coop-southern",
       "drax-bluefield",
+      "ep-ids-royal-mail",
       "firstcash-ramsdens",
-      "goldman-celnor",
+      "greencore-bakkavor",
+      "harp-hargreaves-lansdown",
+      "hpe-juniper",
       "international-paper-ds-smith",
+      "itm-gbe-equity",
       "leita-mobico",
-      "mari-atg",
+      "lseg-octus",
       "mccormick-unilever",
-      "nexfibre-substantial",
+      "microsoft-activision",
+      "nationwide-virgin",
+      "ocs-mitie",
       "orbenovo-stellex-score",
-      "pai-elemis",
       "prologis-segro",
+      "sky-itv",
       "softcat-gdt",
-      "vivisol-airliquide",
-      "vodafone-three"
+      "standard-chartered-dnn",
+      "synopsys-ansys",
+      "tilleghem-saragossa"
     ],
     "removed": []
   },
   "lastSuccessful": {
-    "at": "2026-12-29T04:01:14.450Z",
+    "at": "2026-12-30T02:14:49.531Z",
     "transactions": {
       "aab-kreston-reeves": {
-        "revision": "739378dfb8a4df0ce0f65be633fc46a87b87f8e4555990279cc26dd41e0f0c69",
+        "revision": "f220eda1d6dd6c885cc2a477b686c1f816932eaac5c4004f25f3659d939c49f4",
         "eventDate": "2026-07-01",
         "announcedOn": "2026-02-09"
+      },
+      "abb-rotork": {
+        "revision": "dd7eeb9ed2170e68b1baff0f5899a95d0dc1f9fb1a9fdc68b9a38e5b37e6a880",
+        "eventDate": "2026-09-03",
+        "announcedOn": "2026-07-16"
       },
       "abp-ifm": {
         "revision": "47f01c50ed7624fd1b9ca7f4c487e821d58be383e396d5b9cab2891a6c72bbde",
@@ -52,33 +104,63 @@
         "eventDate": "2026-06-08",
         "announcedOn": "2026-06-03"
       },
+      "accelkkr-eleco": {
+        "revision": "6225107f4b2a4d158a9098cd44e42fee00020ef514928f14aaff15767570cb62",
+        "eventDate": "2026-11-30",
+        "announcedOn": "2026-09-10"
+      },
       "adobe-figma": {
         "revision": "10b35d96c9424d81d7696b004ce970a8a248f72f2733bd6e8e85209539c0a84d",
         "eventDate": "2023-12-18",
         "announcedOn": "2022-09-15"
       },
+      "advent-bain-melrose": {
+        "revision": "24dfa50acfb089056f170e5d0e6fc5bcc750f4e542ebd1b8e2729956c4841f39",
+        "eventDate": "2026-12-18",
+        "announcedOn": "2026-12-09"
+      },
       "akzonobel-axalta": {
-        "revision": "a8697221aa87dfa7af7ff6248b3d2cdd7f34ff939ed18f23ed8956f9e17ec892",
+        "revision": "148f5f4bc61105af69a342a64ff5b0368d0a34bd1ed07a9aa19d9d0073fb9db6",
         "eventDate": "2026-12-14",
         "announcedOn": "2025-11-18"
       },
+      "altria-jt-imperial": {
+        "revision": "690d80700c4bc01ad0d955d0a8d14c8f2a4941c406e78436afb82bda6723b512",
+        "eventDate": "2026-12-24",
+        "announcedOn": "2026-11-26"
+      },
+      "apollo-easyjet": {
+        "revision": "0bdf375266717d9305c0d2fa9b2b9837de30794a5476cf10a9800945e75cd108",
+        "eventDate": "2026-12-10",
+        "announcedOn": "2026-08-06"
+      },
       "athora-picg": {
-        "revision": "f0e6fbb7b60e81fbc1d7e1c59eb69b60fc6549596b84896933aa976d30c3ed10",
+        "revision": "1a13f0afcbf013db1bf190afb6d08a83e09893d27fae9e2ac75c6c374e256053",
         "eventDate": "2026-03-27",
         "announcedOn": "2025-07-03"
       },
       "aviva-direct-line": {
-        "revision": "0ff1c9fd74514b32071d531da254a7213b14038a158630b055159bb8e4b02811",
+        "revision": "27c88c74ec6862ae266738da9d817cf723afd77cdadc956e10bf8013f0cd4bb2",
         "eventDate": "2025-07-01",
         "announcedOn": "2024-12-23"
       },
+      "bentley-park-time-finance": {
+        "revision": "1d385494550d419f7b261b7b65ce5739d80e996b62864a63f0fc3629d061e565",
+        "eventDate": "2026-12-15",
+        "announcedOn": "2026-08-17"
+      },
+      "bluefin-irish-continental": {
+        "revision": "0da2676e5cf65472b8c41e50844aaf072fd3852f4c16bbc382d19ed63e52b2ca",
+        "eventDate": "2026-11-20",
+        "announcedOn": "2026-07-24"
+      },
       "boralex-wind2": {
-        "revision": "0f420772dabe0ce4eb2afc0ee848de34a3cc0674956b2636ffd73c6b892a68df",
+        "revision": "2e10e4e254cae93570e5bbba23063af0720ea5c4457607804814bda052d4ebaa",
         "eventDate": "2026-11-05",
         "announcedOn": "2026-10-27"
       },
       "bridgepoint-complii": {
-        "revision": "eae9d7e54e7c13f3917cb9d96fe1429714ea83bb4a5fc92f9b4a8fda953b0649",
+        "revision": "1b26aacd120a8e59aaa3e8a7a7af18f0c664c44488d3d70a2615cd51a2e3adad",
         "eventDate": "2026-11-24",
         "announcedOn": "2026-11-24"
       },
@@ -88,12 +170,12 @@
         "announcedOn": "2022-05-26"
       },
       "carlsberg-britvic": {
-        "revision": "b76c4e77e94a72299b30a8760621084974fc221e4ac56a2e6cbea4969e3b5e26",
+        "revision": "75851bbc7b9335676f88d508afdc08d6af6ba9dd781f8ae0662ace8d27107fec",
         "eventDate": "2025-01-17",
-        "announcedOn": null
+        "announcedOn": "2024-07-08"
       },
       "cary-consortium": {
-        "revision": "a980b0271087c1c69ec9fd6da37a9c11d52f0a09cf7f62e5f2d5dcf95ab62737",
+        "revision": "a7fe4129e36d878c0b4413cd100f28db678f9538c07c33a02e3aa8652c27110a",
         "eventDate": "2026-11-17",
         "announcedOn": "2026-11-17"
       },
@@ -103,34 +185,69 @@
         "announcedOn": "2026-11-06"
       },
       "cinven-theramex": {
-        "revision": "0a10bfb527430234eab267268d09d57038b9a7d92c6117aadf6afbba2f868e40",
+        "revision": "468fbe509193bbb806860ad369ead444467ccb4135a3be7365dc0cbe621504ae",
         "eventDate": "2026-11-03",
         "announcedOn": "2026-11-03"
       },
       "cip-noriker-kilmarnock": {
-        "revision": "d65e2a3673aa7fb6b1a6a1d69383d4fdbb6a49e0b75462b17289cbd326f0002e",
+        "revision": "0a8d58161dcd4ed8f15732c8438b173d3ed3bf9315e3880993740d1822aa3427",
         "eventDate": "2026-10-28",
         "announcedOn": null
       },
+      "circle8-sthree": {
+        "revision": "b7bdc0aed620f542a2c3f1d45c830e1343b330311a356a3b3e947a5352e16d55",
+        "eventDate": "2026-11-18",
+        "announcedOn": "2026-09-09"
+      },
       "coop-southern": {
-        "revision": "5af6cc3686705168271cda2f6f103810fcb7c260ba82b4dc10f726562ea125b1",
+        "revision": "b177f3ceb571ff8663228a80727e31b5ce598f40dc2f074793e6bd97050b839e",
         "eventDate": "2026-11-05",
         "announcedOn": "2026-04-08"
       },
+      "dohler-treatt": {
+        "revision": "74453399370e1410ed89e29f30cb7603347fda91c58f9ba02964861750c7bd84",
+        "eventDate": "2026-07-02",
+        "announcedOn": "2026-04-29"
+      },
       "drax-bluefield": {
-        "revision": "14ef8afdb631c9b120c3d708fcb6899679ffc5ea11e4a7ec10bdfe9b9331e5a3",
+        "revision": "7834f5f8d05d73dbe2dca9f4adf598cb024f710d2535e64aab1278c8e89caf73",
         "eventDate": "2026-07-31",
         "announcedOn": "2026-06-01"
       },
+      "ember-ashtead-technology": {
+        "revision": "6ca5460f58153786dab52b654e37abce901a3f7c8ab92b23d02d71e445cdf087",
+        "eventDate": "2026-12-16",
+        "announcedOn": "2026-10-21"
+      },
       "ep-ids-royal-mail": {
-        "revision": "2b4ffd831dd32b33451a68159cf01617f1c92a12ef2680108875846d60c5debc",
+        "revision": "c2bfeb6dd8a18647efd4fab2031bc6cc76c13410496c6d11616193969080309d",
         "eventDate": "2025-04-30",
         "announcedOn": "2024-05-29"
       },
+      "epiris-gamma": {
+        "revision": "b58c6b74d6a674ab5c5fcf11df879d476d7825028d404deca647af54dc82dc03",
+        "eventDate": "2026-11-27",
+        "announcedOn": "2026-09-01"
+      },
+      "eqt-intertek": {
+        "revision": "45fd4624ef50463fc1580182dd9adb9b466e1ac4d75c4b0240ae6bc87386c077",
+        "eventDate": "2026-11-25",
+        "announcedOn": "2026-06-18"
+      },
       "firstcash-ramsdens": {
-        "revision": "d27b3cca8ee254804452da0a422fb2e91bb1e2b1265381a0dcd7ca3a14e0a23d",
+        "revision": "fb2f5f8ac27e9b1aaa01c6e69d3ebfbb8040bf30d654904685ac0814741ced49",
         "eventDate": "2026-12-22",
         "announcedOn": "2026-06-23"
+      },
+      "genel-capricorn": {
+        "revision": "3e34c27ee0e5602097f1eb71a1e41418519e7f9723c891ca19c28db681d88b5f",
+        "eventDate": "2026-12-14",
+        "announcedOn": "2026-07-02"
+      },
+      "glenstone-alternative-income-reit": {
+        "revision": "983f3cea0c859a6b14bce9ab6126989394fdc2981854cc23f198a03b421e043e",
+        "eventDate": "2026-11-23",
+        "announcedOn": "2026-06-12"
       },
       "goldman-celnor": {
         "revision": "1cf69e2b5800bde6d887d0091776fb47574f42d9d748a39dea9c94dbf7f8d864",
@@ -138,37 +255,72 @@
         "announcedOn": "2026-10-23"
       },
       "greencore-bakkavor": {
-        "revision": "44216a11e32296d817bac4cec2fb9610918acf903042d05b420c79556c5010dd",
+        "revision": "9a9b52a59bcd21fa90a533db66cefddad1c562c64f4bb8a3c430035e8592b47f",
         "eventDate": "2026-01-16",
         "announcedOn": "2025-05-15"
       },
       "harp-hargreaves-lansdown": {
-        "revision": "638c221de7817980c133b3b10210ad2001bf8813d5184a688842576a689ddd5b",
+        "revision": "7eb6bf3326e64dd4b5937e998bcdf41ccdb9b24c456a91e7d184b0fc429d6d90",
         "eventDate": "2025-03-25",
         "announcedOn": "2024-08-09"
       },
+      "hbfuller-ams": {
+        "revision": "b5579e54a31bfb5f6d6667925e137a9b22c8ab0e0ac9a4d487be2c77386a96e3",
+        "eventDate": "2026-12-22",
+        "announcedOn": "2026-06-25"
+      },
+      "helios-cab-payments": {
+        "revision": "5965cf7bca130abe36b1b0d064fb94f53b2d920827f2f7cd4978ecdd61241fc3",
+        "eventDate": "2026-12-10",
+        "announcedOn": "2026-03-02"
+      },
       "hpe-juniper": {
-        "revision": "866f0a1333e69fe6c7c87b3d7df475d22e050d6b5bee9502d5bc0a03c244e798",
+        "revision": "6d53362ef30b070d9e6555305074d3f9bbd79c81ae2b3f2ccea053701bb6299f",
         "eventDate": "2025-07-02",
         "announcedOn": "2024-01-09"
       },
+      "huayou-andrada": {
+        "revision": "cb3af1c7668390382a2e704939c82bb9a6d3eea0d39d30249a86e92c955a9ecb",
+        "eventDate": "2026-12-24",
+        "announcedOn": "2026-12-24"
+      },
+      "icg-elixirr": {
+        "revision": "ba27ab598bdfa5cf8fa27a6a5c4daacdfd6fecb17396c147bf224047ecc2de4b",
+        "eventDate": "2026-12-11",
+        "announcedOn": "2026-12-11"
+      },
+      "ingredion-tate-lyle": {
+        "revision": "7817fdb6f5f0f882e97f3381b6b2b2835a87ce37aed1006967cf9cfacf2c3c3d",
+        "eventDate": "2026-12-01",
+        "announcedOn": "2026-06-08"
+      },
       "international-paper-ds-smith": {
-        "revision": "f8136e9e1bf6fab5032d1901592a20c5479fdcd9e523e94ba24f8d69d27ab4a9",
+        "revision": "7f96939d5f44db31c77079e21585a69bb5580bb0179486ef3b648320208471e7",
         "eventDate": "2026-12-07",
         "announcedOn": "2024-04-16"
       },
+      "irh-kenmare": {
+        "revision": "e3aeb0437cf1cfe60f010cf7be4d352886c960574bb54b69d81603d843bc9554",
+        "eventDate": "2026-12-24",
+        "announcedOn": "2026-10-06"
+      },
       "itm-gbe-equity": {
-        "revision": "1aadaaaa7ffa7bf1e5fb7cd543cf4498f0e8d718ae63492f0226fb60867d1f0a",
+        "revision": "b2d8a79102c757fa5683e1c3984d9d5a0668dbbe4aede3bee0e05624e74ce4d0",
         "eventDate": "2026-07-09",
         "announcedOn": "2026-04-09"
       },
+      "kkr-ecp-dcc-energy": {
+        "revision": "7c5c815dba8d0da24bddfcedfea0f820448225b55e2b422bc64f9a9a5798f397",
+        "eventDate": "2026-09-18",
+        "announcedOn": "2026-07-27"
+      },
       "leita-mobico": {
-        "revision": "6636b2e8faef88d0ba8a979ba9b04ddb0279c6d1b506c0682f3a15ab61c6451e",
+        "revision": "853549187a9ed8ed5ed48a66f225a232966fbdea2b9a8d401dbfe38ac665770b",
         "eventDate": "2026-12-17",
         "announcedOn": "2026-10-29"
       },
       "lseg-octus": {
-        "revision": "162f22b671f5641b069f892134bffa28e3feed1d56e3e4559d1680398d1abfcc",
+        "revision": "5c4c95e34bf457434698161f9c0e3a6490a210ae8b87c548b2cd2493e4e2669e",
         "eventDate": "2026-10-22",
         "announcedOn": "2026-10-22"
       },
@@ -178,32 +330,42 @@
         "announcedOn": "2026-08-11"
       },
       "mccormick-unilever": {
-        "revision": "14b00ef312a6d152d60893f675028501eee6b9a72c05d306cdae669f0140f444",
+        "revision": "611ec5bfe4c946493aa86b157bad8680e4c2600319cdde5e795cebc4b035460b",
         "eventDate": "2026-12-15",
         "announcedOn": "2026-03-31"
       },
+      "metalsx-first-tin": {
+        "revision": "37a709f9827f89daeadcf23ffc1afc94f6b502bcd5d5675f5fce21cc36461a28",
+        "eventDate": "2026-11-20",
+        "announcedOn": "2026-11-20"
+      },
       "microsoft-activision": {
-        "revision": "06b05f8843247287b1ba62f16d619c72418d34e56a6b408bd1e387c3fbd192af",
+        "revision": "830c114bfb469eb67764a14b55492ff38dc419863efcb00838ca85717c05040f",
         "eventDate": "2023-10-13",
         "announcedOn": "2022-01-18"
       },
       "nationwide-virgin": {
-        "revision": "d7d0fde48fa24a86c06b9f0dd434463c34dfa3ecfd8bfe4b848dd7aa58bfdf6d",
+        "revision": "e36fdba2b0dfeee793236e82b19e17b669eee872d35b75ab4a30dfef858ca8a3",
         "eventDate": "2024-10-01",
-        "announcedOn": null
+        "announcedOn": "2024-03-21"
       },
       "nexfibre-substantial": {
         "revision": "aa2cdd67ee7621183bb01e59d2abfafaeb980f355407c0966ee3afa3ae6729e0",
         "eventDate": "2026-12-14",
         "announcedOn": "2026-02-18"
       },
+      "nuveen-schroders": {
+        "revision": "7d0a02e59716f01fbec7b6c32e2889a38e5289de722858a711861efcf4effdf6",
+        "eventDate": "2026-10-01",
+        "announcedOn": "2026-02-12"
+      },
       "ocs-mitie": {
-        "revision": "ccd9bd4af8fed3fec633f4c966d332dcbe4a80f0bb037d189c7aa291a51eca53",
+        "revision": "55a0efde102d134d74f65559ed49ff79b05a2ed37be85c00e4429821dbd91348",
         "eventDate": "2026-11-19",
         "announcedOn": "2026-07-21"
       },
       "orbenovo-stellex-score": {
-        "revision": "42b3ac9adecc5caa3b33de02d3be2ccc5486a1fcd46cb907a5a5904050aa60ef",
+        "revision": "3c30f6027dc748269faf7770eec2e43cc3fdfe18787867645abe2e97584604f3",
         "eventDate": "2026-11-23",
         "announcedOn": "2026-11-20"
       },
@@ -212,10 +374,30 @@
         "eventDate": "2026-11-04",
         "announcedOn": "2026-11-04"
       },
+      "peel-harworth": {
+        "revision": "7659c13bc174fdff7c367c2e2b7b1f456ef4d930ecd79791f605c938ecc1c4a4",
+        "eventDate": "2026-11-12",
+        "announcedOn": "2026-08-06"
+      },
       "prologis-segro": {
-        "revision": "5227a16ec64d6894070d2003ea74a252ffb318c86e01868de499eabb8e2a0351",
+        "revision": "18ffbed6a03bdb833a81db75faa187c3d1d01640a785ca9de8e3ef29cc63d24e",
         "eventDate": "2026-10-27",
-        "announcedOn": "2026-08-03"
+        "announcedOn": "2026-08-04"
+      },
+      "ratio-pharos": {
+        "revision": "beac4cd8e1a89e3dbae414e7fda71ba7f38e8913a4608b4f1c1eb653df2dd673",
+        "eventDate": "2026-12-23",
+        "announcedOn": "2026-06-24"
+      },
+      "rhim-vesuvius": {
+        "revision": "373a1adc541fdeff4e7ced918e7f4ed34baef1328bdac158e4fa1ba2a63b13c4",
+        "eventDate": "2026-12-08",
+        "announcedOn": "2026-11-30"
+      },
+      "ridgeview-pinewood": {
+        "revision": "0d58cd3b24979d4602dce6759b1c792d43f3cd7a1dfd9aa8812cccfbaccd77b8",
+        "eventDate": "2026-10-27",
+        "announcedOn": "2026-08-19"
       },
       "rwe-kkr-vanguard": {
         "revision": "7ea08cbb6118e8e5c43deac0e9f76c6b9702eda22987794ea2e855f89289b69d",
@@ -223,34 +405,59 @@
         "announcedOn": "2026-01-14"
       },
       "sky-itv": {
-        "revision": "5253c539ca571a6b19c78915bf86ea3c99c9ad7add0d17c7ce8636a7b225b252",
+        "revision": "ec8dd60bc78399643569caf6cb07f64f3ffe34047f1ad0304713d20287cadbf2",
         "eventDate": "2026-11-04",
         "announcedOn": "2026-07-06"
       },
       "softcat-gdt": {
-        "revision": "9367b6672434f76bd768674e0bc8fa2b6bd668bbcbcd270d319f20bf71faa296",
+        "revision": "f91435a60f43394693179549a3920005d0ae6a28fcd6cfafbf9db4729e415887",
         "eventDate": "2026-12-01",
         "announcedOn": "2026-09-17"
       },
+      "sprott-yellow-cake": {
+        "revision": "eb7931929abda2c4018e0ca755168390a8309fdf24a29c0fdf7d2ad52349e6eb",
+        "eventDate": "2026-12-18",
+        "announcedOn": "2026-12-18"
+      },
       "standard-chartered-dnn": {
-        "revision": "121f8b307bc861548e22e0fc18924ea7a872ff6d67674bc951bc1918655e3d1e",
+        "revision": "b560a2e57ca9deedd343c6bf67cfc8fecd64cf4cf1ef3ee05c2df9dcebeda4f8",
         "eventDate": "2026-08-21",
         "announcedOn": "2026-08-20"
       },
       "synopsys-ansys": {
-        "revision": "9157ad08964789e5ae5b307f793bd8e4a2b88df89c45149b18510b901e293c01",
+        "revision": "d36a3893f127816f926eb2c22c04d6afc8914ba7750d41583b2207bae728140b",
         "eventDate": "2025-07-17",
         "announcedOn": "2024-01-16"
       },
+      "taboola-dianomi": {
+        "revision": "181b3565f32bc6c6dad164795b6fe950684ba3a06a8b2b5bfca332bcd183d5f1",
+        "eventDate": "2026-11-16",
+        "announcedOn": "2026-09-18"
+      },
       "tilleghem-saragossa": {
-        "revision": "c21db6610d5628e05be3ce9996af86ffa19fd9c7fe3540b3ac3cffcc6934950d",
+        "revision": "90a35b2f6f30e012f09d5186edf629ed1af7ebb3edccc078779e4f334c1e3f97",
         "eventDate": "2026-10-15",
         "announcedOn": "2026-09-30"
+      },
+      "tinicum-blackstone-senior": {
+        "revision": "74bdc4a44b9cb0e21d797a6ffb6bc34db357cc69568d82cbe32e8cba57a7f7ba",
+        "eventDate": "2026-10-08",
+        "announcedOn": "2026-04-07"
+      },
+      "toscafund-spire": {
+        "revision": "873465554591fa828f0ac46c5b805753fc48788791662604d3d67aa9b3c36f65",
+        "eventDate": "2026-12-07",
+        "announcedOn": "2026-09-05"
       },
       "uk-logistics-cmbs": {
         "revision": "9df7754643bbeb7f2418b993e4db0e46118c0a2a24010dcd352db02f640794b1",
         "eventDate": "2026-10-08",
         "announcedOn": null
+      },
+      "veritas-bodycote": {
+        "revision": "edfc5e757ba0b4fd0050e61ba1532ef4e678eb1b983ed804d479f7593f465cd9",
+        "eventDate": "2026-10-21",
+        "announcedOn": "2026-09-01"
       },
       "vivisol-airliquide": {
         "revision": "c58e90de5d7c827a96b84b623d8978e58e95fe7a1ca658442c6b7989dd83ec92",
@@ -261,10 +468,20 @@
         "revision": "e1e3469d239facd70f9ce96273860020d7d97f0f32e87500c8aadcad297094eb",
         "eventDate": "2026-07-30",
         "announcedOn": "2023-06-14"
+      },
+      "volution-titon": {
+        "revision": "2e383f12ef7358b9e0ab5332759045cf7795b82a3255a2ab7323015efb361d44",
+        "eventDate": "2026-11-23",
+        "announcedOn": "2026-11-23"
+      },
+      "zurich-beazley": {
+        "revision": "f78c86c1a7803d7e70787e028c40d09758d7c07f0973f212ef4402d9940d4f95",
+        "eventDate": "2026-10-02",
+        "announcedOn": "2026-03-02"
       }
     },
-    "count": 45,
-    "latestEvent": "2026-12-22",
+    "count": 79,
+    "latestEvent": "2026-12-24",
     "repositoryParity": true
   },
   "history": [
@@ -701,6 +918,86 @@
         "softcat-gdt",
         "vivisol-airliquide",
         "vodafone-three"
+      ],
+      "removed": []
+    },
+    {
+      "at": "2026-12-30T02:14:49.531Z",
+      "outcome": "observed",
+      "baseline": false,
+      "count": 79,
+      "latestEvent": "2026-12-24",
+      "previousSuccessfulAt": "2026-12-29T04:01:14.450Z",
+      "repositoryParity": true,
+      "added": [
+        "abb-rotork",
+        "accelkkr-eleco",
+        "advent-bain-melrose",
+        "altria-jt-imperial",
+        "apollo-easyjet",
+        "bentley-park-time-finance",
+        "bluefin-irish-continental",
+        "circle8-sthree",
+        "dohler-treatt",
+        "ember-ashtead-technology",
+        "epiris-gamma",
+        "eqt-intertek",
+        "genel-capricorn",
+        "glenstone-alternative-income-reit",
+        "hbfuller-ams",
+        "helios-cab-payments",
+        "huayou-andrada",
+        "icg-elixirr",
+        "ingredion-tate-lyle",
+        "irh-kenmare",
+        "kkr-ecp-dcc-energy",
+        "metalsx-first-tin",
+        "nuveen-schroders",
+        "peel-harworth",
+        "ratio-pharos",
+        "rhim-vesuvius",
+        "ridgeview-pinewood",
+        "sprott-yellow-cake",
+        "taboola-dianomi",
+        "tinicum-blackstone-senior",
+        "toscafund-spire",
+        "veritas-bodycote",
+        "volution-titon",
+        "zurich-beazley"
+      ],
+      "changed": [
+        "aab-kreston-reeves",
+        "akzonobel-axalta",
+        "athora-picg",
+        "aviva-direct-line",
+        "boralex-wind2",
+        "bridgepoint-complii",
+        "carlsberg-britvic",
+        "cary-consortium",
+        "cinven-theramex",
+        "cip-noriker-kilmarnock",
+        "coop-southern",
+        "drax-bluefield",
+        "ep-ids-royal-mail",
+        "firstcash-ramsdens",
+        "greencore-bakkavor",
+        "harp-hargreaves-lansdown",
+        "hpe-juniper",
+        "international-paper-ds-smith",
+        "itm-gbe-equity",
+        "leita-mobico",
+        "lseg-octus",
+        "mccormick-unilever",
+        "microsoft-activision",
+        "nationwide-virgin",
+        "ocs-mitie",
+        "orbenovo-stellex-score",
+        "prologis-segro",
+        "sky-itv",
+        "softcat-gdt",
+        "standard-chartered-dnn",
+        "synopsys-ansys",
+        "tilleghem-saragossa"
       ],
       "removed": []
     }

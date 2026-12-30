@@ -1,11 +1,21 @@
 {
-  "attemptedAt": "2026-12-29T03:59:43.850Z",
+  "attemptedAt": "2026-12-30T02:13:04.829Z",
   "sources": [
     {
       "name": "Treasury",
       "status": "ok",
-      "checkedAt": "2026-12-29T03:59:42.646Z",
+      "checkedAt": "2026-12-30T02:13:03.874Z",
       "items": [
+        {
+          "title": "Maritime Services Ban and Oil Price Cap: licences and reporting forms",
+          "url": "https://www.gov.uk/government/publications/russian-oil-services-ban",
+          "date": "2026-12-29T10:53:35.000Z"
+        },
+        {
+          "title": "OFSI General licence INT/2025/5635700",
+          "url": "https://www.gov.uk/government/publications/ofsi-general-licence-int20255635700",
+          "date": "2026-12-29T10:53:21.000Z"
+        },
         {
           "title": "Reference Documents for The Customs Tariff (Preferential Trade Arrangements) (EU Exit) Regulations 2020",
           "url": "https://www.gov.uk/government/publications/reference-documents-for-the-customs-tariff-preferential-trade-arrangements-eu-exit-regulations-2020",
@@ -70,23 +80,13 @@
           "title": "Trade Specialised Committee on Administrative Co-operation in VAT and Recovery of Taxes and Duties",
           "url": "https://www.gov.uk/government/publications/trade-specialised-committee-on-administrative-co-operation-in-vat-and-recovery-of-taxes-and-duties-third-meeting",
           "date": "2026-12-18T10:00:10.000Z"
-        },
-        {
-          "title": "HMT workforce management information: November 2026",
-          "url": "https://www.gov.uk/government/publications/hmt-workforce-management-information-november-2026",
-          "date": "2026-12-18T09:28:05.000Z"
-        },
-        {
-          "title": "DEMAT: The Dematerialisation Market Action Taskforce",
-          "url": "https://www.gov.uk/government/publications/demat-the-dematerialisation-market-action-taskforce",
-          "date": "2026-12-17T16:19:43.000Z"
         }
       ]
     },
     {
       "name": "Companies House",
       "status": "ok",
-      "checkedAt": "2026-12-29T03:59:43.011Z",
+      "checkedAt": "2026-12-30T02:13:03.873Z",
       "items": [
         {
           "title": "People with significant control: guidance on regime for legal entities",
@@ -168,7 +168,7 @@
     {
       "name": "CMA policy",
       "status": "ok",
-      "checkedAt": "2026-12-29T03:59:43.129Z",
+      "checkedAt": "2026-12-30T02:13:04.262Z",
       "items": [
         {
           "title": "Private Motor Insurance Market Investigation Order 2015",
@@ -230,7 +230,7 @@
     {
       "name": "Business department",
       "status": "ok",
-      "checkedAt": "2026-12-29T03:59:43.730Z",
+      "checkedAt": "2026-12-30T02:13:04.740Z",
       "items": [
         {
           "title": "Reference Documents for The Customs Tariff (Preferential Trade Arrangements) (EU Exit) Regulations 2020",
@@ -302,8 +302,13 @@
     {
       "name": "Bank of England",
       "status": "ok",
-      "checkedAt": "2026-12-29T03:59:43.380Z",
+      "checkedAt": "2026-12-30T02:13:04.478Z",
       "items": [
+        {
+          "title": "Minutes of the Standards Advisory Panel - November 2026",
+          "url": "https://www.bankofengland.co.uk/minutes/2026/november/standards-advisory-panel-november-2026",
+          "date": "2026-12-29T09:52:26.000Z"
+        },
         {
           "title": "Minutes of the Meeting of the Court of Directors held on 22 October 2026",
           "url": "https://www.bankofengland.co.uk/minutes/2026/december/court-minutes-22-october-2026",
@@ -373,18 +378,13 @@
           "title": "Nathanaël Benjamin reappointed to the Financial Policy Committee",
           "url": "https://www.bankofengland.co.uk/news/2026/december/nathanael-benjamin-reappointed-to-the-financial-policy-committee",
           "date": "2026-12-04T12:00:00.000Z"
-        },
-        {
-          "title": "Statistical Notice 2026/10 - Confidentiality Permission Review 2027",
-          "url": "https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-10",
-          "date": "2026-12-01T13:17:16.000Z"
         }
       ]
     },
     {
       "name": "PRA",
       "status": "ok",
-      "checkedAt": "2026-12-29T03:59:43.523Z",
+      "checkedAt": "2026-12-30T02:13:04.637Z",
       "items": [
         {
           "title": "LIAF03/26 – Low Impact Amendments Finalisation December 2026",
@@ -466,8 +466,13 @@
     {
       "name": "FCA",
       "status": "ok",
-      "checkedAt": "2026-12-29T03:59:43.850Z",
+      "checkedAt": "2026-12-30T02:13:04.829Z",
       "items": [
+        {
+          "title": "FCA urges consumers to stay in control, as 1 in 8 comfortable letting AI agents invest on their behalf",
+          "url": "https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf",
+          "date": null
+        },
         {
           "title": "FCA opens investigation into Own Gold Global Limited",
           "url": "https://www.fca.org.uk/news/press-releases/fca-opens-investigation-own-gold-global-limited",
@@ -536,11 +541,6 @@
         {
           "title": "FCA confirms changes to listing rules for closed-ended investment funds",
           "url": "https://www.fca.org.uk/news/press-releases/fca-confirms-changes-listing-rules-closed-ended-investment-funds",
-          "date": null
-        },
-        {
-          "title": "Making fca.org.uk simpler, clearer and easier to use",
-          "url": "https://www.fca.org.uk/news/blogs/making-fca-org-simpler-clearer-and-easier-use",
           "date": null
         }
       ]

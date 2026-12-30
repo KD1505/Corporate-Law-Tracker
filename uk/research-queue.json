@@ -1,5 +1,5 @@
 {
-  "attemptedAt": "2026-12-29T04:00:02.745Z",
+  "attemptedAt": "2026-12-30T02:13:22.424Z",
   "notice": "Unreviewed issuer-level filing and global counsel news leads; not verified deals, client attributions or evidence of UK relevance. Related dossier IDs are issuer watch links only. Failure retains last successful metadata.",
   "sources": [
     {
@@ -11,7 +11,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0001045609.json",
       "status": "ok",
-      "checkedAt": "2026-12-29T03:59:48.888Z",
+      "checkedAt": "2026-12-30T02:13:08.676Z",
       "items": [
         {
           "title": "8-K · Prologis, Inc.",
@@ -129,7 +129,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0000063754.json",
       "status": "ok",
-      "checkedAt": "2026-12-29T03:59:50.028Z",
+      "checkedAt": "2026-12-30T02:13:09.834Z",
       "items": [
         {
           "title": "8-K · MCCORMICK & CO INC",
@@ -247,7 +247,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0000840489.json",
       "status": "ok",
-      "checkedAt": "2026-12-29T03:59:51.176Z",
+      "checkedAt": "2026-12-30T02:13:10.966Z",
       "items": [
         {
           "title": "8-K · FirstCash Holdings, Inc.",
@@ -365,8 +365,15 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0000839923.json",
       "status": "ok",
-      "checkedAt": "2026-12-29T03:59:52.312Z",
+      "checkedAt": "2026-12-30T02:13:12.089Z",
       "items": [
+        {
+          "title": "6-K · VODAFONE GROUP PUBLIC LTD CO",
+          "date": "2026-12-29",
+          "url": "https://www.sec.gov/Archives/edgar/data/839923/000165495426010862/a9706i.htm",
+          "accession": "0001654954-26-010862",
+          "items": ""
+        },
         {
           "title": "6-K · VODAFONE GROUP PUBLIC LTD CO",
           "date": "2026-12-22",
@@ -464,13 +471,6 @@
           "url": "https://www.sec.gov/Archives/edgar/data/839923/000165495426009325/a3900b.htm",
           "accession": "0001654954-26-009325",
           "items": ""
-        },
-        {
-          "title": "6-K · VODAFONE GROUP PUBLIC LTD CO",
-          "date": "2026-10-30",
-          "url": "https://www.sec.gov/Archives/edgar/data/839923/000165495426009252/a0228b.htm",
-          "accession": "0001654954-26-009252",
-          "items": ""
         }
       ]
     },
@@ -483,7 +483,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0000051434.json",
       "status": "ok",
-      "checkedAt": "2026-12-29T03:59:53.444Z",
+      "checkedAt": "2026-12-30T02:13:13.210Z",
       "items": [
         {
           "title": "8-K · INTERNATIONAL PAPER CO /NEW/",
@@ -601,7 +601,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0000883241.json",
       "status": "ok",
-      "checkedAt": "2026-12-29T03:59:54.566Z",
+      "checkedAt": "2026-12-30T02:13:14.329Z",
       "items": [
         {
           "title": "10-K · SYNOPSYS INC",
@@ -719,7 +719,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0000789019.json",
       "status": "ok",
-      "checkedAt": "2026-12-29T03:59:55.687Z",
+      "checkedAt": "2026-12-30T02:13:15.448Z",
       "items": [
         {
           "title": "8-K · MICROSOFT CORP",
@@ -837,7 +837,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0001645590.json",
       "status": "ok",
-      "checkedAt": "2026-12-29T03:59:56.817Z",
+      "checkedAt": "2026-12-30T02:13:16.568Z",
       "items": [
         {
           "title": "10-K · Hewlett Packard Enterprise Co",
@@ -955,7 +955,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0000796343.json",
       "status": "ok",
-      "checkedAt": "2026-12-29T03:59:57.949Z",
+      "checkedAt": "2026-12-30T02:13:17.688Z",
       "items": [
         {
           "title": "8-K · ADOBE INC.",
@@ -1073,7 +1073,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0001730168.json",
       "status": "ok",
-      "checkedAt": "2026-12-29T03:59:59.072Z",
+      "checkedAt": "2026-12-30T02:13:18.809Z",
       "items": [
         {
           "title": "10-K · Broadcom Inc.",
@@ -1191,7 +1191,7 @@
       ],
       "url": "https://data.sec.gov/submissions/CIK0001579878.json",
       "status": "ok",
-      "checkedAt": "2026-12-29T04:00:00.227Z",
+      "checkedAt": "2026-12-30T02:13:19.927Z",
       "items": [
         {
           "title": "10-Q · Figma, Inc.",
@@ -1298,12 +1298,12 @@
       "name": "Clifford Chance news",
       "url": "https://www.cliffordchance.com/rss/rss-feed-news.xml",
       "status": "ok",
-      "checkedAt": "2026-12-29T04:00:01.645Z",
+      "checkedAt": "2026-12-30T02:13:21.323Z",
       "items": [
         {
           "title": "Clifford Chance advises Ingevity Corporation on the sale of its advanced polymer technologies business",
           "url": "https://www.cliffordchance.com/news/news/2026/12/clifford-chance-advises-ingevity-corporation-on-the-sale-of-its-advanced-polymer-technologies-business.html",
-          "date": "2026-12-24T20:20:34.000Z"
+          "date": "2026-12-24T13:08:51.000Z"
         },
         {
           "title": "Clifford Chance advises Emirates NBD on proposed acquisition of ICD's stake in Dubai Islamic Bank",
@@ -1380,19 +1380,52 @@
   ],
   "gaps": [
     {
-      "id": "coop-southern",
-      "title": "Co-operative Group / Southern Co-operative",
+      "id": "circle8-sthree",
+      "title": "Circle8 / SThree",
       "reviewedOn": "2026-12-29",
-      "sourceLinks": 5,
+      "sourceLinks": 3,
       "findings": 4,
       "adviserAssociations": 0,
       "priority": 3,
       "tasks": [
         "Check bidder, seller, financing and regulatory counsel disclosures",
         "Establish value basis or explicit non-disclosure",
-        "Final binding remedy terms and implementation",
+        "Neither the first nor the revised offer price was disclosed in the pages read.",
+        "No legal counsel for either side was named in the pages read.",
+        "The exceptions in Circle8's no-bid statement were not read."
+      ]
+    },
+    {
+      "id": "coop-southern",
+      "title": "Co-operative Group / Southern Co-operative",
+      "reviewedOn": "2026-12-29",
+      "sourceLinks": 6,
+      "findings": 4,
+      "adviserAssociations": 0,
+      "priority": 3,
+      "tasks": [
+        "Check bidder, seller, financing and regulatory counsel disclosures",
+        "Establish value basis or explicit non-disclosure",
+        "Named purchasers and progress of the divestments",
         "Any disclosed financial terms",
         "Legal adviser mandates not yet established"
+      ]
+    },
+    {
+      "id": "icg-elixirr",
+      "title": "ICG / Elixirr International",
+      "reviewedOn": "2026-12-29",
+      "sourceLinks": 2,
+      "findings": 4,
+      "adviserAssociations": 0,
+      "priority": 3,
+      "tasks": [
+        "Check bidder, seller, financing and regulatory counsel disclosures",
+        "Establish value basis or explicit non-disclosure",
+        "No offer price or total value has been disclosed.",
+        "No legal counsel for either side was named in the pages read.",
+        "The Elixirr board has not said whether it would recommend an offer.",
+        "Neither Elixirr’s nor ICG’s own announcement could be found on a page we can use, so this record rests on two news reports."
       ]
     },
     {
@@ -1413,16 +1446,61 @@
     {
       "id": "akzonobel-axalta",
       "title": "AkzoNobel / Axalta",
-      "reviewedOn": "2026-12-28",
-      "sourceLinks": 5,
-      "findings": 5,
+      "reviewedOn": "2026-12-29",
+      "sourceLinks": 6,
+      "findings": 6,
       "adviserAssociations": 0,
       "priority": 2,
       "tasks": [
         "Check bidder, seller, financing and regulatory counsel disclosures",
         "Latest amended agreement and current shareholder approvals require inspection.",
         "Independent corroboration of advisers and firm registry associations outstanding.",
-        "Final purchaser, binding remedies, other jurisdictional outcomes and closing remain unconfirmed."
+        "Final purchaser, binding UK remedies, outcomes outside the EU and UK, and closing remain unconfirmed."
+      ]
+    },
+    {
+      "id": "altria-jt-imperial",
+      "title": "Altria and Japan Tobacco / Imperial Brands",
+      "reviewedOn": "2026-12-29",
+      "sourceLinks": 5,
+      "findings": 5,
+      "adviserAssociations": 0,
+      "priority": 2,
+      "tasks": [
+        "Check bidder, seller, financing and regulatory counsel disclosures",
+        "Which law firms are counsel to each side? No page we read named them.",
+        "What conditions will a firm offer contain, and how long do the bidders expect approvals to take?",
+        "How would Imperial's US litigation and settlement liabilities be shared?"
+      ]
+    },
+    {
+      "id": "glenstone-alternative-income-reit",
+      "title": "Glenstone / Alternative Income REIT",
+      "reviewedOn": "2026-12-29",
+      "sourceLinks": 6,
+      "findings": 6,
+      "adviserAssociations": 0,
+      "priority": 2,
+      "tasks": [
+        "Check bidder, seller, financing and regulatory counsel disclosures",
+        "No law firm is named in the parts of the offer document we could read. J Goodwin & Co LLP is named as financial adviser.",
+        "Will the compulsory purchase and delisting complete on the expected dates?"
+      ]
+    },
+    {
+      "id": "huayou-andrada",
+      "title": "Huayou / Andrada Mining",
+      "reviewedOn": "2026-12-29",
+      "sourceLinks": 2,
+      "findings": 5,
+      "adviserAssociations": 0,
+      "priority": 2,
+      "tasks": [
+        "Check bidder, seller, financing and regulatory counsel disclosures",
+        "No legal counsel for either side was named in the pages read.",
+        "Whether a deal would use a scheme or a takeover offer was not stated.",
+        "The basis on which the US$322 million value counts options and convertible securities was not explained.",
+        "Neither company’s own announcement could be found on a page we can use, so the terms come from two mining press reports."
       ]
     },
     {
@@ -1431,7 +1509,7 @@
       "reviewedOn": "2026-12-29",
       "sourceLinks": 4,
       "findings": 4,
-      "adviserAssociations": 2,
+      "adviserAssociations": 3,
       "priority": 1,
       "tasks": [
         "Establish value basis or explicit non-disclosure",
@@ -1455,8 +1533,8 @@
       "id": "boralex-wind2",
       "title": "Boralex / Wind2",
       "reviewedOn": "2026-12-29",
-      "sourceLinks": 3,
-      "findings": 4,
+      "sourceLinks": 5,
+      "findings": 5,
       "adviserAssociations": 1,
       "priority": 1,
       "tasks": [
@@ -1467,16 +1545,16 @@
     {
       "id": "bridgepoint-complii",
       "title": "Bridgepoint / Complii",
-      "reviewedOn": "2026-12-28",
+      "reviewedOn": "2026-12-29",
       "sourceLinks": 4,
       "findings": 4,
-      "adviserAssociations": 1,
+      "adviserAssociations": 3,
       "priority": 1,
       "tasks": [
         "Establish value basis or explicit non-disclosure",
         "Price, enterprise value, consideration, exact ownership and financing terms not established in reviewed primary extracts.",
         "Specific approvals and the completion date are not established; Houlihan Lokey describes completion as expected in the coming months.",
-        "Seller counsel, management equity terms and underlying agreements require further review."
+        "Management equity terms and the underlying agreements require further review."
       ]
     },
     {
@@ -1496,7 +1574,7 @@
     {
       "id": "cinven-theramex",
       "title": "Cinven / Theramex",
-      "reviewedOn": "2026-12-28",
+      "reviewedOn": "2026-12-29",
       "sourceLinks": 4,
       "findings": 3,
       "adviserAssociations": 3,
@@ -1538,16 +1616,16 @@
     {
       "id": "orbenovo-stellex-score",
       "title": "OrbeNovo Capital / Stellex Capital Management — Score Group",
-      "reviewedOn": "2026-12-28",
-      "sourceLinks": 4,
+      "reviewedOn": "2026-12-29",
+      "sourceLinks": 5,
       "findings": 4,
-      "adviserAssociations": 2,
+      "adviserAssociations": 4,
       "priority": 1,
       "tasks": [
         "Establish value basis or explicit non-disclosure",
         "Price, enterprise value, consideration, financing and stake percentages not established.",
         "Exact seller entity chain, specific approvals and completion date require verification.",
-        "Specialist adviser roles, and any separate counsel for OrbeNovo, not established."
+        "How the buyers divided the work between their four law firms is not stated."
       ]
     },
     {
@@ -1567,13 +1645,26 @@
       "id": "tilleghem-saragossa",
       "title": "Tilleghem Capital / Saragossa",
       "reviewedOn": "2026-12-29",
-      "sourceLinks": 4,
+      "sourceLinks": 5,
       "findings": 4,
       "adviserAssociations": 1,
       "priority": 1,
       "tasks": [
         "Establish value basis or explicit non-disclosure",
         "Price, stake, rights, primary/secondary split, funding and exact closing mechanics not established."
+      ]
+    },
+    {
+      "id": "abb-rotork",
+      "title": "ABB / Rotork",
+      "reviewedOn": "2026-12-29",
+      "sourceLinks": 4,
+      "findings": 4,
+      "adviserAssociations": 2,
+      "priority": 0,
+      "tasks": [
+        "What were the voting figures at the shareholder meetings?",
+        "Which competition and foreign investment approvals have been obtained?"
       ]
     },
     {
@@ -1589,6 +1680,18 @@
       ]
     },
     {
+      "id": "accelkkr-eleco",
+      "title": "Accel-KKR / Eleco",
+      "reviewedOn": "2026-12-29",
+      "sourceLinks": 6,
+      "findings": 4,
+      "adviserAssociations": 3,
+      "priority": 0,
+      "tasks": [
+        "What percentage of votes supported the scheme?"
+      ]
+    },
+    {
       "id": "adobe-figma",
       "title": "Adobe / Figma",
       "reviewedOn": "2026-11-24",
@@ -1598,6 +1701,34 @@
       "priority": 0,
       "tasks": [
         "Wachtell requires a verified firm profile before structured linkage; detailed regulatory scope and original contractual triggers require review."
+      ]
+    },
+    {
+      "id": "advent-bain-melrose",
+      "title": "Advent and Bain Capital / Melrose Industries",
+      "reviewedOn": "https://www.thetakeoverpanel.org.uk/wp-content/uploads/2026/09/Panel-Statement-2026_14.pdf",
+      "sourceLinks": 4,
+      "findings": 5,
+      "adviserAssociations": 3,
+      "priority": 0,
+      "tasks": [
+        "Will Advent and Bain make a firm offer by 6 January 2027?",
+        "What price or structure might MTU propose?",
+        "Which approvals would each bidder need, and how long would they take?"
+      ]
+    },
+    {
+      "id": "apollo-easyjet",
+      "title": "Apollo / easyJet",
+      "reviewedOn": "2026-12-29",
+      "sourceLinks": 6,
+      "findings": 5,
+      "adviserAssociations": 4,
+      "priority": 0,
+      "tasks": [
+        "How will the bid vehicle meet the EU ownership and control test?",
+        "Which approvals outside the EU merger review were outstanding at the end of 2026?",
+        "When will the High Court hear the application to sanction the scheme?"
       ]
     },
     {
@@ -1615,14 +1746,39 @@
     {
       "id": "aviva-direct-line",
       "title": "Aviva / Direct Line",
-      "reviewedOn": "2026-11-24",
+      "reviewedOn": "2026-12-29",
       "sourceLinks": 6,
       "findings": 4,
-      "adviserAssociations": 1,
+      "adviserAssociations": 2,
       "priority": 0,
       "tasks": [
         "Exact amount drawn under bridge facility and ultimate refinancing terms are not established here.",
         "Post-closing synergy realisation and current capital effects require later results; do not treat projections as achieved."
+      ]
+    },
+    {
+      "id": "bentley-park-time-finance",
+      "title": "Bentley Park / Time Finance",
+      "reviewedOn": "2026-12-29",
+      "sourceLinks": 8,
+      "findings": 5,
+      "adviserAssociations": 2,
+      "priority": 0,
+      "tasks": [
+        "Will the Time Finance name be kept?"
+      ]
+    },
+    {
+      "id": "bluefin-irish-continental",
+      "title": "Management buyout / Irish Continental Group",
+      "reviewedOn": "2026-12-29",
+      "sourceLinks": 5,
+      "findings": 5,
+      "adviserAssociations": 4,
+      "priority": 0,
+      "tasks": [
+        "Which regulatory approvals were needed?",
+        "How were ownership and rewards divided between the four managers?"
       ]
     },
     {
@@ -1640,7 +1796,7 @@
     {
       "id": "carlsberg-britvic",
       "title": "Carlsberg / Britvic",
-      "reviewedOn": "2026-11-24",
+      "reviewedOn": "2026-12-29",
       "sourceLinks": 7,
       "findings": 4,
       "adviserAssociations": 2,
@@ -1659,19 +1815,32 @@
       "adviserAssociations": 2,
       "priority": 0,
       "tasks": [
-        "Overall price, ownership percentages, Nordic contribution, leverage and approval timetable not established."
+        "Overall price, exact ownership percentages, Nordic contribution, leverage and approval timetable not established."
       ]
     },
     {
       "id": "cip-noriker-kilmarnock",
       "title": "Copenhagen Infrastructure Partners / Noriker Kilmarnock South BESS",
-      "reviewedOn": "2026-12-28",
+      "reviewedOn": "2026-12-29",
       "sourceLinks": 3,
-      "findings": 4,
+      "findings": 5,
       "adviserAssociations": 1,
       "priority": 0,
       "tasks": [
-        "Exact January date, sale price, debt/equity mix, contract terms and grid/revenue agreements not established."
+        "Exact January date, sale price, debt/equity mix, terms of the Shell optimisation agreement and grid agreements not established."
+      ]
+    },
+    {
+      "id": "dohler-treatt",
+      "title": "Döhler / Treatt",
+      "reviewedOn": "2026-12-29",
+      "sourceLinks": 3,
+      "findings": 5,
+      "adviserAssociations": 2,
+      "priority": 0,
+      "tasks": [
+        "The shareholder vote figures were not read.",
+        "The four competition decisions were not read."
       ]
     },
     {
@@ -1680,67 +1849,152 @@
       "reviewedOn": "2026-12-29",
       "sourceLinks": 7,
       "findings": 5,
-      "adviserAssociations": 1,
+      "adviserAssociations": 3,
       "priority": 0,
       "tasks": [
-        "Full scheme price/dividend bridge, bidder and specialist counsel, detailed facility terms and project liabilities."
+        "Full scheme price/dividend bridge, detailed facility terms and project liabilities."
+      ]
+    },
+    {
+      "id": "ember-ashtead-technology",
+      "title": "Ember Infrastructure / Ashtead Technology",
+      "reviewedOn": "2026-12-29",
+      "sourceLinks": 8,
+      "findings": 6,
+      "adviserAssociations": 4,
+      "priority": 0,
+      "tasks": [
+        "The size and terms of the acquisition financing were not disclosed in the pages read.",
+        "The regulatory conditions were not described.",
+        "The timetable expected the scheme to take effect on 16 December, the day completion was announced, but no page read states the effective date itself."
       ]
     },
     {
       "id": "ep-ids-royal-mail",
       "title": "EP Group / International Distribution Services (Royal Mail)",
-      "reviewedOn": "2026-11-24",
+      "reviewedOn": "2026-12-29",
       "sourceLinks": 8,
       "findings": 7,
-      "adviserAssociations": 1,
-      "priority": 0,
-      "tasks": [
-        "Actual financing and settlement amounts, compulsory acquisition date, bidder and lender counsel, and compliance with government commitments."
-      ]
-    },
-    {
-      "id": "firstcash-ramsdens",
-      "title": "FirstCash / Ramsdens",
-      "reviewedOn": "2026-12-28",
-      "sourceLinks": 9,
-      "findings": 5,
       "adviserAssociations": 3,
       "priority": 0,
       "tasks": [
-        "Whether undertakings are offered by 31 December and accepted, or the merger is referred to Phase 2.",
-        "Current operative scheme conditions, shareholder votes and court sanction need further verification.",
-        "The executed credit documentation and final funding draw have not been inspected."
+        "Actual financing and settlement amounts, compulsory acquisition date, lender counsel, and compliance with government commitments."
       ]
     },
     {
-      "id": "greencore-bakkavor",
-      "title": "Greencore / Bakkavor",
-      "reviewedOn": "2026-11-24",
-      "sourceLinks": 6,
-      "findings": 4,
+      "id": "epiris-gamma",
+      "title": "Epiris / Gamma Communications",
+      "reviewedOn": "2026-12-29",
+      "sourceLinks": 5,
+      "findings": 6,
       "adviserAssociations": 2,
       "priority": 0,
       "tasks": [
-        "Full scheme consideration, CVR, financing and final remedy implementation require further document-level research."
+        "What percentage of votes was cast in favour on 2 November 2026?",
+        "Which regulators gave clearance?",
+        "How is Epiris splitting the price between debt and equity?",
+        "The offer documents sit behind legal notices on the Gamma and Epiris websites and we have not read them."
       ]
     },
     {
-      "id": "harp-hargreaves-lansdown",
-      "title": "CVC / Nordic Capital / ADIA — Hargreaves Lansdown",
+      "id": "eqt-intertek",
+      "title": "EQT / Intertek",
       "reviewedOn": "2026-12-29",
       "sourceLinks": 5,
       "findings": 6,
       "adviserAssociations": 3,
       "priority": 0,
       "tasks": [
+        "Which regulatory approvals were still outstanding at the end of 2026?",
+        "What was the result of the shareholder vote? We found no page we can cite for the figures.",
+        "Has a date been set for the court sanction hearing?",
+        "Intertek publishes the offer announcement of 18 June 2026, but we could not open the file. The price and values come from law firm pages for both sides."
+      ]
+    },
+    {
+      "id": "firstcash-ramsdens",
+      "title": "FirstCash / Ramsdens",
+      "reviewedOn": "2026-12-29",
+      "sourceLinks": 11,
+      "findings": 6,
+      "adviserAssociations": 3,
+      "priority": 0,
+      "tasks": [
+        "Whether undertakings are offered by 31 December and accepted, or the merger is referred to Phase 2.",
+        "Court sanction of the scheme is outstanding.",
+        "The executed credit documentation and final funding draw have not been inspected."
+      ]
+    },
+    {
+      "id": "genel-capricorn",
+      "title": "Genel Energy / Capricorn Energy",
+      "reviewedOn": "2026-12-29",
+      "sourceLinks": 7,
+      "findings": 5,
+      "adviserAssociations": 2,
+      "priority": 0,
+      "tasks": [
+        "Which Egyptian authority gave the final regulatory approval?",
+        "How will Genel repay its bridge facility?"
+      ]
+    },
+    {
+      "id": "greencore-bakkavor",
+      "title": "Greencore / Bakkavor",
+      "reviewedOn": "2026-12-29",
+      "sourceLinks": 6,
+      "findings": 4,
+      "adviserAssociations": 2,
+      "priority": 0,
+      "tasks": [
+        "Has the Bristol business been sold, and to whom?",
+        "Has the contingent value right paid anything?",
+        "How was the cash part financed?"
+      ]
+    },
+    {
+      "id": "harp-hargreaves-lansdown",
+      "title": "CVC / Nordic Capital / ADIA — Hargreaves Lansdown",
+      "reviewedOn": "2026-12-29",
+      "sourceLinks": 7,
+      "findings": 6,
+      "adviserAssociations": 4,
+      "priority": 0,
+      "tasks": [
         "Actual drawdowns, equity syndication, rollover allocation, individual regulatory approvals and post-completion financial performance."
+      ]
+    },
+    {
+      "id": "hbfuller-ams",
+      "title": "H.B. Fuller / Advanced Medical Solutions",
+      "reviewedOn": "2026-12-29",
+      "sourceLinks": 5,
+      "findings": 4,
+      "adviserAssociations": 2,
+      "priority": 0,
+      "tasks": [
+        "Addleshaw Goddard describes the takeover as £653m, while Ashurst Perkins Coie gives £659m for the share capital; the reason for the difference was not found.",
+        "The approving authorities and the financing terms were not identified."
+      ]
+    },
+    {
+      "id": "helios-cab-payments",
+      "title": "Helios consortium / CAB Payments",
+      "reviewedOn": "2026-12-29",
+      "sourceLinks": 6,
+      "findings": 7,
+      "adviserAssociations": 2,
+      "priority": 0,
+      "tasks": [
+        "What was the final acceptance level after the December closing dates?",
+        "When was each regulatory approval given?"
       ]
     },
     {
       "id": "hpe-juniper",
       "title": "Hewlett Packard Enterprise / Juniper Networks",
-      "reviewedOn": "2026-11-24",
-      "sourceLinks": 5,
+      "reviewedOn": "2026-12-29",
+      "sourceLinks": 6,
       "findings": 5,
       "adviserAssociations": 4,
       "priority": 0,
@@ -1749,22 +2003,49 @@
       ]
     },
     {
-      "id": "international-paper-ds-smith",
-      "title": "International Paper / DS Smith",
-      "reviewedOn": "2026-12-28",
-      "sourceLinks": 10,
+      "id": "ingredion-tate-lyle",
+      "title": "Ingredion / Tate & Lyle",
+      "reviewedOn": "2026-12-29",
+      "sourceLinks": 5,
       "findings": 5,
       "adviserAssociations": 2,
       "priority": 0,
       "tasks": [
-        "Accounting acquisition value and other advisers require further reconciliation."
+        "Have US regulators issued a second request?",
+        "Will any regulator ask for a business to be sold?",
+        "What was the exact shareholder vote?"
+      ]
+    },
+    {
+      "id": "international-paper-ds-smith",
+      "title": "International Paper / DS Smith",
+      "reviewedOn": "2026-12-29",
+      "sourceLinks": 12,
+      "findings": 5,
+      "adviserAssociations": 4,
+      "priority": 0,
+      "tasks": [
+        "Accounting acquisition value requires further reconciliation."
+      ]
+    },
+    {
+      "id": "irh-kenmare",
+      "title": "International Resources Holding / Kenmare Resources",
+      "reviewedOn": "2026-12-29",
+      "sourceLinks": 4,
+      "findings": 6,
+      "adviserAssociations": 2,
+      "priority": 0,
+      "tasks": [
+        "Where will IRH’s purchase money come from?",
+        "Which pre-conditions had been met by the end of 2026?"
       ]
     },
     {
       "id": "itm-gbe-equity",
       "title": "Great British Energy / ITM Power strategic equity investment",
       "reviewedOn": "2026-12-29",
-      "sourceLinks": 5,
+      "sourceLinks": 4,
       "findings": 4,
       "adviserAssociations": 1,
       "priority": 0,
@@ -1773,12 +2054,26 @@
       ]
     },
     {
+      "id": "kkr-ecp-dcc-energy",
+      "title": "KKR and Energy Capital Partners / DCC Energy",
+      "reviewedOn": "2026-12-29",
+      "sourceLinks": 6,
+      "findings": 5,
+      "adviserAssociations": 7,
+      "priority": 0,
+      "tasks": [
+        "Which regulatory approvals had been granted by the end of 2026?",
+        "Has the Nexora sale completed, and is the 42p figure final?",
+        "Has a date been set for the court hearing?"
+      ]
+    },
+    {
       "id": "leita-mobico",
       "title": "Leita Mobility / Mobico Group",
       "reviewedOn": "2026-12-29",
-      "sourceLinks": 5,
+      "sourceLinks": 7,
       "findings": 4,
-      "adviserAssociations": 2,
+      "adviserAssociations": 3,
       "priority": 0,
       "tasks": [
         "The vote result rests on a press report; the full scheme, detailed financing conditions and cash confirmation still require review.",
@@ -1788,10 +2083,10 @@
     {
       "id": "lseg-octus",
       "title": "LSEG / Octus",
-      "reviewedOn": "2026-12-28",
+      "reviewedOn": "2026-12-29",
       "sourceLinks": 6,
       "findings": 4,
-      "adviserAssociations": 2,
+      "adviserAssociations": 3,
       "priority": 0,
       "tasks": [
         "Executed acquisition agreement and debt terms not inspected.",
@@ -1802,10 +2097,10 @@
     {
       "id": "mccormick-unilever",
       "title": "McCormick / Unilever Foods",
-      "reviewedOn": "2026-12-27",
+      "reviewedOn": "2026-12-29",
       "sourceLinks": 9,
       "findings": 8,
-      "adviserAssociations": 3,
+      "adviserAssociations": 4,
       "priority": 0,
       "tasks": [
         "Review final undertakings, remedy perimeter, approved purchaser and any subsequent CMA decision; indexed 25 November source extract reviewed, full live page retrieval incomplete.",
@@ -1815,21 +2110,35 @@
       ]
     },
     {
-      "id": "microsoft-activision",
-      "title": "Microsoft / Activision Blizzard (restructured)",
-      "reviewedOn": "2026-11-24",
-      "sourceLinks": 6,
-      "findings": 4,
-      "adviserAssociations": 1,
+      "id": "metalsx-first-tin",
+      "title": "Metals X / First Tin",
+      "reviewedOn": "2026-12-29",
+      "sourceLinks": 2,
+      "findings": 6,
+      "adviserAssociations": 2,
       "priority": 0,
       "tasks": [
-        "Target and specialist counsel, detailed rights agreement and funding reconciliation remain open."
+        "The long stop date was not found in the parts of the release that were read.",
+        "The level of acceptances so far is not known.",
+        "The value of the proposed German distribution was not stated in the text read."
+      ]
+    },
+    {
+      "id": "microsoft-activision",
+      "title": "Microsoft / Activision Blizzard (restructured)",
+      "reviewedOn": "2026-12-29",
+      "sourceLinks": 6,
+      "findings": 4,
+      "adviserAssociations": 2,
+      "priority": 0,
+      "tasks": [
+        "Specialist counsel, the detailed rights agreement and the funding reconciliation remain open."
       ]
     },
     {
       "id": "nationwide-virgin",
       "title": "Nationwide / Virgin Money",
-      "reviewedOn": "2026-11-24",
+      "reviewedOn": "2026-12-29",
       "sourceLinks": 7,
       "findings": 3,
       "adviserAssociations": 2,
@@ -1854,29 +2163,97 @@
       ]
     },
     {
-      "id": "ocs-mitie",
-      "title": "OCS / Mitie",
-      "reviewedOn": "2026-12-28",
-      "sourceLinks": 6,
-      "findings": 5,
-      "adviserAssociations": 1,
+      "id": "nuveen-schroders",
+      "title": "Nuveen / Schroders",
+      "reviewedOn": "2026-12-29",
+      "sourceLinks": 4,
+      "findings": 4,
+      "adviserAssociations": 2,
       "priority": 0,
       "tasks": [
-        "Buyer counsel and lending syndicate role mapping not yet established.",
+        "Which regulators had to approve the change of control, and on what terms?",
+        "What proportion of shareholders voted for the deal?",
+        "What will happen to the Schroders brand after the period of separate running?"
+      ]
+    },
+    {
+      "id": "ocs-mitie",
+      "title": "OCS / Mitie",
+      "reviewedOn": "2026-12-29",
+      "sourceLinks": 8,
+      "findings": 6,
+      "adviserAssociations": 4,
+      "priority": 0,
+      "tasks": [
+        "Which banks are lending, and on what final terms?",
         "Latest scheme amendment terms, detailed financing conditions and regulator outcomes require document inspection."
+      ]
+    },
+    {
+      "id": "peel-harworth",
+      "title": "Peel / Harworth Group",
+      "reviewedOn": "2026-12-29",
+      "sourceLinks": 5,
+      "findings": 5,
+      "adviserAssociations": 2,
+      "priority": 0,
+      "tasks": [
+        "The date and outcome of the squeeze-out were not found.",
+        "The offer document could not be opened on Harworth’s or Peel’s website, so the terms come from both sides’ lawyers and press reports."
       ]
     },
     {
       "id": "prologis-segro",
       "title": "Prologis / SEGRO",
-      "reviewedOn": "2026-12-27",
-      "sourceLinks": 6,
-      "findings": 4,
-      "adviserAssociations": 1,
+      "reviewedOn": "2026-12-29",
+      "sourceLinks": 8,
+      "findings": 5,
+      "adviserAssociations": 3,
       "priority": 0,
       "tasks": [
         "Exact cash election scaling, current regulatory outcomes outside the UK and all scheme conditions require continued review.",
         "No completed acquisition or facility drawdown is established."
+      ]
+    },
+    {
+      "id": "ratio-pharos",
+      "title": "Ratio Petroleum / Pharos Energy",
+      "reviewedOn": "2026-12-29",
+      "sourceLinks": 5,
+      "findings": 5,
+      "adviserAssociations": 2,
+      "priority": 0,
+      "tasks": [
+        "Why did Egypt's ministry doubt Ratio's capability, and what evidence would change its view?",
+        "The results of the shareholder meetings planned for 28 August were not confirmed.",
+        "It is not known how Ratio will answer the Egyptian ministry or whether the refusal can be reversed.",
+        "Pharos keeps its offer documents behind a legal notice on its website and we have not read them, so the terms come from law firm pages and press reports."
+      ]
+    },
+    {
+      "id": "rhim-vesuvius",
+      "title": "RHI Magnesita / Vesuvius",
+      "reviewedOn": "2026-12-29",
+      "sourceLinks": 7,
+      "findings": 6,
+      "adviserAssociations": 2,
+      "priority": 0,
+      "tasks": [
+        "When will the two shareholder meetings take place?",
+        "In exactly which circumstances is the €100m reverse break fee payable?"
+      ]
+    },
+    {
+      "id": "ridgeview-pinewood",
+      "title": "Ridgeview Partners / Pinewood Technologies",
+      "reviewedOn": "2026-12-29",
+      "sourceLinks": 4,
+      "findings": 4,
+      "adviserAssociations": 2,
+      "priority": 0,
+      "tasks": [
+        "The exact date the scheme took effect is unclear: trade press expected 9 October, while the completion release is dated 27 October.",
+        "Funding sources, regulatory approvals and take-up of the unlisted alternative were not found."
       ]
     },
     {
@@ -1896,9 +2273,9 @@
     {
       "id": "sky-itv",
       "title": "Sky / ITV Media and Entertainment",
-      "reviewedOn": "2026-12-26",
-      "sourceLinks": 6,
-      "findings": 5,
+      "reviewedOn": "2026-12-29",
+      "sourceLinks": 8,
+      "findings": 6,
       "adviserAssociations": 1,
       "priority": 0,
       "tasks": [
@@ -1910,38 +2287,93 @@
     {
       "id": "softcat-gdt",
       "title": "Softcat / General Datatech",
-      "reviewedOn": "2026-12-28",
+      "reviewedOn": "2026-12-29",
       "sourceLinks": 6,
       "findings": 4,
       "adviserAssociations": 1,
       "priority": 0,
       "tasks": [
-        "Actual equity issue proceeds, drawdown and final price adjustments not established by the reviewed accessible sources. Completion rests on press reports, not a reviewed issuer page.",
+        "Actual equity issue proceeds, drawdown and final price adjustments not established by the reviewed accessible sources. The completion date rests on two press reports of Softcat's announcement.",
         "Seller counsel and individual facility terms not established."
+      ]
+    },
+    {
+      "id": "sprott-yellow-cake",
+      "title": "Sprott Physical Uranium Trust / Yellow Cake",
+      "reviewedOn": "2026-12-29",
+      "sourceLinks": 2,
+      "findings": 5,
+      "adviserAssociations": 2,
+      "priority": 0,
+      "tasks": [
+        "Which law firm advises Yellow Cake was not found.",
+        "The final exchange ratio and value are not fixed because they depend on later NAV figures.",
+        "How large Yellow Cake holders view the terms is not known."
       ]
     },
     {
       "id": "standard-chartered-dnn",
       "title": "Standard Chartered / US$200m digitally native notes",
       "reviewedOn": "2026-12-29",
-      "sourceLinks": 2,
+      "sourceLinks": 3,
       "findings": 3,
-      "adviserAssociations": 1,
+      "adviserAssociations": 3,
       "priority": 0,
       "tasks": [
-        "ISIN, coupon spread, ranking, issue price, final terms and admission record remain outstanding."
+        "ISIN, spread, ranking, issue price and final terms remain outstanding."
       ]
     },
     {
       "id": "synopsys-ansys",
       "title": "Synopsys / Ansys",
-      "reviewedOn": "2026-11-24",
+      "reviewedOn": "2026-12-29",
       "sourceLinks": 7,
       "findings": 5,
       "adviserAssociations": 3,
       "priority": 0,
       "tasks": [
-        "Detailed UK undertakings text and implementation, actual financing drawdowns, and post-close synergy realisation require further review."
+        "Actual financing drawdowns and post-close synergy realisation require further review."
+      ]
+    },
+    {
+      "id": "taboola-dianomi",
+      "title": "Taboola / Dianomi",
+      "reviewedOn": "2026-12-29",
+      "sourceLinks": 5,
+      "findings": 5,
+      "adviserAssociations": 2,
+      "priority": 0,
+      "tasks": [
+        "When does the measurement period end, and when would any payment be made?"
+      ]
+    },
+    {
+      "id": "tinicum-blackstone-senior",
+      "title": "Tinicum and Blackstone / Senior",
+      "reviewedOn": "2026-12-29",
+      "sourceLinks": 8,
+      "findings": 6,
+      "adviserAssociations": 5,
+      "priority": 0,
+      "tasks": [
+        "We found completion reported by a market news site only. An issuer or counsel page confirming it would be stronger evidence.",
+        "Which 12 regulatory approvals were required, and were any conditional?",
+        "How are ownership and control split between Tinicum and Blackstone?"
+      ]
+    },
+    {
+      "id": "toscafund-spire",
+      "title": "Toscafund consortium / Spire Healthcare",
+      "reviewedOn": "2026-12-29",
+      "sourceLinks": 6,
+      "findings": 5,
+      "adviserAssociations": 3,
+      "priority": 0,
+      "tasks": [
+        "What percentage of shareholders voted for the scheme, and how was Toscafund's own holding treated?",
+        "How many holders chose the unlisted securities?",
+        "What did the Takeover Panel say in its own ruling, and was there a sanction?",
+        "Spire’s own offer documents could not be opened, so the terms come from target counsel and press reports."
       ]
     },
     {
@@ -1957,6 +2389,20 @@
       ]
     },
     {
+      "id": "veritas-bodycote",
+      "title": "Veritas Capital / Bodycote",
+      "reviewedOn": "2026-12-29",
+      "sourceLinks": 5,
+      "findings": 5,
+      "adviserAssociations": 2,
+      "priority": 0,
+      "tasks": [
+        "Which regulatory approvals other than the US clearance were still outstanding at the end of December 2026?",
+        "Has a date been set for the court sanction hearing?",
+        "What are the full terms of the reduced equity commitment and the currency hedge?"
+      ]
+    },
+    {
       "id": "vodafone-three",
       "title": "Vodafone UK / Three UK",
       "reviewedOn": "2026-12-29",
@@ -1967,6 +2413,32 @@
       "tasks": [
         "Detailed debt covenants and shareholder agreement are not established.",
         "Compliance with the network commitments requires reading the published annual progress report, which was not reviewed here."
+      ]
+    },
+    {
+      "id": "volution-titon",
+      "title": "Volution / Titon Holdings",
+      "reviewedOn": "2026-12-29",
+      "sourceLinks": 5,
+      "findings": 6,
+      "adviserAssociations": 2,
+      "priority": 0,
+      "tasks": [
+        "Has the Competition and Markets Authority responded to the briefing paper?"
+      ]
+    },
+    {
+      "id": "zurich-beazley",
+      "title": "Zurich / Beazley",
+      "reviewedOn": "2026-12-29",
+      "sourceLinks": 5,
+      "findings": 5,
+      "adviserAssociations": 2,
+      "priority": 0,
+      "tasks": [
+        "Which regulators approved the change of control, and did any set conditions?",
+        "How much of the planned capital release has been agreed with regulators?",
+        "What share of Beazley's investors voted for the scheme?"
       ]
     }
   ]
