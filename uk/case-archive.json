@@ -1,9 +1,14 @@
 {
-  "checkedAt": "2026-12-30T02:13:08.482Z",
+  "checkedAt": "2026-12-31T01:56:22.479Z",
   "query": "CMA case pages updated from 2023-01-01; maximum 600 search rows, merger-title filtered",
   "pages": 5,
   "sourceRows": 440,
   "items": [
+    {
+      "path": "/cma-cases/healthcare-ireland-slash-hutchinson-homes-merger-inquiry",
+      "title": "Healthcare Ireland / Hutchinson Homes merger inquiry",
+      "sourceUpdated": "2026-12-30T12:00:28Z"
+    },
     {
       "path": "/cma-cases/the-brinks-company-slash-ncr-atleos-corporation-merger-inquiry",
       "title": "The Brink’s Company / NCR Atleos Corporation merger inquiry",
@@ -33,11 +38,6 @@
       "path": "/cma-cases/macquarie-asset-management-slash-energy-assets-group-merger-inquiry",
       "title": "Macquarie Asset Management / Energy Assets Group merger inquiry",
       "sourceUpdated": "2026-12-18T13:31:07Z"
-    },
-    {
-      "path": "/cma-cases/healthcare-ireland-slash-hutchinson-homes-merger-inquiry",
-      "title": "Healthcare Ireland / Hutchinson Homes merger inquiry",
-      "sourceUpdated": "2026-12-17T12:00:09Z"
     },
     {
       "path": "/cma-cases/nrg-fleet-services-slash-specialist-fleet-services-merger-inquiry",

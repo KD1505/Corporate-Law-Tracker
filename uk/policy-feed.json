@@ -1,10 +1,10 @@
 {
-  "attemptedAt": "2026-12-30T02:13:04.829Z",
+  "attemptedAt": "2026-12-31T01:56:19.913Z",
   "sources": [
     {
       "name": "Treasury",
       "status": "ok",
-      "checkedAt": "2026-12-30T02:13:03.874Z",
+      "checkedAt": "2026-12-31T01:56:19.156Z",
       "items": [
         {
           "title": "Maritime Services Ban and Oil Price Cap: licences and reporting forms",
@@ -86,7 +86,7 @@
     {
       "name": "Companies House",
       "status": "ok",
-      "checkedAt": "2026-12-30T02:13:03.873Z",
+      "checkedAt": "2026-12-31T01:56:19.155Z",
       "items": [
         {
           "title": "People with significant control: guidance on regime for legal entities",
@@ -168,7 +168,7 @@
     {
       "name": "CMA policy",
       "status": "ok",
-      "checkedAt": "2026-12-30T02:13:04.262Z",
+      "checkedAt": "2026-12-31T01:56:19.151Z",
       "items": [
         {
           "title": "Private Motor Insurance Market Investigation Order 2015",
@@ -230,8 +230,13 @@
     {
       "name": "Business department",
       "status": "ok",
-      "checkedAt": "2026-12-30T02:13:04.740Z",
+      "checkedAt": "2026-12-31T01:56:19.365Z",
       "items": [
+        {
+          "title": "New Year 2027 Honours: Department for Business, Innovation, Science and Trade",
+          "url": "https://www.gov.uk/government/publications/new-year-2027-honours-department-for-business-innovation-science-and-trade",
+          "date": "2026-12-30T22:30:00.000Z"
+        },
         {
           "title": "Reference Documents for The Customs Tariff (Preferential Trade Arrangements) (EU Exit) Regulations 2020",
           "url": "https://www.gov.uk/government/publications/reference-documents-for-the-customs-tariff-preferential-trade-arrangements-eu-exit-regulations-2020",
@@ -291,18 +296,13 @@
           "title": "Fair Work Agency: enforcement policy statement",
           "url": "https://www.gov.uk/government/publications/fair-work-agency-enforcement-policy-statement",
           "date": "2026-12-23T10:37:35.000Z"
-        },
-        {
-          "title": "Capture Redress Scheme: legal costs framework",
-          "url": "https://www.gov.uk/government/publications/capture-redress-scheme-legal-costs-framework",
-          "date": "2026-12-22T15:57:21.000Z"
         }
       ]
     },
     {
       "name": "Bank of England",
       "status": "ok",
-      "checkedAt": "2026-12-30T02:13:04.478Z",
+      "checkedAt": "2026-12-31T01:56:19.808Z",
       "items": [
         {
           "title": "Minutes of the Standards Advisory Panel - November 2026",
@@ -384,7 +384,7 @@
     {
       "name": "PRA",
       "status": "ok",
-      "checkedAt": "2026-12-30T02:13:04.637Z",
+      "checkedAt": "2026-12-31T01:56:19.807Z",
       "items": [
         {
           "title": "LIAF03/26 – Low Impact Amendments Finalisation December 2026",
@@ -466,7 +466,7 @@
     {
       "name": "FCA",
       "status": "ok",
-      "checkedAt": "2026-12-30T02:13:04.829Z",
+      "checkedAt": "2026-12-31T01:56:19.913Z",
       "items": [
         {
           "title": "FCA urges consumers to stay in control, as 1 in 8 comfortable letting AI agents invest on their behalf",
