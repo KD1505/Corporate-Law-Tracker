@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "deals": [
   {
    "headline": "Bajaj Finance completes ₹11,700-crore QIP allotment of 114.15 million shares at ₹1,025",
@@ -82,6 +82,48 @@
  ],
  "rules": [
   {
+   "title": "Securities and Exchange Board of India (Issue of Capital and Disclosure Requirements) (Second Amendment) Regulations, 2026",
+   "regulator": "SEBI",
+   "date": "30 Dec 2026",
+   "source": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-issue-of-capital-and-disclosure-requirements-second-amendment-regulations-2026_106564.html",
+   "note": ""
+  },
+  {
+   "title": "Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) (Fourth Amendment) Regulations, 2026",
+   "regulator": "SEBI",
+   "date": "30 Dec 2026",
+   "source": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-listing-obligations-and-disclosure-requirements-fourth-amendment-regulations-2026_106562.html",
+   "note": ""
+  },
+  {
+   "title": "Securities and Exchange Board of India (Alternative Investment Funds) (Fourth Amendment) Regulations, 2026",
+   "regulator": "SEBI",
+   "date": "30 Dec 2026",
+   "source": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-alternative-investment-funds-fourth-amendment-regulations-2026_106555.html",
+   "note": ""
+  },
+  {
+   "title": "Securities Contracts (Regulation) (Stock Exchanges and Clearing Corporations) (Amendment) Regulations, 2026",
+   "regulator": "SEBI",
+   "date": "30 Dec 2026",
+   "source": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-contracts-regulation-stock-exchanges-and-clearing-corporations-amendment-regulations-2026_106553.html",
+   "note": ""
+  },
+  {
+   "title": "Securities and Exchange Board of India (Custodian) (Second Amendment) Regulations, 2026",
+   "regulator": "SEBI",
+   "date": "30 Dec 2026",
+   "source": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-custodian-second-amendment-regulations-2026_106551.html",
+   "note": ""
+  },
+  {
+   "title": "Securities and Exchange Board of India (Depositories and Participants) (Amendment) Regulations, 2026​",
+   "regulator": "SEBI",
+   "date": "30 Dec 2026",
+   "source": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-depositories-and-participants-amendment-regulations-2026-_106550.html",
+   "note": ""
+  },
+  {
    "title": "Securities and Exchange Board of India (Employees' Service) (Third Amendment) Regulations, 2026",
    "regulator": "SEBI",
    "date": "29 Dec 2026",
@@ -93,48 +135,6 @@
    "regulator": "RBI",
    "date": "29 Dec 2026",
    "source": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13812&Mode=0",
-   "note": ""
-  },
-  {
-   "title": "Government Sponsored Schemes - Implementation",
-   "regulator": "RBI",
-   "date": "29 Dec 2026",
-   "source": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13811&Mode=0",
-   "note": ""
-  },
-  {
-   "title": "Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Fourth Amendment Directions, 2026",
-   "regulator": "RBI",
-   "date": "29 Dec 2026",
-   "source": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13810&Mode=0",
-   "note": ""
-  },
-  {
-   "title": "Customer Service by Authorised Persons – Cross-border Transactions",
-   "regulator": "RBI",
-   "date": "29 Dec 2026",
-   "source": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13809&Mode=0",
-   "note": ""
-  },
-  {
-   "title": "Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
-   "regulator": "RBI",
-   "date": "29 Dec 2026",
-   "source": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13818&Mode=0",
-   "note": ""
-  },
-  {
-   "title": "Reserve Bank of India (Urban Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
-   "regulator": "RBI",
-   "date": "29 Dec 2026",
-   "source": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13817&Mode=0",
-   "note": ""
-  },
-  {
-   "title": "Reserve Bank of India (Regional Rural Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
-   "regulator": "RBI",
-   "date": "29 Dec 2026",
-   "source": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13816&Mode=0",
    "note": ""
   }
  ],
@@ -1275,11 +1275,11 @@
   {
    "name": "Economic Laws Practice",
    "path": "/firm/economic-laws-practice.html",
-   "records": 16,
+   "records": 17,
    "types": [
     [
      "M&A / JV",
-     11
+     12
     ],
     [
      "IPO / ECM",
@@ -1297,7 +1297,7 @@
     ],
     [
      "Industrials",
-     3
+     4
     ],
     [
      "Energy & Renewables",
@@ -1309,6 +1309,13 @@
     ]
    ],
    "deals": [
+    {
+     "headline": "ELP advises MedPlus on ₹129 crore share buyback",
+     "date": "31 Dec 2026",
+     "value": "₹129 cr",
+     "type": "M&A / JV",
+     "path": "/d/elp-advises-medplus-on-129-crore-share-buyback.html"
+    },
     {
      "headline": "ELP advises Embassy REIT on signing of hotel management agreement for Spark by Hilton Hinjewadi Embassy TechZone",
      "date": "17 Dec 2026",
@@ -1343,13 +1350,6 @@
      "value": "",
      "type": "M&A / JV",
      "path": "/d/elp-advises-ihcl-on-multi-hotel-operating-arrangement-with-adani-airports.html"
-    },
-    {
-     "headline": "ELP advises IHCL on strategic franchise arrangement with Lords Hotels & Resorts",
-     "date": "24 Nov 2026",
-     "value": "",
-     "type": "M&A / JV",
-     "path": "/d/elp-advises-ihcl-on-strategic-franchise-arrangement-with-lords-hotels-resorts.html"
     }
    ]
   },

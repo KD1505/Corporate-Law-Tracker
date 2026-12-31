@@ -1,16 +1,16 @@
 {
   "_note": "Auto-grown source funnel. Each run logs every domain that corroborated a deal, with a running count. Domains marked official:true are government/regulator/exchange/court. Review the high-count entries periodically and promote the best into sources.json as curated corroborators.",
   "barandbench.com": {
-    "count": 793,
+    "count": 794,
     "firstSeen": "2026-06-08",
     "official": true,
-    "lastSeen": "2026-12-30"
+    "lastSeen": "2026-12-31"
   },
   "bseindia.com": {
-    "count": 2793,
+    "count": 2802,
     "firstSeen": "2026-06-14",
     "official": true,
-    "lastSeen": "2026-12-29"
+    "lastSeen": "2026-12-31"
   },
   "nseindia.com": {
     "count": 2778,
@@ -1891,9 +1891,9 @@
     "lastSeen": "2026-08-26"
   },
   "nsearchives.nseindia.in": {
-    "count": 360,
+    "count": 368,
     "firstSeen": "2026-12-01",
     "official": true,
-    "lastSeen": "2026-12-30"
+    "lastSeen": "2026-12-31"
   }
 }

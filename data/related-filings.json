@@ -1,6 +1,35 @@
 {
-  "updatedAt": "2026-12-30T22:58:45.868Z",
+  "updatedAt": "2026-12-31T22:51:30.966Z",
   "candidates": [
+    {
+      "company": "Ambuja Cements Ltd",
+      "category": "Scheme of arrangement",
+      "windowStart": "17 Dec 2026",
+      "windowEnd": "31 Dec 2026",
+      "ids": [
+        "nse-AMBUJACEM-17-Dec-2026184753",
+        "nse-AMBUJACEM-18-Dec-2026182700",
+        "BSE-rss-75e1df8326c1d0b9b713d6",
+        "BSE-rss-ca95bb6ac76933909cbc10",
+        "BSE-rss-65229d91bebb7421b06ae0",
+        "BSE-rss-6da0727f4877edd7cf9483",
+        "BSE-rss-2057fe1df6f2427885b689"
+      ],
+      "note": "Potentially related public announcements. Grouped by company, disclosure label and date proximity only; may represent distinct transactions or obligations."
+    },
+    {
+      "company": "Orient Cement Limited",
+      "category": "Scheme of Arrangement",
+      "windowStart": "17 Dec 2026",
+      "windowEnd": "31 Dec 2026",
+      "ids": [
+        "nse-ORIENTCEM-17-Dec-2026183936",
+        "NSE-rss-309cc24148914d101834a0",
+        "BSE-rss-0ad49555e85c8ef262715a",
+        "BSE-rss-3941941461d975a8a4fcb8"
+      ],
+      "note": "Potentially related public announcements. Grouped by company, disclosure label and date proximity only; may represent distinct transactions or obligations."
+    },
     {
       "company": "Health X Platform Limited",
       "category": "Scheme of arrangement",
@@ -9,17 +38,6 @@
       "ids": [
         "NSE-rss-1aeb6838951cb5d0af0080",
         "BSE-rss-320a8b48488038aca65d1a"
-      ],
-      "note": "Potentially related public announcements. Grouped by company, disclosure label and date proximity only; may represent distinct transactions or obligations."
-    },
-    {
-      "company": "Ambuja Cements Limited",
-      "category": "Scheme of Arrangement",
-      "windowStart": "17 Dec 2026",
-      "windowEnd": "18 Dec 2026",
-      "ids": [
-        "nse-AMBUJACEM-17-Dec-2026184753",
-        "nse-AMBUJACEM-18-Dec-2026182700"
       ],
       "note": "Potentially related public announcements. Grouped by company, disclosure label and date proximity only; may represent distinct transactions or obligations."
     },
