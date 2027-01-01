@@ -1,10 +1,10 @@
 {
-  "attemptedAt": "2026-12-31T01:56:19.913Z",
+  "attemptedAt": "2027-01-01T02:07:48.683Z",
   "sources": [
     {
       "name": "Treasury",
       "status": "ok",
-      "checkedAt": "2026-12-31T01:56:19.156Z",
+      "checkedAt": "2027-01-01T02:07:48.243Z",
       "items": [
         {
           "title": "Maritime Services Ban and Oil Price Cap: licences and reporting forms",
@@ -86,8 +86,13 @@
     {
       "name": "Companies House",
       "status": "ok",
-      "checkedAt": "2026-12-31T01:56:19.155Z",
+      "checkedAt": "2027-01-01T02:07:48.244Z",
       "items": [
+        {
+          "title": "Ceased or suspended Authorised Corporate Service Providers (ACSPs)",
+          "url": "https://www.gov.uk/government/publications/ceased-or-suspended-authorised-corporate-service-providers-acsps",
+          "date": "2026-12-31T10:02:32.000Z"
+        },
         {
           "title": "People with significant control: guidance on regime for legal entities",
           "url": "https://www.gov.uk/government/publications/people-with-significant-control-guidance-on-regime-for-legal-entities",
@@ -107,11 +112,6 @@
           "title": "Incorporation and names",
           "url": "https://www.gov.uk/government/publications/incorporation-and-names",
           "date": "2026-12-17T10:47:38.000Z"
-        },
-        {
-          "title": "Ceased or suspended Authorised Corporate Service Providers (ACSPs)",
-          "url": "https://www.gov.uk/government/publications/ceased-or-suspended-authorised-corporate-service-providers-acsps",
-          "date": "2026-12-17T09:10:04.000Z"
         },
         {
           "title": "List of Authorised Corporate Service Providers (ACSPs)",
@@ -168,7 +168,7 @@
     {
       "name": "CMA policy",
       "status": "ok",
-      "checkedAt": "2026-12-31T01:56:19.151Z",
+      "checkedAt": "2027-01-01T02:07:48.240Z",
       "items": [
         {
           "title": "Private Motor Insurance Market Investigation Order 2015",
@@ -230,8 +230,13 @@
     {
       "name": "Business department",
       "status": "ok",
-      "checkedAt": "2026-12-31T01:56:19.365Z",
+      "checkedAt": "2027-01-01T02:07:48.452Z",
       "items": [
+        {
+          "title": "DSIT: workforce management information, November 2026",
+          "url": "https://www.gov.uk/government/publications/dsit-workforce-management-information-november-2026",
+          "date": "2026-12-31T12:00:17.000Z"
+        },
         {
           "title": "New Year 2027 Honours: Department for Business, Innovation, Science and Trade",
           "url": "https://www.gov.uk/government/publications/new-year-2027-honours-department-for-business-innovation-science-and-trade",
@@ -291,18 +296,13 @@
           "title": "Trade remedies notice: definitive anti-dumping duty on certain engine oils and hydraulic fluids originating from Lithuania and the United Arab Emirates",
           "url": "https://www.gov.uk/government/publications/trade-remedies-notice-provisional-anti-dumping-duty-on-certain-engine-oils-and-hydraulic-fluids-from-lithuania-and-the-united-arab-emirates-uae",
           "date": "2026-12-23T11:00:00.000Z"
-        },
-        {
-          "title": "Fair Work Agency: enforcement policy statement",
-          "url": "https://www.gov.uk/government/publications/fair-work-agency-enforcement-policy-statement",
-          "date": "2026-12-23T10:37:35.000Z"
         }
       ]
     },
     {
       "name": "Bank of England",
       "status": "ok",
-      "checkedAt": "2026-12-31T01:56:19.808Z",
+      "checkedAt": "2027-01-01T02:07:48.507Z",
       "items": [
         {
           "title": "Minutes of the Standards Advisory Panel - November 2026",
@@ -384,7 +384,7 @@
     {
       "name": "PRA",
       "status": "ok",
-      "checkedAt": "2026-12-31T01:56:19.807Z",
+      "checkedAt": "2027-01-01T02:07:48.632Z",
       "items": [
         {
           "title": "LIAF03/26 – Low Impact Amendments Finalisation December 2026",
@@ -466,7 +466,7 @@
     {
       "name": "FCA",
       "status": "ok",
-      "checkedAt": "2026-12-31T01:56:19.913Z",
+      "checkedAt": "2027-01-01T02:07:48.683Z",
       "items": [
         {
           "title": "FCA urges consumers to stay in control, as 1 in 8 comfortable letting AI agents invest on their behalf",
