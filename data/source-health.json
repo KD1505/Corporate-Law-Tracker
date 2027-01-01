@@ -1,16 +1,16 @@
 {
   "version": 2,
-  "asOf": "2026-12-31T22:47:04.805Z",
+  "asOf": "2027-01-01T07:43:48.880Z",
   "monitors": [
     {
       "source": "NSE",
       "kind": "official announcement RSS feed (current day only)",
       "status": "responding; earlier days incomplete",
-      "lastAttempt": "2026-12-31T22:47:00.226Z",
-      "lastSuccess": "2026-12-31T22:47:00.226Z",
-      "newestAnnouncement": "2026-12-31T20:55:31.000Z",
-      "recentQualifyingRecords": 9,
-      "recordsInBatch": 9,
+      "lastAttempt": "2027-01-01T07:43:48.346Z",
+      "lastSuccess": "2027-01-01T07:43:48.346Z",
+      "newestAnnouncement": "2027-01-01T07:41:46.000Z",
+      "recentQualifyingRecords": 23,
+      "recordsInBatch": 23,
       "contentFreshnessProven": true,
       "error": null,
       "days": [
@@ -18,8 +18,8 @@
           "date": "2027-01-01",
           "reads": 1,
           "succeeded": 1,
-          "readThroughIST": "04:17",
-          "announcementsListed": 16,
+          "readThroughIST": "13:13",
+          "announcementsListed": 644,
           "status": "in progress"
         },
         {
@@ -76,11 +76,11 @@
       "source": "BSE",
       "kind": "official announcement RSS feed (current day only)",
       "status": "responding; earlier days incomplete",
-      "lastAttempt": "2026-12-31T22:47:00.227Z",
-      "lastSuccess": "2026-12-31T22:47:00.227Z",
-      "newestAnnouncement": "2026-12-31T21:17:02.000Z",
-      "recentQualifyingRecords": 10,
-      "recordsInBatch": 10,
+      "lastAttempt": "2027-01-01T07:43:48.348Z",
+      "lastSuccess": "2027-01-01T07:43:48.348Z",
+      "newestAnnouncement": "2027-01-01T07:41:45.000Z",
+      "recentQualifyingRecords": 36,
+      "recordsInBatch": 36,
       "contentFreshnessProven": true,
       "error": null,
       "days": [
@@ -88,8 +88,8 @@
           "date": "2027-01-01",
           "reads": 1,
           "succeeded": 1,
-          "readThroughIST": "04:17",
-          "announcementsListed": 2826,
+          "readThroughIST": "13:13",
+          "announcementsListed": 9445,
           "status": "in progress"
         },
         {
@@ -146,7 +146,7 @@
       "source": "RBI",
       "kind": "official RSS feed",
       "status": "failed",
-      "lastAttempt": "2026-12-31T22:47:05.329Z",
+      "lastAttempt": "2027-01-01T07:43:49.295Z",
       "lastSuccess": "2026-12-30T22:53:27.465Z",
       "newestAnnouncement": "2026-12-29T10:55:00.000Z",
       "error": "HTTP 404"
@@ -155,8 +155,8 @@
       "source": "SEBI",
       "kind": "official RSS feed",
       "status": "responding",
-      "lastAttempt": "2026-12-31T22:47:06.847Z",
-      "lastSuccess": "2026-12-31T22:47:06.847Z",
+      "lastAttempt": "2027-01-01T07:43:50.619Z",
+      "lastSuccess": "2027-01-01T07:43:50.619Z",
       "newestAnnouncement": "2026-12-30T18:30:00.000Z",
       "error": null
     },

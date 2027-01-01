@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-31T22:51:31.015Z",
-  "sourceCheckAt": "2026-12-31",
-  "flaggedURLs": 74,
-  "queuedURLs": 74,
+  "generatedAt": "2027-01-01T07:48:59.943Z",
+  "sourceCheckAt": "2027-01-01",
+  "flaggedURLs": 73,
+  "queuedURLs": 73,
   "note": "Historical automated 404/410 observations require independent reconfirmation, especially on regulator websites.",
   "items": [
     {
@@ -540,14 +540,6 @@
       "httpStatus": 404,
       "affectedRecords": [
         "BSE-rss-4268c437dbb6eec3721255"
-      ],
-      "maxPriority": 13
-    },
-    {
-      "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a55e9494-6f37-499b-91e8-3d29973bc1ab.pdf",
-      "httpStatus": 404,
-      "affectedRecords": [
-        "BSE-rss-6c377a40ca7dc119f36aa9"
       ],
       "maxPriority": 13
     },

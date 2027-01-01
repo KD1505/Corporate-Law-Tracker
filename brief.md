@@ -1,167 +1,221 @@
 # Corporate Law Tracker - Daily Brief
-_31 December 2026_
+_1 January 2027_
 
-18 new development(s).
+24 new development(s).
 
-### Ambuja Cements Limited: Amalgamation/Merger
+### Sahajanand Medical Technologies Limited: Acquisition (including agreement to acquire)
 **MA** · India · ✓ Verified
 
-Ambuja Cements Limited has informed the Exchange about Effectiveness of Scheme of Amalgamation of ACC Limited with Ambuja Cements Limited
+SAHAJANAND MEDICAL TECHNOLOGIES LIMITED has informed the Exchange regarding Update-Acquisition/Scheme/Sale/Disposal-XBRL
 
-[Open source ↗](https://nsearchives.nseindia.in/corporate/AMBUJACEM_01012027020206_ACL_Effectiveness.pdf)
+[Open source ↗](https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_20057_WebXMLFile_20270101_125915901.xml)
 
 ---
 
-### Ambuja Cements Limited: Record Date
+### Shaival Reality Limited: Corrigendum
 **MA** · India · ✓ Verified
 
-Ambuja Cements Limited has informed the Exchange about the Record date for the purpose of Scheme of Amalgamation of ACC Limited with Ambuja Cements Limited
+Shaival Reality Limited has informed the Exchange regarding Corrigendum to Identified Date Disclosure dated December 30, 2026, in respect of the Open Offer of S
 
-[Open source ↗](https://nsearchives.nseindia.in/corporate/AMBUJACEM_01012027015512_ACL_Record_date.pdf)
+[Open source ↗](https://nsearchives.nseindia.in/corporate/SHAIVAL_01012027122937_CORRIGENDUM_TO_IDENTIFIED_DATE_DISCLOSURE.pdf)
 
 ---
 
-### Ambuja Cements Ltd: Scheme of arrangement
+### Narayana Hrudayalaya Ltd.: Amalgamation/ Merger
 **MA** · India · ✓ Verified
 
-Amendment to the Memorandum of Association pursuant to the effectiveness of Amalgamation of ACC Limited and Orient Cement Limited with Ambuja Cements Limited
+Narayana Hrudayalaya Ltd. has informed the Exchange regarding Update-Acquisition/Scheme/Sale/Disposal-XBRL
 
-[Open source ↗](https://www.bseindia.com/xml-data/corpfiling/AttachLive/fd5b72fc-2615-4626-9ce5-0e834e1e69a5.pdf)
+[Open source ↗](https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_13340_WebXMLFile_20270101_122316130.xml)
 
 ---
 
-### ACC Limited: Amalgamation/Merger
+### BASF India Limited: De-merger
 **MA** · India · ✓ Verified
 
-ACC Limited has informed the Exchange about Effectiveness of Scheme of Amalgamation of ACC Limited with Ambuja Cements Limited
+BASF INDIA LIMITED has informed the Exchange regarding De-merger
 
-[Open source ↗](https://nsearchives.nseindia.in/corporate/ACC_1_01012027014858_ACC_Effectiveness_of_Scheme.pdf)
+[Open source ↗](https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_203_WebXMLFile_20270101_112256349.xml)
 
 ---
 
-### Ambuja Cements Ltd: Scheme of arrangement
+### BASF India Limited: Record Date
 **MA** · India · ✓ Verified
 
-Effectiveness of Scheme of Amalgamation of ACC Limited with Ambuja Cements Limited
+Intimation of Record Date for determining the Eligible Shareholders to whom the Equity Shares of BASF Agricultural Solutions India Limited shall be allotted pursuant to the Scheme of Arrangement.
 
-[Open source ↗](https://www.bseindia.com/xml-data/corpfiling/AttachLive/0d598e17-68f3-49cf-9f6f-c7a1289c75af.pdf)
+[Open source ↗](https://nsearchives.nseindia.in/corporate/BASFIL_01012027111445_RecorddateSigned.pdf)
 
 ---
 
-### Ambuja Cements Ltd: Scheme of arrangement
+### BASF India Limited: Demerger
 **MA** · India · ✓ Verified
 
-Intimation of record date in the matter of Scheme of Amalgamation of ACC Limited with Ambuja Cements Limited.
+BASF India Limited has informed the Exchange about the Effective Date and Appointed Date of the Scheme of Arrangement amongst BASF India Limited and BASF Agricultural Solutions India Limited in respect of the demerger of the Agricultural…
 
-[Open source ↗](https://www.bseindia.com/xml-data/corpfiling/AttachLive/b4a1bcc3-e480-4b56-a39f-63de32f3c6e4.pdf)
+[Open source ↗](https://nsearchives.nseindia.in/corporate/BASFIL_01012027110949_EffectivedateSigned.pdf)
 
 ---
 
-### ACC Limited: Record Date
+### TITAGARH RAIL SYSTEMS LIMITED: Joint venture
 **MA** · India · ✓ Verified
 
-ACC Limited has informed the Exchange about Intimation of Record Date in the matter of Scheme of Amalgamation of ACC Limited with Ambuja Cements Limited
+TITAGARH RAIL SYSTEMS LIMITED has informed the Exchange about Commencement Of Commercial Production By Ramkrishna Titagarh Rail Wheels Limited, Joint Venture Of The Company
 
-[Open source ↗](https://nsearchives.nseindia.in/corporate/ACC_1_01012027013935_ACC_Effectiveness_of_Scheme.pdf)
+[Open source ↗](https://nsearchives.nseindia.in/corporate/TWL_01012027110952_DisclosuretoSE01012027.pdf)
 
 ---
 
-### Ambuja Cements Limited: Amalgamation/Merger
+### Titagarh Rail Systems Ltd: Joint venture
 **MA** · India · ✓ Verified
 
-Ambuja Cements Limited has informed the Exchange about Effectiveness of Scheme of Amalgamation of Orient Cement Limited with Ambuja Cements Limited
+We wish to inform you that Ramkrishna Titagarh Rail Wheels Limited, Joint Venture of the Company, has successfully commenced commercial production with effect from today i.e. 1st January, 2027
 
-[Open source ↗](https://nsearchives.nseindia.in/corporate/AMBUJACEM_01012027013936_ACL_EffectivenessofScheme.pdf)
+[Open source ↗](https://www.bseindia.com/xml-data/corpfiling/AttachLive/34d6f5b8-792c-4838-a9bc-ef3de7e95e23.pdf)
 
 ---
 
-### Ambuja Cements Limited: Record Date
+### Ramkrishna Forgings Limited: Joint venture
 **MA** · India · ✓ Verified
 
-Ambuja Cements Limited has informed the Exchange that Record date for the purpose of Scheme of Amalgamation of Orient Cement Limited with Ambuja Cements Limited
+Ramkrishna Forgings Limited has informed the Exchange about Commencement Of Commercial Production By Ramkrishna Titagarh Rail Wheels Limited, Joint Venture Of The Company
 
-[Open source ↗](https://nsearchives.nseindia.in/corporate/AMBUJACEM_01012027013658_ACL_EffectivenessofScheme.pdf)
+[Open source ↗](https://nsearchives.nseindia.in/corporate/RKFORGE_01012027105923_StExchIntRTRWLComofComProdfinal.pdf)
 
 ---
 
-### Orient Cement Limited: Scheme of Arrangement
+### Sudarshan Colorants India Limited: Acquisition (including agreement to acquire)
 **MA** · India · ✓ Verified
 
-Orient Cement Limited has informed the Exchange about Effectiveness of Scheme of Amalgamation of Orient Cement Limited with Ambuja Cements Limited
+SUDARSHAN COLORANTS INDIA LIMITED has informed the Exchange regarding Acquisition (including agreement to acquire)
 
-[Open source ↗](https://nsearchives.nseindia.in/corporate/ORIENTCEM_01012027013505_OCL_EffectivenessofScheme.pdf)
+[Open source ↗](https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_1243_WebXMLFile_20270101_105855445.xml)
 
 ---
 
-### ACC Ltd: Scheme of arrangement
+### Sudarshan Colorants India Ltd: Acquisition
 **MA** · India · ✓ Verified
 
-Effectiveness of Scheme of Amalgamation of ACC Limited with Ambuja Cements Limited.
+Announcement under Regulation 30 - Completion of Asset Acquisition by Wholly Owned Subsidiary.
 
-[Open source ↗](https://www.bseindia.com/xml-data/corpfiling/AttachLive/f4467b05-81b3-44a7-815d-eccb9a7536b6.pdf)
+[Open source ↗](https://www.bseindia.com/xml-data/corpfiling/AttachLive/8451d2a5-e2e4-4719-80b9-5564e09f45ae.pdf)
 
 ---
 
-### ACC Ltd: Scheme of arrangement
+### Ramkrishna Forgings Ltd: Joint venture
 **MA** · India · ✓ Verified
 
-Intimation of Record Date in the Matter of Scheme of Amalgamation of ACC Limited with Ambuja Cements Limited
+We wish to inform you that Ramkrishna Titagarh Rail Wheels Limited, Joint Venture of the Company, has successfully commenced commercial production with effect from today i.e 1 January, 2027
 
-[Open source ↗](https://www.bseindia.com/xml-data/corpfiling/AttachLive/4452c003-cde6-439e-999d-56d6eeed2f58.pdf)
+[Open source ↗](https://www.bseindia.com/xml-data/corpfiling/AttachLive/e3b5fd64-a030-4619-8b1c-ac91e10b3ee9.pdf)
 
 ---
 
-### Ambuja Cements Ltd: Scheme of arrangement
+### BASF India Ltd: Scheme of arrangement
 **MA** · India · ✓ Verified
 
-Effectiveness of Scheme of Amalgamation of Orient Cement Limited with Ambuja Cements Limited
+Intimation of Reconstitution of Board of BASF Agricultural Solutions India Limited pursuant to the effectiveness of the Scheme of Arrangement.
 
-[Open source ↗](https://www.bseindia.com/xml-data/corpfiling/AttachLive/6863ce6d-4604-42a7-a15e-8c6f6291706b.pdf)
+[Open source ↗](https://www.bseindia.com/xml-data/corpfiling/AttachLive/f2f3bf6e-c743-4c2a-91e9-d1ec4ee06f75.pdf)
 
 ---
 
-### Ambuja Cements Ltd: Scheme of arrangement
+### BASF India Ltd: Scheme of arrangement
 **MA** · India · ✓ Verified
 
-Intimation of Record Date in the matter of Scheme of Amalgamation of Orient Cement Limited with Ambuja Cements Limited
+Intimation of Record Date for determining the Eligible Shareholders to whom the Equity Shares of BASF Agricultural Solutions India Limited shall be allotted pursuant to the Scheme of Arrangement.
 
-[Open source ↗](https://www.bseindia.com/xml-data/corpfiling/AttachLive/e23eb4c7-55e4-4c0d-b7df-679d4e84fef7.pdf)
+[Open source ↗](https://www.bseindia.com/xml-data/corpfiling/AttachLive/6384d81b-9404-4498-a003-f40e5cb1f012.pdf)
 
 ---
 
-### Orient Cement Limited: Record Date
+### Sudarshan Colorants India Limited: Acquisition
 **MA** · India · ✓ Verified
 
-Orient Cement Limited has informed the Exchange about Intimation of Record Date in the matter of Scheme of Amalgamation of Orient Cement Limited with Ambuja Cements Limited
+Sudarshan Colorants India Limited has informed the Exchange about Acquisition
 
-[Open source ↗](https://nsearchives.nseindia.in/corporate/ORIENTCEM_01012027011648_OCL_EffectivenessofScheme.pdf)
+[Open source ↗](https://nsearchives.nseindia.in/corporate/CLNINDIA_01012027104140_SCILCHS87PROJECTTELL.pdf)
 
 ---
 
-### Orient Cement Ltd: Scheme of arrangement
+### Sudarshan Chemical Industries Limited: Acquisition (including agreement to acquire)
 **MA** · India · ✓ Verified
 
-Effectiveness of Scheme of Amalgamation of Orient Cement Limited with Ambuja Cements Limited
+SUDARSHAN CHEMICAL INDUSTRIES LIMITED has informed the Exchange regarding Acquisition (including agreement to acquire)
 
-[Open source ↗](https://www.bseindia.com/xml-data/corpfiling/AttachLive/50691a70-d3e4-4e50-a3cf-295ff6d3e530.pdf)
+[Open source ↗](https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_1219_WebXMLFile_20270101_104207445.xml)
 
 ---
 
-### Orient Cement Ltd: Scheme of arrangement
+### Sudarshan Chemical Industries Limited: Acquisition
 **MA** · India · ✓ Verified
 
-Intimation of Record Date in the matter of Scheme of Amalgamation of Orient Cement Limited with Ambuja Cements Limited
+Sudarshan Chemical Industries Limited has informed the Exchange about Acquisition
 
-[Open source ↗](https://www.bseindia.com/xml-data/corpfiling/AttachLive/9bcbd048-bf5e-4af2-9fa9-2aa0669041d5.pdf)
+[Open source ↗](https://nsearchives.nseindia.in/corporate/SUDARSCHEM_01012027103925_SEIntimationPeojectTell01012027Signed.pdf)
 
 ---
 
-### ELP advises MedPlus on ₹129 crore share buyback
-**MA** · ₹129 cr · India · Reported
+### BASF India Ltd: Scheme of arrangement
+**MA** · India · ✓ Verified
 
-MedPlus Health Services Limited has made a buyback of 20,91,722 equity shares of the Company aggregating to ₹129.83 crore. Economic Laws Practice advised MedPlus and Nuvama Wealth Management Limited, the manager to the buyback.
+Intimation of Record Date for determining the Eligible Shareholders to whom the Equity Shares of BASF Agricultural Solutions India Limited would be allotted pursuant to the Scheme of Arrangement.
 
-[Open source ↗](https://www.barandbench.com/law-firms/dealstreet/elp-advises-medplus-on-129-crore-share-buyback)
+[Open source ↗](https://www.bseindia.com/xml-data/corpfiling/AttachLive/9c16f3de-c443-434d-9897-159dd4496e81.pdf)
+
+---
+
+### Sudarshan Chemical Industries Ltd: Acquisition
+**MA** · India · ✓ Verified
+
+Completion of Acquisition by a Step-Down Subsidiary of the Company
+
+[Open source ↗](https://www.bseindia.com/xml-data/corpfiling/AttachLive/d6d2f8d7-7fee-4532-95f4-cbd960833855.pdf)
+
+---
+
+### BASF India Ltd: Scheme of arrangement
+**MA** · India · ✓ Verified
+
+Intimation of the Effective and Appointed date of the Scheme of Arrangement amongst BASF India Limited and BASF Agricultural Solutions India Limited and its shareholders in respect of the Demerger of Agricultural Solutions Business.
+
+[Open source ↗](https://www.bseindia.com/xml-data/corpfiling/AttachLive/c17af62b-ba43-44b3-b1bc-923a0230afd3.pdf)
+
+---
+
+### Affle 3I Ltd: Acquisition
+**MA** · India · ✓ Verified
+
+Please find attached an intimation regarding update on acquisition of perion Network Ltd.
+
+[Open source ↗](https://www.bseindia.com/xml-data/corpfiling/AttachLive/499599fd-f16a-4073-b6bb-b6d61b8041d6.pdf)
+
+---
+
+### Affle 3i Limited: Acquisition
+**MA** · India · ✓ Verified
+
+Affle 3i Limited has informed the Exchange about update on acquisition of Perion Network Ltd
+
+[Open source ↗](https://nsearchives.nseindia.in/corporate/AFFLE_01012027080558_Stockexchangeintimation_Perion_Shareholder_approval_Jan_2027.pdf)
+
+---
+
+### TAC Infosec Limited: Acquisition
+**MA** · India · ✓ Verified
+
+TAC Infosec Limited has informed the Exchange about Updates with related to Acquisition.
+
+[Open source ↗](https://nsearchives.nseindia.in/corporate/TAC_01012027061718_Acq_update.pdf)
+
+---
+
+### Colinz Laboratories Ltd: Exchange announcement
+**IPO** · India · ✓ Verified
+
+Dear Sir, Please find the attached Certficate of Non Applicability of Material Deviation or Variation for proceeds of Public Issue, Right Issue and such other issues covered under this regulation. Kindly take the same on records.
+
+[Open source ↗](https://www.bseindia.com/xml-data/corpfiling/AttachLive/f83f112f-4b73-4a26-9a1c-28d2e781cfd5.pdf)
 
 ---
 

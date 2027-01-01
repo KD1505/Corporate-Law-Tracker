@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T22:51:30.994Z",
-  "totalExceptions": 1793,
+  "generatedAt": "2027-01-01T07:48:59.924Z",
+  "totalExceptions": 1803,
   "queued": 500,
   "note": "A bounded editor review queue, not a claim that all flagged entries have been manually checked.",
   "items": [
@@ -4638,6 +4638,106 @@
       ]
     },
     {
+      "id": "NSE-rss-86106ad2566d94b9af0c2a",
+      "headline": "Sahajanand Medical Technologies Limited: Acquisition (including agreement to acquire)",
+      "kind": "needs-research",
+      "importance": "lo",
+      "score": 13,
+      "reasons": [
+        "The filing notice names a type of event but gives no details of it"
+      ]
+    },
+    {
+      "id": "NSE-rss-f54c60c44db0e6d8cef9a4",
+      "headline": "BASF India Limited: De-merger",
+      "kind": "needs-research",
+      "importance": "lo",
+      "score": 13,
+      "reasons": [
+        "The filing notice names a type of event but gives no details of it"
+      ]
+    },
+    {
+      "id": "NSE-rss-daaf227b4012f7a02a8971",
+      "headline": "Sudarshan Colorants India Limited: Acquisition (including agreement to acquire)",
+      "kind": "needs-research",
+      "importance": "lo",
+      "score": 13,
+      "reasons": [
+        "The filing notice names a type of event but gives no details of it"
+      ]
+    },
+    {
+      "id": "BSE-rss-8911dd3257338d32649231",
+      "headline": "Sudarshan Colorants India Ltd: Acquisition",
+      "kind": "needs-research",
+      "importance": "lo",
+      "score": 13,
+      "reasons": [
+        "Generic filing headline without material transaction facts"
+      ]
+    },
+    {
+      "id": "NSE-rss-4823492e8abef5b8739f57",
+      "headline": "Sudarshan Colorants India Limited: Acquisition",
+      "kind": "needs-research",
+      "importance": "lo",
+      "score": 13,
+      "reasons": [
+        "The filing notice names a type of event but gives no details of it"
+      ]
+    },
+    {
+      "id": "NSE-rss-0a22fc69ae32f98adbe0c9",
+      "headline": "Sudarshan Chemical Industries Limited: Acquisition (including agreement to acquire)",
+      "kind": "needs-research",
+      "importance": "lo",
+      "score": 13,
+      "reasons": [
+        "The filing notice names a type of event but gives no details of it"
+      ]
+    },
+    {
+      "id": "NSE-rss-27e0457da07de0f5996584",
+      "headline": "Sudarshan Chemical Industries Limited: Acquisition",
+      "kind": "needs-research",
+      "importance": "lo",
+      "score": 13,
+      "reasons": [
+        "The filing notice names a type of event but gives no details of it"
+      ]
+    },
+    {
+      "id": "BSE-rss-cb10fd7fef4d3ca9cce6db",
+      "headline": "Sudarshan Chemical Industries Ltd: Acquisition",
+      "kind": "needs-research",
+      "importance": "lo",
+      "score": 13,
+      "reasons": [
+        "Generic filing headline without material transaction facts"
+      ]
+    },
+    {
+      "id": "NSE-rss-ed929e074c364812a8a141",
+      "headline": "Affle 3i Limited: Acquisition",
+      "kind": "needs-research",
+      "importance": "lo",
+      "score": 13,
+      "reasons": [
+        "Generic filing headline without material transaction facts"
+      ]
+    },
+    {
+      "id": "NSE-rss-196f5a73fb7931a87739b3",
+      "headline": "TAC Infosec Limited: Acquisition",
+      "kind": "needs-research",
+      "importance": "lo",
+      "score": 13,
+      "reasons": [
+        "Generic filing headline without material transaction facts"
+      ]
+    },
+    {
       "id": "NSE-rss-ae89931428b7f5c89e17b8",
       "headline": "NDL Ventures Limited: Scheme of Arrangement",
       "kind": "needs-research",
@@ -4905,106 +5005,6 @@
       "score": 13,
       "reasons": [
         "Broad exchange update lacks a specific evidenced economic transaction or closing"
-      ]
-    },
-    {
-      "id": "nse-PVRINOX-18-Dec-2026114255",
-      "headline": "PVR INOX Limited: Press Release",
-      "kind": "needs-research",
-      "importance": "lo",
-      "score": 13,
-      "reasons": [
-        "Broad exchange update lacks a specific evidenced economic transaction or closing"
-      ]
-    },
-    {
-      "id": "nse-TVSMOTOR-18-Dec-2026111524",
-      "headline": "TVS Motor Company Limited: Acquisition",
-      "kind": "needs-research",
-      "importance": "lo",
-      "score": 13,
-      "reasons": [
-        "The filing notice names a type of event but gives no details of it"
-      ]
-    },
-    {
-      "id": "nse-PCJEWELLER-18-Dec-2026101923",
-      "headline": "PC Jeweller Limited: Acquisition",
-      "kind": "needs-research",
-      "importance": "lo",
-      "score": 13,
-      "reasons": [
-        "The filing notice names a type of event but gives no details of it"
-      ]
-    },
-    {
-      "id": "nse-GABRIEL-17-Dec-2026221446",
-      "headline": "Gabriel India Limited: Acquisition",
-      "kind": "needs-research",
-      "importance": "lo",
-      "score": 13,
-      "reasons": [
-        "Generic filing headline without material transaction facts"
-      ]
-    },
-    {
-      "id": "nse-SHALPAINTS-17-Dec-2026215406",
-      "headline": "Shalimar Paints Limited: Press Release",
-      "kind": "needs-research",
-      "importance": "lo",
-      "score": 13,
-      "reasons": [
-        "Broad exchange update lacks a specific evidenced economic transaction or closing"
-      ]
-    },
-    {
-      "id": "nse-SHALPAINTS-17-Dec-2026212536",
-      "headline": "Shalimar Paints Limited: Acquisition",
-      "kind": "needs-research",
-      "importance": "lo",
-      "score": 13,
-      "reasons": [
-        "The filing notice names a type of event but gives no details of it"
-      ]
-    },
-    {
-      "id": "nse-JIOFIN-17-Dec-2026182753",
-      "headline": "Jio Financial Services Limited: Acquisition",
-      "kind": "needs-research",
-      "importance": "lo",
-      "score": 13,
-      "reasons": [
-        "Generic filing headline without material transaction facts"
-      ]
-    },
-    {
-      "id": "nse-AIAENG-17-Dec-2026182000",
-      "headline": "AIA Engineering Limited: Acquisition",
-      "kind": "needs-research",
-      "importance": "lo",
-      "score": 13,
-      "reasons": [
-        "Generic filing headline without material transaction facts"
-      ]
-    },
-    {
-      "id": "nse-SUDARCOLOR-17-Dec-2026180146",
-      "headline": "Sudarshan Colorants India Limited: Acquisition",
-      "kind": "needs-research",
-      "importance": "lo",
-      "score": 13,
-      "reasons": [
-        "The filing notice names a type of event but gives no details of it"
-      ]
-    },
-    {
-      "id": "nse-VSTTILLERS-17-Dec-2026173601",
-      "headline": "V.S.T Tillers Tractors Limited: Acquisition",
-      "kind": "needs-research",
-      "importance": "lo",
-      "score": 13,
-      "reasons": [
-        "Generic filing headline without material transaction facts"
       ]
     }
   ]
