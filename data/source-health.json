@@ -1,26 +1,34 @@
 {
   "version": 2,
-  "asOf": "2027-01-01T07:43:48.880Z",
+  "asOf": "2027-01-01T22:51:23.077Z",
   "monitors": [
     {
       "source": "NSE",
       "kind": "official announcement RSS feed (current day only)",
       "status": "responding; earlier days incomplete",
-      "lastAttempt": "2027-01-01T07:43:48.346Z",
-      "lastSuccess": "2027-01-01T07:43:48.346Z",
-      "newestAnnouncement": "2027-01-01T07:41:46.000Z",
-      "recentQualifyingRecords": 23,
-      "recordsInBatch": 23,
-      "contentFreshnessProven": true,
+      "lastAttempt": "2027-01-01T22:51:22.681Z",
+      "lastSuccess": "2027-01-01T22:51:22.681Z",
+      "newestAnnouncement": null,
+      "recentQualifyingRecords": 0,
+      "recordsInBatch": 0,
+      "contentFreshnessProven": false,
       "error": null,
       "days": [
+        {
+          "date": "2027-01-02",
+          "reads": 1,
+          "succeeded": 1,
+          "readThroughIST": "04:21",
+          "announcementsListed": 0,
+          "status": "in progress"
+        },
         {
           "date": "2027-01-01",
           "reads": 1,
           "succeeded": 1,
           "readThroughIST": "13:13",
           "announcementsListed": 644,
-          "status": "in progress"
+          "status": "partial"
         },
         {
           "date": "2026-12-31",
@@ -61,14 +69,6 @@
           "readThroughIST": null,
           "announcementsListed": 0,
           "status": "not collected"
-        },
-        {
-          "date": "2026-12-26",
-          "reads": 0,
-          "succeeded": 0,
-          "readThroughIST": null,
-          "announcementsListed": 0,
-          "status": "not collected"
         }
       ]
     },
@@ -76,21 +76,29 @@
       "source": "BSE",
       "kind": "official announcement RSS feed (current day only)",
       "status": "responding; earlier days incomplete",
-      "lastAttempt": "2027-01-01T07:43:48.348Z",
-      "lastSuccess": "2027-01-01T07:43:48.348Z",
-      "newestAnnouncement": "2027-01-01T07:41:45.000Z",
-      "recentQualifyingRecords": 36,
-      "recordsInBatch": 36,
+      "lastAttempt": "2027-01-01T22:51:22.682Z",
+      "lastSuccess": "2027-01-01T22:51:22.682Z",
+      "newestAnnouncement": "2027-01-01T20:39:34.000Z",
+      "recentQualifyingRecords": 4,
+      "recordsInBatch": 4,
       "contentFreshnessProven": true,
       "error": null,
       "days": [
+        {
+          "date": "2027-01-02",
+          "reads": 1,
+          "succeeded": 1,
+          "readThroughIST": "04:21",
+          "announcementsListed": 22,
+          "status": "in progress"
+        },
         {
           "date": "2027-01-01",
           "reads": 1,
           "succeeded": 1,
           "readThroughIST": "13:13",
           "announcementsListed": 9445,
-          "status": "in progress"
+          "status": "partial"
         },
         {
           "date": "2026-12-31",
@@ -131,14 +139,6 @@
           "readThroughIST": null,
           "announcementsListed": 0,
           "status": "not collected"
-        },
-        {
-          "date": "2026-12-26",
-          "reads": 0,
-          "succeeded": 0,
-          "readThroughIST": null,
-          "announcementsListed": 0,
-          "status": "not collected"
         }
       ]
     },
@@ -146,18 +146,18 @@
       "source": "RBI",
       "kind": "official RSS feed",
       "status": "failed",
-      "lastAttempt": "2027-01-01T07:43:49.295Z",
+      "lastAttempt": "2027-01-01T22:51:23.658Z",
       "lastSuccess": "2026-12-30T22:53:27.465Z",
       "newestAnnouncement": "2026-12-29T10:55:00.000Z",
-      "error": "HTTP 404"
+      "error": "Response was not an RSS feed"
     },
     {
       "source": "SEBI",
       "kind": "official RSS feed",
       "status": "responding",
-      "lastAttempt": "2027-01-01T07:43:50.619Z",
-      "lastSuccess": "2027-01-01T07:43:50.619Z",
-      "newestAnnouncement": "2026-12-30T18:30:00.000Z",
+      "lastAttempt": "2027-01-01T22:51:25.769Z",
+      "lastSuccess": "2027-01-01T22:51:25.769Z",
+      "newestAnnouncement": "2026-12-31T18:30:00.000Z",
       "error": null
     },
     {

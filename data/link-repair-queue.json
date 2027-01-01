@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2027-01-01T07:48:59.943Z",
+  "generatedAt": "2027-01-01T22:55:37.466Z",
   "sourceCheckAt": "2027-01-01",
-  "flaggedURLs": 73,
-  "queuedURLs": 73,
+  "flaggedURLs": 72,
+  "queuedURLs": 72,
   "note": "Historical automated 404/410 observations require independent reconfirmation, especially on regulator websites.",
   "items": [
     {
@@ -138,6 +138,14 @@
       "maxPriority": 36
     },
     {
+      "url": "https://www.barandbench.com/law-firms/dealstreet/cyril-amarchand-mangaldas-jsa-khaitan-co-act-on-atomberg-450-crore-proposed-ipo",
+      "httpStatus": 404,
+      "affectedRecords": [
+        "cyril-amarchand-mangaldas-jsa-khaitan-co-act-on-atomberg-450-crore-proposed-ipo"
+      ],
+      "maxPriority": 35
+    },
+    {
       "url": "https://www.nseindia.com/corporates/listing_company_info/cActions.jsp?symbol=JSWENERGY",
       "httpStatus": 404,
       "affectedRecords": [
@@ -259,14 +267,6 @@
       "maxPriority": 23
     },
     {
-      "url": "https://www.nseindia.com/corporates/listscrip.jsp?symbol=KPIGREEN",
-      "httpStatus": 404,
-      "affectedRecords": [
-        "nse-KPIGREEN-24-Aug-2026121808"
-      ],
-      "maxPriority": 21
-    },
-    {
       "url": "https://www.bseindia.com/xml-data/corpfactsheet/KSHITIJPOL_18082026_RightsIssue.pdf",
       "httpStatus": 404,
       "affectedRecords": [
@@ -379,15 +379,6 @@
         "nse-WAAREERTL-18-Jun-2026144959"
       ],
       "maxPriority": 21
-    },
-    {
-      "url": "https://nsearchives.nseindia.com/corporate/DPSCLTD_24082026213702_Intimationofpostponementof5thCOCMeetingtoSE24082026.pdf",
-      "httpStatus": 404,
-      "affectedRecords": [
-        "nse-DPSCLTD-24-Aug-2026213724",
-        "nse-DPSCLTD-24-Aug-2026213724"
-      ],
-      "maxPriority": 17
     },
     {
       "url": "https://www.nseindia.com/regulations/listing-regulations.html",
