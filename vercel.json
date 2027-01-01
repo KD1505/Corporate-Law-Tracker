@@ -10,6 +10,9 @@
     },
     "api/email-daily.mjs": {
       "includeFiles": "{uk/updates.json,uk/data.json,engine/uk/follow/weekly/*.json}"
+    },
+    "api/pass.mjs": {
+      "includeFiles": "engine/uk/season-pass/{assets,sample}/**"
     }
   },
   "crons": [
@@ -177,6 +180,16 @@
           "value": "public, max-age=0, must-revalidate"
         }
       ]
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/pass",
+      "destination": "/api/pass?__path="
+    },
+    {
+      "source": "/pass/:path*",
+      "destination": "/api/pass?__path=:path*"
     }
   ]
 }

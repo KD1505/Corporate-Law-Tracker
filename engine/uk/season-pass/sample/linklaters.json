@@ -1,0 +1,881 @@
+{
+ "schema": 1,
+ "firm": {
+  "id": "linklaters",
+  "name": "Linklaters"
+ },
+ "access": "sample",
+ "status": "draft",
+ "lastChecked": "2026-12-29",
+ "summary": "Four mandates from 2026 that show Linklaters acting for a bidder, a blocked buyer, two sellers and a group of lenders. Together they let you talk about four different client positions.",
+ "interview": [
+  {
+   "label": "confirmed",
+   "text": "The firm describes a short online form, an untimed Capp assessment that usually takes 70 to 90 minutes, and an untimed Watson Glaser critical thinking test.",
+   "source": "ll_apply",
+   "locator": "Application stages"
+  },
+  {
+   "label": "confirmed",
+   "text": "Selected candidates are invited to an interview day, with an online chat with the recruitment team beforehand.",
+   "source": "ll_apply",
+   "locator": "Assessment centre"
+  },
+  {
+   "label": "confirmed",
+   "text": "The Watson Glaser test must be completed within five days of submitting the Capp assessment.",
+   "source": "ll_apply",
+   "locator": "Watson Glaser section"
+  },
+  {
+   "label": "not-disclosed",
+   "text": "The page we read had no date on it. Check your invitation, because it overrides anything here."
+  }
+ ],
+ "sources": {
+  "seg_ll": {
+   "publisher": "Linklaters",
+   "title": "Linklaters advises Prologis on its recommended offer for SEGRO plc",
+   "url": "https://www.linklaters.com/about-us/news-and-deals/deals/2026/august/linklaters-advises-prologis-on-its-recommended-offer-for-segro-plc",
+   "rights": "firm-page"
+  },
+  "seg_pld": {
+   "publisher": "Prologis",
+   "title": "Prologis announces recommended acquisition of SEGRO plc",
+   "url": "https://ir.prologis.com/news-events/press-releases/detail/1049/prologis-announces-recommended-acquisition-of-segro-plc",
+   "rights": "issuer-page"
+  },
+  "seg_q3": {
+   "publisher": "SEGRO",
+   "title": "Q3 2026 trading update",
+   "url": "https://www.segro.com/en/investors/financial-results-centre/q3-trading-update",
+   "rights": "issuer-page"
+  },
+  "seg_cma": {
+   "publisher": "Competition and Markets Authority",
+   "title": "Prologis / SEGRO merger inquiry",
+   "url": "https://www.gov.uk/cma-cases/prologis-slash-segro-merger-inquiry",
+   "rights": "ogl"
+  },
+  "nex_ll": {
+   "publisher": "Linklaters",
+   "title": "Linklaters advises nexfibre",
+   "url": "https://www.linklaters.com/en/about-us/news-and-deals/deals/2026/february/linklaters-advises-nexfibre",
+   "rights": "firm-page"
+  },
+  "nex_sum": {
+   "publisher": "Competition and Markets Authority",
+   "title": "nexfibre / Substantial: summary of final report, 14 December 2026",
+   "url": "https://assets.publishing.service.gov.uk/media/6b1f8b0432c9f5eec411eefd/final_report_summary.pdf",
+   "rights": "ogl"
+  },
+  "nex_case": {
+   "publisher": "Competition and Markets Authority",
+   "title": "nexfibre / Substantial merger inquiry",
+   "url": "https://www.gov.uk/cma-cases/nexfibre-slash-substantial-merger-inquiry",
+   "rights": "ogl"
+  },
+  "nex_pr": {
+   "publisher": "Competition and Markets Authority",
+   "title": "nexfibre / Substantial merger blocked over broadband price rise concerns",
+   "url": "https://www.gov.uk/government/news/nexfibre-substantial-merger-blocked-over-broadband-price-rise-concerns",
+   "rights": "ogl"
+  },
+  "nex_isp": {
+   "publisher": "ISPreview",
+   "title": "Nexfibre launch UK legal fight over rejection of £2bn Netomnia broadband deal",
+   "url": "https://ispreview.co.uk/index.php/2026/12/nexfibre-launch-legal-uk-fight-over-rejection-of-2bn-netomnia-broadband-deal.html",
+   "rights": "news-report"
+  },
+  "cat25": {
+   "publisher": "legislation.gov.uk",
+   "title": "Competition Appeal Tribunal Rules 2015, rule 25",
+   "url": "https://www.legislation.gov.uk/uksi/2015/1648/rule/25",
+   "rights": "ogl"
+  },
+  "ea120": {
+   "publisher": "legislation.gov.uk",
+   "title": "Enterprise Act 2002, section 120",
+   "url": "https://www.legislation.gov.uk/ukpga/2002/40/section/120",
+   "rights": "ogl"
+  },
+  "ca899": {
+   "publisher": "legislation.gov.uk",
+   "title": "Companies Act 2006, section 899",
+   "url": "https://www.legislation.gov.uk/ukpga/2006/46/section/899",
+   "rights": "ogl"
+  },
+  "abp_ll": {
+   "publisher": "Linklaters",
+   "title": "Linklaters advises CPP Investments and OMERS on Associated British Ports sale",
+   "url": "https://www.linklaters.com/about-us/news-and-deals/deals/2026/october/linklaters-advises-cpp-investments-and-omers-on-associated-british-ports-sale",
+   "rights": "firm-page"
+  },
+  "abp_ifm": {
+   "publisher": "IFM Investors",
+   "title": "CPP Investments and OMERS reach agreement to sell entire stakes in Associated British Ports",
+   "url": "https://www.ifminvestors.com/asia/news--insights/media-centre/cpp-investments-and-omers-reach-agreement-to-sell-entire-stakes-in-associated-british-ports-to-a-fund-managed-by-ifm-investors/",
+   "rights": "issuer-page"
+  },
+  "el_ll": {
+   "publisher": "Linklaters",
+   "title": "Linklaters advises the lenders on the financing of PAI's acquisition of ELEMIS from L'OCCITANE",
+   "url": "https://www.linklaters.com/about-us/news-and-deals/deals/2026/november/linklaters-advises-the-lenders-on-the-financing-of-pais-acquisition-of-elemis-from-loccitane",
+   "rights": "firm-page"
+  },
+  "el_pai": {
+   "publisher": "PAI Partners",
+   "title": "L'OCCITANE Group and PAI Partners announce agreement for PAI to acquire ELEMIS",
+   "url": "https://www.paipartners.com/mediaitem/loccitane-group-and-pai-partners-announce-agreement-for-pai-to-acquire-elemis/",
+   "rights": "issuer-page"
+  },
+  "ll_apply": {
+   "publisher": "Linklaters",
+   "title": "Early careers application process",
+   "url": "https://careers.linklaters.com/en/early-careers/your-application",
+   "rights": "firm-page"
+  }
+ },
+ "mandates": [
+  {
+   "id": "segro",
+   "title": "Prologis / SEGRO",
+   "type": "Public takeover, share-for-share",
+   "client": "Prologis (the bidder)",
+   "role": "Adviser to the bidder on its recommended share offer. Linklaters names Corporate, Antitrust & Foreign Investment, Employment & Incentives and Banking teams.",
+   "status": "Agreed and approved by SEGRO shareholders. Not completed. Waiting on conditions, including competition review.",
+   "value": {
+    "text": "£14bn, as stated by Linklaters",
+    "source": "seg_ll",
+    "locator": "Opening summary"
+   },
+   "commercialPoint": "Prologis is paying mainly in its own shares, at a fixed ratio. That saves it from raising £14bn in cash, but it passes market risk to SEGRO's shareholders: if Prologis shares fall before completion, so does what they receive. The partial cash alternative softens that for investors who want certainty, and the cap on it protects Prologis's balance sheet. The long wait matters too. With completion expected in the first half of 2027, both companies must keep running separately, keep tenants and staff, and get through competition review. A bidder's lawyers therefore spend as much effort on conditions and conduct between signing and closing as on price.",
+   "claims": [
+    {
+     "label": "confirmed",
+     "text": "Linklaters advised Prologis on its recommended share offer, with a partial cash alternative, for SEGRO.",
+     "source": "seg_ll",
+     "locator": "Opening summary"
+    },
+    {
+     "label": "confirmed",
+     "text": "SEGRO shareholders are to receive 0.0920 new Prologis shares for each SEGRO share.",
+     "source": "seg_pld",
+     "locator": "Offer terms"
+    },
+    {
+     "label": "confirmed",
+     "text": "The partial cash alternative is priced at a fixed 1,031.7 pence per SEGRO share. Holders can take 25% of that price in cash. They can ask for more, but requests are scaled back if the total goes over a cap of about £3.5bn.",
+     "source": "seg_pld",
+     "locator": "Partial cash alternative"
+    },
+    {
+     "label": "confirmed",
+     "text": "SEGRO says its shareholders approved the scheme at the Court Meeting and General Meeting on 28 September 2026.",
+     "source": "seg_q3",
+     "locator": "Key highlights"
+    },
+    {
+     "label": "confirmed",
+     "text": "The CMA invited comments from 27 October to 10 November 2026. Its page says it has not yet launched its formal investigation.",
+     "source": "seg_cma",
+     "locator": "Phase 1, invitation to comment",
+     "anchor": "has not yet launched its formal investigation"
+    },
+    {
+     "label": "confirmed",
+     "text": "Prologis expects the deal to close in the first half of 2027.",
+     "source": "seg_pld",
+     "locator": "Expected timing"
+    },
+    {
+     "label": "analysis",
+     "text": "A fixed exchange ratio gives certainty about the number of shares, not their value."
+    },
+    {
+     "label": "analysis",
+     "text": "Competition review of warehouses is likely to look at local areas, because a retailer that needs space near London cannot use a site far away."
+    },
+    {
+     "label": "not-disclosed",
+     "text": "What competition concerns, if any, the CMA has. It has published no findings."
+    },
+    {
+     "label": "not-disclosed",
+     "text": "Linklaters' fees, and which clauses were hardest to negotiate."
+    }
+   ],
+   "dontSay": [
+    "\"The deal has completed.\" It had not when this pack was checked.",
+    "\"The CMA is investigating.\" Say it has asked for comments and has not opened Phase 1."
+   ]
+  },
+  {
+   "id": "nexfibre",
+   "title": "nexfibre / Substantial",
+   "type": "UK merger control, Phase 2",
+   "client": "nexfibre and its investors: InfraVia, Liberty Global and Telefónica",
+   "role": "Adviser on the £2bn acquisition of Substantial Group, led by corporate and TMT partners with a cross-practice team.",
+   "status": "Blocked by the CMA on 14 December 2026. A court challenge has been reported.",
+   "value": {
+    "text": "£2bn acquisition, as stated by Linklaters",
+    "source": "nex_ll",
+    "locator": "Opening summary"
+   },
+   "commercialPoint": "The buyers said scale would create a stronger rival to Openreach and unlock investment. The CMA asked a different question: what would have happened without the deal? It decided that CityFibre would probably have bought Substantial and opened the network to other providers. Against that alternative, the merger removed a competitor. For a client, the lesson is about the sale process as well as the law. A losing bidder's interest, and the emails exchanged with it, can become the evidence that defeats the winning deal. The buyers offered no remedy, so the CMA's only consultation was on prohibition. Regulatory risk should be priced, and shared in the contract, before signing.",
+   "claims": [
+    {
+     "label": "confirmed",
+     "text": "Linklaters advised nexfibre and its investors, InfraVia, Liberty Global and Telefónica, on the £2bn acquisition of Substantial Group.",
+     "source": "nex_ll",
+     "locator": "Opening summary"
+    },
+    {
+     "label": "confirmed",
+     "text": "The CMA decided to prohibit the transaction.",
+     "source": "nex_sum",
+     "locator": "Paragraph 6",
+     "anchor": "has decided to prohibit the Transaction"
+    },
+    {
+     "label": "confirmed",
+     "text": "It found a substantial lessening of competition in the wholesale supply of fixed broadband services.",
+     "source": "nex_sum",
+     "locator": "Paragraph 4",
+     "anchor": "the wholesale supply of fixed broadband services"
+    },
+    {
+     "label": "confirmed",
+     "text": "The CMA's view was that, without this deal, the most likely outcome was that CityFibre would acquire Substantial.",
+     "source": "nex_sum",
+     "locator": "Paragraph 28",
+     "anchor": "the most likely counterfactual is an acquisition of Substantial by CityFibre"
+    },
+    {
+     "label": "confirmed",
+     "text": "The parties put forward no remedy proposals.",
+     "source": "nex_sum",
+     "locator": "Paragraph 5",
+     "anchor": "did not put forward any remedy proposals"
+    },
+    {
+     "label": "confirmed",
+     "text": "The CMA said its findings concern this acquisition and do not reflect any view on consolidation in the wider sector of smaller fibre networks.",
+     "source": "nex_sum",
+     "locator": "Paragraph 54",
+     "anchor": "do not reflect any view on consolidation in the wider altnet sector"
+    },
+    {
+     "label": "confirmed",
+     "text": "ISPreview reported on 23 December, citing Sky News, that nexfibre will seek judicial review at the Competition Appeal Tribunal. It said nexfibre had not officially confirmed this.",
+     "source": "nex_isp",
+     "locator": "Article dated 23 December 2026"
+    },
+    {
+     "label": "confirmed",
+     "text": "The Tribunal reviews merger decisions on the same principles as a court hearing a judicial review.",
+     "source": "ea120",
+     "locator": "Section 120(4)",
+     "anchor": "shall apply the same principles as would be applied by a court on an application for judicial review"
+    },
+    {
+     "label": "analysis",
+     "text": "A challenge has to show that the CMA made a legal error, acted unfairly or reached a view no reasonable authority could. Showing that another view was possible is not enough."
+    },
+    {
+     "label": "not-disclosed",
+     "text": "Whether an application has been filed, and on what grounds."
+    },
+    {
+     "label": "not-disclosed",
+     "text": "Whether Linklaters is acting on any challenge."
+    }
+   ],
+   "dontSay": [
+    "\"Linklaters lost.\" The regulator blocked the client's deal. Discuss the reasoning, and be tactful.",
+    "\"They have appealed.\" A challenge was reported, not confirmed, and it would be a review, not a full rehearing."
+   ]
+  },
+  {
+   "id": "abp",
+   "title": "Sale of 63.9% of Associated British Ports",
+   "type": "Infrastructure M&A",
+   "client": "CPP Investments and OMERS (the sellers)",
+   "role": "Adviser to both sellers, led by the London infrastructure M&A practice with antitrust and foreign investment, tax, financing, real estate and incentives specialists.",
+   "status": "Sale agreement announced 21 October 2026. Completion expected in the first half of 2027.",
+   "value": {
+    "text": "Not disclosed",
+    "source": "abp_ifm",
+    "locator": "Paragraph 1"
+   },
+   "commercialPoint": "Pension funds buy ports because the income is long term and linked to trade that has few alternatives. They sell when the asset has matured and the money can work harder elsewhere. CPP Investments said exactly that: the sale lets it recycle capital. For the sellers, a clean exit matters as much as price. They want few promises that survive closing, no money held back and no doubt that the buyer can complete. The buyer wants the opposite, because it is taking control of a business that handles about a quarter of UK seaborne trade. That importance also explains why approvals, not signing, decide the timetable.",
+   "claims": [
+    {
+     "label": "confirmed",
+     "text": "Linklaters advised CPP Investments and OMERS on selling their entire stakes in ABP to a fund managed by IFM Investors.",
+     "source": "abp_ll",
+     "locator": "Opening summary"
+    },
+    {
+     "label": "confirmed",
+     "text": "CPP Investments holds 33.9% and OMERS 30.0%.",
+     "source": "abp_ifm",
+     "locator": "Opening paragraphs"
+    },
+    {
+     "label": "confirmed",
+     "text": "Financial terms are not disclosed.",
+     "source": "abp_ifm",
+     "locator": "Paragraph 1"
+    },
+    {
+     "label": "confirmed",
+     "text": "CPP Investments said the sale lets it realise the value of a long-term investment and recycle capital into new opportunities.",
+     "source": "abp_ifm",
+     "locator": "Paragraph 4"
+    },
+    {
+     "label": "confirmed",
+     "text": "Completion is expected in the first half of 2027, subject to conditions including customary shareholder and regulatory approvals.",
+     "source": "abp_ifm",
+     "locator": "Paragraph 7"
+    },
+    {
+     "label": "confirmed",
+     "text": "Linklaters describes ABP as the UK's largest ports group, handling about 25% of UK seaborne trade.",
+     "source": "abp_ll",
+     "locator": "Description of ABP"
+    },
+    {
+     "label": "analysis",
+     "text": "Two sellers acting together must agree between themselves on price, timing and who bears which liability before they negotiate with the buyer."
+    },
+    {
+     "label": "not-disclosed",
+     "text": "The price. Press estimates exist, but the parties have not confirmed one."
+    },
+    {
+     "label": "not-disclosed",
+     "text": "Which regulators must approve the sale. The announcement does not name them."
+    }
+   ],
+   "dontSay": [
+    "\"It was a £10bn deal.\" The parties have not disclosed the price.",
+    "\"IFM bought ABP outright.\" The two stakes add up to 63.9%."
+   ]
+  },
+  {
+   "id": "elemis",
+   "title": "Financing PAI's purchase of ELEMIS",
+   "type": "Acquisition finance",
+   "client": "The lenders",
+   "role": "Adviser to the lenders backing PAI's bid, led by two leveraged finance partners.",
+   "status": "Acquisition agreed 4 November 2026. Closing expected in the first quarter of 2027.",
+   "value": {
+    "text": "Neither the price nor the size of the loan is disclosed",
+    "source": "el_ll",
+    "locator": "Whole notice"
+   },
+   "commercialPoint": "A private equity buyer borrows against the business it is buying, so the lenders are betting on ELEMIS's future cash rather than PAI's own balance sheet. For a skincare brand that makes brand strength, online sales and US growth central, because those produce the cash that pays the debt. The lenders' lawyers focus on three things: that the money is certain to be there at closing, that the lenders have security and ranking they can rely on, and that they get early warning if trading weakens. In a competitive auction the sponsor pushes back on all three, since a seller prefers a bidder whose funding has few conditions.",
+   "claims": [
+    {
+     "label": "confirmed",
+     "text": "Linklaters advised the lenders supporting PAI's bid to acquire ELEMIS.",
+     "source": "el_ll",
+     "locator": "First paragraph"
+    },
+    {
+     "label": "confirmed",
+     "text": "PAI has agreed to acquire ELEMIS from L'OCCITANE Group.",
+     "source": "el_pai",
+     "locator": "Paragraph 1"
+    },
+    {
+     "label": "confirmed",
+     "text": "Closing is expected in the first quarter of 2027, subject to customary regulatory approvals and closing conditions.",
+     "source": "el_pai",
+     "locator": "Paragraph 11"
+    },
+    {
+     "label": "confirmed",
+     "text": "PAI points to opportunities to speed up growth in the US.",
+     "source": "el_pai",
+     "locator": "Paragraph 6"
+    },
+    {
+     "label": "analysis",
+     "text": "Lender protections usually matter most in the years after closing, when growth plans meet actual trading."
+    },
+    {
+     "label": "not-disclosed",
+     "text": "The amount, type and terms of the loan, and the names of the lenders."
+    },
+    {
+     "label": "not-disclosed",
+     "text": "Whether this loan is private credit. Linklaters uses that phrase about its wider experience, not clearly about this loan."
+    }
+   ],
+   "dontSay": [
+    "\"Linklaters advised PAI.\" It advised the lenders, whose interests differ from PAI's.",
+    "\"The loan was private credit.\" The notice does not clearly say so."
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "l1",
+   "kind": "Deal discussion",
+   "question": "Tell us about a recent Linklaters deal that interested you.",
+   "tests": "Whether you know the firm's real role and can explain why a client cared.",
+   "outline": [
+    "Name the deal, the client and the role in one sentence: Linklaters acted for Prologis, the bidder, on its recommended offer for SEGRO.",
+    "Say what makes it interesting: payment mainly in shares at a fixed ratio of 0.0920, with a capped cash option.",
+    "Explain the consequence: SEGRO's investors carry the risk that Prologis shares move before closing.",
+    "Say where it stands: shareholders approved on 28 September; competition review and other conditions remain.",
+    "Finish with your own view on what you would watch next, and why."
+   ],
+   "marking": [
+    {
+     "marks": 2,
+     "text": "Names the client and the firm's exact role correctly"
+    },
+    {
+     "marks": 2,
+     "text": "States one precise, sourced term of the deal"
+    },
+    {
+     "marks": 3,
+     "text": "Explains what that term means for a party in money or risk"
+    },
+    {
+     "marks": 2,
+     "text": "Gives the current status without overstating it"
+    },
+    {
+     "marks": 1,
+     "text": "Ends with a view, not a summary"
+    }
+   ],
+   "trap": "Reciting the press release. Partners know the facts and want your reasoning.",
+   "followUp": "Why might SEGRO's board recommend shares instead of insisting on cash?",
+   "mandate": "segro"
+  },
+  {
+   "id": "l2",
+   "kind": "Commercial",
+   "question": "Why would a buyer pay in shares instead of cash?",
+   "tests": "Whether you can weigh funding, risk and control from both sides.",
+   "outline": [
+    "Buyer's side: keeps cash, avoids heavy borrowing, and shares the risk of overpaying with the target's investors.",
+    "Cost to the buyer: existing shareholders are diluted, and issuing shares suggests something about how the board values them.",
+    "Target's side: investors keep a stake in the combined business but lose certainty of value.",
+    "Use SEGRO: a fixed ratio plus a partial cash alternative shows how a deal can offer some of both.",
+    "Conclude with when cash is the better answer, for example when the target's investors distrust the buyer's share price."
+   ],
+   "marking": [
+    {
+     "marks": 3,
+     "text": "Gives at least two real advantages to the buyer"
+    },
+    {
+     "marks": 2,
+     "text": "Identifies dilution or signalling as a cost"
+    },
+    {
+     "marks": 3,
+     "text": "Explains value risk for the target's shareholders"
+    },
+    {
+     "marks": 2,
+     "text": "Applies the point to a real deal"
+    }
+   ],
+   "trap": "Saying shares are 'free'. They cost existing shareholders part of the company.",
+   "followUp": "How could the contract protect the target if the buyer's share price fell sharply?",
+   "mandate": "segro"
+  },
+  {
+   "id": "l3",
+   "kind": "Technical",
+   "question": "What does a scheme of arrangement need before it takes effect?",
+   "tests": "Whether you know the basic mechanism of most UK public takeovers.",
+   "outline": [
+    "It is a court-approved arrangement between a company and its shareholders.",
+    "Vote: a majority in number representing 75% in value of those voting at the court meeting.",
+    "Court: a judge must then sanction it. That is a real decision, not a formality.",
+    "Effect: once the court order reaches the registrar, it binds every shareholder, including those who voted against.",
+    "Commercial point: the bidder gets 100% in one step, but a large minority can block it."
+   ],
+   "marking": [
+    {
+     "marks": 3,
+     "text": "States both parts of the vote: majority in number and 75% in value"
+    },
+    {
+     "marks": 2,
+     "text": "Includes court sanction"
+    },
+    {
+     "marks": 2,
+     "text": "Says it binds those who voted against"
+    },
+    {
+     "marks": 2,
+     "text": "Explains why a bidder likes it"
+    },
+    {
+     "marks": 1,
+     "text": "Notes the risk of a blocking minority"
+    }
+   ],
+   "trap": "Saying 75% of all shareholders. The test is of those who vote.",
+   "followUp": "When might a bidder prefer a takeover offer to a scheme?",
+   "mandate": "segro"
+  },
+  {
+   "id": "l4",
+   "kind": "Regulatory",
+   "question": "Why did the CMA block nexfibre's purchase of Substantial?",
+   "tests": "Whether you can explain a regulator's reasoning fairly and simply.",
+   "outline": [
+    "Start with the finding: less competition in selling network access to broadband providers.",
+    "Explain the comparison: the CMA judged the deal against what would probably have happened without it.",
+    "Its answer was that CityFibre would have bought Substantial and offered the network to other providers.",
+    "So the deal left fewer independent networks in the areas where they overlapped.",
+    "Give the other side: the parties argued it would fund investment and create a stronger rival to Openreach. The CMA found those benefits limited."
+   ],
+   "marking": [
+    {
+     "marks": 2,
+     "text": "Identifies the wholesale market, not just 'broadband'"
+    },
+    {
+     "marks": 3,
+     "text": "Explains the comparison with what would have happened otherwise"
+    },
+    {
+     "marks": 2,
+     "text": "Names CityFibre's role in that comparison"
+    },
+    {
+     "marks": 2,
+     "text": "Presents the parties' argument fairly"
+    },
+    {
+     "marks": 1,
+     "text": "Uses plain language for technical terms"
+    }
+   ],
+   "trap": "Saying the CMA thinks fibre companies should never merge. Paragraph 54 of its summary says the finding reflects no view on wider consolidation.",
+   "followUp": "If you had advised the buyers at the start, what would you have warned them about?",
+   "mandate": "nexfibre"
+  },
+  {
+   "id": "l5",
+   "kind": "Judgement",
+   "question": "A client's deal has just been blocked. What are its options?",
+   "tests": "Calm, practical advice under pressure.",
+   "outline": [
+    "First establish the deadline. A challenge must be filed within four weeks of the decision.",
+    "Explain what a challenge can do: the Tribunal reviews whether the decision was lawful, and can send it back. It does not simply replace it.",
+    "Set out alternatives: end the deal, restructure it, or find another buyer.",
+    "Check the contract: who can walk away, by when, and whether a fee is payable.",
+    "Recommend a next step, balancing cost, delay and how strong the grounds are."
+   ],
+   "marking": [
+    {
+     "marks": 2,
+     "text": "Puts the time limit first"
+    },
+    {
+     "marks": 3,
+     "text": "Explains review as different from a rehearing"
+    },
+    {
+     "marks": 2,
+     "text": "Offers at least two alternatives to litigation"
+    },
+    {
+     "marks": 2,
+     "text": "Checks contractual rights and costs"
+    },
+    {
+     "marks": 1,
+     "text": "Ends with a recommendation"
+    }
+   ],
+   "trap": "Promising that an appeal will succeed, or treating it as a second chance to argue the facts.",
+   "followUp": "The client's chief executive wants to fight for reputational reasons. How do you respond?",
+   "mandate": "nexfibre"
+  },
+  {
+   "id": "l6",
+   "kind": "Commercial",
+   "question": "Why do pension funds invest in ports, and why would they sell one?",
+   "tests": "Whether you understand an investor's motives, not just the deal steps.",
+   "outline": [
+    "Why buy: long-lived assets, steady income and few substitutes suit long-term pension promises.",
+    "Why sell: the value has grown, the fund has too much in one asset, or new opportunities offer more.",
+    "Evidence: CPP Investments described the ABP sale as a way to recycle capital.",
+    "What the buyer sees: the same steady income, bought by a manager that also invests pension money.",
+    "Risk to mention: trade volumes, regulation and the cost of adapting ports to new energy industries."
+   ],
+   "marking": [
+    {
+     "marks": 3,
+     "text": "Links long-term income to long-term pension liabilities"
+    },
+    {
+     "marks": 3,
+     "text": "Gives a credible reason to sell"
+    },
+    {
+     "marks": 2,
+     "text": "Uses the ABP facts accurately"
+    },
+    {
+     "marks": 2,
+     "text": "Raises at least one real risk"
+    }
+   ],
+   "trap": "Quoting a price. The parties have not disclosed one.",
+   "followUp": "What would worry you most if you were advising the buyer?",
+   "mandate": "abp"
+  },
+  {
+   "id": "l7",
+   "kind": "Client role",
+   "question": "How does advising lenders differ from advising the buyer on the same deal?",
+   "tests": "Whether you can see one transaction from two positions.",
+   "outline": [
+    "The buyer wants the target. The lenders want to be repaid. That difference drives everything.",
+    "Lenders focus on certainty of repayment: security, ranking, information and limits on further borrowing.",
+    "The buyer wants freedom to run and grow the business, with few conditions on the money.",
+    "Use ELEMIS: Linklaters acted for the lenders, not for PAI.",
+    "Show the overlap: both need the deal to close, so negotiation is firm but aimed at the same date."
+   ],
+   "marking": [
+    {
+     "marks": 3,
+     "text": "States the different commercial aims clearly"
+    },
+    {
+     "marks": 3,
+     "text": "Names at least two lender protections and what they do"
+    },
+    {
+     "marks": 2,
+     "text": "Identifies Linklaters' client correctly"
+    },
+    {
+     "marks": 2,
+     "text": "Recognises the shared interest in closing"
+    }
+   ],
+   "trap": "Listing document names without saying what they protect.",
+   "followUp": "Why might lenders accept weaker protections in a competitive auction?",
+   "mandate": "elemis"
+  },
+  {
+   "id": "l8",
+   "kind": "Motivation",
+   "question": "Why Linklaters rather than another large City firm?",
+   "tests": "Specific evidence, honestly used.",
+   "outline": [
+    "Pick one real reason and support it with work you can discuss. Do not list five.",
+    "Example: this year's disclosed work shows public takeovers, infrastructure and lending from the same London office.",
+    "Connect it to you: a course, job or project that made you want that mix.",
+    "Show balance: say what you would want to learn more about on the scheme.",
+    "Avoid rankings and slogans. They fit every firm."
+   ],
+   "marking": [
+    {
+     "marks": 3,
+     "text": "Gives a reason that would not fit most rival firms"
+    },
+    {
+     "marks": 3,
+     "text": "Supports it with accurate evidence"
+    },
+    {
+     "marks": 3,
+     "text": "Connects it to your own experience"
+    },
+    {
+     "marks": 1,
+     "text": "Sounds like you, not a brochure"
+    }
+   ],
+   "trap": "Praising 'international work and great training'. Every candidate says it.",
+   "followUp": "Which of our deals would you least like to have worked on, and why?"
+  },
+  {
+   "id": "l9",
+   "kind": "Ethics and judgement",
+   "question": "You are a trainee and notice a mistake in a document that has already gone to the other side. What do you do?",
+   "tests": "Honesty, speed and sense of proportion.",
+   "outline": [
+    "Tell your supervisor straight away. Do not wait until you have a perfect solution.",
+    "Explain what is wrong, who has it, and what it could affect.",
+    "Offer a proposed fix, such as a corrected page and a short covering note, but let the supervisor decide.",
+    "Do not contact the other side on your own or quietly replace the file.",
+    "Afterwards, work out how it happened and change your checking routine."
+   ],
+   "marking": [
+    {
+     "marks": 3,
+     "text": "Raises it immediately"
+    },
+    {
+     "marks": 2,
+     "text": "Explains the possible effect clearly"
+    },
+    {
+     "marks": 2,
+     "text": "Suggests a fix without acting alone"
+    },
+    {
+     "marks": 2,
+     "text": "Is open about it"
+    },
+    {
+     "marks": 1,
+     "text": "Learns from it"
+    }
+   ],
+   "trap": "Saying you would fix it yourself so nobody is bothered.",
+   "followUp": "What if your supervisor tells you to ignore it?"
+  },
+  {
+   "id": "l10",
+   "kind": "Commercial awareness",
+   "question": "What is one trend that will affect our clients in the next year?",
+   "tests": "Whether you can link a wider trend to legal work.",
+   "outline": [
+    "Choose a trend you can support: competition review shaping whether deals happen.",
+    "Evidence: the CMA blocked nexfibre's purchase, while Prologis's offer for SEGRO is still waiting for review.",
+    "Effect on clients: longer gaps between signing and closing, more planning of remedies, tougher talks about who bears the risk.",
+    "Effect on the firm: competition lawyers are involved at the start, not after signing.",
+    "Give a balanced end: many deals still clear, and the CMA said it had no general view against fibre mergers."
+   ],
+   "marking": [
+    {
+     "marks": 2,
+     "text": "Chooses a specific trend"
+    },
+    {
+     "marks": 3,
+     "text": "Supports it with accurate, recent evidence"
+    },
+    {
+     "marks": 3,
+     "text": "Explains the effect on clients"
+    },
+    {
+     "marks": 2,
+     "text": "Considers the other side"
+    }
+   ],
+   "trap": "Naming artificial intelligence or interest rates with no example.",
+   "followUp": "How would you explain that trend to a client who has never bought a company?"
+  }
+ ],
+ "events": [
+  {
+   "when": "2027-01-11",
+   "text": "Last day to file a challenge to the nexfibre decision, counting four weeks from publication on 14 December 2026.",
+   "source": "cat25",
+   "locator": "Rule 25(1)",
+   "mandate": "nexfibre",
+   "basis": "Our calculation from the rule",
+   "checked": "2026-12-29"
+  },
+  {
+   "when": "Q1 2027",
+   "text": "PAI's purchase of ELEMIS expected to close.",
+   "source": "el_pai",
+   "locator": "Paragraph 11",
+   "mandate": "elemis",
+   "basis": "Company statement",
+   "checked": "2026-12-29"
+  },
+  {
+   "when": "H1 2027",
+   "text": "Prologis / SEGRO expected to close.",
+   "source": "seg_pld",
+   "locator": "Expected timing",
+   "mandate": "segro",
+   "basis": "Company statement",
+   "checked": "2026-12-29"
+  },
+  {
+   "when": "H1 2027",
+   "text": "ABP stake sale expected to complete.",
+   "source": "abp_ifm",
+   "locator": "Paragraph 7",
+   "mandate": "abp",
+   "basis": "Company statement",
+   "checked": "2026-12-29"
+  },
+  {
+   "when": "No date set",
+   "text": "CMA to open its formal Phase 1 review of Prologis / SEGRO.",
+   "source": "seg_cma",
+   "locator": "Statutory timetable",
+   "mandate": "segro",
+   "basis": "Shown as TBC by the CMA",
+   "checked": "2026-12-29"
+  }
+ ],
+ "changes": [
+  {
+   "date": "2026-09-28",
+   "mandate": "segro",
+   "text": "SEGRO shareholders approved the Prologis offer.",
+   "source": "seg_q3",
+   "locator": "Key highlights"
+  },
+  {
+   "date": "2026-10-02",
+   "mandate": "nexfibre",
+   "text": "The CMA published provisional concerns about wholesale broadband.",
+   "source": "nex_case",
+   "locator": "Interim report, 2 October 2026"
+  },
+  {
+   "date": "2026-10-21",
+   "mandate": "abp",
+   "text": "CPP Investments and OMERS announced the sale of their ABP stakes.",
+   "source": "abp_ifm",
+   "locator": "Paragraph 1"
+  },
+  {
+   "date": "2026-10-27",
+   "mandate": "segro",
+   "text": "The CMA asked for comments on Prologis / SEGRO.",
+   "source": "seg_cma",
+   "locator": "Phase 1, invitation to comment"
+  },
+  {
+   "date": "2026-11-04",
+   "mandate": "elemis",
+   "text": "PAI agreed to buy ELEMIS.",
+   "source": "el_pai",
+   "locator": "Paragraph 1"
+  },
+  {
+   "date": "2026-12-14",
+   "mandate": "nexfibre",
+   "text": "The CMA blocked the nexfibre deal. If you called it 'under review' in your application, update your answer.",
+   "source": "nex_sum",
+   "locator": "Paragraph 6"
+  },
+  {
+   "date": "2026-12-23",
+   "mandate": "nexfibre",
+   "text": "ISPreview, citing Sky News, reported that nexfibre will challenge the decision. nexfibre had not confirmed it.",
+   "source": "nex_isp",
+   "locator": "Article dated 23 December 2026"
+  }
+ ]
+}
