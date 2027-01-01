@@ -1,0 +1,214 @@
+{
+  "project": "PL-07",
+  "revision": "bracken-relay-v1",
+  "title": "Companies House filings before an investment",
+  "summary": "Put a private company’s records and filings in order before new money comes in.",
+  "area": "Company secretarial",
+  "time": "3 to 5 hours",
+  "skills": [
+    "Share allotments",
+    "Filing calendar",
+    "Board procedure"
+  ],
+  "candidateSource": "PL-07-CANDIDATE-DRAFT.md",
+  "evidenceIds": [
+    "E01",
+    "E02",
+    "E03",
+    "E04",
+    "E05",
+    "E06",
+    "E07",
+    "E08",
+    "E09",
+    "E10"
+  ],
+  "brief": [
+    "You support the company secretary of Bracken Relay Ltd, a private English company. On 5 December 2026 the board asks for a filing and remediation plan before a proposed investment on 18 December.",
+    "Keep internal approvals, register updates, public filings and proof of acceptance separate. This is a simulation: do not submit anything to Companies House."
+  ],
+  "tasks": [
+    "Reconcile the internal records with the public record.",
+    "Build a filing tracker with the legal basis, trigger, deadline, owner and proof for each item.",
+    "Prepare a cap table before and after the proposed investment.",
+    "Set the order of remediation steps and say which ones must come before completion.",
+    "Write a two-page board briefing."
+  ],
+  "sections": [
+    {
+      "id": "tracker",
+      "label": "Filing tracker",
+      "rowLabel": "Filing",
+      "columns": [
+        "event",
+        "evidence IDs",
+        "legal basis",
+        "trigger",
+        "deadline",
+        "form or service",
+        "owner",
+        "approval",
+        "proof of acceptance",
+        "status"
+      ],
+      "help": "Mark a deadline as unverified until you have checked the source.",
+      "options": {
+        "status": [
+          "Not started",
+          "In progress",
+          "Submitted",
+          "Accepted",
+          "Blocked"
+        ]
+      }
+    },
+    {
+      "id": "capTable",
+      "label": "Cap table",
+      "rowLabel": "Holder",
+      "columns": [
+        "holder",
+        "shares before",
+        "percentage before",
+        "shares after",
+        "percentage after",
+        "evidence IDs"
+      ],
+      "help": "The proposed investment has not happened yet."
+    },
+    {
+      "id": "calculations",
+      "label": "Calculations",
+      "rowLabel": "Calculation",
+      "columns": [
+        "measure",
+        "working",
+        "result",
+        "evidence IDs",
+        "what it shows"
+      ],
+      "calculate": {
+        "from": "working",
+        "to": "result"
+      },
+      "help": "Show every figure you rely on. Keep the working so someone else can check it."
+    },
+    {
+      "id": "discrepancies",
+      "label": "Record discrepancies",
+      "rowLabel": "Discrepancy",
+      "columns": [
+        "internal record",
+        "public record",
+        "evidence IDs",
+        "why it matters",
+        "how to resolve it",
+        "owner"
+      ],
+      "help": "Neither record is automatically right."
+    },
+    {
+      "id": "sequence",
+      "label": "Remediation sequence",
+      "rowLabel": "Step",
+      "columns": [
+        "step",
+        "depends on",
+        "evidence IDs",
+        "owner",
+        "target date",
+        "needed before completion"
+      ],
+      "help": "Order matters more than length.",
+      "options": {
+        "needed before completion": [
+          "Yes",
+          "No",
+          "Unclear"
+        ]
+      }
+    },
+    {
+      "id": "briefing",
+      "label": "Board briefing",
+      "fields": [
+        "recommendation",
+        "what must happen first",
+        "approvals and authority",
+        "filing risks",
+        "open questions"
+      ],
+      "help": "Aim for two pages."
+    },
+    {
+      "id": "declaration",
+      "label": "Your contribution",
+      "fields": [
+        "what I did myself",
+        "help I used, including AI",
+        "what I would check next"
+      ],
+      "help": "Keep an honest record. It makes this work usable in an interview."
+    }
+  ],
+  "rubric": [
+    {
+      "criterion": "Reconciling evidence",
+      "points": 15
+    },
+    {
+      "criterion": "Authority, quorum and pre-emption",
+      "points": 20
+    },
+    {
+      "criterion": "Cap table and proceeds",
+      "points": 15
+    },
+    {
+      "criterion": "Filing tracker",
+      "points": 20
+    },
+    {
+      "criterion": "Control and identity safeguards",
+      "points": 10
+    },
+    {
+      "criterion": "Sources and commencement",
+      "points": 10
+    },
+    {
+      "criterion": "Board briefing and sequencing",
+      "points": 10
+    }
+  ],
+  "questions": [
+    "What can you rely on in the draft board minute?",
+    "How would you establish authority to allot shares?",
+    "How is pre-emption different from authority to allot?",
+    "What changes in the cap table?",
+    "What does the public record prove?",
+    "How would you establish the accounts and confirmation statement deadlines?",
+    "What evidence do you need for a control analysis?",
+    "How would you handle the identity code request?",
+    "What would you escalate before the investment completes?",
+    "How would you prove a filing was accepted, not just submitted?"
+  ],
+  "sources": [
+    {
+      "label": "Companies Act 2006",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/46/contents"
+    },
+    {
+      "label": "Economic Crime and Corporate Transparency Act 2023",
+      "url": "https://www.legislation.gov.uk/ukpga/2023/56/contents"
+    },
+    {
+      "label": "Companies House",
+      "url": "https://www.gov.uk/government/organisations/companies-house"
+    }
+  ],
+  "release": {
+    "published": false,
+    "independentReview": false
+  }
+}

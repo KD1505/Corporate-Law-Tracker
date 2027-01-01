@@ -1,0 +1,11 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const read=p=>readFileSync(new URL(p,import.meta.url),'utf8');
+const base='../../../../uk/careers/practice-lab/';
+const html=read(base+'index.html'),js=read(base+'contract.js'),ref=JSON.parse(read(base+'reference.json')),src=JSON.parse(read('./sources.json'));
+const ids=[...html.matchAll(/data-clause="(\d+)"/g)].map(x=>x[1]);
+test('15 unique clauses with matching reference order',()=>{assert.equal(ids.length,15);assert.equal(new Set(ids).size,15);assert.deepEqual(ids,ref.rows.map(x=>x.id));assert.ok(ref.rows.every(x=>x.analysis&&x.amendment&&x.fallback&&x.priority));});
+test('candidate/reference separation and academy link',()=>{assert.ok(!html.includes(ref.rows[0].amendment));assert.ok(js.includes('fetch("reference.json"'));assert.ok(read('../../../../uk/careers/index.html').includes('/uk/careers/practice-lab/index.html'));});
+test('source lineage and version',()=>{assert.equal(src.version,ref.version);assert.ok(js.includes(ref.version));assert.equal(new Set(src.claims.map(x=>x.id)).size,src.claims.length);assert.ok(src.claims.every(x=>ids.includes(x.clause)&&x.url.startsWith('https://')));});
+test('3% compounded price cap adds £10,908',()=>assert.equal(Math.round(120000*.03+120000*(1.03**2-1)),10908));

@@ -1,0 +1,194 @@
+{
+  "project": "PL-06",
+  "revision": "alder-fen-v1",
+  "title": "Consumer Duty: complaints investigation",
+  "summary": "Work out whether a digital lender’s customers are getting poor outcomes, and what to do now.",
+  "area": "Financial regulation",
+  "time": "4 to 5 hours",
+  "skills": [
+    "Data analysis",
+    "Consumer outcomes",
+    "Monitoring"
+  ],
+  "candidateSource": "PL-06-CANDIDATE-DRAFT.md",
+  "evidenceIds": [
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6",
+    "E7",
+    "E8"
+  ],
+  "brief": [
+    "You are a junior analyst at Alder Fen Credit, a UK digital consumer lender. On 30 November 2026 the conduct lead asks for an evidence workbook and a two-page decision memo by noon the next working day.",
+    "Treat the lending as regulated, but list permissions, product scope and applicable rules as points to verify. Do not make a final finding that a rule was broken."
+  ],
+  "tasks": [
+    "Calculate complaint rates, the cohort comparison, call abandonment, total repayment and total cost.",
+    "Build an evidence workbook that states the limits of every figure.",
+    "Write a decision memo that separates facts from inference and sets immediate controls.",
+    "Write to customers in plain language about the fee and the support they can use.",
+    "Design monitoring that would show whether the fix worked."
+  ],
+  "sections": [
+    {
+      "id": "calculations",
+      "label": "Calculations",
+      "rowLabel": "Calculation",
+      "columns": [
+        "measure",
+        "working",
+        "result",
+        "evidence IDs",
+        "what it shows"
+      ],
+      "calculate": {
+        "from": "working",
+        "to": "result"
+      },
+      "help": "Show every figure you rely on. Keep the working so someone else can check it."
+    },
+    {
+      "id": "metrics",
+      "label": "Evidence workbook",
+      "rowLabel": "Metric",
+      "columns": [
+        "metric",
+        "evidence IDs",
+        "period",
+        "cohort",
+        "numerator",
+        "denominator",
+        "limitation",
+        "outcome hypothesis",
+        "priority",
+        "owner",
+        "next evidence request"
+      ],
+      "help": "Keep each numerator with its own denominator.",
+      "options": {
+        "priority": [
+          "High",
+          "Medium",
+          "Low"
+        ]
+      }
+    },
+    {
+      "id": "decisionMemo",
+      "label": "Decision memo",
+      "fields": [
+        "issue and recommendation",
+        "what the evidence shows",
+        "what is uncertain",
+        "possible poor outcomes",
+        "immediate controls",
+        "escalation and owners",
+        "review dates"
+      ],
+      "help": "Aim for two pages."
+    },
+    {
+      "id": "customerCommunication",
+      "label": "Customer message",
+      "fields": [
+        "draft",
+        "how customers can get support",
+        "what still needs approval"
+      ],
+      "help": "Plain language. Do not promise compensation that nobody has approved."
+    },
+    {
+      "id": "monitoringPlan",
+      "label": "Monitoring plan",
+      "rowLabel": "Measure",
+      "columns": [
+        "measure",
+        "baseline",
+        "denominator",
+        "customer groups",
+        "internal trigger",
+        "owner",
+        "review date",
+        "evidence that it worked"
+      ],
+      "help": "Triggers are internal proposals, not regulatory limits."
+    },
+    {
+      "id": "declaration",
+      "label": "Your contribution",
+      "fields": [
+        "what I did myself",
+        "help I used, including AI",
+        "what I would check next"
+      ],
+      "help": "Keep an honest record. It makes this work usable in an interview."
+    }
+  ],
+  "rubric": [
+    {
+      "criterion": "Calculations and denominators",
+      "points": 20
+    },
+    {
+      "criterion": "Traceability and limitations",
+      "points": 15
+    },
+    {
+      "criterion": "Outcome hypotheses and scope",
+      "points": 15
+    },
+    {
+      "criterion": "Proportionate controls and escalation",
+      "points": 20
+    },
+    {
+      "criterion": "Customer communication",
+      "points": 10
+    },
+    {
+      "criterion": "Monitoring and ownership",
+      "points": 15
+    },
+    {
+      "criterion": "Structure and sources",
+      "points": 5
+    }
+  ],
+  "questions": [
+    "Why can a total complaint rate mislead?",
+    "What does your cohort comparison show, and what does it not show?",
+    "How would you test whether the staffing change caused the problem?",
+    "Which customer outcomes matter most here, and why?",
+    "What evidence would change your recommendation?",
+    "How would you challenge the product owner constructively?",
+    "Why can you not quote an APR from this evidence?",
+    "How would you test whether customers understand the fee?",
+    "When would you escalate a worsening measure?",
+    "How would you show that the fix worked?"
+  ],
+  "sources": [
+    {
+      "label": "FCA Handbook PRIN 2A",
+      "url": "https://handbook.fca.org.uk/handbook/PRIN/2A/"
+    },
+    {
+      "label": "FCA guidance FG22/5",
+      "url": "https://www.fca.org.uk/publication/finalised-guidance/fg22-5.pdf"
+    },
+    {
+      "label": "FCA Handbook CONC",
+      "url": "https://handbook.fca.org.uk/handbook/CONC/"
+    },
+    {
+      "label": "FCA Handbook DISP",
+      "url": "https://handbook.fca.org.uk/handbook/DISP/"
+    }
+  ],
+  "release": {
+    "published": false,
+    "independentReview": false
+  }
+}

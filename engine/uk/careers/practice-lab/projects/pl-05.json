@@ -1,0 +1,233 @@
+{
+  "project": "PL-05",
+  "revision": "alder-meridian-v1",
+  "title": "Client onboarding: AML and ownership review",
+  "summary": "Decide whether a payments firm should open an account for a fictional importer.",
+  "area": "Financial crime",
+  "time": "3 to 4 hours",
+  "skills": [
+    "Beneficial ownership",
+    "Risk assessment",
+    "Decision records"
+  ],
+  "candidateSource": "PL-05-CANDIDATE-DRAFT.md",
+  "evidenceIds": [
+    "E01",
+    "E02",
+    "E03",
+    "E04",
+    "E05",
+    "E06",
+    "E07",
+    "E08"
+  ],
+  "brief": [
+    "You are a junior analyst at a UK regulated payments firm. Assess the application from Alder Meridian Trading Ltd, a wholesale importer. The account would receive £180,000 a month and pay suppliers abroad.",
+    "Give the onboarding manager a recommendation based on the evidence. You do not have authority to approve the account."
+  ],
+  "tasks": [
+    "Map direct and indirect ownership. Show your calculations and what is unknown.",
+    "Separate facts, the applicant’s own claims, your inferences and missing evidence.",
+    "Build a risk register with a control, an owner and an escalation trigger for each risk.",
+    "Explain how you would resolve the screening alert without calling it a confirmed match.",
+    "Draft a proportionate information request to the applicant.",
+    "Make a recommendation, say what would change it and record the decision trail."
+  ],
+  "sections": [
+    {
+      "id": "ownership",
+      "label": "Ownership and control",
+      "rowLabel": "Holding",
+      "columns": [
+        "entity",
+        "parent",
+        "declared interest",
+        "calculation",
+        "control evidence",
+        "unknowns",
+        "evidence IDs"
+      ],
+      "help": "Work up each chain separately."
+    },
+    {
+      "id": "calculations",
+      "label": "Calculations",
+      "rowLabel": "Calculation",
+      "columns": [
+        "measure",
+        "working",
+        "result",
+        "evidence IDs",
+        "what it shows"
+      ],
+      "calculate": {
+        "from": "working",
+        "to": "result"
+      },
+      "help": "Show every figure you rely on. Keep the working so someone else can check it."
+    },
+    {
+      "id": "evidence",
+      "label": "Evidence assessment",
+      "rowLabel": "Evidence item",
+      "columns": [
+        "evidence ID",
+        "classification",
+        "verification method",
+        "gap",
+        "next action"
+      ],
+      "help": "Say what kind of evidence each item is.",
+      "options": {
+        "classification": [
+          "Fact",
+          "Applicant’s claim",
+          "Inference",
+          "Missing"
+        ]
+      }
+    },
+    {
+      "id": "risk",
+      "label": "Risk register",
+      "rowLabel": "Risk",
+      "columns": [
+        "evidence IDs",
+        "risk",
+        "rationale",
+        "severity",
+        "control",
+        "owner",
+        "escalation trigger"
+      ],
+      "help": "Tie each control to the risk it reduces.",
+      "options": {
+        "severity": [
+          "High",
+          "Medium",
+          "Low"
+        ]
+      }
+    },
+    {
+      "id": "screening",
+      "label": "Screening alert",
+      "rowLabel": "Alert",
+      "columns": [
+        "evidence IDs",
+        "missing identifiers",
+        "verification steps",
+        "authorised reviewer"
+      ],
+      "help": "A name match is a question, not a finding."
+    },
+    {
+      "id": "decision",
+      "label": "Decision memo",
+      "fields": [
+        "recommendation",
+        "rationale",
+        "conditions",
+        "what would change this",
+        "decision owner",
+        "limitations"
+      ],
+      "help": "Lead with the recommendation."
+    },
+    {
+      "id": "request",
+      "label": "Information request",
+      "fields": [
+        "draft"
+      ],
+      "help": "Write to the applicant. Do not reveal internal reporting decisions."
+    },
+    {
+      "id": "trail",
+      "label": "Decision trail",
+      "rowLabel": "Entry",
+      "columns": [
+        "evidence IDs",
+        "action",
+        "owner",
+        "status",
+        "rationale"
+      ],
+      "help": "Keep internal escalation separate from any external report.",
+      "options": {
+        "status": [
+          "Open",
+          "In progress",
+          "Done",
+          "Escalated"
+        ]
+      }
+    },
+    {
+      "id": "declaration",
+      "label": "Your contribution",
+      "fields": [
+        "what I did myself",
+        "help I used, including AI",
+        "what I would check next"
+      ],
+      "help": "Keep an honest record. It makes this work usable in an interview."
+    }
+  ],
+  "rubric": [
+    {
+      "criterion": "Ownership analysis",
+      "points": 20
+    },
+    {
+      "criterion": "Evidence quality and gaps",
+      "points": 20
+    },
+    {
+      "criterion": "Risk reasoning",
+      "points": 20
+    },
+    {
+      "criterion": "Proportionate controls",
+      "points": 15
+    },
+    {
+      "criterion": "Decision and escalation",
+      "points": 15
+    },
+    {
+      "criterion": "Written communication",
+      "points": 10
+    }
+  ],
+  "questions": [
+    "How did you separate facts from the applicant’s claims?",
+    "Explain your indirect ownership calculation.",
+    "What is still unknown about the ownership chain?",
+    "How would you investigate the third-party payment?",
+    "How would you resolve the screening alert?",
+    "What evidence would change your recommendation?",
+    "How would you handle pressure to approve quickly?",
+    "How would you record escalation and who made the decision?",
+    "How would you tell the applicant what is missing?",
+    "What are the limits of your analysis?"
+  ],
+  "sources": [
+    {
+      "label": "Money Laundering Regulations 2017",
+      "url": "https://www.legislation.gov.uk/uksi/2017/692/contents"
+    },
+    {
+      "label": "Proceeds of Crime Act 2002, Part 7",
+      "url": "https://www.legislation.gov.uk/ukpga/2002/29/part/7"
+    },
+    {
+      "label": "Office of Financial Sanctions Implementation",
+      "url": "https://www.gov.uk/government/organisations/office-of-financial-sanctions-implementation"
+    }
+  ],
+  "release": {
+    "published": false,
+    "independentReview": false
+  }
+}

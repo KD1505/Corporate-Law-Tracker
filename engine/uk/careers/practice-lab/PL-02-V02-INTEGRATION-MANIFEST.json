@@ -1,0 +1,97 @@
+{
+  "project": "PL-02",
+  "revision": "PL-02-v0.2",
+  "status": "draft",
+  "agreement": {
+    "path": "PL-02-AGREEMENT-V02-DRAFT.md",
+    "blob": "8731ad871a0dda6e470f4b22690de20eaf49d434",
+    "proposedPages": 8,
+    "clauses": [
+      {
+        "id": "01",
+        "title": "Scope and delivery"
+      },
+      {
+        "id": "02",
+        "title": "Acceptance"
+      },
+      {
+        "id": "03",
+        "title": "Charges and payment"
+      },
+      {
+        "id": "04",
+        "title": "Price and renewal"
+      },
+      {
+        "id": "05",
+        "title": "Service levels and support"
+      },
+      {
+        "id": "06",
+        "title": "Warranties"
+      },
+      {
+        "id": "07",
+        "title": "Indemnities"
+      },
+      {
+        "id": "08",
+        "title": "Liability"
+      },
+      {
+        "id": "09",
+        "title": "Termination"
+      },
+      {
+        "id": "10",
+        "title": "Intellectual property and data"
+      },
+      {
+        "id": "11",
+        "title": "Confidentiality"
+      },
+      {
+        "id": "12",
+        "title": "Data protection and security"
+      },
+      {
+        "id": "13",
+        "title": "Change control"
+      },
+      {
+        "id": "14",
+        "title": "Business continuity and exit"
+      },
+      {
+        "id": "15",
+        "title": "Disputes and governing law"
+      }
+    ]
+  },
+  "legacy": {
+    "revision": "PL-02-v0.1",
+    "storageKey": "clt-practice-lab-pl02-v01",
+    "migration": "explicit export and fresh attempt; no silent reuse"
+  },
+  "candidate": {
+    "reviewFields": [
+      "risk",
+      "evidence",
+      "priority",
+      "amendment",
+      "fallback"
+    ],
+    "referenceIncluded": false
+  },
+  "editorial": {
+    "files": [
+      "PL-02-V02-PARAGRAPH-REVIEW.md",
+      "PL-02-V02-RECONCILIATION.md",
+      "PL-02-V02-REPLACEMENT-DRAFT.md",
+      "ARTICLE-28-APPLICABILITY-DRAFT.md"
+    ],
+    "independentReview": false
+  },
+  "release": false
+}
